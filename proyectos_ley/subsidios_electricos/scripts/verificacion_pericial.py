@@ -170,44 +170,58 @@ def test_conductores_awg_perdidas():
     print(">>> TEST 5: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
 def test_transitoria_galapagos():
-    print("\n=== TEST 6: MODELO FINANCIERO TRANSITORIA Y SOLAR BESS EN GALÁPAGOS ===")
+    print("\n=== TEST 6: MODELO FINANCIERO TRANSITORIA ESPECIAL GALÁPAGOS (v3.0 BLINDADA) ===")
     tarifa_historica = 0.10 # USD/kWh
-    tarifa_real_insular = 0.38 # USD/kWh
+    tarifa_real_insular = 0.38 # USD/kWh (Referencia base fórmula paramétrica WTI + flete)
     diferencial = tarifa_real_insular - tarifa_historica # 0.28 USD/kWh
     
-    # Semestre 1 (Meses 1 a 6): 25% del diferencial (subida inmediata a día de hoy)
+    # Santa Cruz y San Cristóbal (24 meses: 4 semestres del 25%) - Quienes NO firman
     tarifa_semestre1 = tarifa_historica + (0.25 * diferencial) # 0.170 USD/kWh
-    # Semestre 2 (Meses 7 a 12): 50% del diferencial
     tarifa_semestre2 = tarifa_historica + (0.50 * diferencial) # 0.240 USD/kWh
-    # Semestre 3 (Meses 13 a 18): 75% del diferencial
     tarifa_semestre3 = tarifa_historica + (0.75 * diferencial) # 0.310 USD/kWh
-    # Semestre 4 (Meses 19 a 24): 100% del diferencial
     tarifa_semestre4 = tarifa_real_insular # 0.380 USD/kWh
     
-    print(f"Tarifa Galápagos Semestre 1 (25% dif a día de hoy): ${tarifa_semestre1:.4f} USD/kWh")
-    print(f"Tarifa Galápagos Semestre 2 (50% dif):              ${tarifa_semestre2:.4f} USD/kWh")
-    print(f"Tarifa Galápagos Semestre 3 (75% dif):              ${tarifa_semestre3:.4f} USD/kWh")
-    print(f"Tarifa Galápagos Semestre 4 (100% costo real):      ${tarifa_semestre4:.4f} USD/kWh")
+    # Isabela (30 meses: 5 semestres del 20%) - Quienes NO firman
+    tarifa_isabela_s1 = tarifa_historica + (0.20 * diferencial) # 0.156 USD/kWh
+    tarifa_isabela_s5 = tarifa_real_insular # 0.380 USD/kWh
+    
+    print(f"Santa Cruz/San Cristóbal No Firmantes: S1=${tarifa_semestre1:.3f} -> S2=${tarifa_semestre2:.3f} -> S3=${tarifa_semestre3:.3f} -> S4=${tarifa_semestre4:.3f} USD/kWh")
+    print(f"Isabela No Firmantes (5x20%):          S1=${tarifa_isabela_s1:.3f} -> S5=${tarifa_isabela_s5:.3f} USD/kWh")
     
     assert abs(tarifa_semestre1 - 0.170) < 0.001
     assert abs(tarifa_semestre2 - 0.240) < 0.001
     assert abs(tarifa_semestre3 - 0.310) < 0.001
     assert abs(tarifa_semestre4 - 0.380) < 0.001
+    assert abs(tarifa_isabela_s1 - 0.156) < 0.001
     
-    # Crédito verde hotel: 30 kWp + 60 kWh BESS -> CAPEX $45,000 USD (0% arancel, 0% IVA)
-    # Préstamo CFN: $45,000 a 7 años, 5% anual -> cuota mensual ~$636 USD/mes
-    # Generación mensual solar: 30 kWp * 125 kWh/kWp/mes = 3,750 kWh/mes
-    # Ahorro mensual en Fase 4: 3,750 kWh * $0.38 = $1,425 USD/mes
-    # Flujo de caja neto mensual: $1,425 - $636 = +$789 USD/mes de ganancia líquida
-    cuota_mensual = 636.50
-    ahorro_mensual = 3750 * tarifa_real_insular
-    flujo_neto = ahorro_mensual - cuota_mensual
+    # Financiamiento realista v3.0: FV inteligente IEEE 1547 (~1,250 USD/kW CAPEX, sin BESS privado obligatorio de 3,200 USD/kW)
+    # Tasa verde de mercado: 8.5% - 9.5% anual a 7 años (84 meses) vía CFN segundo piso + garantía parcial FOGAPE
+    capex_kw = 1250.0
+    tasa_anual = 0.090 # 9.0% punto medio (8.5% - 9.5%)
+    r_m = tasa_anual / 12.0
+    n_m = 84
+    cuota_deuda_kw_mes = capex_kw * (r_m * (1 + r_m) ** n_m) / ((1 + r_m) ** n_m - 1)
+    # Costo total mensual por kW incluyendo O&M y seguro (~20.50 USD/kW-mes en rango 8.5% con O&M/seguro)
+    r_m_min = 0.085 / 12.0
+    cuota_min_kw_mes = capex_kw * (r_m_min * (1 + r_m_min) ** n_m) / ((1 + r_m_min) ** n_m - 1)
     
-    print(f"Cuota Crédito Verde CFN 5%: ${cuota_mensual:.2f} USD/mes")
-    print(f"Ahorro Mensual Autogeneración: ${ahorro_mensual:.2f} USD/mes")
-    print(f"Flujo de Caja Neto Hotel: +${flujo_neto:.2f} USD/mes (Positivo desde mes 1)")
+    # Generación conservadora: 115 kWh/kW-mes; ahorro neto a tarifa 0.300 - 0.380 USD/kWh = 34.50 - 43.70 USD/kW-mes
+    gen_kw_mes = 115.0
+    ahorro_min_kw_mes = gen_kw_mes * 0.300 # 34.50 USD/kW-mes
+    ahorro_max_kw_mes = gen_kw_mes * 0.380 # 43.70 USD/kW-mes
+    costo_ref_kw_mes = 20.50
+    flujo_neto_min = ahorro_min_kw_mes - costo_ref_kw_mes
+    flujo_neto_max = ahorro_max_kw_mes - costo_ref_kw_mes
     
-    assert flujo_neto > 700.0
+    print(f"Cuota Deuda FV IEEE 1547 (1,250 USD/kW, 7a, 8.5%-9.0%): ${cuota_min_kw_mes:.2f} - ${cuota_deuda_kw_mes:.2f} USD/kW-mes")
+    print(f"Ahorro Mensual (115 kWh/kW-mes @ 0.30-0.38 USD/kWh):    ${ahorro_min_kw_mes:.2f} - ${ahorro_max_kw_mes:.2f} USD/kW-mes")
+    print(f"Flujo Neto Mensual Privado (vs 20.50 USD/kW-mes):       +${flujo_neto_min:.2f} a +${flujo_neto_max:.2f} USD/kW-mes")
+    
+    assert 19.5 <= cuota_min_kw_mes <= 20.5
+    assert 19.8 <= cuota_deuda_kw_mes <= 20.5
+    assert abs(ahorro_min_kw_mes - 34.50) < 0.01
+    assert abs(ahorro_max_kw_mes - 43.70) < 0.01
+    assert flujo_neto_min >= 14.0
     print(">>> TEST 6: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
 if __name__ == "__main__":

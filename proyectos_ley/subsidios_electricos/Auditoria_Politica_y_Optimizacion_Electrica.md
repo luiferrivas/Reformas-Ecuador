@@ -295,20 +295,18 @@ Históricamente, para maquillar las pérdidas por hurto de CNEL y las tarifas po
   * El **Art. 258 de la CRE** subordina toda política insular a la conservación ambiental estricta.
   * El **Art. 396 de la CRE** impone el Principio Contaminador-Pagador (*quien contamina asume el 100% de los costos*).
   * Subsidiar diésel transportado en barcazas de alto riesgo ecológico marítimo para hoteles de lujo y cruceros contradice frontalmente la Constitución.
-* **Viabilidad Política:** El turismo de lujo en Galápagos factura en dólares tarifas de alta gama internacional (\$300 a \$1,200 USD por noche). Cobrar la tarifa real de 35 a 42 ¢USD/kWh al sector hotelero es éticamente inobjetable.
-* **El Detonante de Inversión Privada:** Con tarifas de 38 ¢USD/kWh, el Payback para instalar paneles solares con baterías BESS en hoteles cae a **menos de 2 años**. El propio sector privado financia la descarbonización de Galápagos sin gasto público.
+* **Viabilidad Política:** El turismo de lujo en Galápagos factura en dólares tarifas de alta gama internacional (\$300 a \$1,200 USD por noche). Cobrar el Costo Marginal Térmico Paramétrico Real (referencia base 0.380 USD/kWh, indexado trimestralmente a WTI + flete marítimo por isla) al sector hotelero es éticamente inobjetable.
+* **El Detonante de Inversión Privada (v3.0 Blindada):** Al centralizar los **BESS Grid-Forming + SCADA/EMS + Solar Comunitario** en **ELECGALÁPAGOS** (financiados vía BDE + BID/CAF/GEF/Galápagos Life Fund), los privados instalan únicamente fotovoltaica inteligente **IEEE 1547** (~1,250 USD/kW CAPEX) con flujo neto positivo desde el Mes 1 a tasa verde de mercado (8.5%–9.5% anual a 7 años vía CFN segundo piso + FOGAPE: ~20.50 USD/kW-mes vs. 34.50–43.70 USD/kW-mes de ahorro).
 
-#### B. La Adaptación Realista ("El Cómo Sí"): Transición de 24 Meses en 4 Tramos Semestrales del 25% y Créditos Verdes Express
-Para neutralizar de raíz la amenaza de un paro provincial insular o bloqueo de aeropuertos (Baltra / San Cristóbal) por parte de la Cámara de Turismo de Galápagos (CAPTURGAL) y alcaldes locales, la reforma incorpora una **Disposición Transitoria de 24 meses estructurada en 4 semestres del 25%**:
-1. **Blindaje Inmediato del Residente Permanente (Día 1):** Los primeros 250 kWh/mes de las familias locales se facturan a la tarifa preferente renovable (~0.12 a 0.14 USD/kWh). La ciudadanía residente no tiene motivo de protesta.
-2. **Escalonamiento Semestral en 4 Fases para Hoteles y Turismo:**
-   - *Meses 1 a 6 (Semestre 1 - Inicio a día de hoy):* Tarifa histórica con **subida incremental inmediata a día de hoy del 25% sobre el diferencial** hacia el costo real (~0.170 USD/kWh). Esta señal temprana es contundente para romper la inercia del subsidio y forzar a los hoteleros a cotizar sistemas solares, sin quebrar la liquidez de las reservas hoteleras contratadas previamente.
-   - *Meses 7 a 12 (Semestre 2):* Absorción del 50% del diferencial (~0.240 USD/kWh).
-   - *Meses 13 a 18 (Semestre 3):* Absorción del 75% del diferencial (~0.310 USD/kWh).
-   - *Meses 19 a 24 (Semestre 4):* Aplicación plena del 100% de la tarifa a costo real insular (0.35 a 0.42 USD/kWh).
-3. **Línea de Crédito Verde Express CFN/BDE al 5% con Arancel 0%, IVA 0% e ISD 0%:**
-   - La cuota bancaria mensual (~$636.50 USD/mes) es inferior a lo que el hotel pagaría de tarifa de red ($1,425 a $1,900 USD/mes), generando flujo de caja positivo inmediato desde el primer mes.
-   - Con esta adaptación pragmática, la probabilidad de conflicto social en Galápagos se desploma de un **75% a menos del 15%**, transformando la resistencia hotelera en una carrera privada por instalar techos solares antes de que expire la transitoria.
+#### B. La Adaptación Realista ("El Cómo Sí" — v3.0 Blindada): Transición Diferenciada por Isla, Hitos y Gobernanza CTTEI
+Para neutralizar de raíz la amenaza de un paro provincial insular o bloqueo de aeropuertos (Baltra / San Cristóbal) por parte de CAPTURGAL y alcaldes locales, la reforma incorpora la **Disposición Transitoria Especial v3.0 Blindada** (ver `Transitoria_Especial_Galapagos.md`):
+1. **Blindaje Inmediato del Residente Permanente y Pesca Artesanal (Día 1):** **200 kWh/mes marginal** (y **250 kWh/mes** exclusivamente con cocina de inducción verificada) en **1 solo medidor subsidiado por unidad habitacional verificada** (cruce CGREG + Registro Civil + Catastro Municipal, bloqueando Airbnb informales); **Solar Comunitario de ELECGALÁPAGOS** (~0.16–0.18 USD/kWh) para inquilinos sin techo; y **hasta 500 kWh/mes** exclusivos para cadena de frío de **Pesca Artesanal** (permiso PARMA activo + desembarques de últimos 6 meses).
+2. **Transición Diferenciada y Compromiso Verificable de 3 Hitos:**
+   - **Santa Cruz y San Cristóbal (24 meses — 4 semestres del 25%):** Quienes no firmen pagan desde el Día 1 **0.170 USD/kWh** -> 0.240 -> 0.310 -> Costo Marginal Térmico Paramétrico Real (ref. 0.380 USD/kWh). **Isabela:** 30 meses en 5 semestres del 20%. **Floreana:** microrred comunitaria 85%–90% renovable sin prohibir paneles privados.
+   - **Quienes FIRMEN** compromiso solar/Solar Comunitario (>= 50% consumo histórico 12 meses o prorrateado) pagan **0.120 USD/kWh** por **9 meses** (12 meses en Isabela) bajo 3 Hitos (Mes 3: anticipo >= 15% u orden firme; Mes 6: BL con pre-inspección ABG; Mes 9: comisionamiento; tope prórroga 90 días).
+3. **Blindaje Constitucional, Gobernanza CTTEI, Bioseguridad, EPR y LOREG:**
+   - Reformas a LOREG, LORTI (0% IVA/ISD con iniciativa Ejecutiva Art. 135 CRE) y COMEX separadas en Disposiciones Reformatorias Orgánicas; cero preasignaciones Art. 298 CRE; 180 días de habilitación estatal; CTTEI con 5 votos estatales (CGREG preside con voto dirimente, Energía, ARCONEL, PNG y ABG por separado; ELECGALÁPAGOS sin voto; Turismo/Pesca en Consejo Consultivo); prohibido silencio positivo en ABG/PNG; cuota EPR fija de 18 USD/panel y 35 USD/kWh LFP en Galápagos Life Fund/FIAS; y Visa Técnica Verde Temporal LOREG (90–180 días) con contratación 1:1 de residentes permanentes.
+   - Con esta adaptación pragmática y blindada, la probabilidad de conflicto social en Galápagos se desploma de un **75% a menos del 15%**, transformando la resistencia hotelera en una carrera privada por cumplir los 3 Hitos solares.
 
 ---
 

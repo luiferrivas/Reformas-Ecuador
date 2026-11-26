@@ -5,6 +5,7 @@ files_to_check = [
     "proyectos_ley/subsidios_electricos/Proyecto_Ley_Subsidios_Electricos_Ecuador.md",
     "proyectos_ley/subsidios_electricos/Memoria_Tecnica_Economica.md",
     "proyectos_ley/subsidios_electricos/Auditoria_Politica_y_Optimizacion_Electrica.md",
+    "proyectos_ley/subsidios_electricos/Transitoria_Especial_Galapagos.md",
     "proyectos_ley/subsidios_electricos/SUMMARY.md",
     "config/reformas/subsidios_electricos.yaml",
     "proyectos_ley/subsidios_electricos/scripts/simulacion_tarifaria_casos.py",

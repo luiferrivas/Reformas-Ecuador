@@ -184,49 +184,23 @@ Menor Costo                                                                     
   - **Costo Real de la Generación Térmica a Diésel:** El costo nivelado de generar electricidad con diésel importado asciende a **35.0 a 42.0 centavos de dólar por kilovatio-hora ($0.35 a $0.42 USD/kWh)**. Este costo incluye: precio del combustible a paridad de importación internacional (marcador WTI), flete marítimo especializado en barcazas de doble casco desde Guayaquil, trasvase seguro en puerto, almacenamiento insular y mantenimiento electromecánico de grupos electrógenos.
   - **Costo de las Renovables Locales (Eólica y Solar + BESS):** Los parques eólicos de San Cristóbal y Baltra, junto con las centrales solares fotovoltaicas y sistemas de baterías BESS en Santa Cruz e Isabela, generan energía limpia a un costo de **8.0 a 14.0 ¢USD/kWh**.
 
-- **Estructura Tarifaria Insular Sincera y Justa:**
-  1. **Bloque Residencial Insular de Subsistencia (hasta 250 kWh/mes):** Se asigna contable y prioritariamente la energía renovable local más barata (solar y eólica), facturándose a la tarifa base insular eficiente (~12.0 a 14.0 ¢USD/kWh). Esto protege íntegramente a las familias residentes permanentes de Galápagos.
-  2. **Consumo Excedente (>250 kWh/mes) y Sector Turístico Comercial:** Hoteles de lujo, cruceros, ecolodges, restaurantes turísticos y centros de buceo pagarán el **100% de la tarifa a costo real insular pleno (35.0 a 42.0 ¢USD/kWh)**.
+- **Estructura Tarifaria Insular Sincera y Justa (v3.0 Blindada — Detalle en `Transitoria_Especial_Galapagos.md`):**
+  1. **Bloque Vital Residencial Insular (200 kWh/mes marginal; 250 kWh/mes con inducción verificada):** Asignación prioritaria de energía renovable local con **1 solo medidor subsidiado por unidad habitacional verificada** (cruce CGREG + Registro Civil + Catastro Municipal, bloqueando Airbnb informales y fraccionamiento familiar). Excedentes de familias/inquilinos sin techo propio cubribles vía **Solar Comunitario de ELECGALÁPAGOS** (~0.160–0.180 USD/kWh, sin subsidio estatal).
+  2. **Pesca Artesanal:** Hasta **500 kWh/mes** exclusivos para cadena de frío/congeladores con permiso **PARMA** activo y registro de desembarques de los últimos 6 meses.
+  3. **Consumo Excedente y Sector Turístico Comercial:** Paga el **100% del Costo Marginal Térmico Paramétrico Real** (fórmula trimestral ARCONEL indexada a **WTI** + flete marítimo por isla; referencia base **0.380 USD/kWh**, rango 0.350 a 0.420 USD/kWh; referencia comparativa Brent +2.50 a +4.50 USD/bbl).
 
-- **La Revolución de la Paridad de Red: Descarbonización Privada en Menos de 2 Años:**
-  El cobro a costo real genera un efecto económico extraordinario:
-  ```
-  +-------------------------------------------------------------------------------------------------------+
-  |              PARIDAD DE RED SOLAR + BESS EN GALÁPAGOS: SECTOR HOTELERO Y TURÍSTICO                    |
-  +---------------------------------------+-----------------------------+---------------------------------+
-  | INDICADOR / PARÁMETRO                 | CON DIÉSEL SUBSIDIADO (HOY) | CON TARIFA REAL INSULAR (LEY)   |
-  +---------------------------------------+-----------------------------+---------------------------------+
-  | Tarifa de Red Pagada por Hoteles      | 10.5 a 12.0 ¢USD / kWh      | **35.0 a 42.0 ¢USD / kWh**      |
-  | Costo Nivelado Solar + BESS en Sitio  | 11.0 a 13.5 ¢USD / kWh      | 11.0 a 13.5 ¢USD / kWh          |
-  | Ahorro Neto por kWh Autogenerado      | (-1.5) a +0.5 ¢USD / kWh    | **+24.0 a +28.5 ¢USD / kWh**    |
-  | Periodo de Recuperación (Payback)     | **> 12 años (Inviable)**    | **1.8 a 2.3 años (Ultra-rápido)**|
-  | Transición Ecológica Financiada Por   | Subsidio Estatal Deficitario| **100% Inversión Privada**      |
-  +---------------------------------------+-----------------------------+---------------------------------+
-  ```
-  Al sincerar la tarifa a 38 ¢USD/kWh, un hotel de 30 habitaciones en Santa Cruz amortiza sus paneles solares y baterías BESS en **menos de dos años**. Los empresarios hoteleros se apresurarán a instalar cubiertas solares privadas para autoabastecerse, reduciendo la importación de diésel al archipiélago a mínimos históricos, **sin que el Estado ecuatoriano gaste un solo centavo de presupuesto público ni subsidios**.
+#### 3.2.1. Transición Diferenciada por Isla (v3.0 Blindada), Microrred Centralizada y Financiamiento de Mercado
 
-#### 3.2.1. Cronograma de Transición Gradual para Galápagos (12 a 24 Meses) y Línea de Financiamiento Verde Express
+1. **Transición Diferenciada por Isla y Régimen de 3 Hitos:**
+   - **Santa Cruz y San Cristóbal (24 meses — 4 semestres del 25%):** Quienes **no firmen** compromiso solar pagan desde el Día 1 **0.170 USD/kWh** (S1) -> **0.240 USD/kWh** (S2) -> **0.310 USD/kWh** (S3) -> **Costo Marginal Térmico Paramétrico Real** (ref. 0.380 USD/kWh).
+   - **Isabela (30 meses — 5 semestres del 20%):** Convergencia en 5 semestres del 20% (0.156 -> 0.212 -> 0.268 -> 0.324 -> Costo Marginal Térmico Paramétrico Real).
+   - **Floreana:** Microrred comunitaria 85%–90% renovable sin prohibir paneles privados.
+   - **Compromiso Verificable (Tarifa 0.120 USD/kWh):** Quienes **firmen** instalación solar propia o Solar Comunitario (>= 50% del consumo histórico promedio de 12 meses, o prorrateado a la fracción cubierta) pagan **0.120 USD/kWh** durante **9 meses** (12 meses en Isabela) bajo **3 Hitos** (Mes 3: anticipo >= 15% u orden firme; Mes 6: *Bill of Lading* con pre-inspección ABG; Mes 9: comisionamiento; tope duro de prórroga 90 días por atraso estatal/naviero).
 
-A fin de conjurar el riesgo de conflictos o paros provinciales en el archipiélago y permitir que los operadores turísticos adapten sus estructuras de costos sin vulnerar paquetes vendidos con antelación a mayoristas internacionales, la reforma consagra un régimen de transición gradual de veinticuatro (24) meses:
-
-1. **Blindaje Inmediato del Consumo Residencial Familiar (Día 1):**
-   - Los primeros 250 kWh/mes de las familias residentes permanentes en Santa Cruz, San Cristóbal, Isabela y Floreana se facturan a la tarifa preferencial renovable insular (~0.12 a 0.14 USD/kWh), blindando el costo de vida de los hogares galapagueños desde la promulgación de la ley.
-
-2. **Cronograma Escalonado Semestral en 4 Tramos Progresivos del 25% para Hoteles, Turismo y Consumos Excedentes (>250 kWh):**
-   - **Fase 1 (Meses 1 a 6 / Semestre 1 - Inicio a día de hoy):** Vigencia de la tarifa histórica con una **subida incremental inmediata a día de hoy del veinticinco por ciento (25%) sobre el diferencial hacia el costo real insular (alcanzando 0.170 USD/kWh)**. Esta señal de precio inmediata e ineludible quiebra la inercia del subsidio y alerta al sector hotelero sobre la urgencia de migrar a techos solares, pero sin asfixiar la liquidez operativa de las reservas turísticas contratadas con antelación en el mercado internacional.
-   - **Fase 2 (Meses 7 a 12 / Semestre 2):** Absorción del **cincuenta por ciento (50%)** del diferencial hacia la tarifa a costo real pleno insular (alcanzando **0.240 USD/kWh**).
-   - **Fase 3 (Meses 13 a 18 / Semestre 3):** Absorción del **setenta y cinco por ciento (75%)** del diferencial hacia la tarifa a costo real pleno insular (alcanzando **0.310 USD/kWh**).
-   - **Fase 4 (Meses 19 a 24 / Semestre 4):** Aplicación plena del **cien por ciento (100%)** de la tarifa a costo real insular (0.350 a 0.420 USD/kWh, promedio **0.380 USD/kWh**).
-
-3. **Línea de Crédito Verde Express 'Galápagos Solar y Resiliencia' (CFN / BDE):**
-   - La Corporación Financiera Nacional (CFN) y el Banco de Desarrollo del Ecuador (BDE) aperturan un fondo rotativo de crédito preferente con las siguientes condiciones financieras:
-     - Tasa de interés activa fija del **5.0% anual**.
-     - Plazo de amortización de hasta **7 años** con **6 meses de gracia** de capital.
-     - **Cero Aranceles (0%), Cero IVA (0%) y Cero ISD (0%)** para paneles solares fotovoltaicos, inversores inteligentes con soporte de red y bancos de baterías BESS importados con destino exclusivo a Galápagos.
-   - **Mecánica Financiera de Aceptación Inmediata:**
-     - La cuota mensual del crédito verde para instalar un sistema solar de 30 kWp con 60 kWh de baterías BESS ronda los **$636.50 USD/mes**.
-     - El ahorro mensual frente a pagar la tarifa real plena insular supera los **$1,425.00 USD/mes** (y más de $1,900 USD/mes en meses de alta climatización).
-     - El hotel genera un **flujo de caja neto positivo de más de $780 a $1,200 USD mensuales desde el primer mes de operación del sistema**, desarticulando cualquier incentivo para protestas gremiales.
+2. **Ingeniería de Microrred Centralizada y Financiamiento Realista (Cero Subsidios de Tasa):**
+   - **ELECGALÁPAGOS** recibe financiamiento directo de **BDE + multilaterales (BID/CAF/GEF/Galápagos Life Fund)** para instalar **BESS Grid-Forming centralizados + SCADA/EMS + Solar Comunitario**, evitando *blackouts* por nubes en *Zero-Export* y eliminando la obligación de BESS privados dispersos (~3,200 USD/kW).
+   - **Privados** instalan fotovoltaica inteligente **IEEE 1547** (~**1,250 USD/kW CAPEX**) con **CFN segundo piso + garantía parcial FOGAPE** a **tasa verde de mercado (8.5%–9.5% anual a 7 años)**: costo total ~**20.50 USD/kW-mes** (cuota + O&M + seguro) frente a **34.50–43.70 USD/kW-mes** de ahorro (flujo neto positivo real desde el Mes 1). Arrendatarios acceden a Solar Comunitario o *leasing* operativo con garantía mobiliaria (sin gravar inmuebles). Tarifa Binómica con Cargo Fijo de Red moderado (**5–8 USD/kW-mes**) y Mapa Digital de Capacidad de Alojamiento (aprobación automática 5d solo <= 5 kW en zonas verdes; verificación obligatoria de transformador > 5 kW).
+   - **Blindaje Institucional, Bioseguridad, EPR y LOREG:** Separación orgánica (LOREG/LORTI Art. 135 CRE/COMEX en Reformatorias Orgánicas; cero preasignaciones Art. 298 CRE; 180 días habilitación estatal); CTTEI de 5 votos estatales (CGREG preside con voto dirimente, Energía, ARCONEL, PNG y ABG por separado; ELECGALÁPAGOS sin voto; Turismo/Pesca en Consejo Consultivo); prohibido silencio positivo en ABG/PNG; embalaje NIMF-15 fumigado y pre-sellado ABG en Guayaquil; estándares abiertos (IEC 62619/UL 9540A, IEC 61701 Sev 5/6, IP65/NEMA 4X); cuota EPR fija de **18 USD/panel** y **35 USD/kWh LFP** en Subfondo intangible Galápagos Life Fund/FIAS; Visa Técnica Verde Temporal LOREG (90–180 días) con contratación/capacitación 1:1 de residentes permanentes y O&M anticorrosivo 7–10 años con 5% de stock local de inversores.
 
 #### 3.3. Balance Energético Nacional: ¿Alcanza la energía hidroeléctrica barata para hogares, comida, hospitales y escuelas públicas? ("¿Nos alcanza acaso la energía?")
 

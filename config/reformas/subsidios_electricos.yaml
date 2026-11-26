@@ -512,36 +512,101 @@ capping_perdidas_distribucion_vad:
   sancion_administrativa: "Causal de remoción para Directorio y Gerencia General de la empresa eléctrica distribuidora"
 
 # ------------------------------------------------------------------------------
-# 14. RÉGIMEN DE TRANSICIÓN GRADUAL PARA GALÁPAGOS Y CRÉDITO VERDE EXPRESS
+# 14. RÉGIMEN DE TRANSICIÓN DIFERENCIADA PARA GALÁPAGOS (v3.0 BLINDADA)
 # ------------------------------------------------------------------------------
 transitoria_galapagos_resiliencia:
-  plazo_total_meses: 24
-  base_constitucional: ["Art. 258 CRE", "Art. 396 CRE (Principio Contaminador-Pagador)", "LOREG"]
-  fases_ajuste:
-    semestre_1_meses_1_a_6:
-      tarifa_residencial_base: "100% protegida hasta 250 kWh/mes para residentes permanentes"
-      absorcion_diferencial_costo_real_pct: 25.0
-      tarifa_resultante_usd_kwh: 0.170
-      criterio: "Subida incremental inmediata a día de hoy del 25% sobre el diferencial hacia costo real insular; rompe inercia y fomenta autogeneración"
-    semestre_2_meses_7_a_12:
-      absorcion_diferencial_costo_real_pct: 50.0
-      tarifa_resultante_usd_kwh: 0.240
-    semestre_3_meses_13_a_18:
-      absorcion_diferencial_costo_real_pct: 75.0
-      tarifa_resultante_usd_kwh: 0.310
-    semestre_4_meses_19_a_24:
-      absorcion_diferencial_costo_real_pct: 100.0
-      tarifa_costo_real_pleno_usd_kwh: 0.380 # Rango: 0.350 a 0.420 USD/kWh
-  credito_verde_express_cfn_bde:
-    tasa_interes_anual_pct: 5.0
-    plazo_amortizacion_anos: 7
-    gracia_capital_meses: 6
-    arancel_importacion_pct: 0.0
-    tarifa_iva_pct: 0.0
-    impuesto_salida_divisas_isd_pct: 0.0
-    equipos_financiados: ["Paneles solares fotovoltaicos", "Inversores inteligentes Grid-Forming", "Baterías BESS de litio"]
-    payback_estimado_anos: 2.1 # Rango: 1.8 a 2.3 años
-    impacto_flujo_caja_hotel_mes_usd: 1220.0 # Flujo neto positivo inmediato
+  version: "3.0_blindada"
+  plazo_habilitacion_estatal_dias: 180
+  base_constitucional:
+    - "Art. 135 CRE (Iniciativa privativa Ejecutiva tributaria LORTI)"
+    - "Art. 258 CRE (Régimen Especial Galápagos)"
+    - "Art. 298 CRE (Prohibición de preasignaciones; fondeo BDE/multilaterales y PGE plurianual)"
+    - "Art. 396 CRE (Principio Contaminador-Pagador)"
+    - "LOREG / LORTI / COMEX en Disposiciones Reformatorias Orgánicas"
+  bloques_protegidos:
+    residencial_vital_base_kwh_mes: 200
+    residencial_vital_induccion_verificada_kwh_mes: 250
+    regla_medidor_unico: "1 solo medidor subsidiado por unidad habitacional verificada (cruce CGREG + Registro Civil + Catastro Municipal; bloquea Airbnb informales y fraccionamiento)"
+    solar_comunitario_elecgalapagos_usd_kwh:
+      min: 0.160
+      max: 0.180
+      subsidio_estatal_pct: 0.0
+    pesca_artesanal_cadena_frio_kwh_mes: 500
+    pesca_artesanal_requisitos: ["Permiso PARMA activo", "Registro de desembarques de los últimos 6 meses"]
+  transicion_diferenciada_por_isla:
+    santa_cruz_y_san_cristobal:
+      plazo_meses: 24
+      semestres: 4
+      incremento_semestral_diferencial_pct: 25.0
+      tarifa_no_firmantes_usd_kwh: [0.170, 0.240, 0.310, 0.380]
+      tarifa_firmantes_compromiso_usd_kwh: 0.120
+      duracion_tarifa_firmantes_meses: 9
+      tope_prorroga_estatal_naviera_dias: 90
+    isabela:
+      plazo_meses: 30
+      semestres: 5
+      incremento_semestral_diferencial_pct: 20.0
+      tarifa_firmantes_compromiso_usd_kwh: 0.120
+      duracion_tarifa_firmantes_meses: 12
+      tope_prorroga_estatal_naviera_dias: 90
+    floreana:
+      esquema: "Microrred comunitaria 85-90% renovable sin prohibir paneles privados"
+  compromiso_verificable_hitos:
+    cobertura_minima_consumo_historico_12m_pct: 50.0
+    prorrateo_si_menor_50pct: true
+    hito_1_mes_3: "Anticipo >= 15% u orden firme"
+    hito_2_mes_6: "Bill of Lading con pre-inspección ABG y embalaje NIMF-15"
+    hito_3_mes_9: "Comisionamiento IEEE 1547 (Mes 12 en Isabela)"
+  tarifa_final_parametrica:
+    referencia_base_usd_kwh: 0.380
+    formula_trimestral_arconel: "Indexada a WTI + flete marítimo por isla (spread Brent solo comparativo)"
+  ingenieria_microrred_y_financiamiento:
+    bess_grid_forming_centralizado:
+      ejecutor: "ELECGALÁPAGOS"
+      fondeo: ["BDE", "BID", "CAF", "GEF", "Galápagos Life Fund"]
+      alcance: ["BESS Grid-Forming centralizados", "SCADA/EMS", "Solar Comunitario"]
+      elimina_bess_privado_obligatorio_usd_kw: 3200
+    fv_privada_inteligente:
+      norma: "IEEE 1547"
+      capex_referencial_usd_kw: 1250
+      financiamiento: "CFN segundo piso + garantía parcial FOGAPE"
+      tasa_mercado_anual_pct:
+        min: 8.5
+        max: 9.5
+      plazo_anos: 7
+      costo_mensual_todo_incluido_usd_kw_mes: 20.50
+      ahorro_mensual_usd_kw_mes:
+        min: 34.50
+        max: 43.70
+      arrendatarios: ["Solar Comunitario", "Leasing operativo con garantía mobiliaria (sin gravar inmuebles)"]
+    tarifa_binomica_cargo_fijo_red_usd_kw_mes:
+      min: 5.0
+      max: 8.0
+    mapa_capacidad_alojamiento:
+      aprobacion_automatica_5d_max_kw: 5.0
+      condicion_aprobacion_5d: "Solo en zonas verdes"
+      verificacion_obligatoria_transformador_mayor_kw: 5.0
+  gobernanza_cttei:
+    votos_estatales: 5
+    miembros_con_voto: ["CGREG (preside con voto dirimente)", "Ministerio de Energía", "ARCONEL", "PNG", "ABG"]
+    sin_voto: ["ELECGALÁPAGOS"]
+    consejo_consultivo_voz_sin_voto: ["Turismo", "Pesca Artesanal"]
+  bioseguridad_epr_y_loreg:
+    silencio_positivo_abg_png: false
+    embalaje: "NIMF-15 fumigado y pre-sellado ABG en Guayaquil"
+    estandares_abiertos: ["IEC 62619 / UL 9540A (LFP)", "IEC 61701 Sev 5/6", "IP65 / NEMA 4X"]
+    reciclaje_epr:
+      cuota_fija_panel_usd: 18.0
+      cuota_fija_bateria_lfp_usd_kwh: 35.0
+      custodia: "Subfondo intangible en Galápagos Life Fund / FIAS (fuera de caja fiscal)"
+    visa_tecnica_verde_loreg_dias:
+      min: 90
+      max: 180
+    capacitacion_contratacion_residentes_ratio: "1:1"
+    contrato_om_anticorrosivo_anos:
+      min: 7
+      max: 10
+    stock_local_minimo_inversores_pct: 5.0
 
 # ------------------------------------------------------------------------------
 # 15. ESTANDARIZACIÓN DE CONDUCTORES EFICIENTES Y EXENCIÓN FISCAL DE RED
