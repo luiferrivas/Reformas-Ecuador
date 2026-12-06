@@ -649,3 +649,38 @@ estandarizacion_conductores_eficientes:
     tratamiento_calibres_menores: "Calibres #8, #10, #12, #14 AWG mantienen gravamen de 15% IVA y arancel para forzar sustitución"
     ahorro_anual_tecnico_distribuidoras_usd: 55000000 # Rango: $45M a $65M USD/año
 
+# ------------------------------------------------------------------------------
+# 16. MODERNIZACIÓN SAPG (100% LED ESCO), COMERCIALIZACIÓN DUAL AMI Y CENSO MEDIDORES
+# ------------------------------------------------------------------------------
+modernizacion_sapg_comercializacion_y_parque_medidores:
+  sapg_alumbrado_publico:
+    desacople_del_kwh: true
+    esquema_nuevo: "Cuota fija territorial auditada por GIS (Urbano, Periurbano/Rural con postes, y 0.00 USD/mes en Rural sin alumbrado)"
+    programa_100pct_led:
+      luminarias_pendientes_aprox: 950000 # Rango: 900,000 a 1,000,000
+      capex_estimado_usd: 140000000 # Rango: 120M a 160M USD (120-160 USD/luminaria instalada)
+      plazo_ejecucion_meses: 36 # 24 a 36 meses
+      financiamiento: "Contratos ESCO por desempeño energético o titularización de cuota fija SAPG (0 USD del PGE)"
+      ahorro_anual_energia_gwh: 438.0
+      ahorro_anual_total_usd: 57500000 # Rango: 50M a 65M USD/año (energía + 60% menos mantenimiento)
+      payback_crudo_anos: 2.8 # Rango: 2.5 a 3.2 años
+      telegestion_dimming_avenidas: "Atenuación al 50% de 00:00 a 05:00"
+  comercializacion_fija_dual:
+    principio: "Cargo fijo mensual por medidor (NO proporcional al kWh), con margen mínimo neto del 10%"
+    tarifa_actual_manual_residencial_usd_mes: 1.414
+    tarifa_futura_optimizada_ami_digital_usd_mes: 0.90 # Rango: 0.85 a 0.95 USD/mes (-35% a -40%)
+    capex_software_mdm_pagos_digitales_usd: 11500000 # Rango: 8M a 15M USD
+    condicion_habilitante_rebaja: "Extinción verificable de contratos de lectura manual y cortes en moto en el circuito"
+  censo_medidores_e_incentivos_ami:
+    censo_obligatorio_dias: 90
+    regla_no_desperdicio:
+      - "Medidores AMI ya instalados: activación remota DLMS/COSEM sin reemplazo de hardware"
+      - "Medidores trifásicos comerciales/industriales (250-600 USD): módem retrofit celular/RF (45-85 USD) en lugar de desechar equipo"
+      - "Electromecánicos viejos: reemplazo progresivo por AMI integrado"
+    incentivos_migracion_voluntaria_sin_subsidio:
+      - "Ahorro directo en comercialización (~0.51 USD/mes al pasar de 1.414 a ~0.90 USD/mes)"
+      - "Descuento automático de Pronto Pago (2%) con débito bancario"
+      - "Acceso exclusivo a Tarifa Horaria Valle de superávit (~0.065 USD/kWh para VE y cargas programables)"
+      - "Acreditación telemática automática de cocina de inducción (250 kWh/mes) y alertas de fugas en app/WhatsApp"
+
+
