@@ -658,6 +658,8 @@ modernizacion_sapg_comercializacion_y_parque_medidores:
     esquema_nuevo: "Cuota fija territorial auditada por GIS (Urbano, Periurbano/Rural con postes, y 0.00 USD/mes en Rural sin alumbrado)"
     estrategia_hibrida_led_heavy_duty:
       prohibicion_compra_sodio_mercurio: true
+      prohibicion_repuestos_sodio_mantenimiento: "Prohibida compra de focos, balastros e ignitores/arrancadores de sodio para parchar postes viejos"
+      prohibicion_led_baja_calidad_sercop: "Prohibida adjudicación por menor precio sin certificación de driver >=100k h, SPD 10-20 kV y fotocélula digital (corrige fallas de 12-24m en LEDs baratas)"
       calles_residenciales_rurales_70_150w: "Reposición natural por falla dentro del presupuesto ordinario SAPG (cero deuda, sin mega-licitaciones)"
       avenidas_principales_250_400w: "Reemplazo prioritario en 18-24 meses (Payback < 2 años solo por ahorro eléctrico)"
       especificacion_tecnica_obligatoria:

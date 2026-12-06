@@ -55,9 +55,17 @@ Para que los usuarios soliciten voluntariamente el cambio a AMI sin imposiciones
   3. **Zona Rural sin postes de alumbrado público: `0.00 USD/mes`** (fin al cobro injusto en fincas sin servicio).
 
 ### 4.2. Estrategia Híbrida 100% LED Heavy-Duty (Reposición por Falla + Corredores 250–400W)
-En lugar de endeudarse en un cambio masivo apresurado de todo el parque a la vez, se adopta una **estrategia híbrida de cero deuda fiscal** integrada al presupuesto ordinario del SAPG:
-* **Prohibición Definitiva de Sodio/Mercurio:** Queda prohibida la compra de focos, balastros o arrancadores de vapor de sodio o mercurio.
-* **Calles Residenciales y Rurales (70W–150W, ~70%–80% del parque):** **Reposición natural por falla** dentro del presupuesto ordinario de mantenimiento del SAPG (sin deuda ni contratos ESCO masivos). Cada luminaria vieja que falla se sustituye por una LED *Heavy-Duty*.
+
+#### Diagnóstico Empírico de Campo (Errores Históricos que se Corrigen)
+Aunque varias distribuidoras ecuatorianas (EEQ, Centrosur y proyectos puntuales de CNEL) ya adoptaron LED en obras nuevas, en la operación real subsisten **dos fallas crónicas**:
+1. **El hueco de los repuestos de sodio en mantenimiento:** Se siguen adquiriendo focos, balastros e ignitores/arrancadores de vapor de sodio (15–30 USD) para "parchar" luminarias viejas cuando se queman, prolongando indefinidamente el parque ineficiente.
+2. **Luminarias LED de mala calidad compradas por "menor precio" en SERCOP:** Licitaciones previas adjudicaron luminarias económicas con **drivers subdimensionados**, **sin supresores SPD de 20 kV** (muriendo en la primera tormenta eléctrica en Costa/Amazonía) y con **fotocélulas baratas sin histéresis ni retardo**, generando fallas prematuras (12–24 meses) y el típico ciclado encendido/apagado a las 6:00 PM.
+
+#### Reglas de Ejecución (Cero Deuda Fiscal)
+En lugar de endeudarse en un cambio masivo apresurado de todo el parque a la vez, se adopta una **estrategia híbrida integrada al presupuesto ordinario del SAPG**:
+* **Cierre Total del Hueco de Repuestos:** Queda terminantemente prohibida la compra de luminarias, focos, balastros o ignitores/arrancadores de vapor de sodio o mercurio. Toda luminaria de sodio que falle se reemplaza por cabeza LED *Heavy-Duty* completa.
+* **Prohibición de Adjudicación por Menor Precio sin Norma *Heavy-Duty*:** Toda compra pública (SERCOP) queda sujeta a verificación de laboratorio de los parámetros mínimos de electrónica de potencia y protección.
+* **Calles Residenciales y Rurales (70W–150W, ~70%–80% del parque):** **Reposición natural por falla** dentro del presupuesto ordinario de mantenimiento del SAPG (sin deuda ni contratos ESCO masivos).
 * **Avenidas Principales de Alto Consumo (250W–400W, ~20%–30% del parque):** Reemplazo prioritario en 18–24 meses (autofinanciado con Payback < 2 años solo por ahorro eléctrico).
 * **Especificación Técnica Obligatoria LED Vial *Heavy-Duty* (Vida Útil 10–15 Años / Mantenimiento Mínimo):**
   1. **Fotocélula Electrónica Digital con Histéresis y Retardo (ANSI C136.10 / C136.41):** Histéresis mínima **1:3** (enciende <= 10–15 lux; apaga solo >= 30–45 lux), **retardo anti-parpadeo de 3 a 5 segundos** y conmutación por cruce por cero (*zero-crossing*), erradicando definitivamente el ciclado encendido/apagado de las 6:00 PM y falsos disparos por faros.
