@@ -437,15 +437,14 @@ Al eliminar el 100% de los subsidios eléctricos directos e indirectos, la econo
   - **Comercio y Media Tensión:** Pagan sus costos nivelados auditados correspondientes.
   - **Bloque Residencial y Alimentario Protegido:** Se abastecen de la hidroelectricidad amortizada más barata del Estado (LCOE de 1.5 a 3.5 ¢USD/kWh).
 
-- **Demostración Matemática: ¿Por qué la Tarifa Protegida NO es un Subsidio Cruzado de la Industria?**
-  A menudo se confunde una tarifa preferente con un subsidio cruzado financiado por las empresas. La realidad física y contable desmiente esta falacia:
-  1. El costo marginal de generación hidroeléctrica amortizada (Paute, Mazar, Coca Codo) es de **$0.025 USD/kWh** en promedio.
-  2. El peaje de transmisión eficiente del SNT es de **$0.008 USD/kWh**.
-  3. El Valor Agregado de Distribución (VAD) eficiente en baja tensión residencial es de **$0.045 USD/kWh**.
-  4. Costos de comercialización y alumbrado: **$0.010 USD/kWh**.
-  - **Costo Integral de Servir al Hogar Protegido:** **$0.088 USD/kWh**.
-  - Al fijarse un **Piso Tarifario Regulado de ~0.095 USD/kWh**, el usuario residencial protegido paga **$0.007 USD/kWh por encima de su costo integral de abastecimiento**.
-  - **Conclusión:** El Bloque Residencial Protegido es **100% autosuficiente y genera un margen operativo positivo de 8% a 10%** para la empresa distribuidora sin necesidad de subsidios estatales ni de recargos sobre la industria. La eliminación de los subsidios cruzados transparenta los costos y permite una reducción técnica de sobrecostos a la industria formal.
+- **Demostración Matemática: ¿Por qué la Tarifa Protegida NO es un Subsidio Cruzado de la Industria (y sí incluye Reposición + 10% de Ganancia Neta)?**
+  A menudo se confunde una tarifa preferente con un subsidio cruzado financiado por las empresas. La realidad física y contable —separando el **Cargo Fijo Mensual de Comercialización** y el **Servicio de Alumbrado Público General (SAPG)** que en Ecuador se facturan como rubros aparte en la planilla— desmiente esta falacia:
+  1. Generación hidroeléctrica con **depreciación económica de reposición** (evitando descapitalizar centrales como Paute o Mazar): **$0.035 a $0.038 USD/kWh**.
+  2. Peaje de transmisión eficiente del SNT: **$0.008 USD/kWh**.
+  3. Valor Agregado de Distribución (VAD) eficiente en baja tensión residencial (tope 8.5% pérdidas técnicas, incluye reposición de redes): **$0.045 USD/kWh**.
+  - **Costo Real Completo por kWh (con reposición, sin Comercialización ni SAPG):** **$0.088 a $0.091 USD/kWh**.
+  - **Aplicación del Piso Mínimo de 10% de Ganancia Neta sobre Costos (`× 1.10`):** **$0.097 a $0.100 USD/kWh** (referencia congelada: **0.098 USD/kWh**, más Comercialización fija y SAPG por separado en la planilla).
+  - **Conclusión:** El Bloque Residencial Protegido es **100% autosuficiente**, cubre la reposición económica de centrales/redes y genera un **margen neto mínimo obligatorio del 10%** sin subsidios estatales ni recargos sobre la industria. La expansión de megaobras estratégicas se complementa vía Rubro FERRE (0.01 USD/kWh) + titularización, PPA privados y Obras por Impuestos.
 
 #### 4.4.1. Priorización de la Cadena Agroalimentaria de Consumo Interno vs. Tarifa Plena a Agroexportación y Minería
 
@@ -658,7 +657,7 @@ Existe una paradoja económica y de competitividad fundamental: **retirar el sub
    - Con tarifas subsidiadas a 9.5 ¢USD/kWh, los directorios corporativos consideraban que invertir en paneles solares era innecesario ("la luz ya es barata").
    - Sin embargo, esa tarifa subsidiada era una ilusión: el sistema colapsaba cada año por sequía, obligando a las industrias a pagar **más de 32 ¢USD/kWh operando generadores térmicos a diésel** o afrontando pérdidas catastróficas por interrupción de líneas de producción.
 2. **La Ecuación Nivelada a 25 Años:**
-   - Al sincerar la tarifa a 16 - 18.5 ¢USD/kWh, el Estado obliga a las fábricas a salir de la inercia e invertir en solar fotovoltaica con crédito verde CFN al 5% anual.
+   - Al sincerar la tarifa a 16 - 18.5 ¢USD/kWh, el Estado obliga a las fábricas a salir de la inercia e invertir en solar fotovoltaica con crédito verde CFN/FOGAPE a tasa verde de mercado (8.5%–9.5% anual, con gestión activa de fondos internacionales verdes a tasas concesionales <= 5% anual financiados por terceros).
    - En un plazo de **3.5 a 4.5 años**, el ahorro en planillas paga el 100% del capital e intereses del crédito bancario.
    - A partir del año 5, los paneles solares (cuya vida útil garantizada supera los 25 a 30 años) generan electricidad con un costo operativo marginal de solo **$0.015 a $0.020 USD/kWh** (limpieza e inspección de inversores).
    - En el ciclo de vida completo del activo, el costo promedio nivelado (*LCOE*) de la energía de la empresa es de **~$0.050 USD/kWh**, es decir, **¡la mitad de lo que pagaban bajo la tarifa subsidiada histórica de 9.5 centavos!**
@@ -692,7 +691,7 @@ Para evitar un shock inflacionario, el retiro del subsidio a industrias se dosif
 **Ventana de Inversión:** Este plazo de 9 a 12 meses coincide exactamente con el tiempo necesario para que las empresas contraten e instalen plantas solares en techo y baterías BESS o firmen contratos bilaterales PPA con autogeneradores limpios, neutralizando el impacto del costo antes de que llegue al 100%.
 
 #### 6.3. Financiamiento Verde "Techo Solar y Baterías Productivas"
-El Banco Central del Ecuador, la CFN y BanEcuador dispondrán de líneas de crédito blando al 5% anual a 7 años plazo. Dado que la cuota mensual del crédito solar/BESS es inferior al ahorro generado en la factura eléctrica, la inversión genera flujo de caja positivo inmediato para la empresa desde el primer mes.
+La CFN (segundo piso + garantía parcial FOGAPE) y BanEcuador dispondrán de líneas de crédito verde sinceradas a tasa verde de mercado (8.5%–9.5% anual a 7 años plazo, sin subsidio fiscal ecuatoriano), gestionando activamente fondos internacionales de banca ecologista y multilateral (BID, CAF, GEF, GCF, KfW) con tasas preferenciales <= 5.0% anual (o incluso menores) asumidas por terceros internacionales. Dado que la cuota mensual del crédito solar/BESS es inferior al ahorro generado en la factura eléctrica, la inversión genera flujo de caja positivo inmediato para la empresa desde el primer mes.
 
 ---
 
@@ -1240,7 +1239,7 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 12. **Caso 12: Gran Industria Pesada No Protegida / Cemento y Siderurgia (8 GWh/mes):**
     - *Comportamiento:* Planta cementera con hornos de clinker y trituradoras de alto consumo en 138 kV.
     - *Liquidación:* Pasa de una tarifa artificialmente deprimida de 0.075 USD/kWh a la tarifa a costo real pleno en alta tensión de 0.145 USD/kWh (de 600,000 USD a 1,160,000 USD/mes).
-    - *Mecanismo de Absorción Anti-Inflacionario:* Se le aplica el cronograma de transición de 12 meses (33% en trimestre 1, 66% en trimestre 2 y 100% a partir del mes 7), respaldado con créditos verdes CFN/BCE al 5% para montar parques solares en terrenos propios y almacenamiento BESS. Dado el carácter oligopólico de alto margen de las cementeras multinacionales, absorben el costo sin interrumpir operaciones.
+    - *Mecanismo de Absorción Anti-Inflacionario:* Se le aplica el cronograma de transición de 12 meses (33% en trimestre 1, 66% en trimestre 2 y 100% a partir del mes 7), respaldado con créditos verdes CFN/FOGAPE a tasa verde de mercado (8.5%–9.5%, con gestión activa de fondos internacionales verdes <= 5% financiados por terceros) para montar parques solares en terrenos propios y almacenamiento BESS. Dado el carácter oligopólico de alto margen de las cementeras multinacionales, absorben el costo sin interrumpir operaciones.
 
 ---
 
@@ -1249,7 +1248,7 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 1. **Equidad Social Genuina y Ampliada:** Se garantiza a las familias ecuatorianas la energía más barata del país hasta 250 kWh/mes a nivel nacional, a los alimentos populares (hasta 500 kWh en tiendas y 800 kWh en panaderías artesanales), a la agroindustria de alimentos internos (~85 GWh/mes a 7.5 ¢/kWh), a los adultos mayores (50% de descuento vital hasta 50 kWh/mes en 1 solo medidor nacional), a los hospitales públicos de la RPIS y a las escuelas y colegios fiscales, con un piso tarifario legal que protege las finanzas de las distribuidoras.
 2. **Responsabilidad Fiscal y Finanzas Sanas:** Al cobrar tarifa a costo real pleno a la gran industria, agroexportación, minería y consumos suntuarios, erradicar los subsidios al combustible térmico en Petroecuador y activar los mecanismos anti-fraude, el Estado recupera entre **$2,605 y $3,575 millones de USD anuales** (2.7% a 3.4% del PIB), saneando de raíz el déficit fiscal nacional sin recurrir a endeudamiento externo.
 3. **Erradicación de Subsidios Cruzados y Justicia Productiva:** Se prohíben las sobretasas artificiales a la industria; cada segmento responde a su costo real de servicio (*Cost-of-Service*), demostrándose que los bloques protegidos se autofinancian con la hidroelectricidad amortizada del Estado sin gravar al sector productivo.
-4. **Descarbonización Insular Acelerada en Galápagos:** Bajo el amparo de los Arts. 258 y 396 de la CRE y la LOREG, cobrar el costo real de 35 a 42 ¢USD/kWh al turismo y consumo suntuario desploma el Payback de techos solares con baterías BESS a menos de 2 años, logrando la transición limpia financiada íntegramente por el capital privado sin gasto público.
+4. **Descarbonización Insular Acelerada en Galápagos (v3.0 Blindada):** Bajo el amparo de los Arts. 135, 258, 298 y 396 de la CRE y la LOREG, cobrar el Costo Marginal Térmico Paramétrico Real (referencia base 0.380 USD/kWh, indexado trimestralmente a WTI + flete marítimo) al turismo y consumos excedentes, mientras ELECGALÁPAGOS despliega BESS Grid-Forming centralizados y Solar Comunitario (vía BDE + multilaterales), permite que el sector privado instale fotovoltaica inteligente IEEE 1547 (~1,250 USD/kW) con flujo de caja neto positivo desde el Mes 1 bajo sinceramiento de préstamos a tasa verde de mercado (8.5%–9.5% CFN + FOGAPE; Payback Crudo ~5.5 años y Acelerado ~3.0–3.5 años; con gestión opcional de fondeo concesional externo de banca ecologista/multilateral hacia ~5% financiado por terceros), logrando la transición limpia sin subsidios estatales ecuatorianos de tasa ni combustibles fósiles.
 5. **Modernización Tecnológica Universal y No Gratuita:** El esquema de medidores inteligentes con depósito de garantía (Costo + 10%) financiado a 36 meses (~$1.80/mes) asegura la universalización de la medición formal, erradica tomas clandestinas y permite tarifas horarias sin desfinanciar a las empresas distribuidoras.
 6. **Ganancias Mínimas y Solución Estructural Continua:** La inclusión del margen regulado del 10% y el rubro de resiliencia de hasta 1 centavo/kWh ($0.01 USD/kWh) canalizado al FERRE genera entre $190 y $280 millones anuales en liquidez para mantenimiento de plantas y baterías BESS, acabando definitivamente con los apagones.
 
@@ -1263,7 +1262,7 @@ En observancia estricta del **Mandamiento 1 (No Complacencia)** y **Mandamiento 
 
 El plan es técnica y financieramente suficiente para erradicar los subsidios al 100% debido a cinco pilares de física y contabilidad inalterables:
 1. **Suficiencia Física Demostrada:** La demanda de los sectores protegidos (879.5 GWh/mes) está 100% respaldada por la oferta hidroeléctrica de bajo costo incluso en el peor mes histórico de estiaje (1,150 GWh/mes = 130.8% de cobertura). El Estado no requiere quemar un solo galón de combustible para suministrar energía a hogares vulnerables, red alimentaria, agua potable, riego campesino, escuelas y hospitales.
-2. **Autosuficiencia Financiera sin Subsidios Cruzados:** Con un piso tarifario regulado de ~0.095 USD/kWh, el bloque protegido residencial cubre con creces su costo eficiente de servicio ($0.088 USD/kWh) y deja un margen operativo del 8% al 10% para la distribuidora.
+2. **Autosuficiencia Financiera sin Subsidios Cruzados:** Con un piso tarifario regulado de **~0.098 USD/kWh** (rango 0.097 a 0.100 USD/kWh, con Comercialización fija y Alumbrado Público SAPG facturados aparte en planilla), el bloque protegido residencial cubre su costo real completo incluyendo depreciación de reposición hidroeléctrica ($0.088 a $0.091 USD/kWh) y asegura un **margen mínimo neto del 10%** sobre costos.
 3. **Corte Total a la Transferencia Gratuita de Combustibles:** Petroecuador deja de entregar diésel, fuel oil y gas a precios deprimidos. Las generadoras térmicas pagan paridad internacional WTI, trasladando su costo al Factor de Contingencia ($FCC$) pagado por los consumidores no protegidos.
 4. **Captura Asimétrica de Energía y Peajes (Regla del 70/30):** Al reconocer el 70% de la energía solar inyectada por industrias y retener el 30% para pérdidas técnicas, peaje del SNT y margen para el FERRE, el Estado convierte la autogeneración privada en un activo neto de liquidez y energía limpia para la red pública.
 5. **Régimen Coercitivo Contra la Deuda Pública:** Se erradica la acumulación de deudas incobrables de municipios y ministerios mediante el esquema de 4 vías (retención de tasas de aseo en planilla, corte remoto a oficinas burocráticas y débito automático en MEF/BCE con destitución).
@@ -1277,7 +1276,7 @@ Para que el plan no fracase en la práctica, deben neutralizarse con disciplina 
    - *La Salvaguarda Obligatoria:* Exigir por norma técnica del CENACE que todo inversor industrial sea de tipo *Smart Inverter Grid-Forming* (con capacidad de control de potencia reactiva Volt-VAr y Volt-Watt) y telemetría AMI obligatoria con desconexión remota preventiva ante contingencias.
 2. **Riesgo 2: Resistencia Política y Presión de Lobbies Industriales:**
    - *El Problema:* Durante los 12 meses de transición escalonada, las cámaras de la producción y conglomerados oligopólicos (cementeras, siderurgia) intentarán presionar a la Asamblea Nacional y al Ejecutivo para postergar la eliminación del subsidio o exigir tarifas preferenciales de excepción.
-   - *La Salvaguarda Obligatoria:* Mantener la regla general universal sin excepciones corporativas. Dado que las empresas tienen acceso a créditos verdes CFN/BanEcuador al 5% y que la autogeneración solar tiene una TIR superior al 25%, el Estado no cederá pliegos de privilegio.
+   - *La Salvaguarda Obligatoria:* Mantener la regla general universal sin excepciones corporativas. Dado que las empresas tienen acceso a créditos verdes CFN/FOGAPE a tasa verde de mercado (8.5%–9.5%, con búsqueda activa de fondos internacionales verdes <= 5% financiados por terceros) y que la autogeneración solar tiene una TIR superior al 25%, el Estado no cederá pliegos de privilegio.
 3. **Riesgo 3: El Déficit de Potencia en Hora Pico Nocturna (18:00 a 22:00) si las Industrias Solo Montan Paneles sin Baterías:**
    - *El Problema:* Los paneles solares no generan de noche. Si las industrias generan energía diurna pero no instalan baterías BESS, a las 19:00 horas demandarán 5,000 MW de la red, obligando al sistema a encender termoeléctricas fósiles caras en época de sequía.
    - *La Salvaguarda Obligatoria:* Aplicar con rigor la tarifa horaria Time-of-Use en Horas Pico (0.26 USD/kWh) y premiar la descarga de baterías BESS en horas pico al **100% de la tarifa marginal nocturna (Peak Injection)**. Esto convierte el almacenamiento en una inversión de altísimo retorno económico para la industria privada.

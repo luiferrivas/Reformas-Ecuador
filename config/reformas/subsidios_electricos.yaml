@@ -89,13 +89,19 @@ umbrales_consumo:
 
   transporte_publico_masivo_electrico:
     descripcion: "Metro de Quito, Tranvía de Cuenca, Aerovía de Guayaquil, Trolebús/Ecovía y flotas de buses urbanos 100% eléctricos"
+    incluido_en_demanda_protegida_879_5_gwh: false
     demanda_estimada_gwh_mes: 35.0
     demanda_estimada_gwh_ano: 420.0
-    tarifa_base_eficiente_cost_of_service_usd_kwh: 0.082
-    posicion_tarifaria: "Mayor que hospitales públicos (~0.050 USD/kWh) pero menor que empresas exportadoras y minería (~0.160 USD/kWh)"
-    modulacion_horaria: "Recarga de baterías y patios en horas valle (23:00 a 06:00); restricción de recarga rápida en pico (18:00 a 22:00)"
+    regimen_tarifario: "Costo Real Horario (TOU) + Margen de Crecimiento/Expansión (8-10% + 0.01 USD/kWh FERRE); sin tarifa plana ni subsidio de costo de oportunidad"
+    tarifa_referencial_valle_con_margen_usd_kwh: 0.090 # Rango: 0.085 a 0.095 USD/kWh en Valle (23:00-06:00) y Solar (10:00-14:00)
+    tarifa_referencial_llano_usd_kwh: 0.122 # Rango: 0.115 a 0.130 USD/kWh en media/alta tensión
+    tarifa_referencial_pico_usd_kwh: 0.230 # Rango: 0.200 a 0.260 USD/kWh en pico (18:00-22:00)
+    optimizacion_tecnica_y_mercado:
+      - "Frenado regenerativo con bancos BESS / supercondensadores en subestaciones de tracción (ej. Metro de Quito) para recuperar 15%-30% de energía y recortar pico nocturno"
+      - "Recarga de flotas de buses eléctricos estrictamente en Horas Valle (23:00-06:00) y ventana solar (10:00-14:00)"
+      - "Facultad de suscribir contratos bilaterales privados (PPA renovable + BESS) pagando peaje real de red y FERRE"
     garantia_pago: "Débito automático en Banco Central del Ecuador y fideicomisos de pasajes municipales"
-    impacto_descarbonizacion: "Sustitución masiva de diésel vehicular importado por energía hidroeléctrica limpia nacional"
+    impacto_descarbonizacion: "Sustitución masiva de diésel vehicular importado sin descapitalizar al sector eléctrico"
 
   adultos_mayores_3ra_edad:
     descripcion: "Focalización equitativa y capping del subsidio para adultos mayores (LOPAM Art. 14)"
@@ -130,7 +136,7 @@ umbrales_consumo:
       ahorro_distribuidoras_anual_usd: 25000000
     nota_simplificacion_arquitectura:
       gran_mineria: "Gravada al 100% en sectores_no_protegidos sin pliego especial"
-      recarga_vehiculos_electricos: "Absorbida directamente en el tramo >250 kWh a costo real pleno sin submedidor"
+      recarga_vehiculos_electricos: "Sin medidor AMI o fuera de ventanas de superávit se absorbe en el tramo >200 kWh (>250 kWh con inducción) a costo real pleno sin submedidor; con medidor AMI en ventanas de superávit (Valle 23:00-06:00 o Solar 10:00-14:00) accede a tarifa Valle (~0.065 USD/kWh), nunca en pico ni estiaje crítico"
 
   industrias_expresamente_descartadas_tarifa_preferente:
     cemento:
@@ -269,10 +275,13 @@ balance_energetico_nacional:
 modelo_tarifario:
   piso_tarifario_minimo_legal:
     activo: true
-    descripcion: "La tarifa preferente resultante no podrá ser inferior al pliego tarifario regulado actual"
-    formula: "T_preferente = max(T_actual_regulada, C_gen_barato + C_trans + C_dist + C_com + C_SAPG)"
-    objetivo: "Prevenir descalces financieros en las 20 empresas eléctricas distribuidoras (CNEL, EEQ, etc.)"
-    tarifa_residencial_piso_usd_kwh: 0.092
+    descripcion: "Toda tarifa incluye depreciación económica de reposición + margen mínimo neto del 10% sobre costos eficientes; Comercialización y Alumbrado Público (SAPG) se facturan como rubros separados en planilla"
+    formula: "T_energia_preferente = max(T_actual_regulada, (C_gen_hidro_reposicion + C_trans + C_dist_VAD) * 1.10)"
+    margen_minimo_ganancia_neta_pct: 10.0
+    incluye_depreciacion_reposicion_hidro: true
+    rubros_separados_en_planilla: ["Cargo Fijo Mensual de Comercialización", "Servicio de Alumbrado Público General (SAPG)"]
+    objetivo: "Prevenir descalces financieros y descapitalización en CELEC EP y las empresas distribuidoras"
+    tarifa_residencial_piso_usd_kwh: 0.098 # Rango: 0.097 a 0.100 USD/kWh (0.088-0.091 costo con reposición * 1.10; sin Comercialización ni SAPG)
 
   tarifa_costo_real_pleno:
     promedio_referencial_usd_kwh: 0.180
@@ -352,8 +361,15 @@ transicion_industrial:
       meses: "7 a 12"
       absorcion_diferencial_real_pct: 100.0
   mecanismo_financiamiento_verde:
-    entidades: ["CFN", "BanEcuador", "Banco Central del Ecuador"]
-    tasa_interes_anual_pct: 5.0
+    entidades: ["CFN (segundo piso + FOGAPE)", "BanEcuador", "Banca privada/cooperativas"]
+    tasa_mercado_base_anual_pct:
+      min: 8.5
+      max: 9.5
+    subsidio_tasa_estatal_ecuador_pct: 0.0
+    gestion_fondos_internacionales_verdes:
+      activo: true
+      fuentes: ["BID", "CAF", "GEF", "GCF (Fondo Verde para el Clima)", "KfW", "Banca ecologista internacional"]
+      tasa_objetivo_concesional_externa_anual_pct: "<= 5.0 (incluso menor al 5%, asumida por terceros internacionales sin costo fiscal ecuatoriano)"
     plazo_credito_anos: 7
     destinos: ["Instalación de techos solares fotovoltaicos", "Sistemas de baterías BESS industriales"]
 
