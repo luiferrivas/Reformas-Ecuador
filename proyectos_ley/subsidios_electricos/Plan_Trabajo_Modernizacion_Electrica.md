@@ -54,10 +54,15 @@ Para que los usuarios soliciten voluntariamente el cambio a AMI sin imposiciones
   2. Zona Periurbana / Rural con alumbrado público verificado.
   3. **Zona Rural sin postes de alumbrado público: `0.00 USD/mes`** (fin al cobro injusto en fincas sin servicio).
 
-### 4.2. Programa Nacional 100% LED + Telegestión (24 a 36 Meses)
-* **Alcance Físico:** Sustitución de **~900,000 a 1,000,000 luminarias** de vapor de sodio/mercurio por luminarias **LED IP66** (con atenuación nocturna *dimming* al 50% entre 00:00 y 05:00 en avenidas principales).
-* **CAPEX Estimado:** **120.00 a 160.00 M USD** (`120–160 USD/luminaria` instalada).
-* **Modelo de Financiamiento (Cero Presupuesto Estatal):** **Contratos ESCO por desempeño energético** o titularización del propio flujo SAPG. El ahorro de **~438 GWh/año** + reducción del 60% en mantenimiento genera **50.00 a 65.00 M USD/año**, logrando un **Payback Crudo de 2.5 a 3.2 años**.
+### 4.2. Estrategia Híbrida 100% LED Heavy-Duty (Reposición por Falla + Corredores 250–400W)
+En lugar de endeudarse en un cambio masivo apresurado de todo el parque a la vez, se adopta una **estrategia híbrida de cero deuda fiscal** integrada al presupuesto ordinario del SAPG:
+* **Prohibición Definitiva de Sodio/Mercurio:** Queda prohibida la compra de focos, balastros o arrancadores de vapor de sodio o mercurio.
+* **Calles Residenciales y Rurales (70W–150W, ~70%–80% del parque):** **Reposición natural por falla** dentro del presupuesto ordinario de mantenimiento del SAPG (sin deuda ni contratos ESCO masivos). Cada luminaria vieja que falla se sustituye por una LED *Heavy-Duty*.
+* **Avenidas Principales de Alto Consumo (250W–400W, ~20%–30% del parque):** Reemplazo prioritario en 18–24 meses (autofinanciado con Payback < 2 años solo por ahorro eléctrico).
+* **Especificación Técnica Obligatoria LED Vial *Heavy-Duty* (Vida Útil 10–15 Años / Mantenimiento Mínimo):**
+  1. **Fotocélula Electrónica Digital con Histéresis y Retardo (ANSI C136.10 / C136.41):** Histéresis mínima **1:3** (enciende <= 10–15 lux; apaga solo >= 30–45 lux), **retardo anti-parpadeo de 3 a 5 segundos** y conmutación por cruce por cero (*zero-crossing*), erradicando definitivamente el ciclado encendido/apagado de las 6:00 PM y falsos disparos por faros.
+  2. **Electrónica de Potencia Industrial (Driver):** Driver aislado clase industrial con vida útil **>= 100,000 horas (L70)**, factor de potencia >= 0.95, THD < 15%, protección térmica y carcasa de aluminio inyectado **IP66 / IK08**.
+  3. **Protección contra Sobretensiones y Rayos (SPD Reemplazable):** Supresor de transientes de **>= 10 kV / 10 kA** en Sierra y **>= 20 kV / 10 kA** en Costa/Amazonía, más corte automático por sobrevoltaje sostenido (> 275 V AC).
 
 ---
 
@@ -69,7 +74,7 @@ Para que los usuarios soliciten voluntariamente el cambio a AMI sin imposiciones
 | **Activación de medidores AMI ya instalados** | **Sí (Remoto)** | Integración DLMS/COSEM en servidores MDM | 90 días |
 | **Factura digital, débito automático y corte remoto AMI** | **Sí (Software/Relé)** | Pasarela bancaria + plataforma MDM/ciberseguridad (CAPEX 8–15 M USD) | 6 a 12 meses |
 | **Censo de postes SAPG (rural sin alumbrado = 0 USD)** | **No (Catastro GIS)** | Cruce de activos georreferenciados de distribuidoras con GADs | 6 meses |
-| **Sustitución física de ~1 millón de luminarias LED** | **No (Obra en altura)** | Contratos ESCO, carros canasta, cambio de brazos/cableado corroído | 24 a 36 meses |
+| **Migración LED Heavy-Duty (reposición por falla + avenidas 250–400W)** | **No (Obra en altura)** | Cambio prioritario en avenidas (18–24m) y reposición ordinaria en barrios conforme fallan (3–5 años) | 18 a 60 meses |
 | **Despliegue de 1.2M+ medidores AMI y zonas sin señal** | **No (Campo + Telecom)** | Cuadrillas de instalación + cobertura celular/RF (zonas sin señal mantienen lectura manual temporal) | 24 a 36 meses |
 | **Reducción efectiva del costo de comercialización** | **No (Gestión laboral)** | Extinción real de contratos de lectores manuales/motos conforme entra AMI | 12 a 36 meses |
 
@@ -81,9 +86,9 @@ Para que los usuarios soliciten voluntariamente el cambio a AMI sin imposiciones
    - Promulgación LOSPEE + Reformatorias Orgánicas (LOREG, LORTI Art. 135 CRE, COMEX).
    - Censo nacional de medidores existentes (clasificación 4 categorías) y activación de AMI ya instalados.
    - Habilitación estatal Galápagos v3.0 (plazo perentorio 180 días: cruce CGREG/Registro Civil/Catastro, Mapa Digital, CTTEI).
-   - Emisión de pliegos ARCONEL: piso residencial `0.098 USD/kWh` (reposición + 10% neto), SAPG cuota fija territorial y Comercialización dual (`1.414` / `~0.90 USD/mes`).
+   - Emisión de pliegos ARCONEL: piso residencial `0.098 USD/kWh` (reposición + 10% neto), SAPG cuota fija territorial, norma técnica LED Heavy-Duty (prohibiendo compras de sodio/mercurio) y Comercialización dual (`1.414` / `~0.90 USD/mes`).
 2. **Fase 1 — Infraestructura Crítica y Eficiencia Rápida (Meses 6 a 18):**
-   - Arranque de licitaciones ESCO 100% LED para SAPG y estandarización obligatoria de conductores `#6 AWG` (0% IVA/arancel).
+   - Arranque de reposición por falla con LED Heavy-Duty en barrios, cambio prioritario en avenidas 250–400W y estandarización obligatoria de conductores `#6 AWG` (0% IVA/arancel).
    - Despliegue inicial de BESS Grid-Forming + SCADA/EMS + Solar Comunitario en ELECGALÁPAGOS (BDE + multilaterales).
    - Titularización del 50% de flujos FERRE (1,200–1,500 M USD Bonos Verdes) y arranque de Obras por Impuestos en subestaciones críticas de CNEL.
    - Retrofit de módems en medidores trifásicos industriales/comerciales y primer lote de migración voluntaria AMI.
@@ -102,6 +107,7 @@ Para que los usuarios soliciten voluntariamente el cambio a AMI sin imposiciones
 | Alternativa Evaluada | Decisión | Pros Identificados | Contras y Trade-offs | Justificación Técnica Exacta |
 | :--- | :--- | :--- | :--- | :--- |
 | **Comercialización Proporcional al Consumo (% del kWh)** | **Descartada** | Aparentaba progresividad | Crea subsidio cruzado oculto: facturar 500 kWh cuesta igual que 50 kWh | Descartada por violar Cost-of-Service. Se mantiene Cargo Fijo por categoría, reducido vía eficiencia real AMI (`1.414` -> `~0.90 USD/mes`). |
-| **SAPG como Porcentaje del Valor de Energía Consumida** | **Descartada** | Recaudación automática | Al sincerar tarifas duplica el cobro sin postes nuevos; usuarios solares dejan de pagar alumbrado (*free-riders*) | Descartada por distorsión fiscal. Reemplazada por Cuota Fija Territorial auditada (0 USD en rural sin postes) + programa 100% LED vía ESCO. |
+| **SAPG como Porcentaje del Valor de Energía Consumida** | **Descartada** | Recaudación automática | Al sincerar tarifas duplica el cobro sin postes nuevos; usuarios solares dejan de pagar alumbrado (*free-riders*) | Descartada por distorsión fiscal. Reemplazada por Cuota Fija Territorial auditada (0 USD en rural sin postes). |
+| **Cambio Masivo Inmediato de 100% del Alumbrado en 1 Solo Mega-Contrato (120–160M USD)** | **Descartada** | Ahorro energético más rápido en papel | Endeudamiento/fricción contractual innecesaria; alto riesgo de comprar luminarias LED baratas que fallan en 18 meses | Descartada por riesgo de calidad y CAPEX. Reemplazada por estrategia híbrida: cambio prioritario solo en avenidas 250–400W (Payback < 2 años) y reposición natural por falla en barrios con especificación **LED Heavy-Duty** (Driver >=100k h, SPD 10–20 kV, fotocélula histéresis 1:3 + retardo 3–5s). |
 | **Reemplazo Masivo Indiscriminado de Todos los Medidores Actuales** | **Descartada** | Estandarización rápida | Desperdicio millonario al botar medidores trifásicos actualizables (250–600 USD) o AMI ya instalados | Descartada por ineficiencia de CAPEX. Se impone Censo previo de 90 días: activación remota de AMI existentes y módem retrofit en trifásicos. |
-| **Subsidiar con Caja Fiscal el Cambio a AMI o Luminarias LED** | **Descartada** | Adopción inicial más rápida | Insostenible para el PGE; viola Mandamiento 7 | Descartada. AMI se autofinancia con Depósito de Garantía (66 USD a 36m) + incentivos tarifarios reales (ahorro comercialización + Tarifa Valle); LED se autofinancia vía ESCO (Payback 2.5–3.2 años). |
+| **Subsidiar con Caja Fiscal el Cambio a AMI o Luminarias LED** | **Descartada** | Adopción inicial más rápida | Insostenible para el PGE; viola Mandamiento 7 | Descartada. AMI se autofinancia con Depósito de Garantía (66 USD a 36m) + incentivos tarifarios reales; LED se financia con el presupuesto ordinario de mantenimiento del SAPG y ahorro energético propio. |

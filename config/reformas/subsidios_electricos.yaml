@@ -656,15 +656,14 @@ modernizacion_sapg_comercializacion_y_parque_medidores:
   sapg_alumbrado_publico:
     desacople_del_kwh: true
     esquema_nuevo: "Cuota fija territorial auditada por GIS (Urbano, Periurbano/Rural con postes, y 0.00 USD/mes en Rural sin alumbrado)"
-    programa_100pct_led:
-      luminarias_pendientes_aprox: 950000 # Rango: 900,000 a 1,000,000
-      capex_estimado_usd: 140000000 # Rango: 120M a 160M USD (120-160 USD/luminaria instalada)
-      plazo_ejecucion_meses: 36 # 24 a 36 meses
-      financiamiento: "Contratos ESCO por desempeño energético o titularización de cuota fija SAPG (0 USD del PGE)"
-      ahorro_anual_energia_gwh: 438.0
-      ahorro_anual_total_usd: 57500000 # Rango: 50M a 65M USD/año (energía + 60% menos mantenimiento)
-      payback_crudo_anos: 2.8 # Rango: 2.5 a 3.2 años
-      telegestion_dimming_avenidas: "Atenuación al 50% de 00:00 a 05:00"
+    estrategia_hibrida_led_heavy_duty:
+      prohibicion_compra_sodio_mercurio: true
+      calles_residenciales_rurales_70_150w: "Reposición natural por falla dentro del presupuesto ordinario SAPG (cero deuda, sin mega-licitaciones)"
+      avenidas_principales_250_400w: "Reemplazo prioritario en 18-24 meses (Payback < 2 años solo por ahorro eléctrico)"
+      especificacion_tecnica_obligatoria:
+        driver_electronica_potencia: "Aislado clase industrial >= 100,000 h (L70), FP >= 0.95, THD < 15%, carcasa IP66/IK08"
+        proteccion_voltaje_rayos_spd: ">= 10 kV/10 kA (Sierra) y >= 20 kV/10 kA (Costa/Amazonía) reemplazable + corte sobrevoltaje > 275 V AC"
+        fotocelula_antiparpadeo: "Electrónica digital ANSI C136.10/C136.41, histéresis >= 1:3 (<=10-15 lux ON / >=30-45 lux OFF), retardo 3-5 s y cruce por cero (elimina ciclado 6:00 PM)"
   comercializacion_fija_dual:
     principio: "Cargo fijo mensual por medidor (NO proporcional al kWh), con margen mínimo neto del 10%"
     tarifa_actual_manual_residencial_usd_mes: 1.414
