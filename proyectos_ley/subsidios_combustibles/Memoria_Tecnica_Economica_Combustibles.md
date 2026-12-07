@@ -519,13 +519,13 @@ La habilitación de libre importación, acceso abierto a infraestructura de rega
 2. **Calor Industrial de Alta Temperatura (`1,000–1,400 °C`):** Los paneles solares fotovoltaicos no sustituyen la llama directa requerida por las industrias de cerámica, vidrio, siderurgia, alimentos y calderas de alta presión. Sin acceso a GNL, la industria nacional se ve forzada a quemar diésel o búnker al 100% de paridad WTI (2.5x a 3.0x más caro) o pierde competitividad exportadora.
 3. **Potencia Firme en Estiaje Extremo (3–4 Meses sin Lluvia):** Aunque la reforma eléctrica incentiva solar + BESS con `0% IVA / 0% arancel / 0% ISD (15 años)`, el GNL junto con el *Flare-to-Power* provee potencia firme 24/7 a `~0.08–0.11 USD/kWh`, reemplazando generación térmica a diésel de `0.28–0.35 USD/kWh` y generando un ahorro neto de divisas para la balanza de pagos.
 
-### 13.3. Diseño Tributario Diferenciado y Cero Subsidios (Arts. 135 y 305 CRE)
-| Componente | Generación Eléctrica (ARCONEL/CENACE) | Calor Industrial Directo (Cerámica, Vidrio, Acero) | Fundamento Técnico y Fiscal |
-| :--- | :--- | :--- | :--- |
-| **Arancel (COMEX Art. 305 CRE)** | **0% permanente** | **0% permanente** | Aplica a GNL, Gas Natural y equipos de regasificación/tanques criogénicos que Ecuador no produce. |
-| **ISD (Iniciativa Ejecutiva Art. 135 CRE)** | **0% (*sunset* 15 años)** | **0% (*sunset* 15 años)** | Evita penalizar divisas cuando el GNL desplaza diésel importado 2.5x–3.0x más caro. |
-| **IVA** | **0% permanente** (boca de central, despacho CENACE) | **IVA ordinario** (100% crédito tributario) | En electricidad elimina la trampa del crédito irrecuperable (electricidad se vende a 0% IVA). En industria se recupera al 100%. |
-| **Diésel y Búnker** | **100% paridad WTI** (cero subsidio) | **100% paridad WTI** (cero subsidio) | Señal de mercado para desplazar combustibles líquidos sucios hacia GNL y electricidad limpia. |
+### 13.3. Diseño Tributario Universal para GNL y Cero Subsidios (Arts. 135 y 305 CRE)
+| Componente | Gas Natural / GNL (Todos los Usos: Eléctrico, Industrial, Comercial, GNC) | Fundamento Técnico y Fiscal |
+| :--- | :--- | :--- |
+| **Arancel (COMEX Art. 305 CRE)** | **0% permanente** | Aplica a GNL, Gas Natural y equipos de regasificación/tanques criogénicos que Ecuador no produce. |
+| **ISD (Iniciativa Ejecutiva Art. 135 CRE)** | **0% (*sunset* 15 años)** | Evita penalizar divisas cuando el GNL desplaza diésel importado 2.5x–3.0x más caro. |
+| **IVA** | **0% permanente (universal)** | Elimina crédito irrecuperable en electricidad (0% IVA), libera capital de trabajo a exportadores, evita burocracia de separación física y acelera sustitución de GLP/diésel/GNC. |
+| **Diésel y Búnker** | **100% paridad WTI** (cero subsidio) | Señal de mercado para desplazar combustibles líquidos sucios hacia GNL y electricidad limpia. |
 
 ---
 
@@ -548,4 +548,4 @@ La habilitación de libre importación, acceso abierto a infraestructura de rega
 | **Colchón Contracíclico del 5% al 10% y Cuenta CFEC** | **Aprobada** | Sistema 100% autofinanciado; absorbe picos de WTI con saldos propios acumulados; garantiza subsidio fiscal neto de 0.00 USD. | Exige administración fiduciaria transparente en el BCE. | Aprobada. Convierte la fórmula de precios en un estabilizador automático sin costo para el Presupuesto del Estado. |
 | **Eliminación de Deducibilidad de IVA en Combustibles** | **Aprobada** | Captura +135 M USD/año; erradica facturas fantasmas; no afecta el precio de venta en surtidor al público. | Resistencia de cámaras empresariales. | Aprobada. El combustible no debe ser un escudo de evasión de IVA. Si es gasto productivo, se deduce en Impuesto a la Renta. |
 | **Incluir Libre Importación de GNL en Ley Eléctrica (`subsidios_electricos`)** | **Descartada** | Aparente cercanía temática con generación térmica en estiaje. | Vulnera el principio de unidad de materia (Art. 136 CRE) al regular hornos industriales no eléctricos dentro de la LOSPEE. | Descartada por riesgo de inconstitucionalidad. Se incorpora en la Reforma de Combustibles/Hidrocarburos como sede natural. |
-| **Libre Importación de GNL, 0% Arancel, 0% ISD (15a) y 0% IVA Solo Generación Eléctrica** | **Aprobada** | Elimina monopolio de Petroecuador; evita crédito tributario irrecuperable en generación eléctrica (0% IVA); mantiene IVA ordinario en industria (recuperable 100%); sustituye diésel 2.5x–3.0x más caro. | Requiere trazabilidad SRI-ARCH en boca de central. | Aprobada. Neutralidad fiscal estricta sin subsidios, multiplicador VOLL de 15x–25x y ahorro neto de divisas. |
+| **Libre Importación de GNL (incl. Perú), 0% Arancel, 0% ISD (15a) y 0% IVA Universal** | **Aprobada** | Elimina monopolio de Petroecuador; evita crédito irrecuperable en electricidad y capital atrapado en exportación; cero burocracia de separación física; sustituye GLP, diésel y gasolinas. | Requiere coordinación de acceso abierto ARCH. | Aprobada. Neutralidad fiscal sin subsidios, multiplicador VOLL de 15x–25x y ahorro neto de divisas. |

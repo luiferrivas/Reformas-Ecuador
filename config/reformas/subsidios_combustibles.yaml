@@ -212,8 +212,7 @@ regimen_gnl_gas_natural_industrial_electrico:
     arancel_comex_art_305_cre_pct: 0.0 # Permanente para GNL, Gas Natural y equipos de regasificación/criogenia
     isd_art_135_cre_pct: 0.0
     isd_clausula_sunset_anos: 15
-    iva_generacion_electrica_pct: 0.0 # Permanente en boca de central despachada por CENACE
-    iva_calor_industrial_directo: "IVA ordinario vigente (100% recuperable como crédito tributario)"
+    iva_todos_los_usos_pct: 0.0 # Permanente para generación eléctrica, industria, comercio y GNC vehicular
   diesel_y_bunker_paridad_wti_pct: 100.0 # Cero subsidio
   economia_y_voll:
     voll_pib_destruido_por_kwh_faltante_usd_min: 1.50
