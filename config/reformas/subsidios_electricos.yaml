@@ -118,7 +118,7 @@ umbrales_consumo:
     renovacion_automatica_un_solo_medidor: true # Cero filas ni trámites presenciales para titulares con 1 medidor
     plazo_declaracion_multi_medidores_dias: 180 # 6 meses solo para cédulas con >= 2 medidores
     regla_supletoria_multi_medidores: "Domicilio registrado en Registro Civil/padrón electoral con consumo continuo > 30 kWh/mes (excluye casas de playa/desocupadas; rectificable 1 vez/año)"
-    extincion_descuento_defuncion_sin_corte: "Cruce mensual DIGERCIC extingue 50% de descuento al ciclo siguiente SIN cortar ni suspender el servicio eléctrico (180d sin multas para cambio de titularidad)"
+    extincion_descuento_defuncion_sin_corte: "Cruce mensual DIGERCIC extingue 50% de descuento al ciclo siguiente SIN cortar ni suspender el servicio eléctrico; plazo de 12 meses sin multas para cambio de titularidad con recordatorios progresivos obligatorios (Meses 1, 3, 6, 9, 10 y 11) y recargo administrativo de gestión catastral de 2.00 a 5.00 USD/mes desde el Mes 13 si no regulariza sin trámite sucesorio acreditado (siempre sin corte)"
     depuracion_automatica_registro_civil_sri: true
     compensacion_cero_mora_empresas_electricas: "Débito automático BCE sobre presupuesto MIES día 5 o crédito tributario automático SRI (empresa eléctrica cobra 100% de 0.107 USD/kWh)"
     ahorro_fiscal_estimado_anual_usd: 45000000
@@ -134,7 +134,7 @@ umbrales_consumo:
     renovacion_automatica_un_solo_medidor: true
     plazo_declaracion_multi_medidores_dias: 180
     regla_supletoria_multi_medidores: "Domicilio registrado en Registro Civil/padrón electoral con consumo continuo > 30 kWh/mes (excluye segundas viviendas; rectificable 1 vez/año)"
-    extincion_descuento_defuncion_sin_corte: "Cruce mensual DIGERCIC extingue 50% de descuento al ciclo siguiente SIN cortar ni suspender el servicio eléctrico (180d sin multas para cambio de titularidad)"
+    extincion_descuento_defuncion_sin_corte: "Cruce mensual DIGERCIC extingue 50% de descuento al ciclo siguiente SIN cortar ni suspender el servicio eléctrico; plazo de 12 meses sin multas para cambio de titularidad con recordatorios progresivos obligatorios (Meses 1, 3, 6, 9, 10 y 11) y recargo administrativo de gestión catastral de 2.00 a 5.00 USD/mes desde el Mes 13 si no regulariza sin trámite sucesorio acreditado (siempre sin corte)"
     cruce_automatico: ["MSP", "CONADIS", "Registro Civil", "SRI", "ARCONEL"]
     compensacion_cero_mora_empresas_electricas: "Débito automático BCE sobre presupuesto MIES o crédito tributario automático SRI"
     ahorro_fiscal_estimado_anual_usd: 30000000 # Rango: 25M a 40M USD/año
@@ -458,6 +458,11 @@ transicion_industrial:
       tasa_objetivo_concesional_externa_anual_pct: "<= 5.0 (incluso menor al 5%, asumida por terceros internacionales sin costo fiscal ecuatoriano)"
     plazo_credito_anos: 7
     destinos: ["Instalación de techos solares fotovoltaicos", "Sistemas de baterías BESS industriales"]
+    exenciones_tributarias_temporales:
+      iva_pct: 0.0
+      arancel_comex_pct: 0.0
+      doble_deduccion_ir_100pct_eliminada: true
+      clausula_sunset_anos: 5 # Caducidad automática al Año 5 (gasto tributario = 0 USD desde el Año 6)
 
 # ------------------------------------------------------------------------------
 # 7. INFRAESTRUCTURA DE MEDICIÓN INTELIGENTE (AMI) Y GARANTÍA AUTOFINANCIADA
@@ -631,8 +636,8 @@ transitoria_galapagos_resiliencia:
   plazo_habilitacion_estatal_dias: 180
   condicion_suspensiva_desacoplada_v5: "Hoteles >5 hab., cruceros y comercio arrancan con certificación SuperBancos/ARCONEL de CFN/FOGAPE + plazo fatal 270d (>5,000 kWh/mes); Solar Comunitario solo condiciona inquilinos y hostales <=5 hab. (1 cupo por catastro y grupo familiar)"
   base_constitucional:
-    - "Art. 135 CRE (Iniciativa privativa Ejecutiva tributaria LORTI 0% IVA/ISD)"
-    - "Art. 305 CRE (Decreto Ejecutivo / COMEX 0% arancel)"
+    - "Art. 135 CRE (Iniciativa privativa Ejecutiva tributaria LORTI 0% IVA/ISD con cláusula sunset automática a 5 años)"
+    - "Art. 305 CRE (Decreto Ejecutivo / COMEX 0% arancel con cláusula sunset automática a 5 años)"
     - "Art. 258 CRE y Art. 42 LOREG (Resolución Pleno CGREG para Visa Técnica Verde)"
     - "Art. 298 CRE (Prohibición de preasignaciones; fondeo BDE/multilaterales y PGE plurianual)"
     - "Art. 396 CRE (Principio Contaminador-Pagador)"
@@ -751,6 +756,7 @@ estandarizacion_conductores_eficientes:
   incentivo_tributario_lorti_copci:
     reforma_lorti_art55_iva_pct: 0.0
     reforma_comex_arancel_pct: 0.0 # Expedido por Ejecutivo/COMEX (Art. 305 CRE)
+    clausula_sunset_anos: 5 # Caducidad automática al Año 5 (gasto tributario = 0 USD desde el Año 6)
     umbral_calibre_exencion: "Exclusivamente cables aéreos multipolares de aluminio >= #4 AWG (Triplex, Cuádruplex, AAC/AAAC/ACSR, Concéntrico Antihurto INEN) y conectores bimetálicos; cobre excluido de exención fiscal para evitar desvío a construcción privada; alambrón de aluminio bajo cupo industrial MPCEIP/SENAE"
     tratamiento_calibres_menores: "Calibres #8, #10, #12, #14 AWG y cobre mantienen gravamen ordinario"
     ahorro_anual_tecnico_distribuidoras_usd: 55000000 # Rango: 45M a 65M USD/año
