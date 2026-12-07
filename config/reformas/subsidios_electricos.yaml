@@ -459,16 +459,19 @@ transicion_industrial:
     plazo_credito_anos: 7
     destinos: ["Instalación de techos solares fotovoltaicos", "Sistemas de baterías BESS industriales"]
     exenciones_tributarias_bienes_capital:
-      alcance_geografico: "Nacional (todo el Ecuador: Continente y Galápagos, uso público o privado, por subpartida SENAE sin verificaciones de destino)"
-      alcance_equipos: "Todo equipo de generación eléctrica (turbinas hidro/eólica/geotérmica/biomasa/gas/Flare-to-Power, generadores, solar, inversores IEEE 1547, BESS seguros), transmisión, transformadores, subestaciones GIS/AIS, equipamiento de líneas AT/MT/BT (torres galvanizadas, aisladores, herrajes AT/MT, reconectadores, seccionadores, pararrayos/SPD, bancos de capacitores, cable OPGW), SCADA/EMS/DERMS, AMI y repuestos mayores (excl. generadores portátiles domésticos a gasolina/diésel)"
-      servicios_oem_y_software_critico: "0% IVA permanente y 0% ISD (15 años) para mantenimiento mayor (overhaul) OEM de turbinas/generadores/subestaciones, envío de rotores a reparación en exterior y licencias SCADA/EMS/DERMS/MDM; candado estricto: solo titulares habilitados ARCONEL con proveedores OEM sin vinculación societaria"
-      descartados_explicitamente: ["Seguros patrimoniales de centrales (impacto microscópico 0.025 c/kWh)", "GNL industrial (fuera de Ley Eléctrica por Art. 136 CRE)", "Generadores portátiles domésticos, vehículos y obra civil genérica"]
-      justificacion_trampa_iva: "La electricidad se factura a 0% IVA; cobrar 15% IVA en aduana o servicios OEM crea crédito tributario que el Estado no devuelve e infla +15% las tarifas eléctricas"
-      iva_pct: 0.0 # Permanente (uso público y privado)
-      arancel_comex_pct: 0.0 # Permanente (Art. 305 CRE)
+      version: "5.1_blindaje_tributario_aduanero"
+      codificacion_expresa_4_reformas: ["Art. 55 LORTI (bienes IVA 0%)", "Art. 56 LORTI (servicios OEM/OT IVA 0%)", "Art. 159 LRET (ISD 0% sunset 15a + conciliación DAI)", "Art. 10 LORTI (derogatoria expresa doble deducción 100% IR)"]
+      alcance_geografico: "Nacional (todo el Ecuador: Continente y Galápagos, uso público o privado, lista cerrada numerus clausus)"
+      carril_a_automatico_10_digitos: "Turbinas hidro/eólica/geotérmica/biomasa/gas (Flare-to-Power), generadores >= 50 kVA, paneles solares, inversores IEEE 1547, BESS seguros UL 9540A/IEC 62619, transformadores >= 10 kVA, GIS/AIS y equipamiento AT/MT > 1,000 V, SPD industrial Tipo 1+2 >= 20 kA, capacitores trifásicos >= 50 kVAR, AMI DLMS/COSEM y conductores certificados"
+      carril_b_vue_silencio_positivo_48h: "Exclusivo titulares ARCONEL y EPC registrados: repuestos mayores (rodetes, álabes, estatores, rotores, bushings AT, OLTC, PLC OEM, aceite dieléctrico), torres >= 69 kV (ASTM A123), cable OPGW IEEE 1138 (>= 69 kV, excluye FTTH/ADSS) y repuestos de centrales públicas existentes; prohibida reventa (multa 100% Art. 190 COPCI)"
+      servicios_oem_y_software_ot: "0% IVA permanente (Art. 56 LORTI) y 0% ISD 15a (Art. 159 LRET) solo para titulares ARCONEL (o EPC registrados con giro directo) con OEM, taller autorizado OEM o taller independiente >= 10 años adjudicado por concurso (>= 3 oferentes); cero paraísos fiscales, control UBO/REBEFICS, Régimen 51 COPCI con aforo salida/retorno por serie y giro directo estatal/BCE, prueba exterior/migratoria, software OT cerrado (SCADA IEC 61850/DNP3/104, EMS, DERMS, MDM; excluye ERP/CRM/nube, factura mixta pierde 100%) y retención IR Art. 48 LORTI/CDI vigente"
+      conciliacion_dai_isd_obligatoria: "Cruce Banco-SRI-SENAE: 180 días (+90d fuerza mayor) equipos de catálogo y hasta 36 meses (1,080 días) equipos pesados bajo pedido OEM registrados en ARCONEL; incumplimiento = 5% ISD + intereses + 50% recargo"
+      exclusiones_expresas_ley: ["Todo generador nuevo o usado a gasolina o diésel de cualquier potencia (salvo repuestos Carril B centrales públicas existentes)", "Vehículos, grúas, maquinaria amarilla y obra civil genérica", "Baterías NMC/NCA y plomo-ácido", "Seguros patrimoniales (0.025 c/kWh)", "GNL industrial (fuera de Ley Eléctrica por Art. 136 CRE)"]
+      iva_pct: 0.0 # Permanente (uso público y privado — elimina trampa crédito tributario por venta energía 0% IVA)
+      arancel_comex_pct: 0.0 # Permanente vía Decreto Ejecutivo COMEX (Art. 305 CRE) para equipos no fabricados en el país
       isd_nacional_pct: 0.0
-      isd_nacional_clausula_sunset_anos: 15 # Caducidad automática al Año 15 en todo Ecuador (cubre instalación inicial y reposición de inversores/turbinas/BESS Años 8-12)
-      doble_deduccion_ir_100pct_eliminada: true
+      isd_nacional_clausula_sunset_anos: 15
+      doble_deduccion_ir_100pct_derogada_art10_lorti: true
 
 # ------------------------------------------------------------------------------
 # 7. INFRAESTRUCTURA DE MEDICIÓN INTELIGENTE (AMI) Y GARANTÍA AUTOFINANCIADA
@@ -761,9 +764,12 @@ estandarizacion_conductores_eficientes:
     equivalencia_aluminio4_vs_cobre6: "Aluminio #4 AWG (1.34 ohm/km) iguala al cobre #6 AWG (1.30 ohm/km), supera en 35% al cobre #8 AWG y cuesta < 1/4"
   incentivo_tributario_lorti_copci:
     reforma_lorti_art55_iva_pct: 0.0
-    reforma_comex_arancel_pct: 0.0 # Expedido por Ejecutivo/COMEX (Art. 305 CRE)
-    vigencia: "permanente" # Recambio y crecimiento continuo de acometidas; costo fiscal ~4-7M vs ahorro 45-65M USD/año en pérdidas Joule
-    umbral_calibre_exencion: "Cables de aluminio >= #4 AWG INEN (Triplex, Cuádruplex, AAC/AAAC/ACSR, Concéntrico Antihurto y alimentadores aislados) + conectores bimetálicos, y cable de cobre aislado >= #6 AWG INEN (THHN/THWN-2, XHHW-2, XLPE BT/MT y cable solar fotovoltaico PV Wire); alambrón de aluminio bajo cupo industrial MPCEIP/SENAE"
+    neutralidad_iva_industria_nacional_art66_lorti: "Crédito Tributario Pleno 100% para fabricantes locales homologados, compensable mensualmente contra el 15% IVA de sus ventas de cable doméstico #8-#14 AWG o IR (sin esperar devoluciones en efectivo SRI)"
+    materias_primas_cupo_sri: "0% ISD (15a) y 0% arancel para alambrón Al EC 1350/6201, alambrón Cu y XLPE/HDPE UV exclusivamente bajo cupo proporcional a ventas facturadas electrónicamente SRI de cables calificados"
+    politica_arancelaria_comex_art305: "0% arancel solo a cables NO fabricados en Ecuador (PV Wire UL 4703, XLPE AT >= 69 kV, OPGW, conectores bimetálicos); arancel vigente mantenido en BT/MT de producción local (disciplinado por CAN al 0% y sin violar TLC)"
+    control_tecnico_calidad_2_pasos: "Cero pruebas físicas en puerto (evita demorajes y sobornos): (1) certificado de origen acreditado ISO/IEC 17025 / ILAC-MRA / UL cargado en VUE; (2) muestreo ex-post en bodegas y laboratorios CELEC/CNEL/SAE (incumplimiento >= 2% en ohm/km o sección = pérdida retroactiva 0% IVA/ISD + multa 200% + suspensión 2 años en VUE)"
+    vigencia: "permanente" # Recambio y crecimiento continuo de acometidas; costo fiscal neto ~6-11M vs ahorro 45-65M USD/año en pérdidas Joule
+    umbral_calibre_exencion: "Cables de aluminio >= #4 AWG INEN (Triplex, Cuádruplex, AAC/AAAC/ACSR, Concéntrico Antihurto y alimentadores aislados) + conectores bimetálicos, cable de cobre aislado >= #6 AWG INEN (THHN/THWN-2, XHHW-2, XLPE BT/MT) y cable solar PV Wire certificado UL 4703 o EN 50618 / IEC 62930 (1,500 V DC XLPE)"
     tratamiento_calibres_menores: "Calibres domésticos #8, #10, #12, #14 AWG y cobre desnudo/chatarra/alambrón sin cupo mantienen gravamen ordinario"
     ahorro_anual_tecnico_distribuidoras_usd: 55000000 # Rango: 45M a 65M USD/año
 
