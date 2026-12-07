@@ -152,10 +152,13 @@ colchon_contraciclico_estabilizacion:
   subsidio_fiscal_neto_estatal_usd: 0.00 # Garantía estricta de subsidio cero para el erario público
 
 transporte_pesado_carga_diesel_10_pct:
-  estatus_reforma: "Sendero suave 10% anual compuesto cada 1 de enero"
+  estatus_reforma: "Precio único en surtidor (+10% anual compuesto) para C2-C3S3 + compensación bancaria transitoria C2 rural (desmonte 1/36 mensual)"
   parque_automotor_unidades: 75000
-  categorias_afectadas: ["C3", "C3S2", "C3S3"] # Camiones pesados y tractocamiones articulados de flota comercial
-  exclusion_expresa_campesina: ["C2_rural_comunitario"] # Camiones livianos de 2 ejes campesinos/lecheros congelados a 1.75 USD
+  categorias_afectadas: ["C2", "C3", "C3S2", "C3S3"] # Precio único en bomba para evitar arbitraje y trasiego ilegal
+  compensacion_bancaria_c2_rural:
+    elegibilidad: "Camiones C2 rurales reales (incl. placa blanca) empadronados en centros de acopio y GAD parroquiales sin fiscalización retroactiva SRI"
+    mecanismo: "Transferencia bancaria directa con tope mensual de galones (cero doble precio en surtidor)"
+    desmonte_lineal_mensual: "1/36 por mes durante 36 meses hasta extinción total (0.00 USD)"
   consumo_promedio_mensual_galones_unidad: 1400
   volumen_anual_nacional_galones: 1260000000
   precio_base_inicial_usd_galon: 1.750
@@ -167,7 +170,8 @@ transporte_pesado_carga_diesel_10_pct:
   precio_ano_5_usd: 2.818
   precio_paridad_internacional_wti_usd: 3.250
   plazo_convergencia_anos: 6.5
-  clausula_pase_flete_cargador_obligatoria: true
+  clausula_pase_flete_corresponsabilidad_tributaria_ir: true
+  corredores_seguros_contra_vacunas: true
   desgravacion_arancelaria_neumaticos_filtros_pct: 0.0 # Arancel 0%
   ahorro_opex_neumaticos_anual_unidad_usd: 2100.00
   impacto_flete_quintal_arroz_centavos_usd: 1.6
