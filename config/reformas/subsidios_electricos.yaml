@@ -149,8 +149,8 @@ umbrales_consumo:
     auditoria_macro_fraude:
       sectores_auditados: ["Piladoras de arroz", "Haciendas bananeras tecnificadas", "Granjas clandestinas de criptomineria"]
       metodologia: ["Balance algoritmico con macro-medidores en transformadores", "Inspeccion quirurgica antifraude en 72h (prohibido cobro colectivo a vecinos)", "Termografia satelital e infrarroja", "Analitica de factor de carga plano"]
-      sancion_retroactiva_anos: 5
-      recargo_sancionatorio_pct: 100.0
+      sancion_retroactiva_meses_pas_coa: "12 a 24 meses verificables según peritaje técnico dentro de PAS (Arts. 248-260 COA)"
+      recargo_sancionatorio_proporcional: "Proporcional determinado en PAS (COA), con derecho a defensa y recurso ante TDCA"
       recompensa_denuncia_anonima_pct_multa: "10% a 15% de la multa efectivamente cobrada al infractor (autofinanciada, canal cifrado 100% anonimo)"
       recuperacion_anual_usd: 185000000
     urbanizaciones_lujo:
@@ -712,10 +712,10 @@ estandarizacion_conductores_eficientes:
     equivalencia_aluminio4_vs_cobre6: "Aluminio #4 AWG (1.34 ohm/km) iguala al cobre #6 AWG (1.30 ohm/km), supera en 35% al cobre #8 AWG y cuesta < 1/4"
   incentivo_tributario_lorti_copci:
     reforma_lorti_art55_iva_pct: 0.0
-    reforma_copci_arancel_pct: 0.0
-    umbral_calibre_exencion: "Aluminio >= #6 AWG (priorizando #4 AWG en 220V), Cobre >= #6 AWG y conectores bimetálicos certificados"
-    tratamiento_calibres_menores: "Calibres #8, #10, #12, #14 AWG mantienen gravamen de 15% IVA y arancel para forzar sustitución"
-    ahorro_anual_tecnico_distribuidoras_usd: 55000000 # Rango: $45M a $65M USD/año
+    reforma_comex_arancel_pct: 0.0 # Expedido por Ejecutivo/COMEX (Art. 305 CRE)
+    umbral_calibre_exencion: "Exclusivamente cables aéreos multipolares de aluminio >= #4 AWG (Triplex, Cuádruplex, AAC/AAAC/ACSR, Concéntrico Antihurto INEN) y conectores bimetálicos; cobre excluido de exención fiscal para evitar desvío a construcción privada; alambrón de aluminio bajo cupo industrial MPCEIP/SENAE"
+    tratamiento_calibres_menores: "Calibres #8, #10, #12, #14 AWG y cobre mantienen gravamen ordinario"
+    ahorro_anual_tecnico_distribuidoras_usd: 55000000 # Rango: 45M a 65M USD/año
 
 # ------------------------------------------------------------------------------
 # 16. MODERNIZACIÓN SAPG (100% LED ESCO), COMERCIALIZACIÓN DUAL AMI Y CENSO MEDIDORES
@@ -739,7 +739,7 @@ modernizacion_sapg_comercializacion_y_parque_medidores:
     tarifa_actual_manual_residencial_usd_mes: 1.414
     tarifa_futura_optimizada_ami_digital_usd_mes: 0.90 # Rango: 0.85 a 0.95 USD/mes (-35% a -40%)
     capex_software_mdm_pagos_digitales_usd: 11500000 # Rango: 8M a 15M USD
-    condicion_habilitante_rebaja: "Extinción verificable de contratos de lectura manual y cortes en moto en el circuito"
+    condicion_habilitante_rebaja: "Aplicación individual automática al ciclo siguiente para cada usuario que active AMI + factura digital + débito automático (sin depender de lectura manual en el resto del circuito)"
   censo_medidores_e_incentivos_ami:
     censo_obligatorio_dias: 90
     regla_no_desperdicio:
@@ -747,9 +747,9 @@ modernizacion_sapg_comercializacion_y_parque_medidores:
       - "Medidores trifásicos comerciales/industriales (250-600 USD): módem retrofit celular/RF (45-85 USD) en lugar de desechar equipo"
       - "Electromecánicos viejos: reemplazo progresivo por AMI integrado"
     incentivos_migracion_voluntaria_sin_subsidio:
-      - "Ahorro directo en comercialización (~0.51 USD/mes al pasar de 1.414 a ~0.90 USD/mes)"
+      - "Ahorro directo individual automático en comercialización (~0.51 USD/mes al pasar de 1.414 a ~0.90 USD/mes)"
       - "Descuento automático de Pronto Pago (2%) con débito bancario"
       - "Acceso exclusivo a Tarifa Horaria Valle de superávit (~0.065 USD/kWh para VE y cargas programables)"
-      - "Acreditación telemática automática de cocina de inducción (250 kWh/mes) y alertas de fugas en app/WhatsApp"
+      - "Acreditación telemática automática de cocina de inducción (250 kWh/mes con verificación de perfil de carga) y alertas de fugas en app/WhatsApp"
 
 

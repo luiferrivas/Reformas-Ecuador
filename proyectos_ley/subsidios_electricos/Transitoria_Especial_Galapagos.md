@@ -1,7 +1,7 @@
-# DISPOSICIÓN TRANSITORIA ESPECIAL PARA LA PROVINCIA DE GALÁPAGOS (v4.0 BLINDADA)
+# DISPOSICIÓN TRANSITORIA ESPECIAL PARA LA PROVINCIA DE GALÁPAGOS (v5.0 BLINDADA ANTI-ABUSO)
 
 > **Régimen de Transición Energética, Sinceramiento Tarifario Paramétrico, Ingeniería de Microrred Centralizada y Descarbonización Insular**  
-> *Versión 4.0 Blindada — Resultado de Auditoría Red Team 1, Red Team 2, Agente Arbitrario Ciego 3.0 y Doble Auditoría Adversarial Constitucional + Conflictividad Social v4.0*  
+> *Versión 5.0 Blindada Anti-Abuso — Resultado de Auditoría Red Team 1, Red Team 2, Agente Arbitrario Ciego 3.0, Doble Auditoría Constitucional/Social v4.0 y Red Team Explotador de Vacíos Legales v5.0*  
 > *Cumplimiento estricto de AGENTS.md (Doctrina Kronos / Olimpo): Cero Subsidios Ocultos, Realismo Termodinámico, Benchmark WTI, Doble Métrica de Payback y Blindaje Constitucional CRE/LOREG.*
 
 ---
@@ -26,7 +26,7 @@ La presente arquitectura normativa supera las vulnerabilidades de inconstitucion
 - **Umbral Estándar:** **200 kWh/mes marginal** por núcleo familiar residente permanente acreditado.
 - **Umbral con Cocción Limpia:** **250 kWh/mes marginal** exclusivamente para hogares con **cocina de inducción verificada** en campo e inspección de acometida 220 V.
 - **Regla Unívoca Anti-Airbnb y Anti-Fraccionamiento:** Se asigna estrictamente **1 solo medidor subsidiado por unidad habitacional verificada**, mediante cruce informático mensual obligatorio entre **CGREG (residencia permanente) + Registro Civil (núcleo familiar) + Catastro Municipal (predio habitacional)**. Cualquier segundo medidor, departamento de alquiler turístico (Airbnb informales), finca de recreo o fraccionamiento artificial familiar queda excluido de pleno derecho y tributa al régimen comercial/excedente desde el kWh 0.
-- **Solución para Inquilinos, Familias sin Techo Propio y Hostales Residentes (`<= 5 habitaciones`):** Los consumos excedentes de familias o arrendatarios sin cubierta propia, así como de **pequeños hostales familiares de residentes permanentes de hasta 5 habitaciones**, tienen cupo prioritario en el programa de **Solar Comunitario de ELECGALÁPAGOS** a tarifa autosuficiente de **0.160 a 0.180 USD/kWh** (sin subsidio estatal).
+- **Solución para Inquilinos, Familias sin Techo Propio y Hostales Residentes (`<= 5 habitaciones`):** Los consumos excedentes de familias o arrendatarios sin cubierta propia, así como de **pequeños hostales familiares de residentes permanentes de hasta 5 habitaciones** (limitados estrictamente a **un (1) solo cupo por clave catastral/edificio y por grupo familiar hasta segundo grado**, cruzado con MINTUR/LUAE para evitar pitufeo hotelero), tienen cupo prioritario en el programa de **Solar Comunitario de ELECGALÁPAGOS** a tarifa autosuficiente de **0.160 a 0.180 USD/kWh** (sin subsidio estatal).
 
 ### 2.2. Bloque Productivo de Pesca Artesanal
 - **Cupo Protegido:** Hasta **500 kWh/mes** exclusivos para operación de **cadena de frío y congeladores** de conservación pesquera.
@@ -34,9 +34,11 @@ La presente arquitectura normativa supera las vulnerabilidades de inconstitucion
 
 ---
 
-## 3. Transición Tarifaria Diferenciada por Isla, Condición Suspensiva 180d y Mecanismo de Hitos
+## 3. Transición Tarifaria Diferenciada por Isla, Condición Suspensiva Desacoplada (180 / 270d) y Mecanismo de Hitos
 
-**Condición Suspensiva Expresa (180 días):** Ningún incremento de tarifa comercial, hotelera o excedente entrará en vigencia mientras no se encuentren operativamente habilitados y certificados por ARCONEL: (a) el cruce catastral CGREG–Registro Civil–Catastro, (b) el Mapa Digital de Capacidad de Alojamiento, (c) el programa de Solar Comunitario de ELECGALÁPAGOS, y (d) la ventanilla activa de crédito verde CFN/FOGAPE.
+**Condición Suspensiva Desacoplada por Segmento (v5.0 Anti-Sabotaje):**
+- **Hoteles `> 5 habitaciones`, cruceros, restaurantes y comercio turístico:** El ajuste tarifario entra en vigencia con la sola certificación técnica de **SuperBancos/ARCONEL** de línea CFN/FOGAPE publicada y operativa, fijándose un **plazo fatal máximo de 270 días** para grandes consumidores (`> 5,000 kWh/mes`).
+- **Familias sin techo propio y hostales residentes `<= 5 habitaciones`:** Su ajuste queda condicionado a la apertura física del **Solar Comunitario de ELECGALÁPAGOS** y del Mapa Digital de Capacidad de Alojamiento.
 
 | Isla / Sistema | Plazo de Transición | Estructura de Ajuste | Tarifa Incentivo (Con Compromiso Solar >= 50%) | Régimen de Quienes NO Firman |
 | :--- | :--- | :--- | :--- | :--- |
@@ -53,15 +55,15 @@ $$T_{\text{real,isla}}(t) = \left( \frac{P_{\text{WTI}}(t) + F_{\text{marítimo,
 
 Donde la referencia base con WTI en el rango de 70 a 80 USD/bbl arroja **0.380 USD/kWh** (rango operativo 0.350 a 0.420 USD/kWh según isla).
 
-### 3.2. Régimen de Compromiso Verificable (3 Hitos Obligatorios)
+### 3.2. Régimen de Compromiso Verificable (3 Hitos Obligatorios + Cuenta Escrow + Clawback 15%)
 
 Los usuarios comerciales, hoteleros, turísticos y residenciales excedentes que **FIRMEN** un compromiso verificable de instalación fotovoltaica propia o suscripción a **Solar Comunitario de ELECGALÁPAGOS** cubriendo **al menos el 50% de su consumo histórico promedio de los últimos 12 meses** (o prorrateado estrictamente a la fracción cubierta si es inferior al 50%), acceden a la tarifa estabilizada de **0.120 USD/kWh** durante **9 meses** (12 meses en Isabela), sujeta al cumplimiento estricto de **3 Hitos**:
 
-1. **Hito 1 (Mes 3):** Acreditación de anticipo bancario/contractual **>= 15%** u orden de compra firme irrevocable (o contrato suscrito de Solar Comunitario).
+1. **Hito 1 (Mes 3):** Acreditación de anticipo **>= 15%** depositado en **cuenta *escrow* bancaria o carta de crédito irrevocable** a favor de un instalador acreditado por CTTEI (o contrato suscrito de Solar Comunitario).
 2. **Hito 2 (Mes 6):** Presentación de **Bill of Lading (BL)** de embarque marítimo desde Guayaquil con certificado de **pre-inspección ABG** y embalaje NIMF-15.
 3. **Hito 3 (Mes 9 / Mes 12 en Isabela):** Comisionamiento operativo, inspección IEEE 1547 y entrada en servicio verificada por ELECGALÁPAGOS.
 
-- **Tope Duro de Prórroga:** Únicamente por atraso estatal (permisos/inspección) o fuerza mayor naviera documentada, se concede una prórroga máxima improrrogable de **90 días** (tope absoluto Mes 12 en Santa Cruz/San Cristóbal; Mes 15 en Isabela). El incumplimiento de cualquier hito revoca el beneficio y activa de inmediato la escala tarifaria ordinaria del semestre correspondiente.
+- **Tope Duro de Prórroga y Cláusula Clawback:** Únicamente por atraso estatal (permisos/inspección) o fuerza mayor naviera documentada, se concede una prórroga máxima improrrogable de **90 días** (tope absoluto Mes 12 en Santa Cruz/San Cristóbal; Mes 15 en Isabela). El incumplimiento sin causa estatal revoca el beneficio y activa **Cláusula Clawback** (reliquidación retroactiva del 100% del diferencial gozado más un **15% de recargo**).
 
 ---
 
@@ -103,7 +105,7 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 ## 5. Gobernanza CTTEI, Bioseguridad, Reciclaje EPR (COA Ambiental) y Mano de Obra CGREG
 
 ### 5.1. Comité Técnico de Transición Energética Insular (CTTEI — Órgano Coordinador)
-- **Naturaleza Jurídica (v4.0):** El CTTEI actúa como **órgano coordinador técnico-interinstitucional** (la potestad regulatoria y tarifaria permanece privativa de **ARCONEL** conforme a la LOSPEE, sin delegar fijación de tarifas a comités ad hoc).
+- **Naturaleza Jurídica (v4.0/v5.0):** El CTTEI actúa como **órgano coordinador técnico-interinstitucional** (la potestad regulatoria y tarifaria permanece privativa de **ARCONEL** conforme a la LOSPEE, sin delegar fijación de tarifas a comités ad hoc).
 - **Integración Estatal + Alcaldes Insulares:** Presidido por el **CGREG**, con participación del **Ministerio de Energía y Minas**, **ARCONEL**, **PNG**, **ABG** y los **3 Alcaldes Insulares** (Santa Cruz, San Cristóbal e Isabela).
 - **Separación de Conflicto de Interés:** **ELECGALÁPAGOS** participa como brazo técnico ejecutor **sin voto**. Los gremios de **Turismo (CAPTURGAL)** y **Pesca Artesanal** integran un **Consejo Consultivo** con voz y veeduría ciudadana permanente, pero **sin voto vinculante**.
 
@@ -115,8 +117,8 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
   - Resistencia a niebla salina extrema (ambiente marino): **IEC 61701 Severidad 5 o 6**.
   - Grado de protección envolvente: **IP65 / NEMA 4X**.
 
-### 5.3. Reciclaje Real por Responsabilidad Extendida del Productor (EPR — Art. 231 COA Ambiental)
-- **Obligación Ambiental Privada (Sin Tributo Parafiscal Fuera de CUT):** Conforme al **Art. 231 del Código Orgánico del Ambiente (COA)**, todo importador o instalador de equipos fotovoltaicos y baterías LFP en Galápagos deberá constituir una **garantía ambiental privada** equivalente a **18.00 USD por panel fotovoltaico** y **35.00 USD por kWh de batería LFP**, instrumentada mediante **póliza de seguro / fianza bancaria irrevocable de repatriación al continente** o **fideicomiso mercantil privado certificado por MAATE** (evitando la inconstitucionalidad de cobrar una tasa pública a una ONG privada fuera de la CUT).
+### 5.3. Reciclaje Real por Responsabilidad Extendida del Productor (EPR — Art. 231 COA Ambiental v5.0)
+- **Fideicomiso Mercantil Irrevocable de Largo Plazo (Prohibidas Pólizas Anuales):** Conforme al **Art. 231 del Código Orgánico del Ambiente (COA)**, todo importador o instalador constituirá un depósito único equivalente a **18.00 USD por panel fotovoltaico** y **35.00 USD por kWh de batería LFP** en un **fideicomiso mercantil irrevocable de largo plazo** (25 años paneles / 12 años LFP) administrado por fiduciaria regulada por la Superintendencia de Compañías, liberado únicamente contra manifiesto de repatriación certificado por ABG/MAATE (**prohibidas pólizas anuales renovables**).
 
 ### 5.4. Mano de Obra (Resolución CGREG Art. 42 LOREG) y O&M Anticorrosivo
 - **Visa Técnica Verde Temporal (90 a 180 días):** Habilitada mediante **Resolución del Pleno del CGREG** bajo las categorías de residencia temporal vigentes del **Art. 42 LOREG**, bajo la regla de **capacitación y contratación 1:1 de técnicos residentes permanentes**, con **cláusula de excepción operativa** si en **5 días hábiles** la bolsa de empleo del CGREG certifica ausencia de técnicos locales disponibles.
