@@ -170,6 +170,17 @@ Menor Costo                                                                     
 - **Centrales Amortizadas (`0.030 a 0.038 USD/kWh` con reposición de equipos):** Paute-Molino, Daule-Peripa (Marcel Laniado), Agoyán, San Francisco, Pucará y Mazar. Constituyen la base contable más económica para el bloque residencial vital (`200/250 kWh/mes`) y servicios esenciales.
 - **Centrales No Amortizadas o de Alto Riesgo Geológico (`0.055 a 0.085 USD/kWh`):** **Coca Codo Sinclair** (deuda soberana vigente, >7,600 fisuras, sedimentos y riesgo de erosión regresiva del río Coca), Sopladora, Minas San Francisco y Delsitanisagua. Aunque en despacho físico se turbinan antes que el diésel (costo marginal de agua ~0), **contablemente NO pueden registrarse a 0.025 USD/kWh**: su amortización acelerada y reserva de reemplazo se asignan al costo ponderado real del sistema.
 
+| Estrato (Orden de Mérito Real) | Potencia Instalada | Costo Contable (LCOE) | Oferta Mes Normal | Oferta Peor Estiaje |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Hidroeléctrica Amortizada** (Paute-Molino, Daule-Peripa, Agoyán, San Francisco, Pucará, Mazar) | ~1,924 MW | 0.030–0.038 USD/kWh | ~800 a 900 GWh/mes | ~480 a 550 GWh/mes |
+| **2. Renovables No Convencionales** (Eólica, Solar, Biomasa actuales) | ~250 MW | 0.045–0.065 USD/kWh | ~80 a 100 GWh/mes | ~70 a 90 GWh/mes |
+| **3. Hidroeléctrica No Amortizada / Riesgo** (Coca Codo Sinclair, Sopladora, Minas SF, Delsitanisagua + menores) | ~2,950 MW | 0.055–0.085 USD/kWh | ~1,050 a 1,150 GWh/mes | ~600 a 650 GWh/mes |
+| **TOTAL HIDRO + RENOVABLE** | **~5,124 MW** | — | **~1,950–2,150 GWh/mes** | **~1,150–1,290 GWh/mes** |
+
+- **Realismo de Orden de Mérito (Nadie Tiene Tarifa Plana Congelada en Sequía Extrema):**
+  - En **meses hidrológicos normales**, la hidroelectricidad amortizada (`800–900 GWh/mes`) cubre el 100% del bloque residencial (`600 GWh/mes`) y prácticamente toda la demanda protegida (`879.5 GWh/mes`) al piso auditado de **`0.107 USD/kWh`**.
+  - En el **peor mes de estiaje histórico**, la hidroeléctrica amortizada pura cae a **`480–550 GWh/mes`**, por lo que no alcanza por sí sola para los `879.5 GWh/mes` protegidos. Los `~350–400 GWh/mes` faltantes del bloque protegido se completan siguiendo el orden de mérito real con **Estrato 2 (renovables)** y **Estrato 3 (Sopladora / Coca Codo Sinclair a `~0.060–0.075 USD/kWh`)**, elevando temporalmente el costo ponderado del bloque residencial en **~1.0 a 1.5 ¢/kWh** (hacia **`~0.118–0.122 USD/kWh`**) hasta que retornan las lluvias, mientras el resto del país (`~1,720 GWh/mes` no protegidos) absorbe gas, búnker, diésel e importaciones.
+
 #### 3.2. Régimen Especial de la Provincia de Galápagos: Constitucionalidad, Principio Contaminador-Pagador y Descarbonización por Fuerzas de Mercado
 
 - **¿Es legal y constitucional cobrar la tarifa real en Galápagos? (Análisis Jurídico Forense):**

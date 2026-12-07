@@ -242,6 +242,23 @@ balance_energetico_nacional:
     peor_mes_estiaje_historico_gwh_mes: 1150
     cobertura_peor_mes_pct: 130.8 # En sequía extrema cubre 130.8% de la demanda prioritaria
     margen_excedente_peor_mes_gwh_mes: 270.5
+    desglose_por_estrato_gwh_mes:
+      estrato_1_hidro_amortizada:
+        potencia_mw: 1924
+        mes_normal_gwh_mes: "800 a 900"
+        peor_estiaje_gwh_mes: "480 a 550"
+      estrato_2_renovables_no_convencionales:
+        potencia_mw: 250
+        mes_normal_gwh_mes: "80 a 100"
+        peor_estiaje_gwh_mes: "70 a 90"
+      estrato_3_hidro_no_amortizada_riesgo_ccs:
+        potencia_mw: 2950
+        mes_normal_gwh_mes: "1050 a 1150"
+        peor_estiaje_gwh_mes: "600 a 650"
+    variacion_estacional_bloque_protegido_estiaje_extremo:
+      principio: "Nadie tiene tarifa plana congelada; la energía se asigna estrictamente de más barata a más cara"
+      tarifa_residencial_mes_normal_usd_kwh: 0.107 # Cubierto por Estrato 1 hidro amortizada
+      tarifa_residencial_estiaje_extremo_usd_kwh: "0.118 a 0.122 (+1.0 a +1.5 centavos temporales al completar ~350-400 GWh/mes con Estrato 2 y Estrato 3 CCS/Sopladora)"
 
   demanda_nacional_total_gwh_mes: 2600.0 # Demanda nacional total del Ecuador (31,200 GWh/año)
 
