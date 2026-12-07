@@ -176,6 +176,22 @@ umbrales_consumo:
       sectores_referencia: ["Camaroneras intensivas", "Haciendas bananeras de exportación", "Florícolas", "Cacao fino de aroma"]
       justificacion_descarte: "Ventas 100% en divisas; la energía de la red ya les representa ahorro masivo frente al diésel internacional; pagan tarifa real plena."
 
+  bloque_prioritario_2_orden_merito:
+    descripcion: "Segundo escalón en el Orden de Mérito (Estratos 2 y 3: Renovables + Hidroeléctricas No Amortizadas CCS/Sopladora/Minas SF), 100% sin subsidio ni gratuidad"
+    subsidio_estatal_pct: 0.0
+    principio_cero_gratuidades: true
+    demanda_estimada_gwh_mes_min: 120.0
+    demanda_estimada_gwh_mes_max: 168.0
+    tarifa_referencial_mt_usd_kwh: "0.105 a 0.120 (cubre deuda hidro no amortizada + SNT + VAD MT + 10% margen)"
+    tarifa_referencial_bt_usd_kwh: "0.130 a 0.145 (cubre deuda hidro no amortizada + SNT + VAD BT + 10% margen)"
+    grupos_incluidos:
+      - "Escuelas, colegios privados/fiscomisionales y universidades públicas y privadas + institutos técnicos (25-35 GWh/mes)"
+      - "Red Complementaria de Salud: clínicas privadas generales, centros de diálisis, laboratorios clínicos y rehabilitación (20-30 GWh/mes; excluye estética)"
+      - "Centros de cuidado infantil, asilos, albergues y fundaciones acreditadas MIES (5-8 GWh/mes)"
+      - "Talleres artesanales y MIPYMES locales no exportadoras hasta 1,000 kWh/mes (60-80 GWh/mes; excluye grandes grupos económicos SRI)"
+      - "Seguridad ciudadana y emergencias: Bomberos, Policía Nacional, ECU-911 y telecomunicaciones rurales críticas (10-15 GWh/mes)"
+    cobertura_fisica_peor_sequia: "Bloque 1 (879.5) + Bloque 2 máx (168.0) = 1,047.5 GWh/mes < 1,220-1,240 GWh/mes de oferta hidro + renovable en peor estiaje histórico"
+
   sectores_no_protegidos:
     descripcion: "Comercio de gran escala, agroexportación intensiva (camarón, banano, flores, cacao), gran minería metálica e hidrocarburos, manufacturas generales, banca y sector público"
     subsidio_estatal_pct: 0.0
