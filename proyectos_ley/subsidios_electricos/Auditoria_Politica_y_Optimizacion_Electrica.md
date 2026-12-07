@@ -384,7 +384,7 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
    * *Impacto:* Anticipación de caudales con 72-96 horas; preserva cotas de embalse para el pico de las 19:00 horas.
 7. **Estandarización de Conductores Eficientes (`#4 AWG` Aluminio Bifásico / `#6 AWG` Cobre + Conectores Bimetálicos) y Exención Fiscal (0% IVA y 0% Arancel):**
    * *Diagnóstico:* Pérdidas técnicas y caídas de tensión por cable `#8 AWG`; además el cobre `3x8` cuesta `8.08–9.50 USD/m` y es blanco de robo.
-   * *Solución:* Estándar mínimo obligatorio en **Aluminio `#4 AWG`** (`>= 21.15 mm²`, `~1.83 USD/m`, `1.34 Ω/km`) para acometidas bifásicas 220V con conectores bimetálicos (y Cobre `>= #6 AWG` solo como estándar técnico). La exención `0% IVA/arancel` aplica exclusivamente a **cables aéreos multipolares de aluminio `>= #4 AWG` INEN** y conectores bimetálicos (cobre excluido para evitar desvío a construcción privada).
+   * *Solución:* Estándar mínimo obligatorio en **Aluminio `#4 AWG`** (`>= 21.15 mm²`, `~1.83 USD/m`, `1.34 Ω/km`) para acometidas bifásicas 220V con conectores bimetálicos y **Cobre `>= #6 AWG`** (`>= 13.30 mm²`). La exención permanente `0% IVA/arancel` aplica a **cables de aluminio `>= #4 AWG` INEN** + conectores bimetálicos y **cable de cobre aislado `>= #6 AWG` INEN** (uso industrial/acometidas/subestaciones y cable fotovoltaico `PV Wire`), manteniendo gravados los calibres domésticos `#8–#14 AWG` y el cobre desnudo/chatarra.
    * *Impacto:* Reduce el costo de acometida >75% frente al cobre `#8`, reduce 35% la resistencia eléctrica en el tramo y moderniza la red sin subsidios.
 
 ---
