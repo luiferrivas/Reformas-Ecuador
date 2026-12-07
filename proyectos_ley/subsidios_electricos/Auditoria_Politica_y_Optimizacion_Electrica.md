@@ -407,10 +407,10 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
    * *Diagnóstico:* Modelos hidrológicos deterministas con poca anticipación de crecidas.
    * *Solución:* Algoritmos de Machine Learning alimentados con telemetría satelital (GPM/Copernicus).
    * *Impacto:* Anticipación de caudales con 72-96 horas; preserva cotas de embalse para el pico de las 19:00 horas.
-7. **Estandarización de Conductores Eficientes (#6 AWG vs #8 AWG) y Exención Fiscal (0% IVA y 0% Arancel para Calibre >= #6 AWG):**
-   * *Diagnóstico:* Pérdidas técnicas severas en acometidas y redes secundarias por uso de cable delgado #8 AWG.
-   * *Solución:* Exención de IVA (0%) y aranceles (0%) a conductores de calibre igual o mayor a #6 AWG (sección transversal >= 13.30 mm²).
-   * *Impacto:* Desplaza al conductor #8 AWG, reduce pérdidas térmicas Joule en un 37.1% y ahorra de 45 a 65 M USD anuales en CNEL EP y distribuidoras.
+7. **Estandarización de Conductores Eficientes (`#4 AWG` Aluminio Bifásico / `#6 AWG` Cobre + Conectores Bimetálicos) y Exención Fiscal (0% IVA y 0% Arancel):**
+   * *Diagnóstico:* Pérdidas técnicas y caídas de tensión por cable `#8 AWG`; además el cobre `3x8` cuesta `8.08–9.50 USD/m` y es blanco de robo.
+   * *Solución:* Estándar mínimo obligatorio en **Aluminio `#4 AWG`** (`>= 21.15 mm²`, `~1.83 USD/m`, `1.34 Ω/km`) para acometidas bifásicas 220V con conectores bimetálicos (y Cobre `>= #6 AWG`), exonerados de 0% IVA y 0% arancel.
+   * *Impacto:* Reduce el costo de acometida >75% frente al cobre `#8`, reduce 35% la resistencia eléctrica en el tramo y moderniza la red sin subsidios.
 
 ---
 
@@ -426,7 +426,7 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
 8. **Sostenibilidad Financiera:** Prohibición de operar a pérdida, margen regulado del 10% y **descuento comercial del 2% por pronto pago o débito bancario**, acelerando la recaudación en los primeros 5 días del mes.
 9. **Rubro de Resiliencia de hasta 1 Centavo/kWh ($0.01 USD/kWh):** Genera entre \$190 y \$280 millones anuales en liquidez directa para el FERRE, financiando baterías BESS para aplanar el pico nocturno de 18:00 a 22:00 y terminar con los apagones.
 10. **Net Billing Asimétrico (Regla del 70/30):** Retención del 30% en inyección solar industrial para pérdidas y peajes del SNI, obligando a inyectar excedentes diurnos para embalsar agua hidroeléctrica, con 100% de reconocimiento tarifario en punta nocturna para baterías BESS.
-11. **Estandarización de Conductores Eficientes (#6 AWG):** 0% IVA y 0% arancel a cables de sección >= 13.30 mm² para reducir pérdidas técnicas en 37.1% y modernizar acometidas.
+11. **Estandarización de Conductores Eficientes (`#4 AWG` Aluminio Bifásico / `#6 AWG` Cobre):** 0% IVA y 0% arancel a conductores eficientes y conectores bimetálicos para reducir pérdidas en acometidas y evitar robo de cobre.
 
 ---
 
@@ -444,5 +444,5 @@ Al contrastar las cuentas fiscales del Presupuesto General del Estado (PGE) fren
 **SÍ, ES TÉCNICA Y ECONÓMICAMENTE SUFICIENTE.**  
 El plan no depende de supuestos optimistas ni de financiamiento externo:
 1. **La física lo avala:** La demanda protegida (879.5 GWh/mes) representa el 76% de la capacidad hidroeléctrica del país en el peor mes histórico de estiaje (1,150 GWh/mes), garantizando un colchón de seguridad de +270.5 GWh/mes sin quemar diésel.
-2. **Las finanzas lo avalan:** El piso regulado (~9.5 ¢/kWh) supera el costo de servir a los hogares ($0.088/kWh); la gran minería, agroexportación e industria pagan el 100% de la tarifa a costo real ($0.150 a $0.185/kWh); y la retención del 30% en inyección solar fondea la red.
+2. **Las finanzas lo avalan:** El piso residencial auditado (`0.107 USD/kWh`, con Comercialización fija y SAPG aparte) supera el costo real completo en medidor (`$0.0972/kWh`, incluyendo reposición hidroeléctrica, pérdidas en cascada y servicios auxiliares) con 10% de margen operativo real; la gran minería, agroexportación e industria pagan el 100% de la tarifa a costo real ($0.150 a $0.185/kWh); y la retención del 30% en inyección solar fondea la red.
 3. **Condición Crítica de Éxito:** El plan es invulnerable siempre y cuando el gobierno aplique con mano de hierro las cuatro salvaguardas operativas: inversores inteligentes con función de soporte de red, mantenimiento de la regla general sin excepciones a lobbies, tarifas TOU en punta nocturna ($0.26/kWh) para forzar la instalación de baterías BESS, y cobro coercitivo inmediato de tasas municipales en planilla para blindar la caja de las distribuidoras.

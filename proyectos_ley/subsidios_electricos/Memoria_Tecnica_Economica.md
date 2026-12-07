@@ -1204,15 +1204,15 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 #### Análisis Detallado de los Estudios de Caso:
 
 1. **Caso 1: Hogar Familiar Típico (180 kWh/mes):**
-   - *Comportamiento:* Permanece holgadamente bajo el techo de 250 kWh/mes. Se liquida a la tarifa base regulada (~0.095 USD/kWh). Si paga en los primeros 5 días hábiles o registra débito bancario, accede al descuento del 2%, pagando 16.76 USD/mes.
+   - *Comportamiento:* Permanece bajo el techo de 200 kWh/mes base (250 kWh con inducción). Se liquida al piso auditado (`0.107 USD/kWh` = `19.26 USD/mes`, incluyendo reposición + pérdidas en cascada + 10% operativo). Con Pronto Pago (2%) y Comercialización Optimizada AMI (`-0.51 USD/mes`), el impacto neto frente a la tarifa histórica es mínimo (`~18.37 USD/mes`).
 
 2. **Caso 2: Hogar con Movilidad Eléctrica o Confort Intensivo (420 kWh/mes):**
    - *Física del Consumo:* 180 kWh base del hogar + 240 kWh por 4 recargas completas de un vehículo eléctrico con batería de 60 kWh.
-   - *Liquidación sin Modulación:* Los primeros 250 kWh pagan 0.095 USD/kWh (23.75 USD) y los 170 kWh excedentes pagan tarifa real plena a 0.185 USD/kWh (31.45 USD), totalizando 55.20 USD/mes. El usuario asume el costo real de su movilidad.
-   - *Efecto Eficiente con TOU:* Si programa el cargador para operar de madrugada en Horas Valle (23:00 a 06:00 a 0.065 USD/kWh), el excedente vehicular cuesta solo 11.05 USD, logrando una planilla final de **34.80 USD/mes**, ahorrando 9.30 USD frente a la tarifa histórica mientras ayuda a estabilizar la red nacional.
+   - *Liquidación sin Modulación:* Los primeros 250 kWh (con inducción) pagan `0.107 USD/kWh` (`26.75 USD`) y los 170 kWh excedentes pagan tarifa real plena a `0.185 USD/kWh` (`31.45 USD`), totalizando **`58.20 USD/mes`**. El usuario asume el costo real de su movilidad.
+   - *Efecto Eficiente con TOU (con medidor AMI):* Si programa el cargador para operar de madrugada en Horas Valle (23:00 a 06:00 a `0.065 USD/kWh`, costo marginal de red ociosa), el excedente vehicular cuesta solo `11.05 USD`, logrando una planilla final de **`37.80 USD/mes`**, ahorrando `6.30 USD` frente a la tarifa histórica mientras ayuda a estabilizar la red nacional.
 
 3. **Caso 3: Panadería Artesanal Popular (750 kWh/mes):**
-   - *Comportamiento:* Amparada bajo el Bloque de Soberanía Alimentaria Nivel 2 (hasta 800 kWh/mes) para cubrir amasadoras industriales de 4 HP y cuartos de fermentación. Su factura no se incrementa (73.50 USD/mes), blindando el pan popular de 15 centavos.
+   - *Comportamiento:* Amparada bajo el Bloque de Soberanía Alimentaria Nivel 2 (hasta 800 kWh/mes) para cubrir amasadoras industriales de 4 HP y cuartos de fermentación al piso auditado (`80.25 USD/mes`; `78.65 USD/mes` con pronto pago), blindando el pan popular.
 
 4. **Caso 4: Gran Molino de Trigo y Harina Nacional (1.5 GWh/mes con Cruce SRI-SENAE):**
    - *Mecanismo:* La empresa destina el 70% a abastecer panaderías locales y exporta el 30% a mercados andinos.

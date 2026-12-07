@@ -224,6 +224,28 @@ def test_transitoria_galapagos():
     assert flujo_neto_min >= 14.0
     print(">>> TEST 6: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
+def test_piso_tarifario_auditado_y_aluminio4():
+    print("\n=== TEST 7: PISO TARIFARIO AUDITADO (0.107 USD/kWh) Y ALUMINIO #4 AWG ===")
+    factor_perd_total = 1.0 / ((1.0 - 0.025) * (1.0 - 0.085)) # 1.1209
+    factor_perd_bt = 1.0 / (1.0 - 0.085) # 1.0929
+    costo_real = (0.0365 * factor_perd_total) + (0.0080 * factor_perd_bt) + 0.0025 + 0.0450
+    piso_10 = costo_real * 1.10
+    piso_con_bess = (costo_real + 0.0040) * 1.10
+
+    r_cu8 = 2.06
+    r_al4 = 1.34
+    reduccion_al4_vs_cu8 = (1.0 - (r_al4 / r_cu8)) * 100
+
+    print(f"Costo Real Auditado BT (sin Comercialización ni SAPG): ${costo_real:.4f} USD/kWh")
+    print(f"Piso Residencial (+10% EBIT):                          ${piso_10:.4f} USD/kWh (con BESS pico: ${piso_con_bess:.4f})")
+    print(f"Aluminio #4 AWG (1.34 ohm/km) vs Cobre #8 (2.06):      -{reduccion_al4_vs_cu8:.1f}% resistencia")
+
+    assert abs(costo_real - 0.0972) < 0.001
+    assert abs(piso_10 - 0.107) < 0.001
+    assert abs(piso_con_bess - 0.111) < 0.001
+    assert reduccion_al4_vs_cu8 >= 34.5
+    print(">>> TEST 7: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
+
 if __name__ == "__main__":
     test_balance_energetico_estiaje()
     test_series_historicas_ahorro()
@@ -231,6 +253,7 @@ if __name__ == "__main__":
     test_lcoe_solar_industrial()
     test_conductores_awg_perdidas()
     test_transitoria_galapagos()
+    test_piso_tarifario_auditado_y_aluminio4()
     print("\n=======================================================")
     print("TODOS LOS CÁLCULOS PERICIALES VERIFICADOS AL 100%")
     print("=======================================================")

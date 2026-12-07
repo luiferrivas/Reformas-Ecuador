@@ -25,27 +25,27 @@ def simular_casos():
             "kwh_mes": 180,
             "desc": "Consumo familiar básico (refrigerador, luces LED, TV, lavadora)",
             "factura_antes": 180 * 0.095,
-            "factura_despues": 180 * 0.095,
-            "con_pronto_pago": (180 * 0.095) * 0.98,
-            "notas": "0% incremento. Tarifa base regulada garantizada. Ahorro de 2% por pago puntual ($16.76 USD)."
+            "factura_despues": 180 * 0.107,
+            "con_pronto_pago": (180 * 0.107) * 0.98,
+            "notas": "+12.6% (+2.16 USD/mes por reposición+pérdidas+10%). Con Pronto Pago (2%) y AMI (-0.51 USD) queda en ~$18.37 USD."
         },
         {
             "id": "2. Hogar Confort / Auto Eléctrico (VE)",
             "kwh_mes": 420,
             "desc": "180 kWh base hogar + 240 kWh (4 recargas VE o split continuo)",
             "factura_antes": 420 * 0.105,
-            "factura_despues": (250 * 0.095) + (170 * 0.185), # Sin TOU
-            "factura_despues_tou": (250 * 0.095) + (170 * 0.065), # Carga en horas valle 23:00-06:00
-            "notas": "+25.2% sin modulación. Si recarga en horas valle (madrugada), la factura cae a $34.80 (-21.1%)."
+            "factura_despues": (250 * 0.107) + (170 * 0.185), # Sin TOU (con inducción 250 kWh)
+            "factura_despues_tou": (250 * 0.107) + (170 * 0.065), # Carga en horas valle 23:00-06:00 con AMI
+            "notas": "+32.0% sin modulación ($58.20). Si recarga en horas valle (madrugada con AMI), cae a $37.80 (-14.3%)."
         },
         {
             "id": "3. Panadería Artesanal con Amasadora",
             "kwh_mes": 750,
             "desc": "Amasadora espiral 4 HP + batidora + frío continuo (Soberanía Alimentaria)",
             "factura_antes": 750 * 0.100,
-            "factura_despues": 750 * 0.098,
-            "con_pronto_pago": (750 * 0.098) * 0.98,
-            "notas": "Cero incremento. Protegida bajo el umbral de 800 kWh para frenar alza del pan de batalla."
+            "factura_despues": 750 * 0.107,
+            "con_pronto_pago": (750 * 0.107) * 0.98,
+            "notas": "Protegida bajo el umbral de 800 kWh a tarifa base auditada ($80.25; $78.65 con pronto pago)."
         },
         {
             "id": "4. Molino Harina/Trigo (Consumo Local)",
@@ -77,16 +77,16 @@ def simular_casos():
             "kwh_mes": 48,
             "desc": "Hogar único, consumo esencial bajo 50 kWh",
             "factura_antes": 48 * 0.0475,
-            "factura_despues": 48 * 0.0475,
-            "notas": "0% incremento. 50% de subsidio vital intacto hasta 50 kWh ($2.28 USD/mes)."
+            "factura_despues": 48 * 0.0535,
+            "notas": "50% de subsidio vital intacto hasta 50 kWh sobre tarifa auditada ($2.57 USD/mes)."
         },
         {
             "id": "8. Mansión con Fraude de Tercera Edad",
             "kwh_mes": 450,
             "desc": "Residencia de lujo con piscina y sauna registrada a nombre de anciano",
             "factura_antes": 450 * 0.0475, # 50% de descuento fraudulento irrestricto previo
-            "factura_despues": (50 * 0.0475) + (200 * 0.095) + (200 * 0.185),
-            "notas": "+173.1% de incremento (de $21.38 a $58.38 USD). Erradica la evasión de estratos pudientes."
+            "factura_despues": (50 * 0.0535) + (200 * 0.107) + (200 * 0.185),
+            "notas": "+185.7% de incremento (de $21.38 a $61.08 USD). Erradica la evasión de estratos pudientes."
         },
         {
             "id": "9. Agua Potable y Saneamiento (GAD)",
