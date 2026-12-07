@@ -104,17 +104,17 @@ En lugar de endeudarse en un cambio masivo apresurado de todo el parque a la vez
 1. **Fase 0 — Censo, Regulación y Blindaje (Meses 1 a 6):**
    - Promulgación LOSPEE + Reformatorias Orgánicas (LOREG, LORTI Art. 135 CRE, COMEX).
    - Censo nacional de medidores existentes (clasificación 4 categorías) y activación de AMI ya instalados.
-   - Habilitación estatal Galápagos v4.0 Blindada (condición suspensiva de 180 días: cruce CGREG/Registro Civil/Catastro, Mapa Digital, Solar Comunitario, CFN/FOGAPE, CTTEI coordinador).
+   - Habilitación estatal Galápagos v5.0 Blindada (condición suspensiva desacoplada 180/270d: certificación SuperBancos/ARCONEL de CFN/FOGAPE para grandes hoteles y Solar Comunitario para inquilinos/hostales <= 5 hab.).
    - Emisión de pliegos ARCONEL: piso residencial auditado `0.107 USD/kWh` (reposición + pérdidas en cascada + servicios auxiliares + 10% operativo), SAPG cuota fija territorial, norma técnica LED Heavy-Duty (prohibiendo compras de sodio/mercurio) y Comercialización dual (`1.414` / `~0.90 USD/mes`).
 2. **Fase 1 — Infraestructura Crítica y Eficiencia Rápida (Meses 6 a 18):**
-   - Arranque de reposición por falla con LED Heavy-Duty en barrios, cambio prioritario en avenidas 250–400W y estandarización obligatoria de conductores (`#4 AWG` aluminio bifásico 220V / `#6 AWG` cobre + conectores bimetálicos, 0% IVA/arancel).
+   - Arranque de reposición por falla con LED Heavy-Duty en barrios, cambio prioritario en avenidas 250–400W y estandarización obligatoria de conductores (`#4 AWG` aluminio aéreo bifásico 220V + conectores bimetálicos con 0% IVA/arancel; cobre excluido de exención fiscal).
    - Despliegue inicial de BESS Grid-Forming + SCADA/EMS + Solar Comunitario en ELECGALÁPAGOS (BDE + multilaterales).
    - Titularización del 50% de flujos FERRE (1,200–1,500 M USD Bonos Verdes) y arranque de Obras por Impuestos en subestaciones críticas de CNEL.
    - Retrofit de módems en medidores trifásicos industriales/comerciales y primer lote de migración voluntaria AMI.
 3. **Fase 2 — Masificación AMI, Almacenamiento y Transición Productiva (Meses 12 a 24):**
    - Instalación masiva de 1.2M medidores AMI (autofinanciado con Depósito de Garantía 66 USD a 36 meses).
    - Despliegue de 250–500 MW en BESS troncales (FERRE) y consolidación de 3 Hitos solares en Galápagos (Santa Cruz y San Cristóbal).
-   - Extinción progresiva de contratos tercerizados de lectura manual en circuitos 100% AMI.
+   - Rebaja individual automática de comercialización (`1.414 -> ~0.90 USD/mes`) al activar AMI + digital + débito, y extinción progresiva de contratos tercerizados de lectura manual.
 4. **Fase 3 — Expansión Firme a Largo Plazo (Meses 24 a 36+):**
    - Cierre de transición Isabela (Mes 30) y consolidación de microrred 85–90% renovable en Floreana.
    - Ejecución de obras de generación firme regulada: **Proyecto Hidroeléctrico Cardenillo (596 MW)** y **Centrales de Bombeo Reversible (300–500 MW)**, además de ciclo combinado Termogas Machala (+150 MW) e Interconexión 500 kV Perú.
