@@ -459,11 +459,13 @@ transicion_industrial:
     plazo_credito_anos: 7
     destinos: ["Instalación de techos solares fotovoltaicos", "Sistemas de baterías BESS industriales"]
     exenciones_tributarias_bienes_capital:
-      alcance_geografico: "Nacional (todo el Ecuador: Continente y Galápagos por subpartida SENAE, sin verificaciones de destino)"
-      iva_pct: 0.0 # Permanente (bienes de capital energético no fabricados en Ecuador)
+      alcance_geografico: "Nacional (todo el Ecuador: Continente y Galápagos, uso público o privado, por subpartida SENAE sin verificaciones de destino)"
+      alcance_equipos: "Todo equipo de generación eléctrica (turbinas hidro/eólica/geotérmica/biomasa/gas/Flare-to-Power, generadores, solar, inversores IEEE 1547, BESS seguros), transmisión, transformadores, subestaciones GIS/AIS, SCADA/EMS/DERMS, AMI y repuestos mayores (excl. generadores portátiles domésticos a gasolina/diésel)"
+      justificacion_trampa_iva: "La electricidad se factura a 0% IVA; cobrar 15% IVA en aduana crea crédito tributario que el Estado no devuelve e infla +15% las tarifas eléctricas"
+      iva_pct: 0.0 # Permanente (uso público y privado)
       arancel_comex_pct: 0.0 # Permanente (Art. 305 CRE)
       isd_nacional_pct: 0.0
-      isd_nacional_clausula_sunset_anos: 15 # Caducidad automática al Año 15 en todo Ecuador (cubre instalación inicial y reposición de inversores/BESS Años 8-12)
+      isd_nacional_clausula_sunset_anos: 15 # Caducidad automática al Año 15 en todo Ecuador (cubre instalación inicial y reposición de inversores/turbinas/BESS Años 8-12)
       doble_deduccion_ir_100pct_eliminada: true
 
 # ------------------------------------------------------------------------------
