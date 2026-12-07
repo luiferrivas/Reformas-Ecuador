@@ -127,9 +127,10 @@ umbrales_consumo:
       ahorro_fiscal_anual_usd: 35000000
     auditoria_macro_fraude:
       sectores_auditados: ["Piladoras de arroz", "Haciendas bananeras tecnificadas", "Granjas clandestinas de criptomineria"]
-      metodologia: ["Balance algoritmico en transformadores", "Termografia satelital e infrarroja", "Analitica de factor de carga plano"]
+      metodologia: ["Balance algoritmico con macro-medidores en transformadores", "Inspeccion quirurgica antifraude en 72h (prohibido cobro colectivo a vecinos)", "Termografia satelital e infrarroja", "Analitica de factor de carga plano"]
       sancion_retroactiva_anos: 5
       recargo_sancionatorio_pct: 100.0
+      recompensa_denuncia_anonima_pct_multa: "10% a 15% de la multa efectivamente cobrada al infractor (autofinanciada, canal cifrado 100% anonimo)"
       recuperacion_anual_usd: 185000000
     urbanizaciones_lujo:
       financiamiento_infraestructura_pct: 100.0 # Promotores privados pagan 100% de la red
