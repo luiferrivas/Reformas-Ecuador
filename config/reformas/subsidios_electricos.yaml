@@ -32,7 +32,7 @@ umbrales_consumo:
       criterio: "200 kWh base (cubre ventiladores eficientes de 60 W); +50 kWh para inducción; splits pagan tarifa real"
       consumo_promedio_estimado_kwh_mes: 170
     recargo_estacional_sequia_excedente_usd_kwh: 0.020 # Aplica sobre todo consumo que exceda 200k (o 250k con inducción) en estiaje
-    bonificacion_ahorro_estiaje_pct: 10.0 # Reducción >=10% exonera el recargo de 2 centavos
+    bonificacion_ahorro_estiaje_pct: 10.0 # Reducción >=10% vs promedio móvil 3 años por CUEN otorga rebaja máx. 50% FCC (excluye nueva solar)
     regla_cobro_excedente: "marginal_por_tramos" # (T_preferente * min(C, U)) + (T_real * max(0, C - U))
 
   soberania_alimentaria:
@@ -449,7 +449,7 @@ medicion_inteligente_ami:
 # 8. PARIDAD DE RED Y ENERGÍA DISTRIBUIDA (SOLAR + BESS)
 # ------------------------------------------------------------------------------
 autogeneracion_solar:
-  fast_track_conexion_dias_habiles: 15 # Silencio administrativo positivo
+  fast_track_conexion_dias_habiles: 15 # Silencio positivo exclusivo <= 10 kWp (>10 kWp solo Zero Export sin estudio aprobado)
   esquema_compensacion: "net_billing_asimetrico_70_30"
   factor_reconocimiento_inyeccion_industrial: 0.70
   desglose_retencion_30pct:
@@ -460,6 +460,7 @@ autogeneracion_solar:
     reconocimiento_pct: 100.0
     tarifa_aplicada: "tarifa_marginal_horaria_pico"
     objetivo: "Aplanar el pico nacional de 18:00 a 22:00 horas"
+    candado_anti_arbitraje_v5: "100% Peak Injection exclusivo para generación solar propia en sitio (DC/inversor dedicado); BESS standalone paga 20% peaje/pérdidas o compite en Subastas CENACE"
   tope_capacidad_sgda_kwp: 2000 # Ampliable a 5000 kWp previa validación de alimentador
   manejo_dinamico_red:
     sistema_supervision: "DERMS (CENACE y Distribuidoras)"
@@ -528,7 +529,8 @@ obras_por_impuestos:
     - "Bancos de compensación reactiva y STATCOMs en subestaciones troncales"
   beneficio_tributario:
     tipo: "Notas de Crédito Tributarias Desmaterializadas del SRI"
-    cobertura: "100% del costo eficiente auditado de la obra"
+    cobertura: "100% del costo auditado dentro de precios unitarios techo ARCONEL/CELEC"
+    candados_anti_sobreprecio_v5: ["Precios unitarios techo paramétricos ARCONEL/CELEC", "Subasta privada auditada entre >= 3 EPC sin vinculación societaria con financista", "Cupo fiscal anual máximo MEF en Proforma"]
     plazo_compensacion_ir_anos: 5
   ventaja_estructural: "Evita cuellos de botella de licitación pública en SERCOP y acelera obras sin desembolso de caja fiscal"
 
@@ -589,9 +591,9 @@ capping_perdidas_distribucion_vad:
 # 14. RÉGIMEN DE TRANSICIÓN DIFERENCIADA PARA GALÁPAGOS (v4.0 BLINDADA)
 # ------------------------------------------------------------------------------
 transitoria_galapagos_resiliencia:
-  version: "4.0_blindada"
+  version: "5.0_blindada_anti_abuso"
   plazo_habilitacion_estatal_dias: 180
-  condicion_suspensiva_expresa: "Ningún ajuste tarifario entra en vigencia hasta certificación de líneas CFN/FOGAPE activas, Solar Comunitario abierto, Mapa Digital y cruce CGREG"
+  condicion_suspensiva_desacoplada_v5: "Hoteles >5 hab., cruceros y comercio arrancan con certificación SuperBancos/ARCONEL de CFN/FOGAPE + plazo fatal 270d (>5,000 kWh/mes); Solar Comunitario solo condiciona inquilinos y hostales <=5 hab. (1 cupo por catastro y grupo familiar)"
   base_constitucional:
     - "Art. 135 CRE (Iniciativa privativa Ejecutiva tributaria LORTI 0% IVA/ISD)"
     - "Art. 305 CRE (Decreto Ejecutivo / COMEX 0% arancel)"
@@ -675,7 +677,7 @@ transitoria_galapagos_resiliencia:
       base_legal: "Art. 231 Código Orgánico del Ambiente (COA Ambiental) — obligación ambiental privada"
       cuota_fija_panel_usd: 18.0
       cuota_fija_bateria_lfp_usd_kwh: 35.0
-      custodia: "Garantía ambiental privada (fianza/seguro irrevocable de repatriación o fideicomiso privado certificado por MAATE)"
+      custodia: "Fideicomiso mercantil irrevocable de largo plazo (25a paneles / 12a LFP) administrado por fiduciaria regulada SuperCías; prohibidas pólizas anuales renovables"
     visa_tecnica_verde_cgreg_dias:
       instrumento: "Resolución del Pleno del CGREG bajo Art. 42 LOREG"
       min: 90

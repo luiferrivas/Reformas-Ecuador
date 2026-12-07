@@ -28,7 +28,7 @@
 | 6. Interconexión 500 kV Perú      | Muy Alta           | Muy Alta           | Tramo binacional banco  |
 |                                   |                    |                    |                         |
 | **II. TARIFAS Y SUBSIDIOS:**      |                    |                    |                         |
-| 7. Capping 3era Edad (50 kWh)     | Muy Alta           | Media-Alta         | Blindaje antifraude     |
+| 7. Focalización 3era Edad (100 kWh <=2.5 SBU)| Muy Alta           | Media-Alta         | Blindaje antifraude     |
 | 8. Erradicación Subsidios Cruzados| Muy Alta           | Alta (Gremial)     | Cost-of-Service puro    |
 | 9. Tarifa Real Galápagos (38¢)    | Muy Alta           | Plena (Art. 258 CRE)| Paridad solar hotelera  |
 |                                   |                    |                    |                         |
@@ -270,7 +270,7 @@ Históricamente, para maquillar las pérdidas por hurto de CNEL y las tarifas po
 
 ---
 
-### 12. Régimen Insular Galápagos (v4.0 Blindada): Constitucionalidad, Condición Suspensiva 180d y Paridad de Red
+### 12. Régimen Insular Galápagos (v5.0 Blindada Anti-Abuso): Condición Suspensiva Desacoplada (180/270d) y Paridad de Red
 
 #### A. ¿Es legal y constitucional la figura en Galápagos?
 * **Viabilidad Constitucional:** **100% BLINDADA** mediante 4 instrumentos coordinados (Arts. 135, 136, 258, 298, 305 y 396 CRE).
@@ -278,7 +278,7 @@ Históricamente, para maquillar las pérdidas por hurto de CNEL y las tarifas po
 
 #### B. La Adaptación Realista ("El Cómo Sí" — v4.0 Blindada)
 Ver detalle completo en `Transitoria_Especial_Galapagos.md`:
-1. **Condición Suspensiva Expresa (180 días):** Ningún incremento tarifario entra en vigencia hasta que estén operativos CFN/FOGAPE, Solar Comunitario, Mapa Digital y cruce CGREG.
+1. **Condición Suspensiva Desacoplada (180/270 días — v5.0):** Hoteles `> 5 hab.`, cruceros y comercio inician con certificación SuperBancos/ARCONEL de CFN/FOGAPE + plazo fatal de 270d (`> 5,000 kWh/mes`); Solar Comunitario solo condiciona inquilinos y hostales `<= 5 hab.` (1 cupo por catastro y grupo familiar).
 2. **Blindaje de Residentes, Hostales `<= 5 hab.` y Pesca Artesanal:** `200/250 kWh/mes` en **1 solo medidor por vivienda**; cupo prioritario en **Solar Comunitario** (`~0.16–0.18 USD/kWh`) para inquilinos y **hostales residentes `<= 5 habitaciones`**; y `500 kWh/mes` para pesca artesanal con permiso PARMA y desembarques de **12 meses** (cubre vedas).
 3. **Transición Diferenciada (24m Santa Cruz/San Cristóbal, 30m Isabela, microrred Floreana) y 3 Hitos (`0.120 USD/kWh`).**
 4. **Gobernanza y Separación Orgánica v4.0:** CTTEI coordinador con los 3 alcaldes insulares (potestad tarifaria exclusiva en ARCONEL); EPR privado bajo **Art. 231 COA Ambiental** (fianza/seguro o fideicomiso privado); **0% arancel vía COMEX (Art. 305 CRE)**; y **Visa Técnica Verde vía Resolución del Pleno del CGREG (Art. 42 LOREG)** con regla 1:1 y excepción tras 5 días sin oferta local certificada.
@@ -350,7 +350,7 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
    * En el Ecuador, la matriz energética es hidrotérmica con grandes embalses de regulación estacional (Mazar, Amaluza).
    * **La Sinergia Hidro-Solar Diurna:** Cada megavatio-hora solar que las industrias inyectan a la red entre las 09:00 y las 16:00 horas permite **cerrar las compuertas de los embalses hidroeléctricos durante el día**. Esa agua no turbinada en la mañana queda almacenada para ser turbinada a máxima potencia durante el pico nocturno crítico (18:00 a 22:00), desplazando el encendido de barcazas y termoeléctricas contaminantes.
 4. **La Bonificación del 100% en Horas Pico (Peak Injection):**
-   * Para incentivar que las industrias no solo inyecten de día sino que aporten potencia en la noche, las inyecciones efectuadas desde sistemas de baterías BESS entre las 18:00 y las 22:00 horas se liquidan al **100% de la tarifa marginal horaria de pico (~0.26 USD/kWh)**, convirtiendo a los parques industriales en plantas virtuales de generación y respaldo (VPP).
+   * Para incentivar que las industrias no solo inyecten de día sino que aporten potencia en la noche, las inyecciones efectuadas desde sistemas de baterías BESS entre las 18:00 y las 22:00 horas se liquidan al **100% de la tarifa marginal horaria de pico (~0.26 USD/kWh)** exclusivamente para energía renovable propia generada en sitio (BESS *standalone* paga 20% peaje/pérdidas o compite en Subastas CENACE, prohibiendo arbitraje red-a-red), convirtiendo a los parques industriales en plantas virtuales de generación y respaldo (VPP).
 
 ---
 
@@ -384,7 +384,7 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
    * *Impacto:* Anticipación de caudales con 72-96 horas; preserva cotas de embalse para el pico de las 19:00 horas.
 7. **Estandarización de Conductores Eficientes (`#4 AWG` Aluminio Bifásico / `#6 AWG` Cobre + Conectores Bimetálicos) y Exención Fiscal (0% IVA y 0% Arancel):**
    * *Diagnóstico:* Pérdidas técnicas y caídas de tensión por cable `#8 AWG`; además el cobre `3x8` cuesta `8.08–9.50 USD/m` y es blanco de robo.
-   * *Solución:* Estándar mínimo obligatorio en **Aluminio `#4 AWG`** (`>= 21.15 mm²`, `~1.83 USD/m`, `1.34 Ω/km`) para acometidas bifásicas 220V con conectores bimetálicos (y Cobre `>= #6 AWG`), exonerados de 0% IVA y 0% arancel.
+   * *Solución:* Estándar mínimo obligatorio en **Aluminio `#4 AWG`** (`>= 21.15 mm²`, `~1.83 USD/m`, `1.34 Ω/km`) para acometidas bifásicas 220V con conectores bimetálicos (y Cobre `>= #6 AWG` solo como estándar técnico). La exención `0% IVA/arancel` aplica exclusivamente a **cables aéreos multipolares de aluminio `>= #4 AWG` INEN** y conectores bimetálicos (cobre excluido para evitar desvío a construcción privada).
    * *Impacto:* Reduce el costo de acometida >75% frente al cobre `#8`, reduce 35% la resistencia eléctrica en el tramo y moderniza la red sin subsidios.
 
 ---
