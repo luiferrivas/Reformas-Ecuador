@@ -97,7 +97,7 @@ capping_compensacion_decreto_308_5_anos:
   camionetas_cupo_galones_mes: 90
   tricimotos_unidades: 10000
   tricimotos_cupo_galones_mes: 90
-  mecanismo_capping: "Reducción del 20% anual compuesto cada 1 de enero durante 5 años"
+  mecanismo_capping: "Reducción del 20% anual lineal sobre el monto base inicial cada 1 de enero durante 5 años"
   ahorro_ano_1_m_usd: 0.00
   ahorro_ano_2_m_usd: 16.00
   ahorro_ano_3_m_usd: 32.00

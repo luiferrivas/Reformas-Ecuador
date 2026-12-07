@@ -48,16 +48,16 @@ Para quebrar la capacidad de veto de los grupos corporativos y blindar la estabi
 
 2. **Etapa 2 (Suave, Progresiva e Indefectible): Incremento Anual del 10% en el GLP Doméstico.**
    - En lugar de un shock traumático de 1.65 a 13.50 USD, se establece por ley un incremento anual del **10% compuesto cada 1 de enero**.
-   - En el Año 1, el cilindro sube apenas **16.5 centavos de dólar** (de 1.65 a 1.815 USD), lo que equivale a un impacto de solo **1.3 centavos al mes por familia**.
-   - Ninguna organización política o sindical puede justificar un paro nacional indefinido por un ajuste de 16 centavos en un año.
+   - En el Año 1, el cilindro sube apenas **16.5 centavos de dólar** (de 1.65 a 1.815 USD), lo que para un consumo familiar promedio de 10.1 cilindros/año equivale a un impacto de solo **~13.9 centavos al mes por familia** (1.67 USD al año).
+   - Ninguna organización política o sindical puede justificar un paro nacional indefinido por un ajuste de 14 centavos al mes.
    - La reforma se complementa con el **desacople inmediato del 100% del subsidio en actividades comerciales e industriales** (restaurantes, hoteles, avícolas, panaderías y saunas), generando liquidez fiscal inmediata.
 
 3. **Reforma Tributaria Inmediata: Prohibición de Crédito Fiscal de IVA en Combustibles (LORTI Art. 66).**
    - No altera en un solo centavo el precio de venta en surtidor para los ciudadanos ni para los choferes.
    - Impide que las empresas y contribuyentes utilicen el IVA de los combustibles para restar el IVA que cobran a sus clientes o traficar facturas de combustible ("empresas fantasmas"), recuperando **135.00 M USD/año** netos para el fisco.
 
-4. **Capping Suave a Cinco Años (20% Anual) del Decreto 308 (Extra/Ecopaís) y Crédito GNV.**
-   - Desescalamiento del 20% anual en la compensación a taxis, camionetas de transporte comercial mixto rural y tricimotos, permitiendo amortizar la inversión en kits de Gas Natural Vehicular (GNV) y biometano financiados por la CFN.
+4. **Capping Suave a Cinco Años (20% Anual Lineal) del Decreto 308 (Extra/Ecopaís) y Crédito GNV.**
+   - Desescalamiento del 20% anual lineal sobre el monto base en la compensación a taxis, camionetas de transporte comercial mixto rural y tricimotos, permitiendo amortizar la inversión en kits de Gas Natural Vehicular (GNV) y biometano financiados por la CFN.
 
 5. **Pesca Artesanal: Subsidio Directo Bancario por Zarpe y Precio Pleno en Muelle (Lucha contra GDOs).**
    - Se cobra el 100% de paridad en el surtidor del muelle para erradicar el suministro de combustible barato a lanchas *go-fast* del narcotráfico.
@@ -87,19 +87,19 @@ Sin embargo, esta disposición creó una distorsión perversa:
 | :--- | :--- | :--- | :--- |
 | **Volumen de Diésel Consumido (<30 ha)** | 40,000,000 | galones/año | Reportes ARCH / Petroecuador |
 | **Precio Regulado Subsidiado Histórico** | 1.450 | USD/galón | Tarifa preferente camaronera |
-| **Precio Paridad Internacional WTI** | 3.325 | USD/galón | WTI + Crack Spread destilados Golfo |
+| **Precio Paridad Internacional WTI** | 3.325 | USD/galón | WTI Costa del Golfo + logística camaronera (ref. Brent +3.50 a +4.50 USD/bbl) |
 | **Subsidio Promedio por Galón** | 1.875 | USD/galón | Absorción del Estado ecuatoriano |
 | **AHORRO FISCAL ANUAL INMEDIATO** | **75.00 M USD/año** | USD/año | Fondos liberados al Presupuesto General |
 
 ### 3.3. Termodinámica y Economía de la Electrificación Camaronera (Caso Típico: 25 Hectáreas)
 Las camaroneras utilizan diésel primordialmente para accionar **estaciones de bombeo de agua marina** (grandes bombas axiales de flujo continuo) y **aireadores mecánicos de paletas** en piscinas para mantener los niveles de oxígeno disuelto.
 
-Demostración de que la electricidad sin subsidios es **50.2% más barata** que el diésel para el acuicultor:
+Demostración conservadora de que la electricidad sin subsidios es **50.2% más barata** que el diésel para el acuicultor (usando el piso conservador de paridad WTI en terminal de `3.20 USD/gal`; a `3.25–3.325 USD/gal` puesto en finca el ahorro eléctrico es incluso mayor):
 
 - **Operación Anual Estándar:** 20,000 horas-máquina agregadas en estación de bombeo y aireación.
 - **Alternativa A: Motores Diésel a Costo Real (Sin Subsidio):**
   * Consumo específico: 0.8 galones por hora por estación.
-  * Costo del combustible WTI: 3.20 USD/galón.
+  * Costo conservador del combustible WTI (terminal): 3.20 USD/galón (rango WTI puesto en finca: `3.25–3.325 USD/gal`; referencia comparativa `Brent +3.50 a +4.50 USD/bbl`).
   * Costo operativo anual:
 
 $$C_{\text{diésel}} = 20,000 \text{ h} \times 0.8 \frac{\text{gal}}{\text{h}} \times 3.20 \frac{\text{USD}}{\text{gal}} = 51,200.00 \text{ USD/año}$$
@@ -346,7 +346,7 @@ El pescador llega al muelle, cancela sus 66.00 USD habituales en efectivo o déb
 ### 7.4. Periodo de Gracia de Un Año y Desescalamiento Anual del Diez por Ciento (10%)
 Para permitir la plena adaptación organizativa de las caletas, pescadores artesanales y cooperativas del perfil costero:
 1. **Año 1 (Periodo de Gracia Integral):** Se mantiene el cien por ciento (100%) de la cobertura del subsidio directo por zarpe DIRNEA acreditado en la Tarjeta Prepago BanEcuador. El pescador formalizado no sufre ningún incremento de costos en sus faenas de pesca mientras se instala el sistema satelital AIS y se depura el padrón pesquero.
-2. **Años 2 al 11 (Desescalamiento Reglado del 10% Anual):** A partir del 1 de enero del segundo año, el subsidio monetario unitario por galón/zarpe se reduce a razón de un 10% anual compuesto:
+2. **Años 2 al 11 (Desescalamiento Reglado del 10% Anual Lineal):** A partir del 1 de enero del segundo año, el subsidio monetario unitario por galón/zarpe se reduce a razón de un 10% anual lineal sobre el monto base inicial (extinción total en el Año 11):
 
 $$S_{\text{directo zarpe}}(t) = S_{\text{directo base}} \times [1 - 0.10 \times (t - 1)], \quad t \in [1, 11]$$
 
