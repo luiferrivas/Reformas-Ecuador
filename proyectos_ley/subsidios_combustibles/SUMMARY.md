@@ -116,7 +116,7 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
    - **Resultado:** **3.97 años** *(Inversión solvente y rentable en mercado abierto sin subsidios)*.
 
 2. **Payback Acelerado por Negociación Estatal (*Fast-Track / Negotiated Payback*):**
-   - **Mecanismos Aplicados:** Deducción adicional del 100% en conciliación tributaria para maquinaria de eficiencia energética (Art. 10 LORTI), arancel 0% para transformadores y motores, y crédito verde blando CFN al 6.5%.
+   - **Mecanismos Aplicados (Mandamiento 10 — Cero Subsidio de Tasa):** Deducción adicional del 100% en conciliación tributaria para maquinaria de eficiencia energética (Art. 10 LORTI) y arancel 0% (COMEX) para transformadores y motores trifásicos (sin crédito blando subvencionado).
    - **Flujo Neto Acelerado:** 23,500 USD/año.
    - **Resultado:** **2.77 años**.
 

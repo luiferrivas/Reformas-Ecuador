@@ -104,21 +104,21 @@ capping_compensacion_decreto_308_5_anos:
   ahorro_ano_4_m_usd: 48.00
   ahorro_ano_5_m_usd: 64.00
   ahorro_ano_6_extincion_total_m_usd: 80.00
-  programa_transicion: "Líneas de crédito blando CFN/BanEcuador a 60 meses para kits duales GNV/biometano"
+  programa_transicion: "Líneas de financiamiento productivo CFN/BanEcuador a costo real de fondeo (60 meses, sin subsidio estatal) para kits duales GNV/biometano"
 
 pesca_artesanal_subsidio_directo:
   precio_surtidor_marino: "100% paridad internacional WTI (~3.20 - 3.40 USD/galón)"
   subsidio_fisico_en_agua: 0.0 # Cero subsidio físico para neutralizar desvío a narco-lanchas
   mecanismo_compensacion: "Acreditación directa en Tarjeta Prepago BanEcuador al registrar zarpe legal DIRNEA"
   periodo_gracia_anos: 1 # Año 1 con 100% de compensación
-  tasa_desescalamiento_anual: 0.10 # -10% anual a partir del Año 2
+  tasa_desescalamiento_anual: 0.10 # -10% anual lineal sobre monto base a partir del Año 2
   ahorro_ano_1_m_usd: 0.00
   ahorro_ano_2_m_usd: 5.00
   ahorro_ano_3_m_usd: 10.00
   ahorro_ano_4_m_usd: 15.00
   ahorro_ano_5_m_usd: 20.00
   ahorro_ano_11_extincion_total_m_usd: 50.00
-  sustitucion_tecnologica: "Líneas de crédito blando CFN/BanEcuador a 60 meses para recambio de motores 2T por 4T EFI (ahorro 45% a 50% de consumo)"
+  sustitucion_tecnologica: "Líneas de financiamiento productivo CFN/BanEcuador a costo real de fondeo (60 meses, sin subsidio estatal) para recambio de motores 2T por 4T EFI (ahorro 45% a 50% de consumo)"
   seguridad_maritima: "Dotación gratuita obligatoria de transpondedores satelitales AIS sellados, geocercas telemáticas y botones de pánico"
   combate_gdos: "Neutralización de extorsiones (vacunas) y robo armado de motores fuera de borda"
 
