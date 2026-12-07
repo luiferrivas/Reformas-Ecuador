@@ -189,7 +189,7 @@ umbrales_consumo:
     tarifa_referencial_mt_usd_kwh: "0.105 a 0.120 (cubre deuda hidro no amortizada + SNT + VAD MT + 10% margen)"
     tarifa_referencial_bt_usd_kwh: "0.130 a 0.145 (cubre deuda hidro no amortizada + SNT + VAD BT + 10% margen)"
     grupos_incluidos:
-      - "Escuelas, colegios y universidades (públicas o privadas) con autogeneración/PPA solar >= 30% de su consumo diurno (25-35 GWh/mes; 36m plazo adecuación públicas)"
+      - "Escuelas, colegios y universidades privadas/fiscomisionales con autogeneración/PPA solar >= 30% de su consumo diurno (25-35 GWh/mes; escuelas estatales permanecen permanentes en Prioridad 1)"
       - "Red Complementaria de Salud: clínicas privadas generales, centros de diálisis, laboratorios clínicos y rehabilitación (20-30 GWh/mes; excluye estética)"
       - "Centros de cuidado infantil, asilos, albergues y fundaciones acreditadas MIES (5-8 GWh/mes)"
       - "Talleres artesanales y MIPYMES locales no exportadoras hasta 1,000 kWh/mes (60-80 GWh/mes; excluye grandes grupos económicos SRI)"
@@ -197,7 +197,7 @@ umbrales_consumo:
     cobertura_fisica_peor_sequia: "Bloque 1 (879.5) + Bloque 2 máx (168.0) = 1,047.5 GWh/mes < 1,220-1,240 GWh/mes de oferta hidro + renovable en peor estiaje histórico"
 
   bloque_prioritario_3_educacion_sin_solar:
-    descripcion: "Escuelas, colegios y universidades (privadas o públicas vencido plazo 36m) que NO acrediten >= 30% de cobertura solar (Estratos 3 y 4: Hidro No Amortizada + Gas Local, 0% subsidio)"
+    descripcion: "Escuelas, colegios y universidades privadas que NO acrediten >= 30% de cobertura solar (Estratos 3 y 4: Hidro No Amortizada + Gas Local, 0% subsidio; escuelas fiscales estatales permanecen permanentes en Prioridad 1)"
     subsidio_estatal_pct: 0.0
     tarifa_referencial_mt_usd_kwh: "0.120 a 0.135"
     tarifa_referencial_bt_usd_kwh: "0.145 a 0.160"
@@ -493,6 +493,10 @@ autogeneracion_solar:
     tarifa_aplicada: "tarifa_marginal_horaria_pico"
     objetivo: "Aplanar el pico nacional de 18:00 a 22:00 horas"
     candado_anti_arbitraje_v5: "100% Peak Injection exclusivo para generación solar propia en sitio (DC/inversor dedicado); BESS standalone paga 20% peaje/pérdidas o compite en Subastas CENACE"
+    seguridad_quimica_bess_estacionario:
+      quimicas_prohibidas: ["NMC (Níquel-Manganeso-Cobalto)", "NCA"]
+      quimicas_autorizadas: ["LFP (LiFePO4)", "Flujo Redox de Vanadio (VRFB)", "Flujo de Hierro (Iron Flow)", "Híbrido Supercondensador + LFP (ferroviario/Metro)", "Sodio-Ion (Na-ion)"]
+      normas_obligatorias: ["UL 9540", "UL 9540A", "IEC 62619", "NFPA 855"]
   tope_capacidad_sgda_kwp: 2000 # Ampliable a 5000 kWp previa validación de alimentador
   manejo_dinamico_red:
     sistema_supervision: "DERMS (CENACE y Distribuidoras)"
