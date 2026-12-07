@@ -19,7 +19,9 @@ macroeconomia_deficit_pge:
   ano_2025_deficit_pge_m_usd: -3950.00
   ano_2025_subsidio_combustibles_no_elec_m_usd: 1450.00
   ano_2026_deficit_pge_m_usd: -3150.00
-  ano_2026_subsidio_combustibles_no_elec_m_usd: 1159.60
+  ano_2026_subsidio_combustibles_no_elec_sin_carga_pesada_m_usd: 1159.60
+  ano_2026_subsidio_diesel_carga_pesada_paridad_wti_m_usd: 1890.00 # 1,260 M gal x 1.50 USD/gal (3.25 - 1.75)
+  ano_2026_subsidio_combustibles_bruto_total_m_usd: 3049.60
 
 etapa_1_diesel_camaronero:
   estatus_subsidio: 0.0 # Remoción 100% inmediata
@@ -176,11 +178,12 @@ transporte_pesado_carga_diesel_10_pct:
   ahorro_opex_neumaticos_anual_unidad_usd: 2100.00
   impacto_flete_quintal_arroz_centavos_usd: 1.6
   ahorro_fiscal_ano_1_m_usd: 220.50
-  ahorro_fiscal_ano_2_m_usd: 463.68
-  ahorro_fiscal_ano_3_m_usd: 729.54
-  ahorro_fiscal_ano_4_m_usd: 1023.12
-  ahorro_fiscal_ano_5_m_usd: 1345.68
-  ahorro_fiscal_ano_6_extincion_total_m_usd: 1701.00
+  ahorro_fiscal_ano_2_m_usd: 463.05
+  ahorro_fiscal_ano_3_m_usd: 729.86
+  ahorro_fiscal_ano_4_m_usd: 1023.34
+  ahorro_fiscal_ano_5_m_usd: 1346.17
+  ahorro_fiscal_ano_6_m_usd: 1701.29
+  ahorro_fiscal_ano_6_5_paridad_plena_m_usd: 1890.00
 
 balance_consolidado_5_anos:
   paquete_base_modular:
@@ -196,14 +199,16 @@ balance_consolidado_5_anos:
     alivio_al_deficit_pge_ano_6_pct: 19.78
   paquete_ampliado_con_transporte_pesado:
     ano_1_alivio_fiscal_consolidado_m_usd: 622.01
-    ano_2_alivio_fiscal_consolidado_m_usd: 910.81
-    ano_3_alivio_fiscal_consolidado_m_usd: 1224.62
-    ano_4_alivio_fiscal_consolidado_m_usd: 1564.55
-    ano_5_alivio_fiscal_consolidado_m_usd: 1929.90
-    ano_6_alivio_fiscal_permanente_m_usd: 2324.00
+    ano_2_alivio_fiscal_consolidado_m_usd: 910.18
+    ano_3_alivio_fiscal_consolidado_m_usd: 1224.94
+    ano_4_alivio_fiscal_consolidado_m_usd: 1564.77
+    ano_5_alivio_fiscal_consolidado_m_usd: 1930.39
+    ano_6_alivio_fiscal_consolidado_m_usd: 2324.29
+    ano_6_5_alivio_fiscal_permanente_m_usd: 2513.00
     alivio_al_deficit_pge_ano_1_pct: 19.75
-    alivio_al_deficit_pge_ano_5_pct: 61.27
-    alivio_al_deficit_pge_ano_6_pct: 73.78
+    alivio_al_deficit_pge_ano_5_pct: 61.28
+    alivio_al_deficit_pge_ano_6_pct: 73.79
+    alivio_al_deficit_pge_ano_6_5_pct: 79.78
 
 regimen_gnl_gas_natural_industrial_electrico:
   sede_legislativa: "Reforma de Combustibles / Hidrocarburos (cumplimiento estricto Art. 136 CRE - Unidad de Materia)"

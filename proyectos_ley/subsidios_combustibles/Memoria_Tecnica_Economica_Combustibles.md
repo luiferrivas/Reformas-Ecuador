@@ -433,7 +433,8 @@ $$P_{\text{diésel carga}}(t) = P_0 \times (1 + r)^t = 1.75 \times (1.10)^t$$
 - **Año 3:** 2.329 USD/gal (+0.211 USD) $\rightarrow$ Ahorro fiscal acumulado: **+729.54 M USD/año**.
 - **Año 4:** 2.562 USD/gal (+0.233 USD) $\rightarrow$ Ahorro fiscal acumulado: **+1,023.12 M USD/año**.
 - **Año 5:** 2.818 USD/gal (+0.256 USD) $\rightarrow$ Ahorro fiscal acumulado: **+1,345.68 M USD/año**.
-- **Año 6.5 (Paridad Plena):** 3.250 USD/gal $\rightarrow$ Extinción total del subsidio (**+1,701.00 M USD/año permanentes**).
+- **Año 6 (`3.100 USD/gal`):** Brecha cerrada `1.350 USD/gal` $\rightarrow$ Ahorro fiscal anual: **+1,701.29 M USD/año**.
+- **Año 6.5 (Paridad Plena `3.250 USD/gal`):** Brecha cerrada `1.500 USD/gal` $\rightarrow$ Extinción total del subsidio (**+1,890.00 M USD/año permanentes**).
 
 ### 10.3. Microeconomía del Flete: Demostración Matemática del Nulo Impacto Inflacionario
 Para desmontar la narrativa de que el ajuste del diésel encarece de forma agresiva la alimentación popular, se modela el trayecto troncal más representativo del país:
@@ -457,34 +458,35 @@ $$\Delta_{\text{quintal}} = 45.36 \text{ kg} \times 0.00035 \frac{\text{USD}}{\t
 El impacto inflacionario en un quintal de arroz de 42.00 USD es de apenas el 0.038%, desmontando cualquier justificación técnica para paralizaciones o especulación de precios.
 
 ### 10.4. Las Cuatro Palancas Estratégicas para Neutralizar el Veto Sindical
-1. **Desacople Quirúrgico Carga (B2B) vs. Pasajeros (B2C):** El ajuste aplica estrictamente a camiones de carga de empresas privadas. Los buses urbanos e interprovinciales de pasajeros no entran en este sendero, evitando protestas ciudadanas por el valor del pasaje popular.
-2. **Cláusula Obligatoria de Pase de Flete (*Fuel Surcharge Clause*):** Por mandato legal, las empresas generadoras de carga (cadenas de retail, agroindustrias, exportadores) absorben obligatoriamente el sobrecosto de 10.50 USD por viaje en la tarifa del flete. El camionero no pierde un solo centavo de su margen operativo.
-3. **Desgravación Arancelaria de Neumáticos y Frenos (Arancel 0%):** El Estado suprime aranceles a neumáticos radiales pesados, generando un ahorro operativo directo de 1,800 a 2,400 USD anuales por unidad, compensando más del 65% del sobrecosto de combustible del primer año.
+1. **Desacople Quirúrgico Carga (B2B) vs. Pasajeros (B2C):** El ajuste aplica estrictamente a camiones de carga (`C2` a `C3S3` bajo precio único en surtidor, con compensación bancaria temporal `1/36` mensual para `C2` rurales). Los buses urbanos e interprovinciales de pasajeros no entran en este sendero, evitando protestas ciudadanas por el valor del pasaje popular.
+2. **Cláusula Obligatoria de Pase de Flete con Corresponsabilidad Tributaria (IR):** El recargo de combustible se desglosa en factura electrónica; el gran cargador que pague bajo costo operativo pierde la deducibilidad del gasto en Impuesto a la Renta.
+3. **Desgravación Arancelaria de Neumáticos y Seguridad en Corredores Críticos:** Arancel 0% en neumáticos radiales pesados (ahorro de 1,800 a 2,400 USD anuales por unidad) más resguardo policial/militar en rutas troncales contra extorsiones ("vacunas") y robos.
 4. **Fecha Única Anual (1 de Enero):** Se elimina el desgaste de revisiones mensuales, alineando el ajuste con la renovación contractual anual de la logística nacional.
 
 ---
 
-## 11. Balance Consolidado de Alivio Fiscal (Años 1 al 6+)
+## 11. Balance Consolidado de Alivio Fiscal (Años 1 al 6.5+)
 
-Sumando todos los componentes del paquete integral (combustibles directos + reforma tributaria IVA + capping a 5 años de gasolinas + sendero industrial + pesca artesanal + sendero gradual de carga pesada):
+Conciliando estrictamente la base bruta de subsidios (**3,049.60 M USD/año** con carga pesada; **1,159.60 M USD/año** sin carga pesada) y separando **ahorro directo por eliminación de subsidios** de **recaudación tributaria nueva (IVA Art. 66 LORTI)**:
 
-| Componente de Reforma Fiscal | Año 1 (M USD) | Año 2 (M USD) | Año 3 (M USD) | Año 4 (M USD) | Año 5 (M USD) | Año 6+ (M USD) |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. Diésel Camaronero (100% Paridad)** | +75.00 | +75.00 | +75.00 | +75.00 | +75.00 | +75.00 |
-| **2. GLP Comercial e Industrial (Desacople)**| +180.00 | +180.00 | +180.00 | +180.00 | +180.00 | +180.00 |
-| **3. GLP Doméstico (+10% Anual Suave)** | +11.51 | +24.13 | +38.08 | +53.43 | +70.22 | +88.00 |
-| **4. IVA en Combustibles (LORTI Art. 66)** | +135.00 | +135.00 | +135.00 | +135.00 | +135.00 | +135.00 |
-| **5. Capping Gasolinas Decreto 308 (5 Años)**| 0.00 | +16.00 | +32.00 | +48.00 | +64.00 | +80.00 |
-| **6. Sendero Industrial Gradual (36 Meses)** | 0.00 | +12.00 | +25.00 | +35.00 | +40.00 | +40.00 |
-| **7. Desescalamiento Pesca Artesanal (10%a)** | 0.00 | +5.00 | +10.00 | +15.00 | +20.00 | +25.00 |
-| **SUBTOTAL ALIVIO FISCAL MODULAR BASE** | **+401.51** | **+447.13** | **+495.08** | **+541.43** | **+584.22** | **+623.00** |
-| **8. Sendero Diésel Carga Pesada (10%a)** | +220.50 | +463.68 | +729.54 | +1,023.12 | +1,345.68 | +1,701.00 |
-| **TOTAL ALIVIO FISCAL CON TRANSPORTE PESADO**| **+622.01** | **+910.81** | **+1,224.62**| **+1,564.55**| **+1,929.90**| **+2,324.00** |
+| Componente de Reforma Fiscal | Año 1 (M USD) | Año 2 (M USD) | Año 3 (M USD) | Año 4 (M USD) | Año 5 (M USD) | Año 6 (M USD) | Año 6.5+ Paridad Plena (M USD) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1. Diésel Camaronero (100% Paridad)** | +75.00 | +75.00 | +75.00 | +75.00 | +75.00 | +75.00 | +75.00 |
+| **2. GLP Comercial e Industrial (Desacople)** | +180.00 | +180.00 | +180.00 | +180.00 | +180.00 | +180.00 | +180.00 |
+| **3. GLP Doméstico (+10% Anual Suave)** | +11.51 | +24.13 | +38.08 | +53.43 | +70.22 | +88.00 | +88.00 |
+| **4. Capping Gasolinas Decreto 308 (5 Años)** | 0.00 | +16.00 | +32.00 | +48.00 | +64.00 | +80.00 | +80.00 |
+| **5. Sendero Industrial Gradual (36 Meses)** | 0.00 | +12.00 | +25.00 | +35.00 | +40.00 | +40.00 | +40.00 |
+| **6. Desescalamiento Pesca Artesanal (10%a)** | 0.00 | +5.00 | +10.00 | +15.00 | +20.00 | +25.00 | +25.00 |
+| **SUBTOTAL AHORRO SUBSIDIOS (BASE SIN PESADO)** | **+266.51** | **+312.13** | **+360.08** | **+406.43** | **+449.22** | **+488.00** | **+488.00** |
+| **7. Sendero Diésel Carga Pesada (10%a)** | +220.50 | +463.05 | +729.86 | +1,023.34 | +1,346.17 | +1,701.29 | +1,890.00 |
+| **SUBTOTAL AHORRO DIRECTO DE SUBSIDIOS** | **+487.01** | **+775.18** | **+1,089.94** | **+1,429.77** | **+1,795.39** | **+2,189.29** | **+2,378.00** |
+| **8. Recaudación Tributaria Nueva: IVA (Art. 66 LORTI)** | +135.00 | +135.00 | +135.00 | +135.00 | +135.00 | +135.00 | +135.00 |
+| **TOTAL ALIVIO FISCAL CONSOLIDADO EN CAJA** | **+622.01** | **+910.18** | **+1,224.94** | **+1,564.77** | **+1,930.39** | **+2,324.29** | **+2,513.00** |
 
 ### 11.1. Impacto en el Déficit del Presupuesto General del Estado
-Con un déficit presupuestario proyectado para 2026 de **-3,150.00 M USD**:
-- **Bajo el Paquete Base Modular:** Se cubre el **12.75% del déficit en el Año 1 (+401.51 M USD)** y el **18.55% en el Año 5 (+584.22 M USD)**.
-- **Incorporando el Sendero de Carga Pesada:** Se liquida de golpe el **19.75% del déficit nacional en el Año 1 (+622.01 M USD)**, alcanzando el **61.27% en el Año 5 (+1,929.90 M USD)** y extinguiendo el **73.78% del déficit en el Año 6 (+2,324.00 M USD/año permanentes)**, sin generar paros nacionales ni traumatismos sociales.
+Con un déficit presupuestario proyectado para 2026 de **-3,150.00 M USD** (y factura bruta de subsidios de **3,049.60 M USD** incluyendo carga pesada, o **1,159.60 M USD** sin ella):
+- **Bajo el Paquete Base Modular (sin carga pesada):** Se cubre el **12.75% del déficit en el Año 1 (+401.51 M USD)** y el **18.55% en el Año 5 (+584.22 M USD)**.
+- **Incorporando el Sendero de Carga Pesada:** Se liquida el **19.75% del déficit nacional en el Año 1 (+622.01 M USD)**, alcanzando el **61.28% en el Año 5 (+1,930.39 M USD)**, **73.79% en el Año 6 (+2,324.29 M USD)** y **79.78% en el Año 6.5+ a paridad plena (+2,513.00 M USD/año permanentes)**.
 
 ---
 

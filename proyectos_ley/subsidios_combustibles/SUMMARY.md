@@ -96,13 +96,14 @@
   * Año 4: **+541.43 M USD/año**.
   * Año 5: **+584.22 M USD/año** (18.55% del déficit).
   * Año 6 en adelante: **+623.00 M USD/año** (convergencia a +648 M USD al año 11).
-- **Paquete Consolidado Ampliado (Incorporando Sendero Gradual 10% en Diésel Carga Pesada):**
-  * Año 1: **+622.01 M USD/año** (19.75% del déficit PGE liquidado desde el primer año).
-  * Año 2: **+910.81 M USD/año** (28.91% del déficit).
-  * Año 3: **+1,224.62 M USD/año** (38.88% del déficit).
-  * Año 4: **+1,564.55 M USD/año** (49.67% del déficit).
-  * Año 5: **+1,929.90 M USD/año** (61.27% del déficit).
-  * Año 6 en adelante: **+2,324.00 M USD/año permanentes** (elimina el **73.78% del déficit fiscal total del Ecuador**).
+- **Paquete Consolidado Ampliado (Incorporando Sendero Gradual 10% en Diésel Carga `C2`–`C3S3`; Base Bruta de Subsidios = 3,049.60 M USD/año + 135 M USD IVA nuevo):**
+  * Año 1: **+622.01 M USD/año** (`487.01 M` ahorro subsidios + `135.00 M` IVA nuevo; 19.75% del déficit PGE).
+  * Año 2: **+910.18 M USD/año** (28.89% del déficit).
+  * Año 3: **+1,224.94 M USD/año** (38.89% del déficit).
+  * Año 4: **+1,564.77 M USD/año** (49.68% del déficit).
+  * Año 5: **+1,930.39 M USD/año** (61.28% del déficit).
+  * Año 6 (`3.10 USD/gal`): **+2,324.29 M USD/año** (73.79% del déficit).
+  * Año 6.5+ (Paridad Plena `3.25 USD/gal`): **+2,513.00 M USD/año permanentes** (`2,378.00 M` ahorro subsidios + `135.00 M` IVA nuevo; equivale al **79.78% del déficit PGE**).
 
 ### Doble Métrica Obligatoria de Payback (Electrificación Camaronera Típica de 25 Hectáreas)
 
