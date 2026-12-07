@@ -460,8 +460,10 @@ transicion_industrial:
     destinos: ["Instalación de techos solares fotovoltaicos", "Sistemas de baterías BESS industriales"]
     exenciones_tributarias_bienes_capital:
       alcance_geografico: "Nacional (todo el Ecuador: Continente y Galápagos, uso público o privado, por subpartida SENAE sin verificaciones de destino)"
-      alcance_equipos: "Todo equipo de generación eléctrica (turbinas hidro/eólica/geotérmica/biomasa/gas/Flare-to-Power, generadores, solar, inversores IEEE 1547, BESS seguros), transmisión, transformadores, subestaciones GIS/AIS, SCADA/EMS/DERMS, AMI y repuestos mayores (excl. generadores portátiles domésticos a gasolina/diésel)"
-      justificacion_trampa_iva: "La electricidad se factura a 0% IVA; cobrar 15% IVA en aduana crea crédito tributario que el Estado no devuelve e infla +15% las tarifas eléctricas"
+      alcance_equipos: "Todo equipo de generación eléctrica (turbinas hidro/eólica/geotérmica/biomasa/gas/Flare-to-Power, generadores, solar, inversores IEEE 1547, BESS seguros), transmisión, transformadores, subestaciones GIS/AIS, equipamiento de líneas AT/MT/BT (torres galvanizadas, aisladores, herrajes AT/MT, reconectadores, seccionadores, pararrayos/SPD, bancos de capacitores, cable OPGW), SCADA/EMS/DERMS, AMI y repuestos mayores (excl. generadores portátiles domésticos a gasolina/diésel)"
+      servicios_oem_y_software_critico: "0% IVA permanente y 0% ISD (15 años) para mantenimiento mayor (overhaul) OEM de turbinas/generadores/subestaciones, envío de rotores a reparación en exterior y licencias SCADA/EMS/DERMS/MDM; candado estricto: solo titulares habilitados ARCONEL con proveedores OEM sin vinculación societaria"
+      descartados_explicitamente: ["Seguros patrimoniales de centrales (impacto microscópico 0.025 c/kWh)", "GNL industrial (fuera de Ley Eléctrica por Art. 136 CRE)", "Generadores portátiles domésticos, vehículos y obra civil genérica"]
+      justificacion_trampa_iva: "La electricidad se factura a 0% IVA; cobrar 15% IVA en aduana o servicios OEM crea crédito tributario que el Estado no devuelve e infla +15% las tarifas eléctricas"
       iva_pct: 0.0 # Permanente (uso público y privado)
       arancel_comex_pct: 0.0 # Permanente (Art. 305 CRE)
       isd_nacional_pct: 0.0
