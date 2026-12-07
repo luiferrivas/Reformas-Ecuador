@@ -765,7 +765,9 @@ estandarizacion_conductores_eficientes:
   incentivo_tributario_lorti_copci:
     reforma_lorti_art55_iva_pct: 0.0
     neutralidad_iva_industria_nacional_art66_lorti: "Crédito Tributario Pleno 100% para fabricantes locales homologados, compensable mensualmente contra el 15% IVA de sus ventas de cable doméstico #8-#14 AWG o IR (sin esperar devoluciones en efectivo SRI)"
-    materias_primas_cupo_sri: "0% ISD (15a) y 0% arancel para alambrón Al EC 1350/6201, alambrón Cu y XLPE/HDPE UV exclusivamente bajo cupo proporcional a ventas facturadas electrónicamente SRI de cables calificados"
+    materias_primas_y_maquinaria_cupo_sri: "0% ISD (15a) y 0% arancel para alambrón Al EC 1350/6201, alambrón Cu y XLPE/HDPE UV bajo cupo proporcional a ventas electrónicas SRI; más Carril B VUE (48h) 0% IVA/arancel/ISD para trefiladoras, extrusoras XLPE de triple capa y laboratorios eléctricos de fabricantes homologados INEN"
+    compras_publicas_jit_y_pago_30d_bce: "Contratos Marco plurianuales con entregas parciales Just-in-Time y carretes retornables en CNEL/distribuidoras, con pago garantizado a 30 días desde el Fideicomiso Maestro BCE (elimina mora estatal de 120-270 días sin sobreprecios artificiales)"
+    valoracion_aduanera_anti_dumping_lme: "Alerta automática SENAE si valor FOB declarado/kg < precio spot metal neto LME (duda razonable OMC + investigación antidumping MPCEIP)"
     politica_arancelaria_comex_art305: "0% arancel solo a cables NO fabricados en Ecuador (PV Wire UL 4703, XLPE AT >= 69 kV, OPGW, conectores bimetálicos); arancel vigente mantenido en BT/MT de producción local (disciplinado por CAN al 0% y sin violar TLC)"
     control_tecnico_calidad_2_pasos: "Cero pruebas físicas en puerto (evita demorajes y sobornos): (1) certificado de origen acreditado ISO/IEC 17025 / ILAC-MRA / UL cargado en VUE; (2) muestreo ex-post en bodegas y laboratorios CELEC/CNEL/SAE (incumplimiento >= 2% en ohm/km o sección = pérdida retroactiva 0% IVA/ISD + multa 200% + suspensión 2 años en VUE)"
     vigencia: "permanente" # Recambio y crecimiento continuo de acometidas; costo fiscal neto ~6-11M vs ahorro 45-65M USD/año en pérdidas Joule
