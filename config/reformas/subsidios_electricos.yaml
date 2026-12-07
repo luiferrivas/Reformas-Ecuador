@@ -69,7 +69,7 @@ umbrales_consumo:
     demanda_estimada_gwh_mes: 38.0
     demanda_estimada_gwh_ano: 456.0
     tarifa_base_eficiente_usd_kwh: 0.078
-    condicion_inviolable_pago: "Cero tolerancia a la mora; débito automático centralizado en MEF/BCE sobre alícuotas del Modelo de Equidad Territorial a los 60 días"
+    condicion_inviolable_pago: "Pago Automático Mensual Preventivo desde cuenta GAD en el BCE (reforma COPLAFIP Art. 165 / COOTAD, precedente BDE) con ventana de verificación de 15 días (Art. 76 CRE) y Cláusula de Simetría Fiscal (cruce contable neto contra deuda MEF si el Gobierno Central tiene atrasos MET)"
     modulacion_operativa: "Bombeo nocturno preferente a tanques y reservorios en horas valle (23:00 a 06:00)"
 
   juntas_riego_campesino_comunitario:
