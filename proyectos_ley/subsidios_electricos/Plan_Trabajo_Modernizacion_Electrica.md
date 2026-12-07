@@ -96,7 +96,7 @@ En lugar de endeudarse en un cambio masivo apresurado de todo el parque a la vez
    - Habilitación estatal Galápagos v3.0 (plazo perentorio 180 días: cruce CGREG/Registro Civil/Catastro, Mapa Digital, CTTEI).
    - Emisión de pliegos ARCONEL: piso residencial auditado `0.107 USD/kWh` (reposición + pérdidas en cascada + servicios auxiliares + 10% operativo), SAPG cuota fija territorial, norma técnica LED Heavy-Duty (prohibiendo compras de sodio/mercurio) y Comercialización dual (`1.414` / `~0.90 USD/mes`).
 2. **Fase 1 — Infraestructura Crítica y Eficiencia Rápida (Meses 6 a 18):**
-   - Arranque de reposición por falla con LED Heavy-Duty en barrios, cambio prioritario en avenidas 250–400W y estandarización obligatoria de conductores `#6 AWG` (0% IVA/arancel).
+   - Arranque de reposición por falla con LED Heavy-Duty en barrios, cambio prioritario en avenidas 250–400W y estandarización obligatoria de conductores (`#4 AWG` aluminio bifásico 220V / `#6 AWG` cobre + conectores bimetálicos, 0% IVA/arancel).
    - Despliegue inicial de BESS Grid-Forming + SCADA/EMS + Solar Comunitario en ELECGALÁPAGOS (BDE + multilaterales).
    - Titularización del 50% de flujos FERRE (1,200–1,500 M USD Bonos Verdes) y arranque de Obras por Impuestos en subestaciones críticas de CNEL.
    - Retrofit de módems en medidores trifásicos industriales/comerciales y primer lote de migración voluntaria AMI.

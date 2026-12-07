@@ -634,27 +634,33 @@ transitoria_galapagos_resiliencia:
     stock_local_minimo_inversores_pct: 5.0
 
 # ------------------------------------------------------------------------------
-# 15. ESTANDARIZACIÓN DE CONDUCTORES EFICIENTES Y EXENCIÓN FISCAL DE RED
+# 15. ESTANDARIZACIÓN DE CONDUCTORES EFICIENTES (#4 AWG AL BIFÁSICO / #6 AWG CU)
 # ------------------------------------------------------------------------------
 estandarizacion_conductores_eficientes:
-  calibre_minimo_obligatorio_acometidas: "AWG #6"
-  seccion_transversal_minima_mm2: 13.30
+  calibre_minimo_aluminio_bifasico_220v: "AWG #4"
+  seccion_aluminio_awg4_mm2: 21.15
+  calibre_minimo_cobre_y_aluminio_120v_existente: "AWG #6"
+  seccion_minima_awg6_mm2: 13.30
   calibre_desplazado_prohibido: "AWG #8"
   seccion_calibre_desplazado_mm2: 8.37
-  reduccion_perdidas_termicas_joule_pct: 37.1
+  conectores_bimetalicos_obligatorios: true # Previene oxidación y par galvánico en bornes de cobre
+  reduccion_perdidas_termicas_joule_tramo_pct: 37.1
   materiales_homologados:
-    - "Aluminio AAC / AAAC / ACSR para redes aéreas preensambladas y multiplexadas"
-    - "Cobre y aluminio concéntrico antifraude para acometidas domiciliarias"
-  fisica_conductores_comparativa:
+    - "Aluminio Triplex / AAC / AAAC / ACSR / Antihurto #4 AWG para acometidas bifásicas 220V (estándar recomendado: -78% costo vs cobre 3x8 y anti-robo)"
+    - "Cobre concéntrico >= #6 AWG para instalaciones especiales"
+  fisica_y_precios_mercado_ecuador:
     resistencia_cobre_awg8_ohm_km: 2.06
     resistencia_cobre_awg6_ohm_km: 1.30
     resistencia_aluminio_awg8_ohm_km: 3.38
     resistencia_aluminio_awg6_ohm_km: 2.13
-    equivalencia_aluminio6_vs_cobre8: "Aluminio #6 AWG tiene resistencia casi idéntica a cobre #8 AWG con 1/3 del peso y menor costo"
+    resistencia_aluminio_awg4_ohm_km: 1.34
+    precio_ref_ecuador_cobre_3x8_usd_m: "8.08 a 9.50 USD/m (con IVA)"
+    precio_ref_ecuador_aluminio_3x4_usd_m: "1.83 USD/m con IVA (~1.59 USD/m con 0% IVA)"
+    equivalencia_aluminio4_vs_cobre6: "Aluminio #4 AWG (1.34 ohm/km) iguala al cobre #6 AWG (1.30 ohm/km), supera en 35% al cobre #8 AWG y cuesta < 1/4"
   incentivo_tributario_lorti_copci:
     reforma_lorti_art55_iva_pct: 0.0
     reforma_copci_arancel_pct: 0.0
-    umbral_calibre_exencion: "Calibre igual o superior a #6 AWG (sección transversal >= 13.30 mm²)"
+    umbral_calibre_exencion: "Aluminio >= #6 AWG (priorizando #4 AWG en 220V), Cobre >= #6 AWG y conectores bimetálicos certificados"
     tratamiento_calibres_menores: "Calibres #8, #10, #12, #14 AWG mantienen gravamen de 15% IVA y arancel para forzar sustitución"
     ahorro_anual_tecnico_distribuidoras_usd: 55000000 # Rango: $45M a $65M USD/año
 
