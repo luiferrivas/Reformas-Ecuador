@@ -45,10 +45,10 @@ for file_path in files_to_check:
     with open(file_path, "r", encoding="utf-8") as f:
         content = f.read()
     
-    # Check "Costo + 5%" vs "Costo + 10%"
+    # Check obsolete "Costo + 5%" or "Costo + 10%" (v4.0 uses 100% refundable cost)
     matches_5 = re.findall(r"[Cc]osto\s*\+\s*5%", content)
     if matches_5:
-        discrepancies.append((file_path, "Contains 'Costo + 5%' (should be Costo + 10%)", len(matches_5)))
+        discrepancies.append((file_path, "Contains obsolete 'Costo + 5%' (v4.0 uses 100% refundable cost)", len(matches_5)))
 
     # Check "814.5" (old protected demand before adding water/irrigation/pharma)
     matches_814 = re.findall(r"814[\.,]5", content)

@@ -431,18 +431,19 @@ transicion_industrial:
 # 7. INFRAESTRUCTURA DE MEDICIÓN INTELIGENTE (AMI) Y GARANTÍA AUTOFINANCIADA
 # ------------------------------------------------------------------------------
 medicion_inteligente_ami:
-  principio: "No gratuidad con depósito de garantía recuperable y fondo de rotación permanente"
+  principio: "Voluntario para hogares <= 200 kWh/mes con medidor funcional; recambio por conveniencia amortizado con ahorro de lectura (0.51 USD/mes); Depósito 100% costo reembolsable en nuevos suministros/solicitudes voluntarias (v4.0)"
+  voluntario_hogares_hasta_200_kwh: true
   modelo_costo_garantia:
-    costo_adquisicion_escala_usd: 60.00 # Rango: $55.00 a $65.00 USD
-    recargo_operativo_garantia_pct: 10.0 # Nutre el fondo rotativo para stock permanente y calibración
-    recargo_operativo_monto_usd: 6.00
-    deposito_garantia_total_usd: 66.00
+    costo_adquisicion_escala_usd: 60.00 # Rango: 55.00 a 65.00 USD
+    recargo_operativo_garantia_pct: 0.0 # Costos operativos/telemetría reconocidos en el VAD regulado (sin recargo sobre el depósito)
+    recargo_operativo_monto_usd: 0.00
+    deposito_garantia_total_usd: 60.00 # Rango: 55.00 a 65.00 USD (100% reembolsable)
   amortizacion_usuario:
-    plazo_cuotas_meses: 36 # Diferido en planilla mensual
+    plazo_cuotas_meses: 36 # Diferido en planilla mensual solo en nuevos suministros/solicitudes voluntarias
     tasa_interes_pct: 0.0
-    cuota_mensual_planilla_usd: 1.83
+    cuota_mensual_planilla_usd: 1.67 # Rango: 1.53 a 1.81 USD/mes
   devolucion_garantia:
-    condicion: "Devolución íntegra del depósito si el usuario entrega el medidor al terminar el contrato o traspaso a nuevo titular"
+    condicion: "Devolución íntegra del 100% del depósito si el usuario entrega el medidor al terminar el contrato o traspaso a nuevo titular; respeta Ley Orgánica de Defensa del Consumidor"
 
 # ------------------------------------------------------------------------------
 # 8. PARIDAD DE RED Y ENERGÍA DISTRIBUIDA (SOLAR + BESS)
@@ -454,7 +455,7 @@ autogeneracion_solar:
   desglose_retencion_30pct:
     perdidas_tecnicas_red_pct: 10.0
     peaje_transmision_distribucion_snt_vad_pct: 10.0
-    margen_resiliencia_ferre_pct: 10.0
+    respaldo_potencia_firme_y_rampa_solar_pct: 10.0 # Sustento técnico auditable ARCONEL (blindaje anti-CIADI)
   inyeccion_bess_pico_nocturno:
     reconocimiento_pct: 100.0
     tarifa_aplicada: "tarifa_marginal_horaria_pico"
@@ -585,17 +586,18 @@ capping_perdidas_distribucion_vad:
   sancion_administrativa: "Causal de remoción para Directorio y Gerencia General de la empresa eléctrica distribuidora"
 
 # ------------------------------------------------------------------------------
-# 14. RÉGIMEN DE TRANSICIÓN DIFERENCIADA PARA GALÁPAGOS (v3.0 BLINDADA)
+# 14. RÉGIMEN DE TRANSICIÓN DIFERENCIADA PARA GALÁPAGOS (v4.0 BLINDADA)
 # ------------------------------------------------------------------------------
 transitoria_galapagos_resiliencia:
-  version: "3.0_blindada"
+  version: "4.0_blindada"
   plazo_habilitacion_estatal_dias: 180
+  condicion_suspensiva_expresa: "Ningún ajuste tarifario entra en vigencia hasta certificación de líneas CFN/FOGAPE activas, Solar Comunitario abierto, Mapa Digital y cruce CGREG"
   base_constitucional:
-    - "Art. 135 CRE (Iniciativa privativa Ejecutiva tributaria LORTI)"
-    - "Art. 258 CRE (Régimen Especial Galápagos)"
+    - "Art. 135 CRE (Iniciativa privativa Ejecutiva tributaria LORTI 0% IVA/ISD)"
+    - "Art. 305 CRE (Decreto Ejecutivo / COMEX 0% arancel)"
+    - "Art. 258 CRE y Art. 42 LOREG (Resolución Pleno CGREG para Visa Técnica Verde)"
     - "Art. 298 CRE (Prohibición de preasignaciones; fondeo BDE/multilaterales y PGE plurianual)"
     - "Art. 396 CRE (Principio Contaminador-Pagador)"
-    - "LOREG / LORTI / COMEX en Disposiciones Reformatorias Orgánicas"
   bloques_protegidos:
     residencial_vital_base_kwh_mes: 200
     residencial_vital_induccion_verificada_kwh_mes: 250
@@ -604,8 +606,9 @@ transitoria_galapagos_resiliencia:
       min: 0.160
       max: 0.180
       subsidio_estatal_pct: 0.0
+      cupo_prioritario: "Inquilinos/familias sin techo propio y pequeños hostales residentes permanentes <= 5 habitaciones"
     pesca_artesanal_cadena_frio_kwh_mes: 500
-    pesca_artesanal_requisitos: ["Permiso PARMA activo", "Registro de desembarques de los últimos 6 meses"]
+    pesca_artesanal_requisitos: ["Permiso PARMA activo", "Registro de desembarques de los últimos 12 meses (absorbe vedas estacionales)"]
   transicion_diferenciada_por_isla:
     santa_cruz_y_san_cristobal:
       plazo_meses: 24
@@ -660,8 +663,8 @@ transitoria_galapagos_resiliencia:
       condicion_aprobacion_5d: "Solo en zonas verdes"
       verificacion_obligatoria_transformador_mayor_kw: 5.0
   gobernanza_cttei:
-    votos_estatales: 5
-    miembros_con_voto: ["CGREG (preside con voto dirimente)", "Ministerio de Energía", "ARCONEL", "PNG", "ABG"]
+    naturaleza: "Órgano coordinador técnico-interinstitucional (potestad tarifaria exclusiva de ARCONEL)"
+    miembros: ["CGREG (preside)", "Ministerio de Energía", "ARCONEL", "PNG", "ABG", "3 Alcaldes Insulares (Santa Cruz, San Cristóbal, Isabela)"]
     sin_voto: ["ELECGALÁPAGOS"]
     consejo_consultivo_voz_sin_voto: ["Turismo", "Pesca Artesanal"]
   bioseguridad_epr_y_loreg:
@@ -669,13 +672,15 @@ transitoria_galapagos_resiliencia:
     embalaje: "NIMF-15 fumigado y pre-sellado ABG en Guayaquil"
     estandares_abiertos: ["IEC 62619 / UL 9540A (LFP)", "IEC 61701 Sev 5/6", "IP65 / NEMA 4X"]
     reciclaje_epr:
+      base_legal: "Art. 231 Código Orgánico del Ambiente (COA Ambiental) — obligación ambiental privada"
       cuota_fija_panel_usd: 18.0
       cuota_fija_bateria_lfp_usd_kwh: 35.0
-      custodia: "Subfondo intangible en Galápagos Life Fund / FIAS (fuera de caja fiscal)"
-    visa_tecnica_verde_loreg_dias:
+      custodia: "Garantía ambiental privada (fianza/seguro irrevocable de repatriación o fideicomiso privado certificado por MAATE)"
+    visa_tecnica_verde_cgreg_dias:
+      instrumento: "Resolución del Pleno del CGREG bajo Art. 42 LOREG"
       min: 90
       max: 180
-    capacitacion_contratacion_residentes_ratio: "1:1"
+    capacitacion_contratacion_residentes_ratio: "1:1 (con cláusula de excepción si en 5 días hábiles no existe oferta local certificada)"
     contrato_om_anticorrosivo_anos:
       min: 7
       max: 10
