@@ -69,7 +69,7 @@ umbrales_consumo:
     demanda_estimada_gwh_mes: 38.0
     demanda_estimada_gwh_ano: 456.0
     tarifa_base_eficiente_usd_kwh: 0.078
-    condicion_inviolable_pago: "Pago Automático Mensual Preventivo desde cuenta GAD en el BCE (reforma COPLAFIP Art. 165 / COOTAD, precedente BDE) con ventana de verificación de 15 días (Art. 76 CRE) y Cláusula de Simetría Fiscal (cruce contable neto contra deuda MEF si el Gobierno Central tiene atrasos MET)"
+    condicion_inviolable_pago: "Telemetría AMI hora a hora abierta al GAD + Escudo MET proporcional certificado por eSIGEF + Payment Split eSIGEF->BCE (techo 25% / 35% si caduca convenio, COPLAFIP Art. 166.1 / COOTAD Art. 200) + prohibición CETES forzosos (subrogación >60d liquidada con cruce combustible Petroecuador + Notas Crédito SRI endosables Art. 51 CT + prelación Nivel 2 CUT) + Cero Solve et Repete con Piso Histórico 80% (Art. 229 COA) e independización en 180d de medidores desconectables respecto a servicios esenciales Art. 326.15 CRE"
     modulacion_operativa: "Bombeo nocturno preferente a tanques y reservorios en horas valle (23:00 a 06:00)"
 
   juntas_riego_campesino_comunitario:
