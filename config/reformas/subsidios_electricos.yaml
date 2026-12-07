@@ -111,6 +111,10 @@ umbrales_consumo:
     filtro_socioeconomico_sri_iess: "Ingresos <= 2.5 SBU y patrimonio <= 500 SBU"
     corte_abrupto_cliff: false # Descuento estrictamente marginal sobre primeros 100 kWh sin castigar hogares multigeneracionales
     limite_suministros_por_cedula: 1
+    renovacion_automatica_un_solo_medidor: true # Cero filas ni trámites presenciales para titulares con 1 medidor
+    plazo_declaracion_multi_medidores_dias: 180 # 6 meses solo para cédulas con >= 2 medidores
+    regla_supletoria_multi_medidores: "Domicilio registrado en Registro Civil/padrón electoral con consumo continuo > 30 kWh/mes (excluye casas de playa/desocupadas; rectificable 1 vez/año)"
+    extincion_descuento_defuncion_sin_corte: "Cruce mensual DIGERCIC extingue 50% de descuento al ciclo siguiente SIN cortar ni suspender el servicio eléctrico (180d sin multas para cambio de titularidad)"
     depuracion_automatica_registro_civil_sri: true
     compensacion_cero_mora_empresas_electricas: "Débito automático BCE sobre presupuesto MIES día 5 o crédito tributario automático SRI (empresa eléctrica cobra 100% de 0.107 USD/kWh)"
     ahorro_fiscal_estimado_anual_usd: 45000000
@@ -123,6 +127,10 @@ umbrales_consumo:
     filtro_socioeconomico_sri_iess: "Ingresos <= 2.5 SBU y patrimonio <= 500 SBU"
     corte_abrupto_cliff: false
     limite_suministros_por_cedula: 1
+    renovacion_automatica_un_solo_medidor: true
+    plazo_declaracion_multi_medidores_dias: 180
+    regla_supletoria_multi_medidores: "Domicilio registrado en Registro Civil/padrón electoral con consumo continuo > 30 kWh/mes (excluye segundas viviendas; rectificable 1 vez/año)"
+    extincion_descuento_defuncion_sin_corte: "Cruce mensual DIGERCIC extingue 50% de descuento al ciclo siguiente SIN cortar ni suspender el servicio eléctrico (180d sin multas para cambio de titularidad)"
     cruce_automatico: ["MSP", "CONADIS", "Registro Civil", "SRI", "ARCONEL"]
     compensacion_cero_mora_empresas_electricas: "Débito automático BCE sobre presupuesto MIES o crédito tributario automático SRI"
     ahorro_fiscal_estimado_anual_usd: 30000000 # Rango: 25M a 40M USD/año
