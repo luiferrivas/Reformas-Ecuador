@@ -93,10 +93,10 @@ umbrales_consumo:
     demanda_estimada_gwh_mes: 35.0
     demanda_estimada_gwh_ano: 420.0
     prioridad_orden_merito: 4
-    bess_obligatorio_plazo_meses: 24
-    consecuencia_sin_bess: "Pasa automáticamente a Bloque 5 — Tarifa No Protegida Plena (TOU completo con Pico 0.200-0.260 + FCC + FERRE)"
-    candado_anti_arbitraje: "BESS carga en Prioridad Valle A exclusivamente para autoconsumo de tracción/flota; prohibido inyectar/revender a la red pública"
-    regimen_tarifario: "Prioridad 4 (CON BESS obligatorio): Prioridad Valle A (~0.085-0.095 USD/kWh) + Llano eficiente (~0.115-0.130) + descarga propia en Pico; sin BESS pasa a No Protegido"
+    medicion_horaria_ami_obligatoria_dias: 60
+    regimen_tarifario: "Prioridad 4 (AMI/TOU real desde Día 1): Prioridad Valle A (~0.085-0.095 USD/kWh) en 23:00-06:00 y 10:00-14:00 + Llano (~0.115-0.130) + Tarifa Pico Plena (0.200-0.260 + FCC + FERRE) en 18:00-22:00 (hace el BESS económicamente necesario sin auditoría burocrática ni BESS simbólico)"
+    transicion_opcional_pico_24m_clawback: "Solo si operadores de tracción continua solicitan tarifa preferencial transitoria también en Hora Pico durante 24m: exigen contrato BESS + garantía privada Mes 3 equivalente al diferencial proyectado en Pico + Cláusula Clawback LOSPEE (100% diferencial gozado en Pico + interés legal moratorio BCE al Mes 24)"
+    candado_anti_arbitraje: "BESS/flota carga en Prioridad Valle A exclusivamente para autoconsumo de tracción/flota; medidor bidireccional bloquea inyección/reventa a la red pública"
     tarifa_referencial_valle_con_margen_usd_kwh: 0.090 # Rango: 0.085 a 0.095 USD/kWh en Valle (23:00-06:00) y Solar (10:00-14:00)
     tarifa_referencial_llano_usd_kwh: 0.122 # Rango: 0.115 a 0.130 USD/kWh en media/alta tensión
     tarifa_referencial_pico_usd_kwh: 0.230 # Rango: 0.200 a 0.260 USD/kWh en pico (18:00-22:00)
