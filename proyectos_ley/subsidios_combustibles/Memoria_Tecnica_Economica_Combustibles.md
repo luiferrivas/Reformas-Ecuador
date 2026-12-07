@@ -509,7 +509,27 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 
 ---
 
-## 13. Bitácora Forense de Decisiones y Descartes (Mandamiento 6)
+## 13. Régimen de Libre Importación, Regasificación y Tratamiento Tributario del Gas Natural / GNL (Uso Industrial y Generación Eléctrica)
+
+### 13.1. Sede Legislativa y Principio de Unidad de Materia (Art. 136 CRE)
+La habilitación de libre importación, acceso abierto a infraestructura de regasificación y tratamiento tributario del Gas Natural Licuado (GNL) y Gas Natural se incorpora en la presente Reforma de Combustibles/Hidrocarburos y **no** en la Ley de Subsidios Eléctricos (`subsidios_electricos`). Regular la importación de GNL para hornos industriales (uso térmico no eléctrico) dentro de la LOSPEE violaría el principio constitucional de **unidad de materia (Art. 136 CRE)**, exponiendo la reforma eléctrica a declaratorias de inconstitucionalidad. Su sede natural es la legislación hidrocarburífera y de combustibles.
+
+### 13.2. Sustento Macroeconómico: VOLL, Balanza de Pagos y Calor Industrial (`1,000–1,400 °C`)
+1. **Multiplicador de Valor Agregado (VOLL vs. Costo de Importación):** Cada `1 kWh` (o equivalente térmico en gas natural) que falta en la industria destruye entre **1.50 y 4.50 USD de PIB** (Valor de la Carga Perdida — VOLL), mientras importar GNL cuesta aproximadamente **0.08 a 0.12 USD/kWh** equivalente. La disponibilidad de energía térmica y firme genera un valor agregado de **15x a 25x** sobre el costo de importación, sosteniendo empleo formal y recaudación real de Impuesto a la Renta.
+2. **Calor Industrial de Alta Temperatura (`1,000–1,400 °C`):** Los paneles solares fotovoltaicos no sustituyen la llama directa requerida por las industrias de cerámica, vidrio, siderurgia, alimentos y calderas de alta presión. Sin acceso a GNL, la industria nacional se ve forzada a quemar diésel o búnker al 100% de paridad WTI (2.5x a 3.0x más caro) o pierde competitividad exportadora.
+3. **Potencia Firme en Estiaje Extremo (3–4 Meses sin Lluvia):** Aunque la reforma eléctrica incentiva solar + BESS con `0% IVA / 0% arancel / 0% ISD (15 años)`, el GNL junto con el *Flare-to-Power* provee potencia firme 24/7 a `~0.08–0.11 USD/kWh`, reemplazando generación térmica a diésel de `0.28–0.35 USD/kWh` y generando un ahorro neto de divisas para la balanza de pagos.
+
+### 13.3. Diseño Tributario Diferenciado y Cero Subsidios (Arts. 135 y 305 CRE)
+| Componente | Generación Eléctrica (ARCONEL/CENACE) | Calor Industrial Directo (Cerámica, Vidrio, Acero) | Fundamento Técnico y Fiscal |
+| :--- | :--- | :--- | :--- |
+| **Arancel (COMEX Art. 305 CRE)** | **0% permanente** | **0% permanente** | Aplica a GNL, Gas Natural y equipos de regasificación/tanques criogénicos que Ecuador no produce. |
+| **ISD (Iniciativa Ejecutiva Art. 135 CRE)** | **0% (*sunset* 15 años)** | **0% (*sunset* 15 años)** | Evita penalizar divisas cuando el GNL desplaza diésel importado 2.5x–3.0x más caro. |
+| **IVA** | **0% permanente** (boca de central, despacho CENACE) | **IVA ordinario** (100% crédito tributario) | En electricidad elimina la trampa del crédito irrecuperable (electricidad se vende a 0% IVA). En industria se recupera al 100%. |
+| **Diésel y Búnker** | **100% paridad WTI** (cero subsidio) | **100% paridad WTI** (cero subsidio) | Señal de mercado para desplazar combustibles líquidos sucios hacia GNL y electricidad limpia. |
+
+---
+
+## 14. Bitácora Forense de Decisiones y Descartes (Mandamiento 6)
 
 | Alternativa Evaluada | Decisión | Ventajas Identificadas | Riesgos y Contras Críticos | Justificación Técnica del Descarte |
 | :--- | :--- | :--- | :--- | :--- |
@@ -527,3 +547,5 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 | **Flotación Plana sin Colchón Contracíclico** | **Descartada** | Simplicidad de cálculo en surtidor. | Obliga al Estado a asumir subsidios millonarios imprevistos cada vez que el petróleo WTI supera los 85 USD/bbl. | Descartada. Recrea el déficit fiscal y viola el principio de cero dependencia de subsidios. |
 | **Colchón Contracíclico del 5% al 10% y Cuenta CFEC** | **Aprobada** | Sistema 100% autofinanciado; absorbe picos de WTI con saldos propios acumulados; garantiza subsidio fiscal neto de 0.00 USD. | Exige administración fiduciaria transparente en el BCE. | Aprobada. Convierte la fórmula de precios en un estabilizador automático sin costo para el Presupuesto del Estado. |
 | **Eliminación de Deducibilidad de IVA en Combustibles** | **Aprobada** | Captura +135 M USD/año; erradica facturas fantasmas; no afecta el precio de venta en surtidor al público. | Resistencia de cámaras empresariales. | Aprobada. El combustible no debe ser un escudo de evasión de IVA. Si es gasto productivo, se deduce en Impuesto a la Renta. |
+| **Incluir Libre Importación de GNL en Ley Eléctrica (`subsidios_electricos`)** | **Descartada** | Aparente cercanía temática con generación térmica en estiaje. | Vulnera el principio de unidad de materia (Art. 136 CRE) al regular hornos industriales no eléctricos dentro de la LOSPEE. | Descartada por riesgo de inconstitucionalidad. Se incorpora en la Reforma de Combustibles/Hidrocarburos como sede natural. |
+| **Libre Importación de GNL, 0% Arancel, 0% ISD (15a) y 0% IVA Solo Generación Eléctrica** | **Aprobada** | Elimina monopolio de Petroecuador; evita crédito tributario irrecuperable en generación eléctrica (0% IVA); mantiene IVA ordinario en industria (recuperable 100%); sustituye diésel 2.5x–3.0x más caro. | Requiere trazabilidad SRI-ARCH en boca de central. | Aprobada. Neutralidad fiscal estricta sin subsidios, multiplicador VOLL de 15x–25x y ahorro neto de divisas. |

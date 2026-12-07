@@ -15,8 +15,9 @@
   5. Pesca artesanal: cobro a precio completo (100% paridad internacional) en surtidor marino para quebrar el arbitraje criminal hacia lanchas del narcotráfico, compensando al pescador con subsidio directo pre-acreditado por zarpe DIRNEA en Tarjeta Prepago BanEcuador, y dotación de transpondedores satelitales AIS para neutralizar la extorsión de los GDOs.
   6. Sector industrial: sendero mensual del 1.5% a 36 meses y tarifa preferente de electromovilidad masiva urbana (Metro de Quito, Tranvía de Cuenca, buses eléctricos).
   7. Colchón contracíclico del 5% al 10% sobre la fórmula de paridad de importación WTI y creación de la Cuenta Fiduciaria de Estabilización de Combustibles (CFEC) en el BCE para neutralizar shocks internacionales con saldos propios acumulados, garantizando un subsidio fiscal estatal neto de estrictamente 0.00 USD.
+  8. Régimen de libre importación, acceso abierto (*Open Access*) y tratamiento tributario diferenciado para Gas Natural / GNL (0% arancel permanente, 0% ISD por 15 años, 0% IVA exclusivo para generación eléctrica y IVA ordinario recuperable en calor industrial directo), manteniendo diésel y búnker al 100% de paridad WTI.
 - **Fase de Desarrollo:** `Auditado Red Team (97% Confianza)`
-- **Última Actualización:** 2026-11-14
+- **Última Actualización:** 2026-12-06
 
 ---
 
@@ -36,6 +37,7 @@
 - **Alivio Fiscal Consolidado Año 1:** **+401.51 M USD/año** netos garantizados (o **+405.35 M USD/año** nominal bruto) $\rightarrow$ *Destino:* `Reducción del Déficit Fiscal del PGE`.
 - **Alivio Fiscal Consolidado Año 5:** **+584.22 M USD/año**, escalando a **+623.00 M USD/año** a partir del Año 6 con la extinción total del Decreto 308 y desescalamiento pesquero (convergencia a **+648.00 M USD/año** en Año 11) $\rightarrow$ *Destino:* `Consolidación Fiscal del Estado`.
 - **Desarticulación del Abastecimiento Narco en Altamar:** Extinción del combustible subsidiado físico en muelles marinos, privando a los GDOs de combustible barato para lanchas *go-fast* $\rightarrow$ *Destino:* `Seguridad Nacional y Neutralización Criminal`.
+- **Provisión de Gas Natural / GNL para Respaldo Térmico en Estiaje:** Libre importación con 0% arancel, 0% ISD (15 años) y 0% IVA en boca de central despachada por CENACE (`~0.08–0.11 USD/kWh` vs. `0.28–0.35 USD/kWh` de diésel), eliminando el crédito tributario irrecuperable $\rightarrow$ *Destino:* [`proyectos_ley/subsidios_electricos/SUMMARY.md`](file:///home/antigravity/luiferrivas/Reformas-Ecuador/proyectos_ley/subsidios_electricos/SUMMARY.md) / `ARCONEL / CENACE`.
 
 ---
 
@@ -63,6 +65,7 @@
 9. **Tarifa Preferente de Electromovilidad Masiva:** Tarifa por Costo de Servicio (~0.075 a 0.088 USD/kWh) para Metro de Quito, Tranvía de Cuenca y electro-corredores, superior a hospitales pero inferior a industrias exportadoras.
 10. **Banda Dinámica con Colchón Contracíclico (5% - 10%) y Cuenta CFEC:** Margen regulatorio del 5% al 10% sobre la paridad técnica internacional de importación WTI / Costa del Golfo ($P_{\text{techo}} = P_{\text{paridad}} \times (1 + \alpha)$) en gasolinas y diésel automotriz. Los excedentes en periodos estables se depositan en la Cuenta CFEC del Banco Central. En periodos de alzas extraordinarias (WTI > 85-90 USD/barril), la CFEC amortigua el precio al consumidor con sus propios saldos acumulados. Si se agotan, flota a paridad. El subsidio neto del Estado para estos combustibles es permanentemente 0.00 USD.
 11. **Sendero Suave del 10% Anual en Diésel de Carga Pesada Comercial:** Ajuste reglado del 10% anual compuesto cada 1 de enero en Diésel Premium para camiones y tractocamiones (categorías C2 a C3S3), desacoplado del transporte de pasajeros. Incluye Cláusula Obligatoria de Pase de Flete (*Fuel Surcharge Clause*) a las empresas cargadoras (impacto de 1.6 centavos por quintal transportado) y desgravación arancelaria al 0% en neumáticos radiales pesados y filtros. Genera **+220.50 M USD en el Año 1**, convergiendo a paridad plena en 6.5 años (+1,701.00 M USD/año permanentes).
+12. **Régimen de Libre Importación y Tributación de Gas Natural / GNL:** Libre importación y acceso abierto (*Open Access*) sin monopolio de Petroecuador para generadoras (ARCONEL/CENACE) e industrias de calor directo (`1,000–1,400 °C`). Arancel 0% permanente (COMEX Art. 305 CRE), ISD 0% con cláusula *sunset* de 15 años, IVA 0% permanente solo en generación eléctrica (boca de central CENACE), IVA ordinario recuperable 100% en industria, y diésel/búnker al 100% de paridad WTI (cero subsidio). Multiplicador VOLL de **15x a 25x** (`1.50–4.50 USD/kWh` PIB protegido vs. `0.08–0.12 USD/kWh` costo GNL).
 
 ---
 
@@ -142,6 +145,8 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 | **Red de Micro-Bodegas Rurales Comunitarias (30 a 100 Cilindros en Poblados Cercanos)** | **Aprobada** | Quiebra el sobreprecio del fletero rural (4.50-5.50 USD); permite al campesino comprar a PVP de mostrador (2.26 USD en Año 1) bajando en burro/moto/bici; tendero gana 0.30 USD/tanque | Exige terminal POS con app ARCH y control estricto de cupo por CUEN | Aprobada. Ahorra más del 50% en efectivo a las familias rurales y formaliza la distribución sin subsidiar el combustible de camiones fleteros. |
 | **Seis Anclas de Viabilidad Práctica Rural (Kit CNEL, Jaula ARCH, Arancel 0%, Power Sharing)** | **Aprobada** | Resuelve el desabastecimiento de placas 220V en percha; previene choques eléctricos con extensión prefabricada a 0.65 USD/mes; evita colapso de transformadores; blinda legalmente a tenderos contra COIP | Requiere coordinación regulatoria ARCH-Bomberos-ANT-CNEL | Aprobada. Convierte una idea de escritorio en una política pública físicamente instalable, segura y resistente a trabas burocráticas locales. |
 | **Protocolo Criptográfico 2FA por CUEN (SMS OTP + Biométrica + Token Offline Ed25519)** | **Aprobada** | Cierra el 100% del tráfico de cédulas, desvío a restaurantes y contrabando fronterizo; no exige pagar 13.50 USD por adelantado; modo offline criptográfico funciona sin señal celular | Requiere dotación de terminales POS seguros y app integrada ARCH-ARCONEL | Aprobada como estándar de seguridad de Estado para blindar el cupo de GLP sin fricción burocrática para el campesino. |
+| **Incluir Libre Importación de GNL en Ley Eléctrica (`subsidios_electricos`)** | **Descartada** | Aparente cercanía temática con generación térmica en estiaje | Vulnera el principio de unidad de materia (Art. 136 CRE) al regular hornos industriales no eléctricos dentro de la LOSPEE | Descartada por riesgo de inconstitucionalidad. Se incorpora en la Reforma de Combustibles/Hidrocarburos como sede natural. |
+| **Libre Importación de GNL, 0% Arancel, 0% ISD (15a) y 0% IVA Solo Generación Eléctrica** | **Aprobada** | Elimina monopolio de Petroecuador; evita crédito tributario irrecuperable en generación eléctrica (0% IVA); mantiene IVA ordinario en industria (recuperable 100%); sustituye diésel 2.5x–3.0x más caro | Requiere trazabilidad SRI-ARCH en boca de central | Aprobada. Neutralidad fiscal estricta sin subsidios, multiplicador VOLL de 15x–25x y ahorro neto de divisas. |
 
 ---
 

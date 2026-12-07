@@ -21,10 +21,19 @@ Para superar este círculo vicioso, la presente iniciativa legislativa adopta un
    - La solución de prudencia y realismo es fijar por ley un **incremento automático anual del 10% compuesto cada 1 de enero**. En el Año 1, el cilindro sube apenas **16.5 centavos de dólar** (de 1.65 a 1.815 USD), lo que equivale a un impacto imperceptible de **1.3 centavos al mes por hogar**. Ningún sector político puede justificar un paro nacional por 16 centavos al año.
    - Este sendero suave se complementa con una medida de justicia distributiva inmediata: el **corte del 100% del subsidio en actividades comerciales e industriales** (restaurantes, hoteles, saunas, avícolas y secadoras agrícolas), las cuales deberán pagar paridad internacional plena desde el primer día, liberando más de **180 millones de dólares anuales** inmediatos para el Estado.
 
+3. **Régimen de Libre Importación, Regasificación y Tratamiento Tributario del Gas Natural / GNL (Uso Industrial y Generación Eléctrica):**
+   - **Sede Legislativa y Unidad de Materia (Art. 136 CRE):** La habilitación de libre importación de Gas Natural Licuado (GNL) y Gas Natural para hornos industriales (uso no eléctrico) y centrales térmicas se incorpora expresamente en esta Reforma de Combustibles/Hidrocarburos y **no** en la Ley Eléctrica (`subsidios_electricos`). Regular importación de combustibles para procesos térmicos industriales dentro de la LOSPEE vulneraría el principio constitucional de unidad de materia (Art. 136 CRE), exponiendo la reforma eléctrica a declaratorias de inconstitucionalidad.
+   - **Valor Agregado (VOLL) y Balanza de Pagos:** Cada `1 kWh` (o equivalente térmico en gas natural) que falta en la industria destruye entre **1.50 y 4.50 USD de PIB** (Valor de la Carga Perdida — VOLL), mientras importar GNL cuesta aproximadamente **0.08 a 0.12 USD/kWh** equivalente, generando un multiplicador de valor agregado de **15x a 25x**, además de sostener empleo formal e Impuesto a la Renta real.
+   - **Calor Industrial de Alta Temperatura (`1,000–1,400 °C`) y Estiaje Extremo:** Los paneles solares no sustituyen la llama directa requerida por cerámica, vidrio, siderurgia o calderas de alta presión; sin GNL, la industria quema diésel o búnker al 100% de paridad WTI (2.5x–3.0x más caro) o pierde competitividad exportadora. En generación eléctrica durante estiaje extremo (3–4 meses sin lluvia), aunque la reforma eléctrica incentiva solar + BESS, el GNL y el *Flare-to-Power* proveen potencia firme 24/7 a `~0.08–0.11 USD/kWh`, reemplazando generación térmica a diésel de `0.28–0.35 USD/kWh` con ahorro neto de divisas.
+   - **Neutralidad Tributaria Sin Subsidios:** Se establece **0% arancel permanente** (COMEX, Art. 305 CRE) y **0% ISD con cláusula *sunset* de 15 años** para GNL y equipos de regasificación que Ecuador no produce; **0% IVA permanente** exclusivamente para GNL destinado a generación eléctrica (eliminando la trampa del crédito tributario irrecuperable porque la electricidad se vende a 0% IVA); y se mantiene el **IVA ordinario** para calor industrial directo (las industrias sí recuperan el 100% como crédito tributario). El diésel y búnker permanecen al **100% de paridad internacional WTI** (cero subsidio).
+
 #### 2. Sustento Constitucional
 La presente iniciativa legislativa se fundamenta de manera estricta en la Constitución de la República del Ecuador:
+- **Artículo 135:** Reserva al Presidente de la República la iniciativa privativa para presentar proyectos de ley que creen, modifiquen o supriman impuestos, garantizando que el régimen tributario diferenciado del GNL cuente con aval del Ejecutivo y del Ministerio de Economía y Finanzas (MEF).
+- **Artículo 136:** Consagra el principio de unidad de materia, justificando que la libre importación y régimen tributario del GNL para uso industrial y térmico resida en la presente Ley de Hidrocarburos/Combustibles.
 - **Artículo 285:** Señala como objetivos de la política fiscal el financiamiento de servicios y bienes públicos, así como la redistribución del ingreso por medio de transferencias y subsidios transparentes, adecuados y focalizados.
 - **Artículo 286:** Preceptúa que las finanzas públicas se conducirán de forma sostenible, responsable y transparente.
+- **Artículo 305:** Atribuye al Ejecutivo la política arancelaria a través del COMEX para fijar arancel 0% a bienes de capital e insumos estratégicos no producidos en el país.
 - **Artículo 313 y 314:** Reconoce la administración estatal sobre los recursos estratégicos hidrocarburíferos y la prestación eficiente de servicios públicos bajo criterios de sustentabilidad financiera.
 - **Artículo 315:** Exige que las empresas públicas operen bajo principios de eficiencia, calidad y responsabilidad económica.
 
@@ -195,6 +204,28 @@ El Comité de Comercio Exterior (COMEX) fijará en cero por ciento (0%) la tarif
 
 **Artículo 23.- Desacople del Transporte Urbano e Interprovincial de Pasajeros.-**
 El régimen de ajuste gradual del diez por ciento (10%) establecido en este Capítulo aplica exclusivamente al transporte pesado de carga comercial de mercancías. El transporte público masivo urbano e interprovincial de pasajeros queda expresamente excluido de este sendero, rigiéndose por los programas de compensación vigentes y las tarifas de electromovilidad preferente por Costo de Servicio del Artículo 17.
+
+---
+
+### CAPÍTULO XII
+### RÉGIMEN DE LIBRE IMPORTACIÓN, REGASIFICACIÓN Y TRATAMIENTO TRIBUTARIO DEL GAS NATURAL Y GAS NATURAL LICUADO (GNL) PARA USO INDUSTRIAL Y GENERACIÓN ELÉCTRICA
+
+**Artículo 24.- Libre Importación y Acceso Abierto a Infraestructura de GNL y Gas Natural.-**
+1. Se autoriza la libre importación, transporte, almacenamiento, regasificación y comercialización de Gas Natural y Gas Natural Licuado (GNL) para uso industrial directo y generación eléctrica, eliminando todo monopolio estatal excluyente de EP Petroecuador.
+2. Podrán importar directamente bajo este régimen: (a) las empresas de generación eléctrica debidamente registradas en la Agencia de Regulación y Control de Electricidad (ARCONEL) y sujetas al despacho del Operador Nacional de Electricidad (CENACE), incluyendo centrales de ciclo combinado y respaldo térmico en estiaje como Termogas Machala; y (b) las industrias de calor directo (cerámica, vidrio, siderurgia, alimentos, calderas y manufactura en general) registradas ante el Ministerio de Energía y Minas y el SRI.
+3. Los operadores de terminales de regasificación, plantas de almacenamiento criogénico y gasoductos de transporte garantizarán el acceso abierto no discriminatorio (*Open Access*) a terceros importadores, bajo tarifas reguladas de peaje por Costo de Servicio aprobadas por la Agencia de Regulación y Control Hidrocarburífero (ARCH).
+
+**Artículo 25.- Régimen Arancelario y de Impuesto a la Salida de Divisas (ISD) para GNL y Regasificación.-**
+1. **Arancel 0% Permanente (Art. 305 CRE):** El Comité de Comercio Exterior (COMEX) mantendrá de forma permanente la tarifa arancelaria del cero por ciento (0%) para la importación de Gas Natural, GNL y el equipamiento de terminales de regasificación, tanques criogénicos, vaporizadores y estaciones de descompresión, por tratarse de bienes de capital estratégicos no producidos en el Ecuador.
+2. **ISD 0% con Cláusula *Sunset* de 15 Años:** Se establece la tarifa del cero por ciento (0%) del Impuesto a la Salida de Divisas (ISD) para los pagos al exterior destinados a la importación de Gas Natural, GNL y equipos de regasificación y almacenamiento criogénico, por un plazo improrrogable de quince (15) años contados desde la vigencia de esta Ley, evitando penalizar la balanza de pagos cuando el GNL sustituye diésel importado 2.5x a 3.0x más caro.
+
+**Artículo 26.- Tratamiento Diferenciado del Impuesto al Valor Agregado (IVA) según Uso Final.-**
+1. **Generación Eléctrica (0% IVA Permanente):** La importación y transferencia interna de Gas Natural y GNL destinado exclusivamente a la generación eléctrica —medido en boca de central mediante telemetría certificada y despachado por el CENACE— estará gravada con tarifa cero por ciento (0%) de IVA de forma permanente, eliminando la distorsión del crédito tributario irrecuperable derivada de que la energía eléctrica se comercializa con tarifa 0% de IVA.
+2. **Calor Industrial Directo (IVA Ordinario con Crédito Tributario):** La importación y transferencia de Gas Natural y GNL destinado a procesos de calor industrial directo (hornos, calderas, cerámica, vidrio, siderurgia y manufactura) mantendrá la tarifa ordinaria vigente del IVA, por cuanto dichas industrias comercializan bienes gravados y recuperan el 100% del IVA pagado como crédito tributario en su declaración mensual, sin generar costo hundido ni requerir exoneración fiscal.
+3. **Prohibición de Doble Beneficio y Trazabilidad:** El Servicio de Rentas Internas (SRI) y la ARCH verificarán la separación física y contable de los volúmenes destinados a generación eléctrica frente a los de uso industrial.
+
+**Artículo 27.- Paridad Internacional WTI en Diésel y Búnker (Cero Subsidio).-**
+El diésel y el búnker (fuel oil) destinados a generación eléctrica o procesos industriales se liquidarán estrictamente al cien por ciento (100%) de su paridad internacional de importación referenciada al marcador West Texas Intermediate (WTI), sin subsidio estatal alguno, permitiendo que la señal de precios de mercado desplace de manera orgánica los combustibles líquidos contaminantes hacia el Gas Natural/GNL y la electricidad limpia.
 
 ---
 
