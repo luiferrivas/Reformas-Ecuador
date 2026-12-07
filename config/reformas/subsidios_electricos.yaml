@@ -168,13 +168,19 @@ orden_de_merito:
     fuente_preferente_prioritaria: "hidroelectrica_amortizada"
     estratos_costo_usd_kwh:
       hidroelectrica_amortizada:
-        min: 0.015
-        max: 0.035
-        centrales: ["Paute-Molino", "Mazar", "Sopladora", "Coca Codo Sinclair", "Delsitanisagua"]
+        min: 0.030
+        max: 0.038
+        nota: "Incluye O&M y depreciación de reposición de turbinas/equipos; centrales con >20 años de amortización"
+        centrales: ["Paute-Molino (1,100 MW)", "Daule-Peripa / Marcel Laniado (213 MW)", "Agoyán (156 MW)", "San Francisco (212 MW)", "Pucará (73 MW)", "Mazar (170 MW)"]
       renovables_no_convencionales:
         min: 0.045
         max: 0.065
         tecnologias: ["Solar Fotovoltaica", "Eólica Continental", "Biomasa"]
+      hidroelectrica_no_amortizada_o_riesgo_geologico:
+        min: 0.055
+        max: 0.085
+        nota: "Centrales recientes aún en amortización de deuda soberana o con alto riesgo geológico/erosión (ej. fisuras y erosión regresiva río Coca en CCS); se despachan físicamente antes que diésel pero NO se contabilizan a 0.025 USD/kWh"
+        centrales: ["Coca Codo Sinclair (1,500 MW)", "Sopladora (487 MW)", "Minas San Francisco (270 MW)", "Delsitanisagua (180 MW)"]
       termica_gas_natural_local:
         min: 0.070
         max: 0.090

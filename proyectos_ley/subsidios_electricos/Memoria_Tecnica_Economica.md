@@ -150,24 +150,25 @@ Esta propuesta legislativa resuelve estructuralmente estos tres problemas median
 El despacho eléctrico y la asignación contable-regulatoria en el marco de la presente ley obedecen al principio de menor costo variable de generación (Order of Merit):
 
 ```
-                        ORDEN DE MÉRITO CONTINENTAL (Costo Unitario LCOE/Marginal)
+                        ORDEN DE MÉRITO CONTINENTAL (Costo Nivelado Contable Real LCOE)
 Menor Costo                                                                              Mayor Costo
    │                                                                                         │
-   ├── [1. Hidroeléctrica Amortizada] (Paute, Mazar, Sopladora, Coca Codo) ── 1.5 - 3.5 ¢/kWh
+   ├── [1. Hidroeléctrica Amortizada + Reposición] (Paute-Molino, Daule-Peripa, Agoyán, San Francisco, Mazar) ── 3.0 - 3.8 ¢/kWh
    │
    ├── [2. Renovables No Convencionales Continentales] (Solar PV, Eólica, Biomasa) ── 4.5 - 6.5 ¢/kWh
    │
-   ├── [3. Térmica a Gas Natural Local] (Termogas Machala, Amistad) ── 7.0 - 9.0 ¢/kWh
+   ├── [3. Hidroeléctrica No Amortizada / Riesgo Geológico] (Coca Codo Sinclair, Sopladora, Minas SF, Delsitanisagua) ── 5.5 - 8.5 ¢/kWh
    │
-   ├── [4. Térmica a Búnker / Fuel Oil No. 6] (Trinitaria, Esmeraldas) ── 11.0 - 15.0 ¢/kWh
+   ├── [4. Térmica a Gas Natural Local] (Termogas Machala, Amistad) ── 7.0 - 9.0 ¢/kWh
    │
-   └── [5. Térmica a Diésel e Importación Internacional] (Colombia/Perú en crisis) ── 18.0 - 35.0+ ¢/kWh
+   ├── [5. Térmica a Búnker / Fuel Oil No. 6] (Trinitaria, Esmeraldas) ── 11.0 - 15.0 ¢/kWh
+   │
+   └── [6. Térmica a Diésel e Importación Internacional] (Colombia/Perú en crisis) ── 18.0 - 35.0+ ¢/kWh
 ```
 
-#### 3.1. Territorio Continental Ecuatoriano: Hidroelectricidad Amortizada
-- Las grandes centrales hidroeléctricas públicas del Estado ecuatoriano presentan un costo marginal de operación y mantenimiento muy bajo, típicamente inferior a **3.5 centavos de dólar por kWh ($0.035 USD/kWh)**.
-- Esta energía base limpia y de muy bajo costo es la que se asigna prioritariamente al Bloque Residencial (hasta 250 kWh) y al Bloque Alimentario (hasta 500 kWh).
-- De agotarse la hidroelectricidad por factores estacionales, se recurre a la siguiente fuente más barata de la matriz (solar fotovoltaica, eólica y biomasa).
+#### 3.1. Territorio Continental Ecuatoriano: Separación entre Hidroelectricidad Amortizada y Centrales en Amortización (Caso Coca Codo Sinclair)
+- **Centrales Amortizadas (`0.030 a 0.038 USD/kWh` con reposición de equipos):** Paute-Molino, Daule-Peripa (Marcel Laniado), Agoyán, San Francisco, Pucará y Mazar. Constituyen la base contable más económica para el bloque residencial vital (`200/250 kWh/mes`) y servicios esenciales.
+- **Centrales No Amortizadas o de Alto Riesgo Geológico (`0.055 a 0.085 USD/kWh`):** **Coca Codo Sinclair** (deuda soberana vigente, >7,600 fisuras, sedimentos y riesgo de erosión regresiva del río Coca), Sopladora, Minas San Francisco y Delsitanisagua. Aunque en despacho físico se turbinan antes que el diésel (costo marginal de agua ~0), **contablemente NO pueden registrarse a 0.025 USD/kWh**: su amortización acelerada y reserva de reemplazo se asignan al costo ponderado real del sistema.
 
 #### 3.2. Régimen Especial de la Provincia de Galápagos: Constitucionalidad, Principio Contaminador-Pagador y Descarbonización por Fuerzas de Mercado
 

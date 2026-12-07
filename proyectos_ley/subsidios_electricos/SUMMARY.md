@@ -16,7 +16,7 @@
 ## 2. Contrato de Interfaces (Simbiosis Industrial)
 
 ### Insumos Requeridos (Entradas al Sistema)
-- **Generación Base Continental:** Despacho prioritario de centrales hidroeléctricas públicas amortizadas (Paute, Mazar, Sopladora, Coca Codo) con costo marginal de 0.015 a 0.035 USD/kWh $\rightarrow$ *Origen:* `CELEC EP / Cuencas Hidrográficas`.
+- **Generación Base Continental (Estrato 1 — Hidroeléctricas Amortizadas):** Despacho prioritario de centrales amortizadas (Paute-Molino, Daule-Peripa, Agoyán, San Francisco, Pucará, Mazar) con LCOE de reposición de **0.030 a 0.038 USD/kWh**; separadas contablemente de las **Hidroeléctricas No Amortizadas / Alto Riesgo Geológico** (Coca Codo Sinclair, Sopladora, Minas San Francisco, Delsitanisagua: **0.055 a 0.085 USD/kWh**) $\rightarrow$ *Origen:* `CELEC EP / Cuencas Hidrográficas`.
 - **Generación Insular Galápagos:** Despacho preferente de energía eólica y solar insular con respaldo BESS con costo de 0.080 a 0.140 USD/kWh $\rightarrow$ *Origen:* `Parques Eólicos Baltra y San Cristóbal / Sistemas Solares Santa Cruz`.
 - **Información de Demanda y Medición:** Curvas de carga horaria en intervalos de 15 minutos mediante telemetría AMI $\rightarrow$ *Origen:* `Empresas Distribuidoras (CNEL, EEQ, Centrosur)`.
 
