@@ -275,13 +275,22 @@ balance_energetico_nacional:
 modelo_tarifario:
   piso_tarifario_minimo_legal:
     activo: true
-    descripcion: "Toda tarifa incluye depreciación económica de reposición + margen mínimo neto del 10% sobre costos eficientes; Comercialización y Alumbrado Público (SAPG) se facturan como rubros separados en planilla"
-    formula: "T_energia_preferente = max(T_actual_regulada, (C_gen_hidro_reposicion + C_trans + C_dist_VAD) * 1.10)"
-    margen_minimo_ganancia_neta_pct: 10.0
-    incluye_depreciacion_reposicion_hidro: true
+    descripcion: "Prohibición absoluta de tarifas por debajo de costos reales: toda tarifa incluye generación con depreciación de reposición afectada por pérdidas en cascada (×1.121), transmisión (×1.093), servicios auxiliares CENACE/ARCONEL, VAD eficiente + margen mínimo operativo del 10%; Comercialización fija y SAPG aparte en planilla"
+    formula: "T_energia_minima = ((C_gen_reposicion * 1.121) + (C_trans * 1.093) + C_aux_CENACE + C_dist_VAD) * 1.10"
+    desglose_auditado_bt_residencial_usd_kwh:
+      generacion_hidro_reposicion_en_medidor: 0.0409 # 0.0365 en barra * 1.1209 (2.5% SNT + 8.5% BT)
+      transmision_snt_en_medidor: 0.0087 # 0.0080 * 1.0929
+      servicios_auxiliares_cenace_arconel: 0.0025
+      distribucion_vad_bt_eficiente: 0.0450
+      subtotal_costo_real_auditado: 0.0972
+      respaldo_potencia_firme_pico_bess_opcional: 0.0040 # Si se carga en bloque base en vez de FERRE
+    margen_minimo_operativo_ebit_pct: 10.0
     rubros_separados_en_planilla: ["Cargo Fijo Mensual de Comercialización", "Servicio de Alumbrado Público General (SAPG)"]
-    objetivo: "Prevenir descalces financieros y descapitalización en CELEC EP y las empresas distribuidoras"
-    tarifa_residencial_piso_usd_kwh: 0.098 # Rango: 0.097 a 0.100 USD/kWh (0.088-0.091 costo con reposición * 1.10; sin Comercialización ni SAPG)
+    objetivo: "Erradicar márgenes fantasma y descapitalización en CELEC EP y distribuidoras"
+    tarifa_residencial_piso_usd_kwh: 0.107 # 0.0972 * 1.10 = 0.1069 USD/kWh (o 0.111 USD/kWh incluyendo +0.004 respaldo pico BESS)
+    tarifa_hospitales_escuelas_minima_usd_kwh:
+      media_tension: 0.078 # Rango 0.075-0.078 USD/kWh (prohibido cobrar 0.045-0.055 por debajo de costo)
+      baja_tension: 0.107
 
   tarifa_costo_real_pleno:
     promedio_referencial_usd_kwh: 0.180
@@ -339,7 +348,7 @@ tarifas_horarias_tou:
       ventanas_superavit_permitidas_tarifa_valle:
         - "23:00 - 06:00 (Superávit hidroeléctrico de pasada / eólico nocturno)"
         - "10:00 - 14:00 (Superávit de generación solar fotovoltaica)"
-      tarifa_valle_recarga_usd_kwh: 0.065
+      tarifa_valle_recarga_usd_kwh: 0.065 # Basada en Costo Marginal de Red Ociosa en superávit (0.050-0.058 USD/kWh * 1.10; sin cargar CAPEX de pico)
       recarga_fuera_de_valle:
         tratamiento: "Tarifa plana ordinaria o costo real pleno TOU con Factor de Contingencia Climática (FCC)"
         tarifa_pico_nocturno_usd_kwh: 0.260

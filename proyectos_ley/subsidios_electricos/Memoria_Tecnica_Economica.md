@@ -437,14 +437,15 @@ Al eliminar el 100% de los subsidios eléctricos directos e indirectos, la econo
   - **Comercio y Media Tensión:** Pagan sus costos nivelados auditados correspondientes.
   - **Bloque Residencial y Alimentario Protegido:** Se abastecen de la hidroelectricidad amortizada más barata del Estado (LCOE de 1.5 a 3.5 ¢USD/kWh).
 
-- **Demostración Matemática: ¿Por qué la Tarifa Protegida NO es un Subsidio Cruzado de la Industria (y sí incluye Reposición + 10% de Ganancia Neta)?**
-  A menudo se confunde una tarifa preferente con un subsidio cruzado financiado por las empresas. La realidad física y contable —separando el **Cargo Fijo Mensual de Comercialización** y el **Servicio de Alumbrado Público General (SAPG)** que en Ecuador se facturan como rubros aparte en la planilla— desmiente esta falacia:
-  1. Generación hidroeléctrica con **depreciación económica de reposición** (evitando descapitalizar centrales como Paute o Mazar): **$0.035 a $0.038 USD/kWh**.
-  2. Peaje de transmisión eficiente del SNT: **$0.008 USD/kWh**.
-  3. Valor Agregado de Distribución (VAD) eficiente en baja tensión residencial (tope 8.5% pérdidas técnicas, incluye reposición de redes): **$0.045 USD/kWh**.
-  - **Costo Real Completo por kWh (con reposición, sin Comercialización ni SAPG):** **$0.088 a $0.091 USD/kWh**.
-  - **Aplicación del Piso Mínimo de 10% de Ganancia Neta sobre Costos (`× 1.10`):** **$0.097 a $0.100 USD/kWh** (referencia congelada: **0.098 USD/kWh**, más Comercialización fija y SAPG por separado en la planilla).
-  - **Conclusión:** El Bloque Residencial Protegido es **100% autosuficiente**, cubre la reposición económica de centrales/redes y genera un **margen neto mínimo obligatorio del 10%** sin subsidios estatales ni recargos sobre la industria. La expansión de megaobras estratégicas se complementa vía Rubro FERRE (0.01 USD/kWh) + titularización, PPA privados y Obras por Impuestos.
+- **Demostración Matemática Auditada: Costo Real Completo en Medidor Residencial (Sin Subsidios ni Márgenes Fantasma):**
+  Separando el **Cargo Fijo Mensual de Comercialización** y el **Servicio de Alumbrado Público General (SAPG)** (que en Ecuador se facturan como rubros aparte en la planilla) e incluyendo pérdidas técnicas en cascada y servicios auxiliares del SNI:
+  1. Generación hidroeléctrica con **depreciación económica de reposición** puesta en medidor (`0.0365 USD/kWh` en barra × `1.1209` por 2.5% pérdidas SNT + 8.5% tope técnico BT): **$0.0409 USD/kWh**.
+  2. Peaje de transmisión SNT puesto en medidor (`0.0080` × `1.0929` pérdidas BT): **$0.0087 USD/kWh**.
+  3. Servicios auxiliares del SNI (CENACE, ARCONEL, regulación de frecuencia y reserva rodante): **$0.0025 USD/kWh**.
+  4. Valor Agregado de Distribución (VAD) eficiente en baja tensión residencial (tope 8.5% pérdidas, incluye reposición de redes): **$0.0450 USD/kWh**.
+  - **Costo Real Auditado por kWh (sin Comercialización ni SAPG):** **$0.0972 USD/kWh**.
+  - **Aplicación del Piso Mínimo del 10% de Margen Operativo (`× 1.10`):** **`0.107 USD/kWh`** (o **`0.111 USD/kWh`** si absorbe `+0.004 USD/kWh` de respaldo de potencia firme BESS en pico en lugar de fondearlo vía FERRE).
+  - **Prohibición de Tarifas Bajo Costo:** Ninguna categoría —incluyendo Hospitales RPIS y Escuelas Fiscales (`0.075–0.078 USD/kWh` MT / `0.107` BT)— puede facturarse por debajo de su costo real auditado + 10%. Solo mediante reducción estructural futura del VAD (estándar `#6 AWG` + AMI) el piso residencial podrá converger orgánicamente hacia `~0.100 USD/kWh`.
 
 #### 4.4.1. Priorización de la Cadena Agroalimentaria de Consumo Interno vs. Tarifa Plena a Agroexportación y Minería
 
@@ -1262,7 +1263,7 @@ En observancia estricta del **Mandamiento 1 (No Complacencia)** y **Mandamiento 
 
 El plan es técnica y financieramente suficiente para erradicar los subsidios al 100% debido a cinco pilares de física y contabilidad inalterables:
 1. **Suficiencia Física Demostrada:** La demanda de los sectores protegidos (879.5 GWh/mes) está 100% respaldada por la oferta hidroeléctrica de bajo costo incluso en el peor mes histórico de estiaje (1,150 GWh/mes = 130.8% de cobertura). El Estado no requiere quemar un solo galón de combustible para suministrar energía a hogares vulnerables, red alimentaria, agua potable, riego campesino, escuelas y hospitales.
-2. **Autosuficiencia Financiera sin Subsidios Cruzados:** Con un piso tarifario regulado de **~0.098 USD/kWh** (rango 0.097 a 0.100 USD/kWh, con Comercialización fija y Alumbrado Público SAPG facturados aparte en planilla), el bloque protegido residencial cubre su costo real completo incluyendo depreciación de reposición hidroeléctrica ($0.088 a $0.091 USD/kWh) y asegura un **margen mínimo neto del 10%** sobre costos.
+2. **Autosuficiencia Financiera sin Subsidios Cruzados ni Márgenes Fantasma:** Con un piso tarifario auditado de **`0.107 USD/kWh`** (`0.111 USD/kWh` si incluye respaldo pico BESS; con Comercialización fija y Alumbrado Público SAPG facturados aparte en planilla), el bloque protegido residencial cubre el 100% de su costo real en medidor (`$0.0972 USD/kWh`, incluyendo reposición hidroeléctrica, pérdidas en cascada y servicios auxiliares) y asegura un **margen operativo real mínimo del 10%**.
 3. **Corte Total a la Transferencia Gratuita de Combustibles:** Petroecuador deja de entregar diésel, fuel oil y gas a precios deprimidos. Las generadoras térmicas pagan paridad internacional WTI, trasladando su costo al Factor de Contingencia ($FCC$) pagado por los consumidores no protegidos.
 4. **Captura Asimétrica de Energía y Peajes (Regla del 70/30):** Al reconocer el 70% de la energía solar inyectada por industrias y retener el 30% para pérdidas técnicas, peaje del SNT y margen para el FERRE, el Estado convierte la autogeneración privada en un activo neto de liquidez y energía limpia para la red pública.
 5. **Régimen Coercitivo Contra la Deuda Pública:** Se erradica la acumulación de deudas incobrables de municipios y ministerios mediante el esquema de 4 vías (retención de tasas de aseo en planilla, corte remoto a oficinas burocráticas y débito automático en MEF/BCE con destitución).
