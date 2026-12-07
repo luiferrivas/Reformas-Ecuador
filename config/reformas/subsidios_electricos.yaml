@@ -227,7 +227,7 @@ orden_de_merito:
       hidroelectrica_no_amortizada_o_riesgo_geologico:
         min: 0.055
         max: 0.085
-        nota: "Centrales recientes aún en amortización de deuda soberana o con alto riesgo geológico/erosión (ej. fisuras y erosión regresiva río Coca en CCS); se despachan físicamente antes que diésel pero NO se contabilizan a 0.025 USD/kWh"
+        nota: "Centrales recientes aún en amortización de deuda soberana o con alto riesgo geológico/erosión (CCS, Sopladora, Minas SF); la componente de amortización (~0.025-0.040 USD/kWh) repaga directamente la deuda soberana de estas centrales y mitigación geológica, eliminando subsidio indirecto del MEF"
         centrales: ["Coca Codo Sinclair (1,500 MW)", "Sopladora (487 MW)", "Minas San Francisco (270 MW)", "Delsitanisagua (180 MW)"]
       termica_gas_natural_local:
         min: 0.070

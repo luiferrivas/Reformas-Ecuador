@@ -102,7 +102,7 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
    - **Resultado:** **4.8 años** *(Modelo rentable y solvente por sí mismo en el mercado abierto frente a la tarifa de red de 0.180 USD/kWh)*.
 
 2. **Payback Acelerado por Negociación Estatal (*Fast-Track / Negotiated Payback*):**
-   - **Mecanismos Aplicados:** Contrato de Inversión con estabilidad jurídica, deducción adicional del 100% en conciliación tributaria para maquinaria de energía limpia (Art. 10 LORTI), arancel 0% e ISD 0% para paneles y baterías BESS.
+   - **Mecanismos Aplicados:** Contrato de Inversión con estabilidad jurídica, tarifa 0% IVA (LORTI), arancel 0% (COMEX) e ISD 0% para paneles y baterías BESS seguras *(eliminada la doble deducción adicional del 100% en IR para cerrar subsidios tributarios indirectos)*.
    - **Resultado:** **3.2 años** *(Herramienta de aceleración de inversión privada sin costo fiscal recurrente)*.
 
 ---
