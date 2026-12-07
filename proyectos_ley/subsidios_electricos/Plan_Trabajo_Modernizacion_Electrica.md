@@ -33,6 +33,12 @@ Para que los usuarios soliciten voluntariamente el cambio a AMI sin imposiciones
 4. **Acreditación Automática de Cocina de Inducción (250 kWh/mes):** Verificación de firma de carga 220V mediante telemetría AMI sin inspecciones burocráticas presenciales.
 5. **Alertas Preventivas de Fugas y Consumo Anómalo:** Notificación en app/WhatsApp cuando el hogar supera el 80% de su bloque vital o presenta fugas eléctricas a tierra, evitando planillas sorpresa.
 
+#### Jerarquía de Priorización del Despliegue AMI (Vinculada a Tarifa Dinámica TOU)
+No es necesario ni eficiente reemplazar 5.4 millones de medidores el Día 1. El despliegue se ordena por retorno técnico y demanda real:
+* **Prioridad 1 — Habilitación de Tarifa Dinámica (TOU) y Autogeneración:** Todo usuario (industrial, comercial o residencial) que requiera tarifa dinámica (recarga de vehículo eléctrico en Valle `0.065 USD/kWh`, paneles solares Net Billing 70/30, BESS en pico o modulación horaria) activa su cambio voluntario a AMI (o módem *retrofit* en trifásicos) como condición técnica habilitante.
+* **Prioridad 2 — Circuitos de Alto Hurto y Consumos Excedentes (`>250 kWh/mes`):** Despliegue dirigido junto a macro-medidores en transformadores para cerrar pérdidas no técnicas y facturar picos reales.
+* **Prioridad 3 (Baja Prioridad) — Residencial Básico (`<= 200 kWh/mes`) y Rural sin Señal:** Al operar dentro del bloque base (`0.107 USD/kWh`) sin necesidad de tarifa dinámica, su migración es progresiva por fin de vida útil del medidor o cierre integral de circuito urbano para eliminar la lectura manual.
+
 ### 2.3. Control Antifraude por Transformador (Macro-Medidores + Denuncia 100% Anónima con Recompensa)
 * **Balance Algorítmico en Transformadores:** Instalación de **macro-medidores totalizadores** en transformadores de distribución críticos para comparar en tiempo real la energía entregada contra la suma de los medidores AMI del circuito.
 * **Inspección Quirúrgica en 72 Horas (Cero Castigo Colectivo):** Cuando un transformador supera el `8.5%` de pérdidas, queda prohibido trasladar el hurto a los vecinos honestos; se activa una inspección antifraude obligatoria en 72 horas (distribuidora + Policía Nacional) para aislar la acometida puenteada, aplicando al infractor real reliquidación retroactiva (hasta 5 años) + **recargo sancionatorio del 100%** + corte físico + denuncia penal (COIP).
