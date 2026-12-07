@@ -217,7 +217,8 @@ regimen_gnl_gas_natural_industrial_electrico:
     isd_art_135_cre_pct: 0.0
     isd_clausula_sunset_anos: 15
     iva_todos_los_usos_pct: 0.0 # Permanente para generación eléctrica, industria, comercio y GNC vehicular
-  diesel_y_bunker_paridad_wti_pct: 100.0 # Cero subsidio
+  diesel_generacion_y_bunker_paridad_wti_inmediata_pct: 100.0 # Cero subsidio desde el Día 1
+  diesel_industrial_convergencia_wti_meses: 36 # Armonizado con sendero transitorio del Art. 16 (1.5% mensual)
   economia_y_voll:
     voll_pib_destruido_por_kwh_faltante_usd_min: 1.50
     voll_pib_destruido_por_kwh_faltante_usd_max: 4.50
