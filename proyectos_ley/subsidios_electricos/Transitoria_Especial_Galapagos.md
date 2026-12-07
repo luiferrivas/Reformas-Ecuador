@@ -113,7 +113,7 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 - **Prohibición de Silencio Administrativo Positivo:** Queda terminantemente **prohibido el silencio administrativo positivo** en trámites de **ABG y PNG** para proteger los ecosistemas insulares contra especies invasoras.
 - **Protocolo Logístico Guayaquil–Galápagos:** Todo cargamento solar/BESS exige **embalaje de madera certificado NIMF-15 fumigado** y **pre-sellado obligatorio por ABG en puerto de Guayaquil**.
 - **Estándares Técnicos Abiertos (Sin Monopolio de Marca):**
-  - Baterías LFP: **IEC 62619** o **UL 9540A**.
+  - **Seguridad Química BESS (Prohibidas NMC y NCA):** Solo se autorizan **LFP (`LiFePO4`)**, **Flujo Redox de Vanadio/Hierro** o **Sodio-Ion (`Na-ion`)** certificadas bajo **UL 9540 / UL 9540A, IEC 62619 y NFPA 855**.
   - Resistencia a niebla salina extrema (ambiente marino): **IEC 61701 Severidad 5 o 6**.
   - Grado de protección envolvente: **IP65 / NEMA 4X**.
 
