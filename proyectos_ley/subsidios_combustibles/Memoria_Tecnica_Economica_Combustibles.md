@@ -525,7 +525,7 @@ La habilitación de libre importación, acceso abierto a infraestructura de rega
 | Componente | Gas Natural / GNL (Todos los Usos: Eléctrico, Industrial, Comercial, GNC) | Fundamento Técnico y Fiscal |
 | :--- | :--- | :--- |
 | **Arancel (COMEX Art. 305 CRE)** | **0% permanente** | Aplica a GNL, Gas Natural y equipos de regasificación/tanques criogénicos que Ecuador no produce. |
-| **ISD (Iniciativa Ejecutiva Art. 135 CRE)** | **0% (*sunset* 15 años)** | Evita penalizar divisas cuando el GNL desplaza diésel importado 2.5x–3.0x más caro. |
+| **ISD (Iniciativa Ejecutiva Art. 135 CRE)** | **0% incondicional (15 años); desde Año 16: 0% solo sobre déficit certificado ARCH** | Da bancabilidad 15 años; desde Año 16 da preferencia natural de mercado (5%) al gas nacional si cubre demanda a precio igual o menor a paridad internacional, sin castigar déficit real. |
 | **IVA** | **0% permanente (universal)** | Elimina crédito irrecuperable en electricidad (0% IVA), libera capital de trabajo a exportadores, evita burocracia de separación física y acelera sustitución de GLP/diésel/GNC. |
 | **Diésel y Búnker** | **100% paridad WTI** (inmediato en búnker y generación eléctrica; diésel industrial converge en 36 meses según Art. 16) | Señal de mercado para desplazar combustibles líquidos sucios hacia GNL y electricidad limpia sin quebrar a la manufactura durante la instalación de terminales. |
 

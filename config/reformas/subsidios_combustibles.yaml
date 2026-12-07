@@ -223,7 +223,8 @@ regimen_gnl_gas_natural_industrial_electrico:
   tributacion:
     arancel_comex_art_305_cre_pct: 0.0 # Permanente para GNL, Gas Natural y equipos de regasificación/criogenia
     isd_art_135_cre_pct: 0.0
-    isd_clausula_sunset_anos: 15
+    isd_incondicional_anos: 15
+    isd_post_ano_15: "0% solo sobre volumen deficitario certificado por ARCH cuando oferta nacional a precio <= paridad internacional sea insuficiente (preferencia al gas nacional competitivo)"
     iva_todos_los_usos_pct: 0.0 # Permanente para generación eléctrica, industria, comercio y GNC vehicular
   diesel_generacion_y_bunker_paridad_wti_inmediata_pct: 100.0 # Cero subsidio desde el Día 1
   diesel_industrial_convergencia_wti_meses: 36 # Armonizado con sendero transitorio del Art. 16 (1.5% mensual)

@@ -88,9 +88,11 @@ En ejercicio de las facultades conferidas por el artículo 120, numeral 6, y los
 
 Esta medida elimina la distorsión del crédito tributario irrecuperable en la generación eléctrica (cuya venta está gravada con 0% IVA), libera capital de trabajo a la industria exportadora y acelera la sustitución orgánica de GLP, diésel y gasolinas sin burocracia de trazabilidad por uso.
 
-**Artículo 5.- Exoneración de ISD con Cláusula *Sunset* de Quince (15) Años para GNL y Regasificación.-** Agréguese al Artículo 159 de la Ley Reformatoria para la Equidad Tributaria del Ecuador el siguiente numeral:
+**Artículo 5.- Exoneración de ISD con Cláusula *Sunset* de Quince (15) Años y Preferencia al Gas Nacional Competitivo.-** Agréguese al Artículo 159 de la Ley Reformatoria para la Equidad Tributaria del Ecuador el siguiente numeral:
 
-> "Los pagos realizados al exterior por concepto de importación de Gas Natural, Gas Natural Licuado (GNL), así como por la importación y arrendamiento de equipos de terminales de regasificación, tanques criogénicos, vaporizadores y estaciones de descompresión no producidos en el país, estarán gravados con tarifa cero por ciento (0%) del Impuesto a la Salida de Divisas (ISD) durante un plazo improrrogable de quince (15) años contados a partir de la publicación de esta Ley en el Registro Oficial."
+> "Los pagos realizados al exterior por concepto de importación de Gas Natural, Gas Natural Licuado (GNL), así como por la importación y arrendamiento de equipos de terminales de regasificación, tanques criogénicos, vaporizadores y estaciones de descompresión no producidos en el país, estarán gravados con tarifa cero por ciento (0%) del Impuesto a la Salida de Divisas (ISD) de forma incondicional durante un plazo de quince (15) años contados a partir de la publicación de esta Ley en el Registro Oficial.
+>
+> A partir del año dieciséis (16), la tarifa cero por ciento (0%) de ISD para la importación de Gas Natural y GNL se mantendrá vigente por periodos anuales sucesivos únicamente respecto del volumen deficitario certificado por la Agencia de Regulación y Control Hidrocarburífero (ARCH) que no pueda ser cubierto por oferta nacional disponible en condiciones competitivas (precio igual o inferior a la paridad internacional de importación). Cuando la producción nacional de gas natural cubra la demanda interna a precio competitivo, las importaciones quedarán sujetas a la tarifa ordinaria de ISD, otorgando preferencia de mercado al gas ecuatoriano sin subsidios estatales ni monopolios locales ineficientes."
 
 ---
 
