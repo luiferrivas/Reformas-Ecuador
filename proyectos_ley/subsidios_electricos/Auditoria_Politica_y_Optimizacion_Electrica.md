@@ -382,10 +382,10 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
    * *Diagnóstico:* Modelos hidrológicos deterministas con poca anticipación de crecidas.
    * *Solución:* Algoritmos de Machine Learning alimentados con telemetría satelital (GPM/Copernicus).
    * *Impacto:* Anticipación de caudales con 72-96 horas; preserva cotas de embalse para el pico de las 19:00 horas.
-7. **Estandarización de Conductores Eficientes (`#4 AWG` Aluminio Bifásico / `#6 AWG` Cobre + Conectores Bimetálicos) y Exención Fiscal (0% IVA y 0% Arancel):**
+7. **Estandarización de Conductores Eficientes (`#4 AWG` Aluminio Bifásico / `#6 AWG` Cobre + Conectores Bimetálicos) y Régimen Pro-Industria Nacional (v5.2):**
    * *Diagnóstico:* Pérdidas técnicas y caídas de tensión por cable `#8 AWG`; además el cobre `3x8` cuesta `8.08–9.50 USD/m` y es blanco de robo.
-   * *Solución:* Estándar mínimo obligatorio en **Aluminio `#4 AWG`** (`>= 21.15 mm²`, `~1.83 USD/m`, `1.34 Ω/km`) para acometidas bifásicas 220V con conectores bimetálicos y **Cobre `>= #6 AWG`** (`>= 13.30 mm²`). La exención permanente `0% IVA/arancel` aplica a **cables de aluminio `>= #4 AWG` INEN** + conectores bimetálicos y **cable de cobre aislado `>= #6 AWG` INEN** (uso industrial/acometidas/subestaciones y cable fotovoltaico `PV Wire`), manteniendo gravados los calibres domésticos `#8–#14 AWG` y el cobre desnudo/chatarra.
-   * *Impacto:* Reduce el costo de acometida >75% frente al cobre `#8`, reduce 35% la resistencia eléctrica en el tramo y moderniza la red sin subsidios.
+   * *Solución:* Estándar mínimo obligatorio en **Aluminio `#4 AWG`** (`>= 21.15 mm²`, `~1.83 USD/m`, `1.34 Ω/km`) para acometidas bifásicas 220V con conectores bimetálicos y **Cobre `>= #6 AWG`** (`>= 13.30 mm²`). **`0% IVA` permanente universal** para `>= #4 Al` INEN, cobre aislado `>= #6 AWG` INEN y `PV Wire UL 4703` (manteniendo todos los cables terminados importados su arancel vigente y `5% ISD`, y `#8–#14 AWG` domésticos al 15% IVA); **`0% IVA, 0% arancel y 0% ISD (15a)`** para materias primas y maquinaria de fabricantes nacionales `CIIU C2732`, más **Paridad de Pago CELEC/CNEL (10d aceptación tácita -> 30d BCE)** y techo `<= 99%` en subastas LME.
+   * *Impacto:* Reduce el costo de acometida >75% frente al cobre `#8`, reduce 35% la resistencia eléctrica y vuelve competitiva a la industria nacional frente a China, Perú y Colombia sin subsidios.
 
 ---
 
@@ -401,7 +401,7 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
 8. **Sostenibilidad Financiera:** Prohibición de operar a pérdida, margen regulado del 10% y **descuento comercial del 2% por pronto pago o débito bancario**, acelerando la recaudación en los primeros 5 días del mes.
 9. **Rubro de Resiliencia de hasta 1 Centavo/kWh ($0.01 USD/kWh):** Genera entre \$190 y \$280 millones anuales en liquidez directa para el FERRE, financiando baterías BESS para aplanar el pico nocturno de 18:00 a 22:00 y terminar con los apagones.
 10. **Net Billing Asimétrico (Regla del 70/30):** Retención del 30% en inyección solar industrial para pérdidas y peajes del SNI, obligando a inyectar excedentes diurnos para embalsar agua hidroeléctrica, con 100% de reconocimiento tarifario en punta nocturna para baterías BESS.
-11. **Estandarización de Conductores Eficientes (`#4 AWG` Aluminio Bifásico / `#6 AWG` Cobre):** 0% IVA y 0% arancel a conductores eficientes y conectores bimetálicos para reducir pérdidas en acometidas y evitar robo de cobre.
+11. **Estandarización de Conductores Eficientes (`#4 AWG` Al / `#6 AWG` Cu / `PV Wire UL 4703`, v5.2):** `0% IVA` universal en conductores calificados (`5% ISD` y arancel vigente en cables terminados importados; `#8–#14 AWG` al 15% IVA) + `0% IVA/arancel/ISD` en materias primas y maquinaria `CIIU C2732`, conectores bimetálicos y Paridad de Pago CELEC/CNEL (30d BCE).
 
 ---
 
