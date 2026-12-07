@@ -458,11 +458,11 @@ transicion_industrial:
       tasa_objetivo_concesional_externa_anual_pct: "<= 5.0 (incluso menor al 5%, asumida por terceros internacionales sin costo fiscal ecuatoriano)"
     plazo_credito_anos: 7
     destinos: ["Instalación de techos solares fotovoltaicos", "Sistemas de baterías BESS industriales"]
-    exenciones_tributarias_temporales:
-      iva_pct: 0.0
-      arancel_comex_pct: 0.0
+    exenciones_tributarias_bienes_capital:
+      iva_pct: 0.0 # Permanente (bienes de capital energético no fabricados en Ecuador)
+      arancel_comex_pct: 0.0 # Permanente (Art. 305 CRE)
       doble_deduccion_ir_100pct_eliminada: true
-      clausula_sunset_anos: 5 # Caducidad automática al Año 5 (gasto tributario = 0 USD desde el Año 6)
+      isd_galapagos_clausula_sunset_anos: 5 # Caducidad automática al Año 5 exclusivamente para el 0% ISD en Galápagos
 
 # ------------------------------------------------------------------------------
 # 7. INFRAESTRUCTURA DE MEDICIÓN INTELIGENTE (AMI) Y GARANTÍA AUTOFINANCIADA
@@ -636,8 +636,8 @@ transitoria_galapagos_resiliencia:
   plazo_habilitacion_estatal_dias: 180
   condicion_suspensiva_desacoplada_v5: "Hoteles >5 hab., cruceros y comercio arrancan con certificación SuperBancos/ARCONEL de CFN/FOGAPE + plazo fatal 270d (>5,000 kWh/mes); Solar Comunitario solo condiciona inquilinos y hostales <=5 hab. (1 cupo por catastro y grupo familiar)"
   base_constitucional:
-    - "Art. 135 CRE (Iniciativa privativa Ejecutiva tributaria LORTI 0% IVA/ISD con cláusula sunset automática a 5 años)"
-    - "Art. 305 CRE (Decreto Ejecutivo / COMEX 0% arancel con cláusula sunset automática a 5 años)"
+    - "Art. 135 CRE (Iniciativa privativa Ejecutiva tributaria LORTI: 0% IVA permanente y 0% ISD con cláusula sunset automática a 5 años)"
+    - "Art. 305 CRE (Decreto Ejecutivo / COMEX: 0% arancel permanente)"
     - "Art. 258 CRE y Art. 42 LOREG (Resolución Pleno CGREG para Visa Técnica Verde)"
     - "Art. 298 CRE (Prohibición de preasignaciones; fondeo BDE/multilaterales y PGE plurianual)"
     - "Art. 396 CRE (Principio Contaminador-Pagador)"
@@ -756,7 +756,7 @@ estandarizacion_conductores_eficientes:
   incentivo_tributario_lorti_copci:
     reforma_lorti_art55_iva_pct: 0.0
     reforma_comex_arancel_pct: 0.0 # Expedido por Ejecutivo/COMEX (Art. 305 CRE)
-    clausula_sunset_anos: 5 # Caducidad automática al Año 5 (gasto tributario = 0 USD desde el Año 6)
+    vigencia: "permanente" # Recambio y crecimiento continuo de acometidas; costo fiscal ~4-7M vs ahorro 45-65M USD/año en pérdidas Joule
     umbral_calibre_exencion: "Exclusivamente cables aéreos multipolares de aluminio >= #4 AWG (Triplex, Cuádruplex, AAC/AAAC/ACSR, Concéntrico Antihurto INEN) y conectores bimetálicos; cobre excluido de exención fiscal para evitar desvío a construcción privada; alambrón de aluminio bajo cupo industrial MPCEIP/SENAE"
     tratamiento_calibres_menores: "Calibres #8, #10, #12, #14 AWG y cobre mantienen gravamen ordinario"
     ahorro_anual_tecnico_distribuidoras_usd: 55000000 # Rango: 45M a 65M USD/año
