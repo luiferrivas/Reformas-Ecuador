@@ -262,8 +262,8 @@ En ejercicio de las facultades legislativas consagradas en el artículo 120, num
 > La administración fiduciaria del BCE ejecutará la liquidación y desembolso diario y mensual de los fondos bajo el siguiente orden de prelación legal forzoso e inalterable:
 > 1. Pago íntegro por compra de energía en bloque y potencia firme despachada a favor de la CELEC EP y de los generadores privados habilitados;
 > 2. Pago de peajes de transmisión a favor de la Empresa Pública de Transmisión (Transelectric);
-> 3. Transferencia intangible de los excedentes y rubros de resiliencia destinados al Fondo FERRE; y,
-> 4. Transferencia del remanente para la cobertura del Valor Agregado de Distribución (VAD) y gastos operativos y administrativos eficientes de las empresas eléctricas distribuidoras.
+> 3. Transferencia intangible de los excedentes, rubros de resiliencia (0.01 USD/kWh) y del **setenta por ciento (70%) del margen regulatorio mínimo del 10%** destinado al Fondo FERRE —contabilizado como **Cargo Regulatorio de Reinversión de Capital en Fideicomiso Intangible** con subcuentas troncales (generación/transmisión) y regionales por área de concesión (EEQ, Centrosur, CNEL, etc.)—, blindado contra transferencias al Presupuesto General del Estado (MEF), reparto de dividendos municipales o erosión como utilidad distribuible en sociedades anónimas; y,
+> 4. Transferencia del remanente para la cobertura del Valor Agregado de Distribución (VAD), gastos operativos eficientes y el **treinta por ciento (30%) restante del margen regulatorio del 10%** como reserva de capital de trabajo, solvencia y repuestos críticos inmediatos en cada empresa operadora (CELEC EP y distribuidoras).
 >
 > Prohíbese a las empresas distribuidoras retener, pignorar o desviar fondos recaudados para el pago de gasto corriente propio o nómina antes de honrar las obligaciones de generación, transmisión y aportes al FERRE."
 

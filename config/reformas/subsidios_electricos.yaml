@@ -550,6 +550,9 @@ fideicomiso_maestro_recaudacion_bce:
     - "3. Transferencia intangible de excedentes y rubros de resiliencia (0.01 USD/kWh) al Fondo FERRE"
     - "4. Transferencia de remanente para VAD y costos operativos eficientes a empresas distribuidoras"
   prohibicion_expresa: "Prohibido a distribuidoras retener fondos para gasto corriente o nómina antes de honrar generación y transmisión"
+  asignacion_margen_minimo_10pct:
+    subcuentas_expansion_ferre_pct: 70.0 # 7 puntos: Cargo Regulatorio de Reinversión de Capital en Fideicomiso Intangible (subcuentas troncal + regional por área de concesión; blindado contra fuga al MEF, dividendos municipales y erosión IR/utilidades en S.A. como EEQ/Centrosur)
+    reserva_liquidez_y_repuestos_operadoras_pct: 30.0 # 3 puntos: Capital de trabajo y repuestos críticos inmediatos en CELEC EP y distribuidoras (ej. turbinas Daule-Peripa)
 
 # ------------------------------------------------------------------------------
 # 13. CAPPING REGULATORIO DE PÉRDIDAS DE DISTRIBUCIÓN EN EL VAD
