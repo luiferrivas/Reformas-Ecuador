@@ -6,9 +6,12 @@
 
 meta:
   proyecto: "reforma_subsidios_combustibles"
-  denominacion: "Ley Orgánica para la Eficiencia Energética en el Sector Acuícola, Sinceramiento Gradual del Gas Licuado de Petróleo, Prohibición de Crédito Fiscal de IVA en Combustibles, Capping a 5 Años de Compensaciones Vehiculares, Subsidio Directo a la Pesca Artesanal contra GDOs y Sendero Industrial"
-  version: "2.3.0"
-  fecha_actualizacion: "2026-12-06"
+  denominacion: "Ley Orgánica de Urgencia Económica Tributaria en Hidrocarburos y GNL + Paquete Escalonado de Decretos Ejecutivos de Combustibles"
+  arquitectura_juridica:
+    ley_urgencia_economica: "Proyecto_Ley_Subsidios_Combustibles.md (solo reserva legal tributaria: IVA combustibles Art. 66 LORTI, IVA 0% / ISD 0% 15a GNL, corresponsabilidad IR fletes y blindaje C2 rural)"
+    decretos_ejecutivos_y_comex: "Decretos_Ejecutivos_Combustibles.md (Art. 72 Ley de Hidrocarburos, Art. 147 y Art. 305 CRE: precios, senderos, CFEC, Open Access ARCH 90d y arancel 0% COMEX)"
+  version: "3.0.0"
+  fecha_actualizacion: "2026-12-07"
   estado: "Auditado Red Team (97% Confianza)"
 
 macroeconomia_deficit_pge:
