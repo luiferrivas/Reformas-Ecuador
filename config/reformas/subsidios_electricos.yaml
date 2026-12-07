@@ -104,28 +104,26 @@ umbrales_consumo:
     impacto_descarbonizacion: "Sustitución masiva de diésel vehicular importado sin descapitalizar al sector eléctrico"
 
   adultos_mayores_3ra_edad:
-    descripcion: "Focalización equitativa y capping del subsidio para adultos mayores (LOPAM Art. 14)"
+    descripcion: "Focalización constitucional equitativa para adultos mayores (LOPAM Art. 14 — Blindaje v4.0)"
     descuento_tarifa_pct: 50.0
-    limite_descuento_vital_kwh_mes: 50
-    costo_mensual_estimado_vital_usd: 2.68 # 50 kWh * 0.107 * 50%
-    filtro_socioeconomico_sri_iess: "Ingresos <= 4 SBU y patrimonio <= 500 SBU"
-    exclusion_consumo_suntuario_kwh_mes: 400 # Pierde descuento si el medidor supera 400 kWh/mes
-    tramo_residencial_ordinario_max_kwh_mes: 250
-    regla_exceso_250kwh: "costo_real_pleno_100pct"
+    limite_descuento_vital_kwh_mes: 100
+    costo_mensual_estimado_vital_usd: 5.35 # 100 kWh * 0.107 * 50%
+    filtro_socioeconomico_sri_iess: "Ingresos <= 2.5 SBU y patrimonio <= 500 SBU"
+    corte_abrupto_cliff: false # Descuento estrictamente marginal sobre primeros 100 kWh sin castigar hogares multigeneracionales
     limite_suministros_por_cedula: 1
     depuracion_automatica_registro_civil_sri: true
     compensacion_cero_mora_empresas_electricas: "Débito automático BCE sobre presupuesto MIES día 5 o crédito tributario automático SRI (empresa eléctrica cobra 100% de 0.107 USD/kWh)"
     ahorro_fiscal_estimado_anual_usd: 45000000
 
   personas_con_discapacidad_lod_art79:
-    descripcion: "Focalización equitativa y capping del subsidio para personas con discapacidad (reemplaza tope abusivo de 50% SBU en LOD Art. 79)"
+    descripcion: "Focalización constitucional equitativa para personas con discapacidad (LOD Art. 79 — Blindaje v4.0)"
     descuento_tarifa_pct: 50.0
-    limite_descuento_vital_kwh_mes: 50
-    limite_equipo_biomedico_msp_kwh_mes: 100 # Exclusivo con certificado MSP (oxígeno/diálisis domiciliaria)
-    filtro_socioeconomico_sri_iess: "Ingresos <= 4 SBU y patrimonio <= 500 SBU"
-    exclusion_consumo_suntuario_kwh_mes: 400 # Salvo acreditación biomédica MSP
+    limite_descuento_vital_kwh_mes: 100
+    interoperabilidad_automatica_msp_conadis: true # Discapacidad severa >=50% o equipamiento biomédico domiciliario
+    filtro_socioeconomico_sri_iess: "Ingresos <= 2.5 SBU y patrimonio <= 500 SBU"
+    corte_abrupto_cliff: false
     limite_suministros_por_cedula: 1
-    cruce_automatico: ["MSP", "Registro Civil", "SRI", "ARCONEL"]
+    cruce_automatico: ["MSP", "CONADIS", "Registro Civil", "SRI", "ARCONEL"]
     compensacion_cero_mora_empresas_electricas: "Débito automático BCE sobre presupuesto MIES o crédito tributario automático SRI"
     ahorro_fiscal_estimado_anual_usd: 30000000 # Rango: 25M a 40M USD/año
 
