@@ -470,7 +470,7 @@ transicion_industrial:
       iva_pct: 0.0 # Permanente (uso público y privado — elimina trampa crédito tributario por venta energía 0% IVA)
       arancel_comex_pct: 0.0 # Permanente vía Decreto Ejecutivo COMEX (Art. 305 CRE) para equipos no fabricados en el país y materias primas CIIU C2732 (cables terminados mantienen arancel vigente)
       isd_nacional_pct: 0.0 # 0% ISD en equipos, materias primas/maquinaria CIIU C2732 y servicios OEM (todo cable terminado importado mantiene 5% ISD)
-      isd_nacional_clausula_sunset_anos: 15
+      isd_nacional_clausula_sunset_anos: 15 # Aplica a bienes de capital generación/red y servicios OEM; materias primas/maquinaria CIIU C2732 es permanente mientras rija el ISD
       doble_deduccion_ir_100pct_derogada_art10_lorti: true
 
 # ------------------------------------------------------------------------------
