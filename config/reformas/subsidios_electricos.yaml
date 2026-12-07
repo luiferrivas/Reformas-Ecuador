@@ -92,7 +92,11 @@ umbrales_consumo:
     incluido_en_demanda_protegida_879_5_gwh: false
     demanda_estimada_gwh_mes: 35.0
     demanda_estimada_gwh_ano: 420.0
-    regimen_tarifario: "Costo Real Horario (TOU) + Margen de Crecimiento/Expansión (8-10% + 0.01 USD/kWh FERRE); sin tarifa plana ni subsidio de costo de oportunidad"
+    prioridad_orden_merito: 4
+    bess_obligatorio_plazo_meses: 24
+    consecuencia_sin_bess: "Pasa automáticamente a Bloque 5 — Tarifa No Protegida Plena (TOU completo con Pico 0.200-0.260 + FCC + FERRE)"
+    candado_anti_arbitraje: "BESS carga en Prioridad Valle A exclusivamente para autoconsumo de tracción/flota; prohibido inyectar/revender a la red pública"
+    regimen_tarifario: "Prioridad 4 (CON BESS obligatorio): Prioridad Valle A (~0.085-0.095 USD/kWh) + Llano eficiente (~0.115-0.130) + descarga propia en Pico; sin BESS pasa a No Protegido"
     tarifa_referencial_valle_con_margen_usd_kwh: 0.090 # Rango: 0.085 a 0.095 USD/kWh en Valle (23:00-06:00) y Solar (10:00-14:00)
     tarifa_referencial_llano_usd_kwh: 0.122 # Rango: 0.115 a 0.130 USD/kWh en media/alta tensión
     tarifa_referencial_pico_usd_kwh: 0.230 # Rango: 0.200 a 0.260 USD/kWh en pico (18:00-22:00)
@@ -185,12 +189,19 @@ umbrales_consumo:
     tarifa_referencial_mt_usd_kwh: "0.105 a 0.120 (cubre deuda hidro no amortizada + SNT + VAD MT + 10% margen)"
     tarifa_referencial_bt_usd_kwh: "0.130 a 0.145 (cubre deuda hidro no amortizada + SNT + VAD BT + 10% margen)"
     grupos_incluidos:
-      - "Escuelas, colegios privados/fiscomisionales y universidades públicas y privadas + institutos técnicos (25-35 GWh/mes)"
+      - "Escuelas, colegios y universidades (públicas o privadas) con autogeneración/PPA solar >= 30% de su consumo diurno (25-35 GWh/mes; 36m plazo adecuación públicas)"
       - "Red Complementaria de Salud: clínicas privadas generales, centros de diálisis, laboratorios clínicos y rehabilitación (20-30 GWh/mes; excluye estética)"
       - "Centros de cuidado infantil, asilos, albergues y fundaciones acreditadas MIES (5-8 GWh/mes)"
       - "Talleres artesanales y MIPYMES locales no exportadoras hasta 1,000 kWh/mes (60-80 GWh/mes; excluye grandes grupos económicos SRI)"
       - "Seguridad ciudadana y emergencias: Bomberos, Policía Nacional, ECU-911 y telecomunicaciones rurales críticas (10-15 GWh/mes)"
     cobertura_fisica_peor_sequia: "Bloque 1 (879.5) + Bloque 2 máx (168.0) = 1,047.5 GWh/mes < 1,220-1,240 GWh/mes de oferta hidro + renovable en peor estiaje histórico"
+
+  bloque_prioritario_3_educacion_sin_solar:
+    descripcion: "Escuelas, colegios y universidades (privadas o públicas vencido plazo 36m) que NO acrediten >= 30% de cobertura solar (Estratos 3 y 4: Hidro No Amortizada + Gas Local, 0% subsidio)"
+    subsidio_estatal_pct: 0.0
+    tarifa_referencial_mt_usd_kwh: "0.120 a 0.135"
+    tarifa_referencial_bt_usd_kwh: "0.145 a 0.160"
+    incentivo_migracion: "Ahorro de ~1.5 a 2.5 centavos/kWh al instalar solar o suscribir PPA solar >= 30% y subir a Prioridad 2"
 
   sectores_no_protegidos:
     descripcion: "Comercio de gran escala, agroexportación intensiva (camarón, banano, flores, cacao), gran minería metálica e hidrocarburos, manufacturas generales, banca y sector público"
@@ -377,8 +388,8 @@ modelo_tarifario:
     descripcion: "Cargo temporal durante estiajes severos por generación térmica de emergencia"
     bonificacion_ahorro:
       umbral_reduccion_consumo_pct: 10.0
-      exoneracion_fcc_pct: 100.0
-      mecanismo: "Si el abonado ahorra >= 10% vs su promedio histórico, no paga FCC"
+      exoneracion_fcc_max_pct: 50.0
+      mecanismo: "Si el abonado ahorra >= 10% vs promedio móvil 3 años por código CUEN (excluyendo nueva solar), rebaja máxima del 50% del FCC"
 
 # ------------------------------------------------------------------------------
 # 5. BLOQUES HORARIOS TIME-OF-USE (TOU)
@@ -391,7 +402,12 @@ tarifas_horarias_tou:
         - "23:00 - 06:00"
         - "10:00 - 14:00 (Ventana de radiación solar máxima)"
       costo_marginal_estimado_usd_kwh: 0.035
-      objetivo: "Aprovechar excedentes de agua nocturna y solar diurna; recarga de BESS y vehículos eléctricos"
+      objetivo: "Aprovechar excedentes de agua nocturna y solar diurna con asignación por prioridades A/B/C anti-saturación"
+      prioridades_acceso_valle:
+        valle_a: "Bombeo agua potable municipal, Transporte Público con BESS (Prioridad 4) y hogares AMI (climatización nocturna y VE domésticos)"
+        valle_b: "Bloques 1, 2 y 3 (panaderías nocturnas, agroindustria canasta básica, universidades/clínicas con BESS)"
+        valle_c: "Gran industria, minería y agroexportación (Precio Marginal Horario Real CENACE; sin tarifa fija 0.065)"
+      regla_corte_anti_deficit: "Al superar 80% del superávit limpio disponible o en estiaje, CENACE/ARCONEL desconecta en orden inverso (C -> B -> A)"
     llano:
       franjas:
         - "06:00 - 10:00"
