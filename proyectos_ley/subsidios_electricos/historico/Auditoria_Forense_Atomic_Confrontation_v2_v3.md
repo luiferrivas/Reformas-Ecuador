@@ -1,3 +1,20 @@
+# BITÁCORA FORENSE DE DECISIÓN Y DESCARTE (MANDAMIENTO 12 — `AGENTS.md`)
+
+> **Estado:** ARCHIVADO / SUPERADO POR VERSIÓN CANÓNICA **v4.1 BLINDADA**  
+> **Fecha de archivo:** 2026-12-06  
+> **Versión canónica vigente:**  
+> - [Decisiones_Correcciones_y_Retos_v4.md](file:///home/antigravity/luiferrivas/Reformas-Ecuador/proyectos_ley/subsidios_electricos/Decisiones_Correcciones_y_Retos_v4.md)  
+> - [Proyecto_Ley_Subsidios_Electricos_Ecuador.md](file:///home/antigravity/luiferrivas/Reformas-Ecuador/proyectos_ley/subsidios_electricos/Proyecto_Ley_Subsidios_Electricos_Ecuador.md)  
+> - [SUMMARY.md](file:///home/antigravity/luiferrivas/Reformas-Ecuador/proyectos_ley/subsidios_electricos/SUMMARY.md)
+>
+> **Causales Exactas de Archivo / Superación:**  
+> Este informe corresponde a una fotografía forense de versiones anteriores (v2/v3) cuyos supuestos fueron auditados y superados por la Doble Auditoría Adversarial (Constitucionalista Hostil + Estratega de Conflictividad Social v4.0/v4.1):
+> 1. Citaba tope LOPAM/LOD de `50 kWh/mes` (superado por `100 kWh/mes` marginal con filtro `<= 2.5 SBU` y sin *cliff* en 400 kWh para evitar inconstitucionalidad por regresividad Art. 11.8 CRE).
+> 2. Citaba depósito AMI universal de `Costo + 10%` (`1.68–1.99 USD/mes`) (superado por AMI voluntario `<= 200 kWh`, amortización sin cuota extra en recambios y depósito `100% costo reembolsable` en nuevos suministros).
+> 3. Citaba retención de tasas de Bomberos y prohibición de medidas cautelares a jueces constitucionales (superado por **Pago Automático Mensual Preventivo BCE** con ventana 15d + Simetría Fiscal, intangibilidad 100% de Bomberos, tope 30% a basura sobre mora nueva y vía contencioso-administrativa Art. 42.4 LOGJCC).
+
+---
+
 # 🏛️ AUDITORÍA FORENSE MULTI-AGENTE DE CONFRONTACIÓN ATÓMICA (KRONOS-AUDITOR-DOCUMENTOS)
 
 > **Proyecto de Ley Orgánica Reformatoria a la LOSPEE — Sector Eléctrico del Ecuador**  

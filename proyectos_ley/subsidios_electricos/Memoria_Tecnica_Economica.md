@@ -102,36 +102,19 @@ Esta propuesta legislativa resuelve estructuralmente estos tres problemas median
   - **Nivel 1 (hasta 500 kWh/mes):** Comercio minorista de alimentos (tiendas de víveres, micromercados barriales, fruterías).
   - **Nivel 2 (hasta 800 kWh/mes):** Panaderías artesanales con obrador, carnicerías con cuarto frío y centros comunitarios de acopio lechero rural. Con 800 kWh/mes, una panadería artesanal típica cubre entre el **80% y el 90%** de su requerimiento total a costo de energía barata, blindando el precio de los alimentos básicos de la mesa ecuatoriana contra la inflación.
 
-#### 2.3. Racionalización del Subsidio a la Tercera Edad (Adultos Mayores): Capping Vital de 50 kWh/mes y Blindaje Antifraude
+#### 2.3. Racionalización Constitucional del Subsidio a la Tercera Edad (LOPAM Art. 14) y Discapacidades (LOD Art. 79): Tope Vital de 100 kWh/mes y Filtro <= 2.5 SBU
 
 - **Diagnóstico del Fraude Histórico y Fuga Fiscal:**
-  La Ley Orgánica de las Personas Adultas Mayores (LOPAM), en su artículo 14, estableció históricamente una exoneración del 50% en las planillas de energía eléctrica para ciudadanos mayores de 65 años. Si bien la intención social original era proteger a los ancianos en condición de vulnerabilidad, la ausencia de un tope de consumo por kilovatio-hora convirtió este beneficio en una de las fuentes de distorsión y fraude más regresivas del sector eléctrico ecuatoriano:
-  1. **Mansiones y Fincas a Nombre de Adultos Mayores:** Familias de altos ingresos en sectores residenciales exclusivos (Samborondón, Cumbayá, Puembo) registraban medidores de residencias de 800 a 2,500 kWh/mes (con 6 aires acondicionados splits, saunas y piscinas temperadas) a nombre de abuelos o familiares ancianos, obteniendo un subsidio del 50% financiado por el Estado sobre consumos desmedidos y suntuarios.
-  2. **Medidores Múltiples y Fallecidos:** Se detectaron catastros con hasta 4 medidores registrados bajo una misma cédula de adulto mayor en diferentes cantones, así como suministros que mantuvieron activo el subsidio durante años tras el fallecimiento del titular por falta de cruce con el Registro Civil.
-  3. **Costo de la Fuga:** Esta fuga fiscal y distorsión comercial drenaba entre **$45.00 y $65.00 millones de USD anuales** a las empresas distribuidoras.
+  La Ley Orgánica de las Personas Adultas Mayores (LOPAM, Art. 14) y la Ley Orgánica de Discapacidades (LOD, Art. 79) otorgaron históricamente una exoneración del 50% en las planillas eléctricas sin filtro de ingresos ni límite de medidores, generando fugas de **45.00 a 65.00 millones de USD anuales** por propiedades de alto consumo (800 a 2,500 kWh/mes) registradas a nombre de familiares mayores, múltiples medidores por cédula y beneficiarios fallecidos.
 
-- **Estructura Técnica y Socialmente Justa por Tramos:**
-  La reforma introduce una fórmula en tres tramos que protege el consumo vital auténtico del adulto mayor y extingue el subsidio a la opulencia:
+- **Estructura Constitucional y Socialmente Justa por Tramos (Blindaje v4.0/v4.1):**
+  Para blindar la reforma contra demandas de regresividad (Art. 11.8 CRE) y proteger hogares multigeneracionales sin desfinanciar a las empresas eléctricas, rigen tres reglas estrictas: (a) **50% de descuento marginal sobre los primeros 100 kWh/mes** (sin guillotina ni *cliff* abrupto en 400 kWh); (b) **filtro socioeconómico automático** (`ingresos <= 2.5 SBU` y patrimonio `<= 500 SBU`, **1 solo medidor nacional por cédula**, cruce mensual SRI/IESS/Registro Civil/MSP-CONADIS); y (c) **cero pérdida para empresas eléctricas**, que cobran el 100% de `0.107 USD/kWh` vía **débito automático BCE sobre el presupuesto del MIES el día 5 de cada mes** (o crédito tributario automático SRI).
 
-  ```
-  +-------------------------------------------------------------------------------------------------------+
-  |              ESTRUCTURA TARIFARIA RACIONALIZADA PARA ADULTOS MAYORES (3RA EDAD)                       |
-  +--------------------------------+----------------------------+-----------------------------------------+
-  | TRAMO DE CONSUMO MENSUAL       | TRATAMIENTO TARIFARIO      | VALOR ESTIMADO Y JUSTIFICACIÓN          |
-  +--------------------------------+----------------------------+-----------------------------------------+
-  | **Tramo 1: 0 a 50 kWh/mes**    | 50% de Descuento sobre     | **~$2.35 USD / mes**                    |
-  | (Consumo Vital de Subsistencia)| Tarifa Base de Subsistencia| Cubre iluminación LED, radio/TV y       |
-  |                                |                            | refrigerador pequeño eficiente.         |
-  +--------------------------------+----------------------------+-----------------------------------------+
-  | **Tramo 2: 51 a 250 kWh/mes**  | Tarifa Preferencial        | **~9.5 ¢USD / kWh**                     |
-  | (Confort Familiar Ordinario)   | Residencial Ordinaria      | Tarifa familiar protegida sin descuento |
-  |                                | (Piso Regulado)            | extra del 50%, sin costo real suntuario.|
-  +--------------------------------+----------------------------+-----------------------------------------+
-  | **Tramo 3: Más de 250 kWh/mes**| 100% Tarifa a Costo Real   | **18.0 a 22.0 ¢USD / kWh (+ FCC)**      |
-  | (Consumo Suntuario / Exceso)   | Pleno del Servicio         | Se liquida a costo real pleno sin       |
-  |                                |                            | ningún subsidio estatal.                |
-  +--------------------------------+----------------------------+-----------------------------------------+
-  ```
+| Tramo de Consumo Mensual | Tratamiento Tarifario | Valor Estimado y Justificación |
+| :--- | :--- | :--- |
+| **Tramo 1: 0 a 100 kWh/mes** *(Vital, ingresos <= 2.5 SBU)* | 50% de Descuento Marginal sobre Piso Auditado | **5.35 USD/mes** (`0.0535 USD/kWh` usuario; el 50% restante lo compensa MIES/BCE día 5). |
+| **Tramo 2: 101 a 200/250 kWh/mes** *(Bloque Familiar)* | Tarifa Preferencial Residencial Ordinaria | **0.107 USD/kWh** (piso auditado con reposición + 10% margen; FCC = 0.00 en mes normal). |
+| **Tramo 3: Más de 200/250 kWh/mes** *(Excedente)* | Tarifa a Costo Real Pleno BT (con transición 12m en 201–350 kWh) | **0.140 a 0.180 USD/kWh** en normal (+ TOU y FCC en estiaje; acceso a Valle nocturna AMI `~0.065`). |
 
 - **Mecánica Matemática de Liquidación:**
   Para un adulto mayor con un consumo real, la facturación mensual responde a:
@@ -196,12 +179,12 @@ Menor Costo                                                                     
   - **Costo Real de la Generación Térmica a Diésel:** El costo nivelado de generar electricidad con diésel importado asciende a **35.0 a 42.0 centavos de dólar por kilovatio-hora ($0.35 a $0.42 USD/kWh)**. Este costo incluye: precio del combustible a paridad de importación internacional (marcador WTI), flete marítimo especializado en barcazas de doble casco desde Guayaquil, trasvase seguro en puerto, almacenamiento insular y mantenimiento electromecánico de grupos electrógenos.
   - **Costo de las Renovables Locales (Eólica y Solar + BESS):** Los parques eólicos de San Cristóbal y Baltra, junto con las centrales solares fotovoltaicas y sistemas de baterías BESS en Santa Cruz e Isabela, generan energía limpia a un costo de **8.0 a 14.0 ¢USD/kWh**.
 
-- **Estructura Tarifaria Insular Sincera y Justa (v3.0 Blindada — Detalle en `Transitoria_Especial_Galapagos.md`):**
+- **Estructura Tarifaria Insular Sincera y Justa (v4.0 Blindada — Detalle en `Transitoria_Especial_Galapagos.md`):**
   1. **Bloque Vital Residencial Insular (200 kWh/mes marginal; 250 kWh/mes con inducción verificada):** Asignación prioritaria de energía renovable local con **1 solo medidor subsidiado por unidad habitacional verificada** (cruce CGREG + Registro Civil + Catastro Municipal, bloqueando Airbnb informales y fraccionamiento familiar). Excedentes de familias/inquilinos sin techo propio cubribles vía **Solar Comunitario de ELECGALÁPAGOS** (~0.160–0.180 USD/kWh, sin subsidio estatal).
   2. **Pesca Artesanal:** Hasta **500 kWh/mes** exclusivos para cadena de frío/congeladores con permiso **PARMA** activo y registro de desembarques de los últimos 6 meses.
   3. **Consumo Excedente y Sector Turístico Comercial:** Paga el **100% del Costo Marginal Térmico Paramétrico Real** (fórmula trimestral ARCONEL indexada a **WTI** + flete marítimo por isla; referencia base **0.380 USD/kWh**, rango 0.350 a 0.420 USD/kWh; referencia comparativa Brent +2.50 a +4.50 USD/bbl).
 
-#### 3.2.1. Transición Diferenciada por Isla (v3.0 Blindada), Microrred Centralizada y Financiamiento de Mercado
+#### 3.2.1. Transición Diferenciada por Isla (v4.0 Blindada), Microrred Centralizada y Financiamiento de Mercado
 
 1. **Transición Diferenciada por Isla y Régimen de 3 Hitos:**
    - **Santa Cruz y San Cristóbal (24 meses — 4 semestres del 25%):** Quienes **no firmen** compromiso solar pagan desde el Día 1 **0.170 USD/kWh** (S1) -> **0.240 USD/kWh** (S2) -> **0.310 USD/kWh** (S3) -> **Costo Marginal Térmico Paramétrico Real** (ref. 0.380 USD/kWh).
@@ -329,16 +312,16 @@ Una auditoría macroeconómica rigurosa exige transparentar los subsidios indire
 +---------------------------------------------+-----------------------------+---------------------------+
 | COMPONENTE DEL SUBSIDIO                     | CONDICIÓN HIDROLÓGICA NORMAL| CRISIS DE ESTIAJE SEVERO  |
 +---------------------------------------------+-----------------------------+---------------------------+
-| 1. Déficit Tarifario Directo Reconocido     | $550.00 M USD / año         | $700.00 M USD / año       |
+| 1. Déficit Tarifario Directo Reconocido     | 550.00 M USD / año         | 700.00 M USD / año       |
 |    (Brecha tarifa media 9.5¢ vs costo 14.5¢)|                             |                           |
-| 2. Subsidio Oculto en Combustibles Térmicos | $450.00 M USD / año         | $1,150.00 M USD / año     |
+| 2. Subsidio Oculto en Combustibles Térmicos | 450.00 M USD / año         | 1,150.00 M USD / año     |
 |    (Absorbido en pérdidas de Petroecuador)  |                             |                           |
-| 3. Subsidio en Importaciones de Emergencia  | $50.00 M USD / año          | $350.00 M USD / año       |
+| 3. Subsidio en Importaciones de Emergencia  | 50.00 M USD / año          | 350.00 M USD / año       |
 |    (Comprada a Colombia a 28¢, vendida a 9¢)|                             |                           |
-| 4. Pérdidas No Técnicas (Hurto de Energía)  | $200.00 M USD / año         | $350.00 M USD / año       |
+| 4. Pérdidas No Técnicas (Hurto de Energía)  | 200.00 M USD / año         | 350.00 M USD / año       |
 |    (Energía inyectada no facturada en CNEL) |                             |                           |
 +---------------------------------------------+-----------------------------+---------------------------+
-| **GRAN TOTAL SUBSIDIO REAL INTEGRAL**       | **$1,250.00 M USD / año**   | **$2,550.00 M USD / año** |
+| **GRAN TOTAL SUBSIDIO REAL INTEGRAL**       | **1,250.00 M USD / año**   | **2,550.00 M USD / año** |
 +---------------------------------------------+-----------------------------+---------------------------+
 ```
 
@@ -357,13 +340,13 @@ Al obligar a que las generadoras térmicas paguen el 100% del combustible a prec
 +-----------------------------------------------------------------------+-------------------------------+
 | CONCEPTO / FLUJO FINANCIERO                                           | IMPACTO FISCAL ANUAL (USD)    |
 +-----------------------------------------------------------------------+-------------------------------+
-| Ahorro por venta de combustibles a precio real WTI (Petroecuador)     | +$700.00 a +$1,150.00 M USD   |
-| Ahorro por traslado de importaciones internacionales al FCC           | +$150.00 a +$350.00 M USD     |
-| Recaudación adicional neta por tarifa a costo real pleno              | +$1,500.00 a +$1,750.00 M USD |
-| Racionalización de Subsidio a Tercera Edad (Capping 50 kWh en 1 med.) | +$45.00 M USD                 |
-| Mecanismos Quirúrgicos Anti-Fraude (Playa, Macro-Hurto, Redes Lujo)   | +$210.00 a +$280.00 M USD     |
+| Ahorro por venta de combustibles a precio real WTI (Petroecuador)     | +700.00 a +1,150.00 M USD   |
+| Ahorro por traslado de importaciones internacionales al FCC           | +150.00 a +350.00 M USD     |
+| Recaudación adicional neta por tarifa a costo real pleno              | +1,500.00 a +1,750.00 M USD |
+| Racionalización de Subsidio a Tercera Edad (Focalización 100 kWh <=2.5 SBU) | +45.00 M USD                 |
+| Mecanismos Quirúrgicos Anti-Fraude (Playa, Macro-Hurto, Redes Lujo)   | +210.00 a +280.00 M USD     |
 +-----------------------------------------------------------------------+-------------------------------+
-| **LIBERACIÓN TOTAL DE RECURSOS PARA EL ESTADO (AHORRO + RECAUDACIÓN)**| **+$2,605.00 a +$3,575.00 M** |
+| **LIBERACIÓN TOTAL DE RECURSOS PARA EL ESTADO (AHORRO + RECAUDACIÓN)**| **+2,605.00 a +3,575.00 M** |
 +-----------------------------------------------------------------------+-------------------------------+
 ```
 
@@ -380,16 +363,16 @@ Para contrastar el modelo teórico con la realidad económica de los últimos tr
 | COMPONENTE DEL SUBSIDIO O DÉFICIT           | EJERCICIO 2023    | EJERCICIO 2024    | PROYECCIÓN 2025 |
 |                                             | (Valores en USD)  | (Crisis Estiaje)  | (Presupuestado) |
 +---------------------------------------------+-------------------+-------------------+-----------------+
-| 1. Subsidio Combustibles Térmicos WTI       | $580.00 M USD     | $1,280.00 M USD   | $920.00 M USD   |
+| 1. Subsidio Combustibles Térmicos WTI       | 580.00 M USD     | 1,280.00 M USD   | 920.00 M USD   |
 |    (Diésel No. 2, Fuel Oil y Gas Natural)   | (130M gal diésel) | (240M gal diésel) | (Estiaje medio) |
-| 2. Déficit Tarifario Operativo              | $890.00 M USD     | $1,520.00 M USD   | $1,420.00 M USD |
+| 2. Déficit Tarifario Operativo              | 890.00 M USD     | 1,520.00 M USD   | 1,420.00 M USD |
 |    (Brecha costo real vs. tarifa cobrada)   | (CELEC y Dist.)   | (Térmica 30¢/kWh) | (Sin reforma)   |
-| 3. Importaciones Colombia / Generación Barcaza| $210.00 M USD   | $380.00 M USD     | $260.00 M USD   |
+| 3. Importaciones Colombia / Generación Barcaza| 210.00 M USD   | 380.00 M USD     | 260.00 M USD   |
 |    (Karpowership, Soenergy y contratos emer)| (Tarifas 30-40¢)  | (Punta crítica)   | (Contratos)     |
-| 4. Pérdidas No Técnicas (Macro-Hurto Redes) | $260.00 M USD     | $310.00 M USD     | $280.00 M USD   |
-| 5. Fuga Subsidio Tercera Edad (Fraude LOPAM)| $42.00 M USD      | $45.00 M USD      | $45.00 M USD    |
+| 4. Pérdidas No Técnicas (Macro-Hurto Redes) | 260.00 M USD     | 310.00 M USD     | 280.00 M USD   |
+| 5. Fuga Subsidio Tercera Edad (Fraude LOPAM)| 42.00 M USD      | 45.00 M USD      | 45.00 M USD    |
 +---------------------------------------------+-------------------+-------------------+-----------------+
-| **TOTAL SUBSIDIOS DIRECTOS E INDIRECTOS**   | **$1,982.00 M**   | **$3,535.00 M**   | **$2,925.00 M** |
+| **TOTAL SUBSIDIOS DIRECTOS E INDIRECTOS**   | **1,982.00 M**   | **3,535.00 M**   | **2,925.00 M** |
 | Impacto sobre el PIB Nacional (%)           | **1.9% del PIB**  | **3.4% del PIB**  | **2.8% del PIB**|
 +---------------------------------------------+-------------------+-------------------+-----------------+
 ```
@@ -410,14 +393,14 @@ A fin de responder con exactitud cuánto falta para extinguir la totalidad del d
 | VARIABLE FISCAL / MACROECONÓMICA            | EJERCICIO 2023    | EJERCICIO 2024    | PROYECCIÓN 2025             |
 |                                             | (Cifras Reales)   | (Crisis Estiaje)  | (Presupuesto sin Reforma)   |
 +---------------------------------------------+-------------------+-------------------+-----------------------------+
-| 1. Déficit Global Presupuesto Estado (PGE)  | -$5,450.00 M USD  | -$4,500.00 M USD  | -$3,950.00 M USD            |
+| 1. Déficit Global Presupuesto Estado (PGE)  | -5,450.00 M USD  | -4,500.00 M USD  | -3,950.00 M USD            |
 |    (% del PIB Nacional)                     | (-4.8% del PIB)   | (-3.9% del PIB)   | (-3.3% del PIB)             |
-| 2. Subsidios y Déficit Sector Eléctrico     | +$1,982.00 M USD  | +$3,535.00 M USD  | +$2,925.00 M USD            |
+| 2. Subsidios y Déficit Sector Eléctrico     | +1,982.00 M USD  | +3,535.00 M USD  | +2,925.00 M USD            |
 |    (Combustibles, déficit tarifas, barcaza) | (Liberable 100%)  | (Liberable 100%)  | (Liberable 100%)            |
 +---------------------------------------------+-------------------+-------------------+-----------------------------+
 | **COBERTURA DEL DÉFICIT POR REFORMA (%)**   | **36.4% CUBIERTO**| **78.5% CUBIERTO**| **74.1% CUBIERTO**          |
 +---------------------------------------------+-------------------+-------------------+-----------------------------+
-| **BRECHA FISCAL REMANENTE PARA DÉFICIT CERO**| **-$3,468.00 M** | **-$965.00 M USD**| **-$1,025.00 M USD**        |
+| **BRECHA FISCAL REMANENTE PARA DÉFICIT CERO**| **-3,468.00 M** | **-965.00 M USD**| **-1,025.00 M USD**        |
 | (% del PIB Remanente)                       | (-3.1% del PIB)   | (-0.8% del PIB)   | (-0.8% del PIB)             |
 +---------------------------------------------+-------------------+-------------------+-----------------------------+
 ```
@@ -515,14 +498,14 @@ A fin de profundizar el saneamiento del sector sin tocar el bolsillo de los hoga
 | MECANISMO / SECTOR AUDITADO                 | IMPACTO FISCAL ANUAL (USD)    | IMPACTO EN HOGARES      |
 |                                             |                               | VULNERABLES             |
 +---------------------------------------------+-------------------------------+-------------------------+
-| 1. Exclusión de Segundas Residencias        | +$35.00 M USD / año           | CERO (Solo grava        |
+| 1. Exclusión de Segundas Residencias        | +35.00 M USD / año           | CERO (Solo grava        |
 |    (Departamentos de playa y veraneo)       |                               | segundas propiedades)   |
-| 2. Auditoría Forense a Macro-Hurto          | +$150.00 a +$220.00 M USD/año | CERO (Detecta           |
+| 2. Auditoría Forense a Macro-Hurto          | +150.00 a +220.00 M USD/año | CERO (Detecta           |
 |    (Piladoras, haciendas y granjas cripto)  |                               | fraude agroindustrial)  |
-| 3. Costeo de Red en Urbanizaciones de Lujo  | +$25.00 M USD / año           | CERO (Financiado por    |
+| 3. Costeo de Red en Urbanizaciones de Lujo  | +25.00 M USD / año           | CERO (Financiado por    |
 |    (Samborondón, Cumbayá, Vía a la Costa)   |                               | promotores privados)    |
 +---------------------------------------------+-------------------------------+-------------------------+
-| TOTAL RECURSOS QUIRÚRGICOS RECUPERADOS      | +$210.00 a +$280.00 M USD     | 100% PROTEGIDOS         |
+| TOTAL RECURSOS QUIRÚRGICOS RECUPERADOS      | +210.00 a +280.00 M USD     | 100% PROTEGIDOS         |
 +---------------------------------------------+-------------------------------+-------------------------+
 ```
 
@@ -711,14 +694,14 @@ La CFN (segundo piso + garantía parcial FOGAPE) y BanEcuador dispondrán de lí
 
 ### 7. MODELADO DE ELASTICIDAD PRECIO, CONFORT TÉRMICO Y EFECTO SUSTITUCIÓN (COSTA Y SIERRA)
 
-#### 7.1. Elasticidad Precio y Confort Suntuario: Aire Acondicionado (Costa) vs. Calefacción y Duchas Resistivas (Sierra)
+#### 7.1. Elasticidad Precio y Consumo Excedente de Confort Térmico: Aire Acondicionado (Costa) vs. Calefacción y Duchas Resistivas (Sierra)
 La respuesta del consumo residencial ante un sinceramiento tarifario o ante el incremento estacional por sequía (Factor de Contingencia Climática, $FCC = +0.02\text{ USD/kWh}$) no es homogénea, pero activa una potente elasticidad de sustitución tanto en la Costa cálida como en la Sierra fría:
 
 ```
 +-------------------------------------------------------------------------------------------------------+
 |                    COMPORTAMIENTO DE ELASTICIDAD Y EFECTO SUSTITUCIÓN EN COSTA Y SIERRA               |
 +------------------------+-------------------+----------------------------+-----------------------------+
-| REGIÓN / ESTRATO       | EQUIPO SUNTUARIO  | REACCIÓN ANTE SEÑAL DE     | IMPACTO EN EL SISTEMA       |
+| REGIÓN / ESTRATO       | EQUIPO INTENSIVO  | REACCIÓN ANTE SEÑAL DE     | IMPACTO EN EL SISTEMA       |
 |                        | DE ALTO CONSUMO   | PRECIO EN SEQUÍA (+2 ¢/kWh)| ELÉCTRICO NACIONAL          |
 +------------------------+-------------------+----------------------------+-----------------------------+
 | **Costa (Clima Cálido)**| Aire Acondicionado| **Sustitución Eficiente:** | Descongestiona el pico      |
@@ -753,7 +736,7 @@ En las provincias del Litoral (Guayas, Manabí, El Oro, Los Ríos, Santa Elena),
 | Costo mensual a Tarifa Real Plena  |                             |                                    |
 | con Recargo Sequía (20.5 ¢USD/kWh) | 59.04 USD / mes             | 2.95 USD / mes                     |
 | Costo dentro del Bloque Base       |                             |                                    |
-| (piso tarifario base ~9.5 ¢/kWh)   | N/A (Excede umbral de 250k) | 1.37 USD / mes                     |
+| (piso tarifario auditado 0.107 USD/kWh)   | N/A (Excede umbral de 250k) | 1.37 USD / mes                     |
 +------------------------------------+-----------------------------+------------------------------------+
 | AHORRO ENERGÉTICO Y MONETARIO      | Reducción del 95% en consumo y 56.09 USD de ahorro mensual        |
 +------------------------------------+------------------------------------------------------------------+
@@ -814,7 +797,7 @@ Existe una sinergia meteorológica crucial en el Ecuador:
 
 ---
 
-### 9. TARIFAS HORARIAS DINÁMICAS (TIME-OF-USE), MEDICIÓN INTELIGENTE (AMI) Y RÉGIMEN DE GARANTÍA AUTOFINANCIADA (COSTO + 10%)
+### 9. TARIFAS HORARIAS DINÁMICAS (TIME-OF-USE), MEDICIÓN INTELIGENTE (AMI) Y RÉGIMEN DE GARANTÍA REEMBOLSABLE (v4.0)
 
 #### 9.1. La Curva de Carga Horaria y el Aplanamiento del Pico Nacional
 La demanda eléctrica en el Ecuador experimenta tres fases horarias claramente diferenciadas durante el ciclo diario de 24 horas:
@@ -835,85 +818,31 @@ Para que el usuario pueda facturar con tarifas horarias y aprovechar el net mete
 - Comunicación bidireccional mediante radiofrecuencia o celular (GPRS/LTE/PLC).
 - Detección instantánea de fraudes, manipulaciones y pérdidas no técnicas.
 
-#### 9.3. Modelo Económico del Depósito de Garantía: Costo + 10%
-Históricamente, en el Ecuador la provisión de medidores por parte de las distribuidoras ha sido ineficiente, con escasez recurrente de inventarios, trámites que demoraban más de un año y pérdidas patrimoniales al considerarse el medidor como un gasto absorbido por la empresa pública.
+#### 9.3. Modelo Económico del Medidor Inteligente AMI (Blindaje v4.0: Voluntario <= 200 kWh y Depósito 100% Costo Reembolsable)
+Históricamente, en el Ecuador la provisión de medidores ha sufrido escasez crónica de inventarios y demoras superiores a un año. En la arquitectura **v4.0/v4.1**, se elimina cualquier cobro compulsivo a familias de bajo consumo:
+- **Voluntario para Hogares `<= 200 kWh/mes` con Medidor Funcional:** Ningún hogar con consumo básico está obligado a cambiar su medidor ni a pagar cuotas adicionales.
+- **Recambios por Conveniencia de la Distribuidora (Sin Cuota Extra):** Cuando la distribuidora sustituye un medidor funcional por conveniencia operativa, lo amortiza manteniendo temporalmente el cargo de comercialización en `1.414 USD/mes` (usando los `0.51 USD/mes` de ahorro en lectura manual) sin cobrar cuotas extra ni derogar la Ley Orgánica de Defensa del Consumidor.
+- **Nuevos Suministros o Solicitud Voluntaria (Tarifa Valle `~0.065 USD/kWh`):** Rige un **Depósito de Garantía Patrimonial Reembolsable** equivalente al **100% del costo de adquisición a escala** (`55.00 a 65.00 USD`, diferido a 36 meses sin intereses = `1.53 a 1.81 USD/mes`, **100% reembolsable** al cierre del contrato). Los costos operativos de telemetría/siniestralidad se reconocen en el VAD regulado, sin recargo sobre el depósito.
 
-Frente a la alternativa de un recargo del 5%, la modelación económica demuestra que **un recargo del diez por ciento (10%) sobre los costos eficientes es técnicamente superior y financiero-sostenible**:
+| Componente / Concepto | Valor Monetario Estimado | Propósito Técnico |
+| :--- | :--- | :--- |
+| Costo de compra consolidada a escala (AMI bidireccional) | 55.00 a 65.00 USD | Equipo de telemetría homologado |
+| **Depósito de Garantía Reembolsable (100% Costo, solo nuevos/voluntarios)** | **55.00 a 65.00 USD** | Saldo patrimonial 100% reembolsable al usuario |
+| **Financiamiento social diferido a 36 meses sin intereses** | **1.53 a 1.81 USD/mes** | Cuota opcional solo en nuevos suministros o solicitud voluntaria |
 
-```
-+-------------------------------------------------------------------------------------------------------+
-|                    ESTRUCTURA ECONÓMICA DEL MEDIDOR INTELIGENTE AUTOFINANCIADO                        |
-+--------------------------------------------+-----------------------------+----------------------------+
-| COMPONENTE / CONCEPTO                      | VALOR MONETARIO ESTIMADO    | PROPÓSITO TÉCNICO          |
-+--------------------------------------------+-----------------------------+----------------------------+
-| Costo de compra consolidada a escala       | $55.00 a $65.00 USD         | Medidor inteligente AMI    |
-| (Importación masiva CELEC/Distribuidoras)  |                             | bidireccional homologado   |
-| Recargo operativo de garantía (+10%)       | $5.50 a $6.50 USD           | Cobertura y fondo de stock |
-+--------------------------------------------+-----------------------------+----------------------------+
-| **DEPÓSITO DE GARANTÍA TOTAL AL USUARIO**  | **$60.50 a $71.50 USD**     | Saldo patrimonial abonado  |
-+--------------------------------------------+-----------------------------+----------------------------+
-| **Financiamiento social diferido**         | **$1.68 a $1.98 USD / mes** | Diferido a 36 meses        |
-| (Cuota fija en planilla mensual de luz)    |                             | sin intereses              |
-+--------------------------------------------+-----------------------------+----------------------------+
-```
-
-- **Por qué el 10% es la cifra óptima frente al 5%:**
-  1. **Absorción del Costo Financiero del Diferimiento (36 meses):** En el Ecuador, la tasa de interés activa referencial bordea el 9% a 11% anual. Al conceder financiamiento a 3 años sin intereses para los abonados humildes, la distribuidora inmoviliza capital de trabajo. Un 5% quedaba corto; el 10% compensa el costo de oportunidad del dinero.
-  2. **Cobertura por Siniestralidad y Mortalidad Técnica (Rayos y Sobretensión):** En el clima tropical y húmedo del Ecuador (Costa y Amazonía), las descargas atmosféricas y fallas de red provocan una tasa de mortalidad técnica del 2% al 3% anual en componentes electrónicos de telemetría. El 10% cubre este seguro de reposición sin pedir dinero al Presupuesto General del Estado.
-  3. **Stock Permanente y Cero Burocracia:** El remanente nutre un fondo rotativo que financia bodegaje, calibración del laboratorio técnico y custodia para que nunca más falte un medidor en ninguna agencia cantonal.
-  4. **Universalidad (Inclusión sin Exclusión):** Con una cuota mensual de apenas **$1.68 a $1.98 USD al mes**, ninguna familia queda excluida del servicio formal.
-
-#### 9.4. Viabilidad Jurídica: Cómo Sortear la Prohibición Histórica de Cobro de Medidores
-- **El Obstáculo Jurídico Previo:** En el Ecuador existía la noción jurídica y reglamentaria (en resoluciones previas de ARCONEL y en interpretaciones de la Ley Orgánica de Defensa del Consumidor, Art. 40) de que las empresas de servicios públicos domiciliarios no pueden cobrar al usuario por la instalación de equipos indispensables para la medición del servicio.
-- **La Solución en la Ley Orgánica Reformatoria:**
-  1. **Principio de Jerarquía Normativa (Lex Posterior y Lex Specialis):** Este proyecto tiene rango de **Ley Orgánica**, jerárquicamente superior a la Ley del Consumidor (que es ordinaria en materia de servicios públicos regulados por ley especial) y a las resoluciones de ARCONEL. La ley incorpora una **derogatoria expresa** de cualquier prohibición previa.
-  2. **Naturaleza Jurídica de "Depósito de Garantía Patrimonial" (No Venta Forzosa):** La ley no estructura el mecanismo como una venta mercantil forzosa, sino como un **depósito de garantía por custodia del bien público**. Si el usuario cancela su contrato y entrega el medidor operativo, **recibe el 100% de su dinero de vuelta**, o puede traspasarlo al nuevo propietario del predio. Esto blinda la norma contra cualquier demanda de inconstitucionalidad.
+#### 9.4. Viabilidad Jurídica: Respeto a la Ley de Defensa del Consumidor
+Al establecer el carácter voluntario para hogares `<= 200 kWh/mes`, la amortización interna en recambios por conveniencia de la distribuidora y la figura de depósito 100% reembolsable (no venta mercantil) para nuevos suministros, la reforma **respeta íntegramente la Ley Orgánica de Defensa del Consumidor (Art. 40)** y queda blindada ante la Corte Constitucional.
 
 #### 9.5. Sostenibilidad Financiera: Prohibición de Servicio a Pérdida y Descuento del 2% por Pronto Pago
-- **Finanzas Sanas para Invertir:** El sector eléctrico no puede operar a pérdida ni a ganancia mínima. La ley fija un **margen operativo de rentabilidad y reinversión del sector no inferior al diez por ciento (10%)** en los pliegos tarifarios, garantizando que CELEC y las distribuidoras tengan fondos para repuestos y expansión.
-- **Estrategia de Liquidez Acelerada (Descuento del 2% por Pronto Pago):**
-  - Se concede un **descuento del 2% en la planilla** si el abonado paga dentro de los primeros 5 días hábiles o mediante débito automático bancario.
-  - **Rentabilidad Financiera de la Medida:** A la empresa distribuidora le cuesta mucho más la cartera vencida, el costo del capital de trabajo y el costo operativo de enviar cuadrillas de corte y reconexión que otorgar un 2% de descuento comercial. La recaudación masiva en los primeros 5 días del mes inyecta liquidez líquida inmediata para pagar a generadores y evitar paradas por falta de combustible.
+- **Finanzas Sanas para Invertir (0% Fuga IR/Utilidades):** La ley fija un **margen operativo de rentabilidad y reinversión del sector no inferior al diez por ciento (10%)** (70% Reserva Obligatoria de Reinversión en el patrimonio de cada empresa concesionaria — con 0% IR por Art. 9.2 LORTI / Art. 41 LOEP y 0% utilidades laborales por Art. 328 inciso final CRE en empresas con >50% participación estatal — y 30% liquidez/repuestos críticos).
+- **Estrategia de Liquidez Acelerada (Descuento del 2% por Pronto Pago):** Descuento del 2% en la planilla por pago dentro de los primeros 5 días hábiles o débito bancario automático.
 
-#### 9.6. Régimen Coercitivo contra la Morosidad Pública y Extinción Forzosa de Deudas: ¿Por qué no solo cortar o embargar cuentas?
-Uno de los mayores drenajes de liquidez histórica en el sector eléctrico ecuatoriano ha sido la cartera incobrable del sector público (municipios, empresas públicas y ministerios). Históricamente, las herramientas ordinarias fracasaban por dos trampas estructurales:
-1. **La Trampa Constitucional del Corte Total:** Si la eléctrica corta el suministro general a un municipio, apaga las estaciones de bombeo de agua potable o plantas de tratamiento de aguas servidas. En menos de 4 horas, un juez constitucional otorga una Acción de Protección con Medida Cautelar por vulneración al derecho humano al agua (Art. 12 CRE) y ordena la reconexión bajo amenaza de destitución del gerente eléctrico.
-2. **La Trampa del Juicio Coactivo y Embargo de Cuentas Públicas:** Conforme al Art. 165 del COPLAFIP, los recursos del Presupuesto General del Estado y del Modelo de Equidad Territorial en el Banco Central del Ecuador (BCE) son legalmente inembargables para coactivas ordinarias entre entidades públicas, entrampando el cobro en el Tribunal Contencioso Administrativo durante 5 a 10 años.
-
-**La Solución Estructural de 4 Vías Implementada en la Ley:**
-```
-                           ESQUEMA COERCITIVO DE COBRO AL SECTOR PÚBLICO
-                                          ┌──────────────┐
-                                          │ Mora Pública │
-                                          └──────┬───────┘
-                                                 │
-                      ┌──────────────────────────┴──────────────────────────┐
-                      ▼                                                     ▼
-           [30 Días de Incumplimiento]                           [60 Días de Incumplimiento]
-                      │                                                     │
-                      ▼                                                     ▼
-         ┌─────────────────────────┐                           ┌─────────────────────────┐
-         │ Corte Remoto Quirúrgico │                           │ Retención y Compensación│
-         │ (Medición AMI)          │                           │ de Tasas Municipales    │
-         │ - Palacios Municipales  │                           │ (Aseo y Bomberos)       │
-         │ - Sedes Administrativas │                           └────────────┬────────────┘
-         │ - Estadios y Piletas    │                                        │
-         │ (Cero medidas cautelares│                               ¿Deuda no cubierta?
-         │  para burocracia)       │                                        │
-         └─────────────────────────┘                           ┌────────────┴────────────┐
-                                                               ▼                         ▼
-                                                    ┌────────────────────┐    ┌────────────────────┐
-                                                    │ Débito Automático  │    │ Responsabilidad    │
-                                                    │ MEF / Banco Central│    │ Solidaria y        │
-                                                    │ (Descuento de la   │    │ Destitución por la │
-                                                    │  alícuota fiscal)  │    │ Contraloría        │
-                                                    └────────────────────┘    └────────────────────┘
-```
-
-1. **Retención Líquida Directa de Tasas (Compensación de Obligaciones):** La distribuidora ya recauda en efectivo las tasas de aseo y bomberos de la ciudadanía. La ley establece la compensación forzosa automática: la eléctrica no transfiere ese dinero al GAD moroso hasta saldar al 100% las facturas eléctricas vencidas (>60 días).
-2. **Corte Remoto Quirúrgico a Cargas No Esenciales:** Se prohíbe cortar salas de cuidados intensivos o bombeo de agua, pero se ejecuta el corte remoto inmediato mediante tecnología AMI al Palacio Municipal, oficinas de tránsito, complejos deportivos y luminarias ornamentales. La ley prohíbe taxativamente a jueces constitucionales otorgar medidas cautelares a dependencias burocráticas morosas.
-3. **Débito Automático en Fuente del MEF y Banco Central:** Si las tasas retenidas no cubren la deuda, el MEF y el BCE debitan de oficio los valores de las alícuotas del Modelo de Equidad Territorial o del presupuesto institucional del ministerio deudor, transfiriéndolos a la distribuidora en 5 días hábiles.
-4. **Sanción de Destitución Inmediata y Juicio de Cuentas:** La autoridad y el director financiero que no presupuesten o no paguen la luz incurren en responsabilidad civil solidaria y causal de destitución automática por la Contraloría General del Estado.
+#### 9.6. Pago Automático Mensual Preventivo BCE para GADs y Régimen Coercitivo con Debido Proceso (v4.1)
+Para erradicar la cartera incobrable municipal sin violar la autonomía de los GADs (Arts. 238/270 CRE), el debido proceso (Art. 76 CRE) ni confiscar fondos bomberiles, la reforma v4.1 implementa cinco mecanismos coordinados:
+1. **Pago Automático Mensual Preventivo desde el BCE (Reforma COPLAFIP Art. 165 y COOTAD):** Todo GAD activa un **Convenio de Débito Automático Mensual de Servicios Básicos Estratégicos** sobre su cuenta en el BCE (precedente BDE) para cubrir su consumo propio (edificios, plantas de agua potable e instalaciones municipales), con **ventana de verificación/objeción de 15 días calendario** (Art. 76 CRE).
+2. **Cláusula de Simetría Fiscal, Intangibilidad de Bomberos y Tope 30% en Tasa de Basura:** Si el MEF tiene atrasos en asignaciones MET con el GAD, **queda prohibido debitar liquidez propia del municipio o retener sus tasas**; el BCE ejecuta un **cruce contable neto automático** contra la deuda del MEF. **La contribución bomberil es 100% intangible** (0% retención). Solo por mora nueva corriente >60 días y con saldo en firme podrá retenerse hasta un **tope máximo del 30% de la tasa de basura** (con 90 días para convenios a 36–60 meses sobre mora histórica).
+3. **Corte Remoto Quirúrgico con Garantía de Debido Proceso:** Prohibido cortar hospitales, agua potable, bomberos y seguridad ciudadana. El corte remoto a dependencias administrativas no esenciales requiere **aviso previo de 5 días hábiles** y se bloquea ante reclamo administrativo pendiente (previo pago del monto no controvertido). Las disputas tarifarias se sustancian en la **vía contencioso-administrativa (Art. 42 num. 4 LOGJCC)**, sin restringir medidas cautelares constitucionales.
+4. **Conciliación BCE (30 días) y Responsabilidad Administrativa/Civil (LOCGE / COOTAD):** Para saldos controvertidos, agotada la conciliación de 30 días con resolución firme de ARCONEL (título ejecutivo), el BCE compensa saldos no comprometidos a gasto social. La mora culposa >60 días obliga a examen especial de la Contraloría (LOCGE) y remisión al órgano competente del COOTAD para autoridades de elección popular.
 
 ---
 
@@ -1002,9 +931,9 @@ Para transformar el sector eléctrico de un sistema crónicamente quebrado a uno
 +---------------------------------------------+-----------------------------+---------------------------+
 | ESCENARIO DE APLICACIÓN                     | ENERGÍA FACTURABLE ANUAL    | RECAUDACIÓN NETA ANUAL    |
 +---------------------------------------------+-----------------------------+---------------------------+
-| **Escenario A: Tarifa General Universal**   | 28,000 GWh / año            | **$280.00 M USD / año**   |
+| **Escenario A: Tarifa General Universal**   | 28,000 GWh / año            | **280.00 M USD / año**   |
 | (Aplica a toda la energía facturada)        | (28,000,000,000 kWh)        |                           |
-| **Escenario B: Modulado y Progresivo**      | 19,250 GWh / año            | **$192.50 M USD / año**   |
+| **Escenario B: Modulado y Progresivo**      | 19,250 GWh / año            | **192.50 M USD / año**   |
 | (Exonera los 250 kWh base y aplica a resto) | (19,250,000,000 kWh)        |                           |
 +---------------------------------------------+-----------------------------+---------------------------+
 ```
@@ -1119,7 +1048,7 @@ A fin de erradicar de forma definitiva los problemas de racionamiento, déficit 
     - Durante el pico nocturno (18:00 a 22:00), el agua se descarga por gravedad turbinando a máxima capacidad para inyectar entre **300 y 500 MW de potencia de punta 100% limpia a costo de combustible cero**.
   - *Eficiencia del Ciclo:* Presenta una eficiencia de ciclo completo (Round-Trip Efficiency) del **76% al 80%**, con una vida útil superior a 50 años (muy superior a las baterías químicas de litio que degradan en 10-12 años), resolviendo estructuralmente el pico nocturno de demanda sin quemar diésel fósil.
 
-#### 12.8. Estandarización de Conductores Eléctricos Eficientes (#6 AWG vs #8 AWG) y Exención Tributaria/Arancelaria (0% IVA y 0% Arancel para Calibre >= #6 AWG)
+#### 12.8. Estandarización de Conductores Eléctricos Eficientes (Aluminio #4 AWG Bifásico / Cobre #6 AWG + Conectores Bimetálicos) y Exención Fiscal (0% IVA LORTI y 0% Arancel COMEX Art. 305 CRE)
 
 - **Diagnóstico Termodinámico de las Pérdidas Técnicas en Redes de Distribución y Acometidas:**
   En las redes de distribución de baja tensión (120/240 V) y acometidas domiciliarias de las empresas distribuidoras (particularmente CNEL EP), una porción sustancial de las pérdidas técnicas de distribución (que representan del 8% al 10% de la energía inyectada) ocurre por disipación térmica irreversible por Efecto Joule en conductores de sección insuficiente.
@@ -1158,7 +1087,7 @@ $$\Delta P_{\text{pérdidas}} = 1 - \frac{R_{\text{\#6}}}{R_{\text{\#8}}} = 1 - 
 
 - **El Detonante Fiscal: Exención de IVA (0%) y Arancel (0%) para Calibre #6 AWG o Superior:**
   Para forzar que el mercado desplace completamente al conductor #8 AWG sin necesidad de inspecciones policiales:
-  1. La reforma exonera de IVA (tarifa 0%) y aranceles de importación (0%) a todos los cables de calibre igual o superior a #6 AWG (sección transversal mayor o igual a 13.30 mm²), manteniendo gravado con 15% de IVA y aranceles a los conductores de calibres más delgados (#8, #10, #12, #14).
+  1. La reforma exonera de IVA (0% en LORTI Art. 55) y dispone al Ejecutivo/COMEX (Art. 305 CRE) fijar 0% de arancel a conductores de aluminio (`>= #6 AWG`, priorizando **Aluminio `#4 AWG`** de `21.15 mm²`, `1.34 ohm/km` y `~1.83 USD/m` en acometidas bifásicas 220V con conectores bimetálicos) y cobre `>= #6 AWG`, manteniendo gravado con 15% de IVA y aranceles a calibres delgados (`#8, #10, #12, #14`).
   2. Al eliminar el 15% de IVA y los aranceles, el precio de venta al público del cable #6 AWG disminuye entre un 18% y 22%, haciendo que adquirir un cable #6 AWG sea económicamente igual o más barato que un #8 AWG.
   3. Instaladores eléctricos, contratistas y distribuidoras adoptan el #6 AWG como estándar universal por pura conveniencia económica, eliminando de raíz las acometidas subdimensionadas.
   4. **Impacto Económico Agregado:** Ahorro proyectado de **45.00 a 65.00 M USD anuales** en reducción de pérdidas técnicas en baja tensión en CNEL EP y distribuidoras, con mayor estabilidad de voltaje para los electrodomésticos de los usuarios.
@@ -1184,12 +1113,12 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 |    (70% harina local / 30% exportación)| (1.5 GWh/mes)  | (Plana subv.)| (Desagregada) | (Solo exp.)| EXTERNO     |
 | 5. Agroexportadora Camaronera (100%)   | 350,000 kWh    | 28,700 USD   | 39,200 USD    | +36.6%     | COSTO REAL  |
 |    (120 hectáreas electrificadas MT)   | (350 MWh/mes)  | (Subvencion.)| (Costo real MT| (Ahorra vs.| EN DIVISAS  |
-|                                        |                |              | diésel $23.8k)| diésel)    |             |
+|                                        |                |              | diésel 23.8k)| diésel)    |             |
 | 6. Gran Minería Metálica (Mirador)     | 45,000,000 kWh | 3,150,000 USD| 6,750,000 USD | +114.3%    | RENTA       |
-|    (62 MW continuos en 230 kV)         | (45 GWh/mes)   | (7.0 ¢/kWh)  | (15.0 ¢ en AT)| (+$43.2M/a)| EXTRACTIVA  |
+|    (62 MW continuos en 230 kV)         | (45 GWh/mes)   | (7.0 ¢/kWh)  | (15.0 ¢ en AT)| (+43.2M/a)| EXTRACTIVA  |
 | 7. Adulto Mayor Vulnerable (1 medidor) | 48 kWh/mes     | 2.28 USD     | 2.28 USD      | +0.0%      | VITAL       |
 | 8. Mansión con Fraude 3ra Edad         | 450 kWh/mes    | 21.38 USD    | 58.38 USD     | +173.1%    | FIN AL      |
-|    (Sauna, piscina, aire acondicionado)| (450 kWh/mes)  | (Fraude LOPAM| (Fin de trampa| (+$37/mes) | FRAUDE      |
+|    (Sauna, piscina, aire acondicionado)| (450 kWh/mes)  | (Fraude LOPAM| (Fin de trampa| (+37/mes) | FRAUDE      |
 | 9. Agua Potable y Saneamiento (GAD)    | 450,000 kWh    | 36,900 USD   | 35,100 USD    | -4.9%      | PRIORITARIO |
 |    (Bombeo cantonal y cloración MT)    | (450 MWh/mes)  | (8.2 ¢/kWh)  | (7.8 ¢ hidro) | (Débito)   | CERO MORA   |
 | 10. Junta Riego Campesino Comunitario  | 25,000 kWh     | 1,950 USD    | 1,875 USD     | -3.8%      | SOBERANÍA   |
@@ -1230,7 +1159,7 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 7. **Caso 7: Adulto Mayor Vulnerable (48 kWh/mes):**
    - *Comportamiento:* Mantiene su 50% de descuento vital íntegro en su único medidor residencial registrado ante el Registro Civil, pagando 2.28 USD/mes.
 
-8. **Caso 8: Mansión Suntuaria con Fraude de 3era Edad (450 kWh/mes):**
+8. **Caso 8: Residencia de Alto Consumo con Uso Indebido de 3era Edad (450 kWh/mes):**
    - *Comportamiento:* Residencia de alto estrato con sauna, piscina y climatización.
    - *Liquidación:* 0-50 kWh a descuento vital (2.38 USD); 51-250 kWh a tarifa ordinaria (19.00 USD); 251-450 kWh a costo real pleno (37.00 USD). Factura final: 58.38 USD/mes (+173.1% de incremento), eliminando el abuso histórico de la Ley del Anciano.
 
@@ -1262,8 +1191,8 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 1. **Equidad Social Genuina y Ampliada:** Se garantiza a las familias ecuatorianas la energía más barata del país hasta 250 kWh/mes a nivel nacional, a los alimentos populares (hasta 500 kWh en tiendas y 800 kWh en panaderías artesanales), a la agroindustria de alimentos internos (~85 GWh/mes a 7.5 ¢/kWh), a los adultos mayores (50% de descuento vital hasta 50 kWh/mes en 1 solo medidor nacional), a los hospitales públicos de la RPIS y a las escuelas y colegios fiscales, con un piso tarifario legal que protege las finanzas de las distribuidoras.
 2. **Responsabilidad Fiscal y Finanzas Sanas:** Al cobrar tarifa a costo real pleno a la gran industria, agroexportación, minería y consumos suntuarios, erradicar los subsidios al combustible térmico en Petroecuador y activar los mecanismos anti-fraude, el Estado recupera entre **$2,605 y $3,575 millones de USD anuales** (2.7% a 3.4% del PIB), saneando de raíz el déficit fiscal nacional sin recurrir a endeudamiento externo.
 3. **Erradicación de Subsidios Cruzados y Justicia Productiva:** Se prohíben las sobretasas artificiales a la industria; cada segmento responde a su costo real de servicio (*Cost-of-Service*), demostrándose que los bloques protegidos se autofinancian con la hidroelectricidad amortizada del Estado sin gravar al sector productivo.
-4. **Descarbonización Insular Acelerada en Galápagos (v3.0 Blindada):** Bajo el amparo de los Arts. 135, 258, 298 y 396 de la CRE y la LOREG, cobrar el Costo Marginal Térmico Paramétrico Real (referencia base 0.380 USD/kWh, indexado trimestralmente a WTI + flete marítimo) al turismo y consumos excedentes, mientras ELECGALÁPAGOS despliega BESS Grid-Forming centralizados y Solar Comunitario (vía BDE + multilaterales), permite que el sector privado instale fotovoltaica inteligente IEEE 1547 (~1,250 USD/kW) con flujo de caja neto positivo desde el Mes 1 bajo sinceramiento de préstamos a tasa verde de mercado (8.5%–9.5% CFN + FOGAPE; Payback Crudo ~5.5 años y Acelerado ~3.0–3.5 años; con gestión opcional de fondeo concesional externo de banca ecologista/multilateral hacia ~5% financiado por terceros), logrando la transición limpia sin subsidios estatales ecuatorianos de tasa ni combustibles fósiles.
-5. **Modernización Tecnológica Universal y No Gratuita:** El esquema de medidores inteligentes con depósito de garantía (Costo + 10%) financiado a 36 meses (~$1.80/mes) asegura la universalización de la medición formal, erradica tomas clandestinas y permite tarifas horarias sin desfinanciar a las empresas distribuidoras.
+4. **Descarbonización Insular Acelerada en Galápagos (v4.0 Blindada):** Bajo el amparo de los Arts. 135, 258, 298 y 396 de la CRE y la LOREG, cobrar el Costo Marginal Térmico Paramétrico Real (referencia base 0.380 USD/kWh, indexado trimestralmente a WTI + flete marítimo) al turismo y consumos excedentes, mientras ELECGALÁPAGOS despliega BESS Grid-Forming centralizados y Solar Comunitario (vía BDE + multilaterales), permite que el sector privado instale fotovoltaica inteligente IEEE 1547 (~1,250 USD/kW) con flujo de caja neto positivo desde el Mes 1 bajo sinceramiento de préstamos a tasa verde de mercado (8.5%–9.5% CFN + FOGAPE; Payback Crudo ~5.5 años y Acelerado ~3.0–3.5 años; con gestión opcional de fondeo concesional externo de banca ecologista/multilateral hacia ~5% financiado por terceros), logrando la transición limpia sin subsidios estatales ecuatorianos de tasa ni combustibles fósiles.
+5. **Modernización Tecnológica Universal y No Gratuita:** El esquema de medidores inteligentes voluntarios (`<= 200 kWh`), amortizados en recambios y con depósito 100% costo reembolsable en nuevos suministros (~$1.80/mes) asegura la universalización de la medición formal, erradica tomas clandestinas y permite tarifas horarias sin desfinanciar a las empresas distribuidoras.
 6. **Ganancias Mínimas y Solución Estructural Continua:** La inclusión del margen regulado del 10% y el rubro de resiliencia de hasta 1 centavo/kWh ($0.01 USD/kWh) canalizado al FERRE genera entre $190 y $280 millones anuales en liquidez para mantenimiento de plantas y baterías BESS, acabando definitivamente con los apagones.
 
 ---

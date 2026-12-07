@@ -104,7 +104,7 @@ En lugar de endeudarse en un cambio masivo apresurado de todo el parque a la vez
 1. **Fase 0 — Censo, Regulación y Blindaje (Meses 1 a 6):**
    - Promulgación LOSPEE + Reformatorias Orgánicas (LOREG, LORTI Art. 135 CRE, COMEX).
    - Censo nacional de medidores existentes (clasificación 4 categorías) y activación de AMI ya instalados.
-   - Habilitación estatal Galápagos v3.0 (plazo perentorio 180 días: cruce CGREG/Registro Civil/Catastro, Mapa Digital, CTTEI).
+   - Habilitación estatal Galápagos v4.0 Blindada (condición suspensiva de 180 días: cruce CGREG/Registro Civil/Catastro, Mapa Digital, Solar Comunitario, CFN/FOGAPE, CTTEI coordinador).
    - Emisión de pliegos ARCONEL: piso residencial auditado `0.107 USD/kWh` (reposición + pérdidas en cascada + servicios auxiliares + 10% operativo), SAPG cuota fija territorial, norma técnica LED Heavy-Duty (prohibiendo compras de sodio/mercurio) y Comercialización dual (`1.414` / `~0.90 USD/mes`).
 2. **Fase 1 — Infraestructura Crítica y Eficiencia Rápida (Meses 6 a 18):**
    - Arranque de reposición por falla con LED Heavy-Duty en barrios, cambio prioritario en avenidas 250–400W y estandarización obligatoria de conductores (`#4 AWG` aluminio bifásico 220V / `#6 AWG` cobre + conectores bimetálicos, 0% IVA/arancel).

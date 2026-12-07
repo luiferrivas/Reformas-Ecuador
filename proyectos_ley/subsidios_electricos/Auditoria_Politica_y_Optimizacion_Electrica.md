@@ -138,21 +138,20 @@ Los GADs municipales, empresas de agua potable y hospitales públicos adeudan m�
 #### C. Veredicto de Viabilidad
 * **Débito Centralizado Unilateral:** **TOTALMENTE INVIABLE E INCONSTITUCIONAL.**
 
-#### D. La Adaptación Realista ("El Cómo Sí: Esquema Coercitivo de 4 Vías")
-Para cobrar de manera 100% efectiva sin incurrir en suspensiones ilegales de agua potable ni quedar entrampados en juicios coactivos interminables de 10 años, la reforma articula un **Protocolo Coercitivo de 4 Vías Inviolables**:
+#### D. La Adaptación Realista ("El Cómo Sí: Pago Automático Mensual BCE + Simetría Fiscal v4.1")
+Para cobrar de manera 100% efectiva sin violar la autonomía financiera de los GADs (Arts. 238/270 CRE), el debido proceso (Art. 76 CRE) ni confiscar fondos de Bomberos, la reforma v4.1 articula un **Protocolo Preventivo y Coercitivo Blindado**:
 
-1. **Compensación y Retención Líquida de Tasas Municipales (Inmediata y Directa):**
-   * Las empresas eléctricas distribuidoras ya recaudan en la planilla la **Tasa de Recolección de Basura / Aseo de Calles** y la contribución de Bomberos a favor de los municipios.
-   * La ley reforma de raíz el régimen: **Las distribuidoras retienen de oficio el 100% de los valores recaudados por la tasa de basura y bomberos hasta cubrir las planillas eléctricas vencidas de más de 60 días de alumbrado público y dependencias municipales**, entregando al municipio únicamente el remanente si existiere. La distribuidora se cobra directamente con la liquidez que ya tiene en su propia caja recaudadora, sin depender de autorizaciones judiciales.
-2. **Corte Remoto Quirúrgico a Cargas No Esenciales (a los 30 días de mora):**
-   * Con el despliegue de telemetría y medidores inteligentes (AMI), se prohíbe cortar salas de cuidados intensivos, quirófanos o estaciones de bombeo de agua potable residencial (blindando a la empresa contra jueces constitucionales), pero **se ejecuta el corte remoto inmediato al Palacio Municipal, dependencias administrativas, edificios de ministerios deudores, estadios, coliseos y luminarias decorativas**.
-   * La ley prohíbe expresamente a jueces constitucionales dictar medidas cautelares o acciones de protección a favor de sedes burocráticas morosas.
-3. **Débito Automático Forzoso en el Ministerio de Finanzas (MEF) y Banco Central (BCE) (a los 60 días):**
-   * En caso de que la retención de tasas de aseo no cubra el monto adeudado (ej. municipios con deudas masivas de bombeo), la ley faculta a la distribuidora a ordenar el débito automático sobre las alícuotas mensuales del Modelo de Equidad Territorial del GAD o del presupuesto del ministerio moroso, transfiriendo los fondos en un plazo máximo de 5 días hábiles a la cuenta de la distribuidora.
-4. **Responsabilidad Solidaria, Destitución y Proceso Penal:**
-   * La máxima autoridad y el Director Financiero de la entidad deudora responderán con su patrimonio por intereses de mora e incurrirán en falta gravísima causal de destitución automática por la Contraloría General del Estado, eliminando el incentivo político de no pagar la luz.
+1. **Pago Automático Mensual Preventivo desde el BCE (Reforma COPLAFIP Art. 165 y COOTAD):**
+   * Siguiendo el precedente operativo del BDE, todo GAD activa un **Convenio de Débito Automático Mensual de Servicios Básicos Estratégicos** sobre su cuenta en el BCE para cubrir su consumo propio (edificios, plantas de agua potable e instalaciones municipales), con **ventana de verificación/objeción de 15 días calendario** (Art. 76 CRE) antes del débito automático.
+2. **Cláusula de Simetría Fiscal, Intangibilidad de Bomberos y Tope 30% en Tasa de Basura:**
+   * Si el MEF mantiene atrasos en asignaciones MET con el municipio, **queda prohibido debitar liquidez propia del GAD o retener sus tasas**; el BCE ejecuta un **cruce contable neto automático** contra la deuda del MEF.
+   * **La contribución bomberil es 100% intangible** (0% retención). Solo ante mora nueva corriente >60 días y con saldo en firme podrá retenerse hasta un **tope máximo del 30% de la tasa de recolección de basura** (otorgándose 90 días para convenios a 36–60 meses sobre mora histórica).
+3. **Corte Remoto Quirúrgico con Garantía de Debido Proceso (30 días + aviso 5 días):**
+   * Con medidores AMI se prohíbe cortar hospitales, agua potable, bomberos y seguridad ciudadana. El corte remoto a sedes administrativas no esenciales exige **aviso fehaciente con 5 días hábiles de antelación** y no procede si hay reclamo administrativo pendiente sobre el monto impugnado (previo pago del saldo no controvertido). Las controversias tarifarias se tramitan en la **vía contencioso-administrativa (Art. 42 num. 4 LOGJCC)**, sin restringir facultades de jueces constitucionales.
+4. **Conciliación BCE (30 días) y Responsabilidad Administrativa/Civil (LOCGE / COOTAD):**
+   * Agotada la conciliación de 30 días con resolución firme de ARCONEL (título ejecutivo), el BCE compensa saldos no comprometidos a gasto social. La mora culposa >60 días activa examen especial de la Contraloría (LOCGE) y remisión al órgano competente del COOTAD para autoridades electas.
 5. **Bloqueo de Cupo de Endeudamiento en el BDE:**
-   * El Banco de Desarrollo del Ecuador (BDE) no podrá desembolsar créditos a municipios en mora eléctrica no saneada mediante convenio de pago con retención garantizada.
+   * El Banco de Desarrollo del Ecuador (BDE) no podrá desembolsar créditos a municipios en mora eléctrica no saneada mediante convenio de pago vigente.
 
 ---
 
@@ -232,46 +231,29 @@ Instalación de macro-medidores inteligentes en los transformadores de distribuc
 
 ---
 
-### 9. Régimen Legal de Medidores: ¿Por qué Costo + 10% y Cómo Superar la Prohibición de Cobro?
+### 9. Régimen Legal de Medidores AMI (v4.0): Voluntario `<= 200 kWh`, Sin Cuota Extra en Recambios y Depósito 100% Costo Reembolsable
 
 #### A. El Dilema Legal en Ecuador
-En el marco normativo ordinario y resolutivo previo (como resoluciones de la extinta CONELEC/ARCONEL y en interpretaciones del Art. 40 de la Ley Orgánica de Defensa del Consumidor), se ha sostenido que las empresas de servicios públicos domiciliarios deben proveer los medidores sin costo directo para el usuario.
-* **La consecuencia catastrófica:** Como el Estado supuestamente debía regalarlos y no tenía presupuesto, **las distribuidoras simplemente se quedaron sin medidores**. Miles de ecuatorianos esperan hasta dos años para un medidor, recurren a sobornos a inspectores o se conectan ilegalmente. "Lo gratuito terminó siendo inexistente".
+En el marco normativo ordinario (Art. 40 de la Ley Orgánica de Defensa del Consumidor), las distribuidoras no deben trasladar cobros arbitrarios por recambio de equipos funcionales. Históricamente, al no existir fondeo claro, las distribuidoras se quedaron sin stock de medidores y miles de usuarios esperaron meses para legalizarse.
 
-#### B. Las Formas Legales de Resolverlo Definitivamente
-
-1. **Derogatoria Expresa por Jerarquía de Ley Orgánica:**
-   * La Ley de Defensa del Consumidor es una ley ordinaria general. La **LOSPEE es una Ley Orgánica Especial**. Por el principio constitucional de jerarquía normativa (*lex posterior derogat priori* y *lex specialis derogat generali*), la nueva Ley Orgánica reforma de raíz el sistema y deroga expresamente cualquier prohibición de cobro de equipos de medición.
-2. **Figura Jurídica de "Depósito de Garantía Patrimonial Reembolsable":**
-   * Legalmente no se configura como una "venta mercantil forzosa de un aparato", sino como un **depósito de garantía por comodato y custodia de un equipo tecnológico público**.
-   * El depósito es del usuario: si se muda o entrega el medidor operativo, **se le devuelve el 100% del dinero**. Esto blinda la ley ante la Corte Constitucional contra alegatos de "cobro indebido".
-
-#### C. ¿Por qué el 10% sobre Costos es Muy Superior al 5%?
-El recargo del **10%** responde a tres realidades operativas ineludibles:
-1. **Costo Financiero del Crédito a 36 Meses:** Financiar a 3 años sin intereses para familias de bajos recursos inmoviliza capital a una tasa de descuento país del 9-10% anual. Un recargo del 5% generaría pérdidas financieras a la empresa; el 10% equilibra el valor presente neto del dinero.
-2. **Mortalidad Técnica por Rayos y Variaciones de Voltaje:** En la Costa y Amazonía, las descargas atmosféricas y fallas de transformadores queman entre el 2% y 3% anual de los módulos electrónicos de telemetría. El 10% crea un seguro técnico de reposición.
-3. **Fondo Rotativo de Stock Permanente:** Asegura que en cada cantón del país existan medidores en bodega para entrega en 48 horas.
-* **Costo para el abonado:** Un medidor de \$60 USD con el 10% (\$66 USD) financiado a 36 meses representa apenas **\$1.83 USD mensuales en la planilla**. Una cifra insignificante frente al beneficio de tener luz legal, segura y sin multas.
+#### B. La Solución Blindada en v4.0 (Sin Derogar Defensa del Consumidor)
+1. **Voluntario para Hogares `<= 200 kWh/mes` con Medidor Funcional:** Ningún hogar de bajo consumo está obligado a pagar cuota extra por cambio de medidor.
+2. **Amortización Sin Cuota Extra en Recambios por Conveniencia de la Distribuidora:** Cuando la distribuidora reemplaza un medidor funcional por conveniencia operativa, lo amortiza manteniendo el cargo de comercialización en `1.414 USD/mes` durante el repago (usando los `0.51 USD/mes` de ahorro en lectura manual) sin cobrar cuotas adicionales.
+3. **Depósito de Garantía Patrimonial Reembolsable (100% Costo) en Nuevos Suministros o Solicitud Voluntaria:** Para acometidas nuevas o usuarios que soliciten AMI para acceder a Tarifa Valle (`~0.065 USD/kWh`), el depósito equivale al **100% del costo de adquisición (`55–65 USD`, diferido a 36 meses sin intereses = `1.53–1.81 USD/mes`)**, **100% reembolsable** al cancelar el contrato; los costos operativos de telemetría/siniestralidad se reconocen en el VAD regulado (sin recargo sobre el depósito ni derogatoria de la Ley de Defensa del Consumidor).
 
 ---
 
 ## IV. BLOQUE DE TARIFAS, SUBSIDIOS Y REALISMO POLÍTICO
 
-### 10. Racionalización del Subsidio a la Tercera Edad: Capping Vital a 50 kWh/mes y Desmontaje de la Demagogia
+### 10. Racionalización Constitucional del Subsidio a la Tercera Edad (LOPAM Art. 14) y Discapacidades (LOD Art. 79)
 
 #### A. Diagnóstico Político y Fraude Social
-La tarifa de adultos mayores consagrada en la LOPAM (Art. 14) otorga un 50% de descuento. Al no haber tenido un tope de kilovatios-hora, grupos de altos ingresos aprendieron a evadir tarifas residenciales suntuarias:
-* Se registraban mansiones y fincas de recreo con consumos de 1,500 a 2,500 kWh/mes a nombre del abuelo o abuela.
-* Se detectaron casos de personas con 3 o 4 medidores subsidiados simultáneamente o medidores a nombre de personas fallecidas.
-* Esta distorsión le cuesta al Estado entre **$45 y $65 millones de USD anuales**.
+La tarifa de adultos mayores (LOPAM Art. 14) y personas con discapacidad (LOD Art. 79) otorga un 50% de descuento. Al no tener filtro de ingresos ni límite de medidores, se registraban propiedades de alto consumo (800 a 2,500 kWh/mes), múltiples medidores por cédula o cuentas de personas fallecidas, drenando entre **45 y 65 millones de USD anuales**.
 
-#### B. Auditoría de Resistencia Política
-* **El Riesgo Demagógico:** La oposición política y activistas acusarán al gobierno de *"quitarle la luz a los viejitos"*.
-* **El Blindaje Comunicacional ("El Cómo Sí"):**
-  1. **Narrativa de Justicia:** *"El 50% de descuento se mantiene 100% intocable para el consumo vital del adulto mayor humilde (hasta 50 kWh/mes, pagando apenas \$2.35 USD al mes)"*.
-  2. **Tramos Protectores:** De 51 a 250 kWh/mes no se le cobra tarifa de lujo, sino la tarifa residencial familiar ordinaria protegida.
-  3. **Ataque Frontal al Fraude:** *"Lo que se acaba es el subsidio del 50% a la piscina temperada, al sauna y a los 6 aires acondicionados que los nietos ricos ponían a nombre de la abuela"*.
-  4. **Cruce Digital Automático:** La interconexión obligatoria con el Registro Civil elimina las intermediaciones discrecionales y extingue el beneficio de oficio ante defunción.
+#### B. Blindaje Constitucional y Comunicacional (v4.0)
+1. **Protección Vital Ampliada (`100 kWh/mes` marginal) sin Regresividad (Art. 11.8 CRE):** El 50% de descuento se mantiene intocable sobre los primeros **100 kWh/mes** (el usuario paga `5.35 USD/mes` a tarifa `0.107 USD/kWh`, sin guillotina ni *cliff* abrupto en 400 kWh para no castigar hogares multigeneracionales).
+2. **Filtro Socioeconómico Automático (`<= 2.5 SBU`):** Interoperabilidad mensual con SRI/IESS/Registro Civil/MSP-CONADIS (`ingresos <= 2.5 SBU`, patrimonio `<= 500 SBU`, **1 solo medidor nacional por cédula** y baja automática por defunción).
+3. **Cero Pérdida para Empresas Eléctricas:** Las distribuidoras facturan y cobran el 100% del costo real (`0.107 USD/kWh`) mediante **débito automático BCE sobre el presupuesto del MIES el día 5 de cada mes** (o crédito tributario automático SRI si hay atraso).
 
 ---
 
@@ -284,29 +266,22 @@ Históricamente, para maquillar las pérdidas por hurto de CNEL y las tarifas po
 #### B. Auditoría de Choque y Alianzas
 * **Apoyo Gremial Total:** Las Cámaras de Industrias, Comercio y Pequeña Empresa respaldan unánimemente la prohibición legal de subsidios cruzados.
 * **La Falsa Objeción:** Los sectores populistas afirman que eliminar el subsidio cruzado obligará a triplicar la tarifa residencial.
-* **El Argumento Técnico Irrefutable:** El bloque de subsistencia residencial (hasta 250 kWh/mes) está físicamente respaldado por la hidroelectricidad amortizada del Estado (1.5 a 3.5 ¢USD/kWh). A la tarifa piso regulada (~9.5 ¢USD/kWh), **el consumo residencial cubre con creces sus costos de generación y distribución y genera un margen del 8% a 10% para la distribuidora**. No requiere ni un solo centavo de subsidio de la industria. Cada sector paga su costo de servicio real (*Cost-of-Service*).
+* **El Argumento Técnico Irrefutable:** El bloque vital residencial (hasta 200/250 kWh/mes) está físicamente respaldado por la hidroelectricidad amortizada del Estado (`0.030–0.038 USD/kWh` incluyendo reposición). A la tarifa piso auditada (**`0.107 USD/kWh`** = `0.0972 × 1.10`, Comercialización fija y SAPG estratificado aparte), **el consumo residencial cubre el 100% de sus costos reales en cascada y genera un margen neto del 10% para reinversión** (0% IR y 0% utilidades laborales por Art. 328 CRE y Art. 41 LOEP). No requiere ni un solo centavo de subsidio de la industria. Cada sector paga su costo de servicio real (*Cost-of-Service*).
 
 ---
 
-### 12. Régimen Insular Galápagos: Constitucionalidad, Principio Contaminador-Pagador y Paridad de Red Hotelera
+### 12. Régimen Insular Galápagos (v4.0 Blindada): Constitucionalidad, Condición Suspensiva 180d y Paridad de Red
 
 #### A. ¿Es legal y constitucional la figura en Galápagos?
-* **Viabilidad Constitucional:** **100% BLINDADA.**
-  * El **Art. 258 de la CRE** subordina toda política insular a la conservación ambiental estricta.
-  * El **Art. 396 de la CRE** impone el Principio Contaminador-Pagador (*quien contamina asume el 100% de los costos*).
-  * Subsidiar diésel transportado en barcazas de alto riesgo ecológico marítimo para hoteles de lujo y cruceros contradice frontalmente la Constitución.
-* **Viabilidad Política:** El turismo de lujo en Galápagos factura en dólares tarifas de alta gama internacional (\$300 a \$1,200 USD por noche). Cobrar el Costo Marginal Térmico Paramétrico Real (referencia base 0.380 USD/kWh, indexado trimestralmente a WTI + flete marítimo por isla) al sector hotelero es éticamente inobjetable.
-* **El Detonante de Inversión Privada (v3.0 Blindada):** Al centralizar los **BESS Grid-Forming + SCADA/EMS + Solar Comunitario** en **ELECGALÁPAGOS** (financiados vía BDE + BID/CAF/GEF/Galápagos Life Fund), los privados instalan únicamente fotovoltaica inteligente **IEEE 1547** (~1,250 USD/kW CAPEX) con flujo neto positivo desde el Mes 1 a tasa verde de mercado (8.5%–9.5% anual a 7 años vía CFN segundo piso + FOGAPE: ~20.50 USD/kW-mes vs. 34.50–43.70 USD/kW-mes de ahorro).
+* **Viabilidad Constitucional:** **100% BLINDADA** mediante 4 instrumentos coordinados (Arts. 135, 136, 258, 298, 305 y 396 CRE).
+* **El Detonante de Inversión Privada (v4.0 Blindada):** Al centralizar los **BESS Grid-Forming + SCADA/EMS + Solar Comunitario** en **ELECGALÁPAGOS** (financiados vía BDE + BID/CAF/GEF/Galápagos Life Fund), los privados instalan únicamente fotovoltaica inteligente **IEEE 1547** (~1,250 USD/kW CAPEX) con flujo neto positivo desde el Mes 1 a tasa verde de mercado (8.5%–9.5% anual a 7 años vía CFN segundo piso + FOGAPE: ~20.50 USD/kW-mes vs. 34.50–43.70 USD/kW-mes de ahorro).
 
-#### B. La Adaptación Realista ("El Cómo Sí" — v3.0 Blindada): Transición Diferenciada por Isla, Hitos y Gobernanza CTTEI
-Para neutralizar de raíz la amenaza de un paro provincial insular o bloqueo de aeropuertos (Baltra / San Cristóbal) por parte de CAPTURGAL y alcaldes locales, la reforma incorpora la **Disposición Transitoria Especial v3.0 Blindada** (ver `Transitoria_Especial_Galapagos.md`):
-1. **Blindaje Inmediato del Residente Permanente y Pesca Artesanal (Día 1):** **200 kWh/mes marginal** (y **250 kWh/mes** exclusivamente con cocina de inducción verificada) en **1 solo medidor subsidiado por unidad habitacional verificada** (cruce CGREG + Registro Civil + Catastro Municipal, bloqueando Airbnb informales); **Solar Comunitario de ELECGALÁPAGOS** (~0.16–0.18 USD/kWh) para inquilinos sin techo; y **hasta 500 kWh/mes** exclusivos para cadena de frío de **Pesca Artesanal** (permiso PARMA activo + desembarques de últimos 6 meses).
-2. **Transición Diferenciada y Compromiso Verificable de 3 Hitos:**
-   - **Santa Cruz y San Cristóbal (24 meses — 4 semestres del 25%):** Quienes no firmen pagan desde el Día 1 **0.170 USD/kWh** -> 0.240 -> 0.310 -> Costo Marginal Térmico Paramétrico Real (ref. 0.380 USD/kWh). **Isabela:** 30 meses en 5 semestres del 20%. **Floreana:** microrred comunitaria 85%–90% renovable sin prohibir paneles privados.
-   - **Quienes FIRMEN** compromiso solar/Solar Comunitario (>= 50% consumo histórico 12 meses o prorrateado) pagan **0.120 USD/kWh** por **9 meses** (12 meses en Isabela) bajo 3 Hitos (Mes 3: anticipo >= 15% u orden firme; Mes 6: BL con pre-inspección ABG; Mes 9: comisionamiento; tope prórroga 90 días).
-3. **Blindaje Constitucional, Gobernanza CTTEI, Bioseguridad, EPR y LOREG:**
-   - Reformas a LOREG, LORTI (0% IVA/ISD con iniciativa Ejecutiva Art. 135 CRE) y COMEX separadas en Disposiciones Reformatorias Orgánicas; cero preasignaciones Art. 298 CRE; 180 días de habilitación estatal; CTTEI con 5 votos estatales (CGREG preside con voto dirimente, Energía, ARCONEL, PNG y ABG por separado; ELECGALÁPAGOS sin voto; Turismo/Pesca en Consejo Consultivo); prohibido silencio positivo en ABG/PNG; cuota EPR fija de 18 USD/panel y 35 USD/kWh LFP en Galápagos Life Fund/FIAS; y Visa Técnica Verde Temporal LOREG (90–180 días) con contratación 1:1 de residentes permanentes.
-   - Con esta adaptación pragmática y blindada, la probabilidad de conflicto social en Galápagos se desploma de un **75% a menos del 15%**, transformando la resistencia hotelera en una carrera privada por cumplir los 3 Hitos solares.
+#### B. La Adaptación Realista ("El Cómo Sí" — v4.0 Blindada)
+Ver detalle completo en `Transitoria_Especial_Galapagos.md`:
+1. **Condición Suspensiva Expresa (180 días):** Ningún incremento tarifario entra en vigencia hasta que estén operativos CFN/FOGAPE, Solar Comunitario, Mapa Digital y cruce CGREG.
+2. **Blindaje de Residentes, Hostales `<= 5 hab.` y Pesca Artesanal:** `200/250 kWh/mes` en **1 solo medidor por vivienda**; cupo prioritario en **Solar Comunitario** (`~0.16–0.18 USD/kWh`) para inquilinos y **hostales residentes `<= 5 habitaciones`**; y `500 kWh/mes` para pesca artesanal con permiso PARMA y desembarques de **12 meses** (cubre vedas).
+3. **Transición Diferenciada (24m Santa Cruz/San Cristóbal, 30m Isabela, microrred Floreana) y 3 Hitos (`0.120 USD/kWh`).**
+4. **Gobernanza y Separación Orgánica v4.0:** CTTEI coordinador con los 3 alcaldes insulares (potestad tarifaria exclusiva en ARCONEL); EPR privado bajo **Art. 231 COA Ambiental** (fianza/seguro o fideicomiso privado); **0% arancel vía COMEX (Art. 305 CRE)**; y **Visa Técnica Verde vía Resolución del Pleno del CGREG (Art. 42 LOREG)** con regla 1:1 y excepción tras 5 días sin oferta local certificada.
 
 ---
 
@@ -416,13 +391,13 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
 
 ## VI. SÍNTESIS DE CONCLUSIONES PARA LA REFORMA LEGISLATIVA
 
-1. **Protocolo Coercitivo de Extinción de Deudas Públicas (4 Vías):** Combinar la retención forzosa de tasas de aseo y bomberos, corte remoto quirúrgico a dependencias burocráticas y débito automático en MEF/BCE, con sanción de destitución inmediata por Contraloría para erradicar las deudas de los GADs y ministerios sin afectar el agua potable.
-2. **Prioridad Vital Ampliada (Hogares, Red Alimentaria, Agroindustria de Consumo Interno, Salud, Educación y 3era Edad):** Asignar la energía más barata de la matriz disponible a residencias (200 kWh base / 250 kWh inducción), tiendas y panaderías (500-800 kWh), molinos de trigo/harina, piladoras de arroz, balanceado avícola/porcino y pasteurizadoras de consumo nacional (~85 GWh/mes con cruce SRI/SENAE), adultos mayores (50% de descuento vital hasta 50 kWh en 1 solo medidor), hospitales de la RPIS y escuelas fiscales, con estricto pago puntual y autofinanciamiento hidroeléctrico sin subsidios. Dejar a la agroexportación (camarón, banano, cacao) y gran minería a la tarifa a costo real pleno ($T_{\text{real}}$ + TOU + Factor de Contingencia).
+1. **Pago Automático Mensual Preventivo BCE para GADs y Simetría Fiscal (v4.1):** Convenio de Débito Automático Mensual desde cuenta BCE del municipio (15d de verificación + cruce neto automático contra deudas MEF), intangibilidad 100% de Bomberos, tope 30% a tasa de basura solo por mora nueva, corte remoto con aviso previo de 5 días (vía contencioso-administrativa Art. 42.4 LOGJCC) y examen especial CGE/COOTAD.
+2. **Prioridad Vital Ampliada (Hogares, Red Alimentaria, Agroindustria de Consumo Interno, Salud, Educación y 3era Edad):** Asignar la energía más barata de la matriz disponible a residencias (200 kWh base / 250 kWh inducción), tiendas y panaderías (500-800 kWh), molinos de trigo/harina, piladoras de arroz, balanceado avícola/porcino y pasteurizadoras de consumo nacional (~85 GWh/mes con cruce SRI/SENAE), adultos mayores y discapacidades (50% de descuento marginal hasta 100 kWh con filtro <= 2.5 SBU en 1 solo medidor y compensación automática BCE/MIES día 5), hospitales de la RPIS y escuelas fiscales, con estricto pago puntual y autofinanciamiento hidroeléctrico sin subsidios. Dejar a la agroexportación (camarón, banano, cacao) y gran minería a la tarifa a costo real pleno ($T_{\text{real}}$ + TOU + Factor de Contingencia).
 3. **Cero Subsidios Cruzados y Cost-of-Service:** Cada sector paga su costo real eficiente, protegiendo la competitividad industrial ecuatoriana.
-4. **Sinceramiento Constitucional en Galápagos (v3.0 Blindada) con Transición Diferenciada y Microrred Centralizada:** Cobro del Costo Marginal Térmico Paramétrico Real (indexado trimestralmente por ARCONEL a WTI + flete marítimo por isla; referencia base 0.380 USD/kWh) a turismo y consumos excedentes bajo Arts. 135, 258, 298 y 396 CRE, modulado mediante transición diferenciada por isla (24 meses en 4 semestres del 25% en Santa Cruz/San Cristóbal; 30 meses en 5 semestres del 20% en Isabela; microrred comunitaria 85–90% renovable en Floreana) e incentivo de **0.120 USD/kWh** por 9 meses (12 en Isabela) bajo 3 Hitos verificables. Respaldado con **BESS Grid-Forming centralizados + SCADA/EMS + Solar Comunitario** en ELECGALÁPAGOS (BDE + BID/CAF/GEF/Galápagos Life Fund) y FV privada IEEE 1547 (~1,250 USD/kW) financiada bajo sinceramiento de préstamos a tasa verde de mercado (8.5%–9.5% CFN segundo piso + FOGAPE, flujo neto positivo desde el Mes 1; Payback Crudo ~5.5 años / Acelerado ~3.0–3.5 años; con gestión complementaria de fondeo concesional externo de banca ecologista/multilateral hacia ~5% asumido por terceros, sin subsidio fiscal ecuatoriano), reduciendo la probabilidad de paro insular a menos del 15%.
+4. **Sinceramiento Constitucional en Galápagos (v4.0 Blindada) con Transición Diferenciada y Microrred Centralizada:** Cobro del Costo Marginal Térmico Paramétrico Real (indexado trimestralmente por ARCONEL a WTI + flete marítimo por isla; referencia base 0.380 USD/kWh) a turismo y consumos excedentes bajo Arts. 135, 258, 298 y 396 CRE, modulado mediante transición diferenciada por isla (24 meses en 4 semestres del 25% en Santa Cruz/San Cristóbal; 30 meses en 5 semestres del 20% en Isabela; microrred comunitaria 85–90% renovable en Floreana) e incentivo de **0.120 USD/kWh** por 9 meses (12 en Isabela) bajo 3 Hitos verificables. Respaldado con **BESS Grid-Forming centralizados + SCADA/EMS + Solar Comunitario** en ELECGALÁPAGOS (BDE + BID/CAF/GEF/Galápagos Life Fund) y FV privada IEEE 1547 (~1,250 USD/kW) financiada bajo sinceramiento de préstamos a tasa verde de mercado (8.5%–9.5% CFN segundo piso + FOGAPE, flujo neto positivo desde el Mes 1; Payback Crudo ~5.5 años / Acelerado ~3.0–3.5 años; con gestión complementaria de fondeo concesional externo de banca ecologista/multilateral hacia ~5% asumido por terceros, sin subsidio fiscal ecuatoriano), reduciendo la probabilidad de paro insular a menos del 15%.
 5. **Evitar la trampa discursiva de la privatización de CNEL:** No plantear concesiones de empresas eléctricas en la ley; adoptar **contratos de ingeniería y blindaje por éxito (ESCO/EPCm)**.
 6. **Agilidad en Mecheros:** No esperar a que Petroecuador ejecute obras públicas; facultar la **autogeneración modular privada en boca de pozo**.
-7. **Universalizar Medidores Inteligentes con Depósito de Garantía (Costo + 10%) financiado a 36 meses:** Supera la prohibición legal previa mediante la figura de garantía reembolsable, fondea un stock permanente y erradica las tomas clandestinas.
+7. **Medidores Inteligentes AMI Voluntarios (`<= 200 kWh`) y Autofinanciados (v4.0):** Voluntario para hogares básicos; recambios por conveniencia amortizados con ahorro de lectura manual (`0.51 USD/mes`) sin cuota extra; y Depósito de Garantía 100% costo reembolsable (`55–65 USD` a 36m = `1.53–1.81 USD/mes`) en nuevos suministros o solicitudes voluntarias, respetando la Ley de Defensa del Consumidor.
 8. **Sostenibilidad Financiera:** Prohibición de operar a pérdida, margen regulado del 10% y **descuento comercial del 2% por pronto pago o débito bancario**, acelerando la recaudación en los primeros 5 días del mes.
 9. **Rubro de Resiliencia de hasta 1 Centavo/kWh ($0.01 USD/kWh):** Genera entre \$190 y \$280 millones anuales en liquidez directa para el FERRE, financiando baterías BESS para aplanar el pico nocturno de 18:00 a 22:00 y terminar con los apagones.
 10. **Net Billing Asimétrico (Regla del 70/30):** Retención del 30% en inyección solar industrial para pérdidas y peajes del SNI, obligando a inyectar excedentes diurnos para embalsar agua hidroeléctrica, con 100% de reconocimiento tarifario en punta nocturna para baterías BESS.

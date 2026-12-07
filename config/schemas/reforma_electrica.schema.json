@@ -172,6 +172,13 @@
     "fondo_reinversion_ferre": {
       "type": "object",
       "required": ["nombre_completo", "siglas", "naturaleza_juridica", "blindaje_fiscal", "fuentes_recaudacion", "destinos_obligatorios"]
-    }
+    },
+    "obras_por_impuestos": { "type": "object" },
+    "hoja_ruta_hidroelectrica": { "type": "object" },
+    "fideicomiso_maestro_recaudacion_bce": { "type": "object" },
+    "capping_perdidas_distribucion_vad": { "type": "object" },
+    "transitoria_galapagos_resiliencia": { "type": "object" },
+    "estandarizacion_conductores_eficientes": { "type": "object" },
+    "modernizacion_sapg_comercializacion_y_parque_medidores": { "type": "object" }
   }
 }

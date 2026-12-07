@@ -1,22 +1,22 @@
-# DISPOSICIÓN TRANSITORIA ESPECIAL PARA LA PROVINCIA DE GALÁPAGOS (v3.0 BLINDADA)
+# DISPOSICIÓN TRANSITORIA ESPECIAL PARA LA PROVINCIA DE GALÁPAGOS (v4.0 BLINDADA)
 
 > **Régimen de Transición Energética, Sinceramiento Tarifario Paramétrico, Ingeniería de Microrred Centralizada y Descarbonización Insular**  
-> *Versión 3.0 Blindada — Resultado de Auditoría Red Team 1, Red Team 2 y Agente Arbitrario Ciego 3.0*  
+> *Versión 4.0 Blindada — Resultado de Auditoría Red Team 1, Red Team 2, Agente Arbitrario Ciego 3.0 y Doble Auditoría Adversarial Constitucional + Conflictividad Social v4.0*  
 > *Cumplimiento estricto de AGENTS.md (Doctrina Kronos / Olimpo): Cero Subsidios Ocultos, Realismo Termodinámico, Benchmark WTI, Doble Métrica de Payback y Blindaje Constitucional CRE/LOREG.*
 
 ---
 
-## 1. Fundamentación Constitucional y Separación Orgánica (Art. 135, 258, 298 y 396 CRE)
+## 1. Fundamentación Constitucional y Separación Orgánica (Arts. 135, 136, 258, 298, 305 y 396 CRE)
 
-La presente arquitectura normativa supera las vulnerabilidades de inconstitucionalidad de versiones preliminares mediante una **separación orgánica estricta**:
+La presente arquitectura normativa supera las vulnerabilidades de inconstitucionalidad de versiones preliminares mediante una **separación orgánica en 4 instrumentos coordinados**:
 
-1. **Separación entre Disposición Transitoria y Disposiciones Reformatorias Orgánicas:**
-   - La **Disposición Transitoria Especial (Octava)** regula exclusivamente el cronograma de transición tarifaria, los hitos verificables de instalación solar, la gobernanza temporal del CTTEI y el plazo perentorio de **180 días** para la habilitación operativa estatal.
-   - Todas las modificaciones estructurales permanentes a la **LOREG** (régimen de costo real insular, Visa Técnica Verde Temporal), a la **LORTI** (tarifa 0% de IVA y 0% de ISD para equipos fotovoltaicos y BESS con destino exclusivo a Galápagos, tramitada obligatoriamente mediante **iniciativa privativa del Ejecutivo conforme al Art. 135 CRE**) y a las resoluciones del **COMEX** (0% arancel) se incorporan en las **Disposiciones Reformatorias Orgánicas**, nunca dentro de una disposición transitoria.
+1. **Separación de Competencias Constitucionales (Sin Ley Ómnibus):**
+   - La **Disposición Transitoria Especial (Octava)** de la Ley Reformatoria a la LOSPEE regula el cronograma de transición tarifaria, los hitos verificables de instalación solar, la gobernanza coordinadora del CTTEI y la **condición suspensiva expresa de 180 días** (ningún incremento tarifario entra en vigencia hasta que estén operativos la línea CFN/FOGAPE, el Solar Comunitario de ELECGALÁPAGOS y el Mapa Digital de Capacidad).
+   - Las exenciones de **0% IVA y 0% ISD** (LORTI) se tramitan por **iniciativa privativa del Ejecutivo (Art. 135 CRE)**; el **0% arancel** se expide por **Decreto Ejecutivo / Resolución COMEX (Art. 305 CRE)**; y la **Visa Técnica Verde Temporal (90–180 días)** se habilita mediante **Resolución del Pleno del CGREG** bajo las categorías de residencia temporal existentes en el **Art. 42 de la LOREG** (Art. 258 CRE).
 2. **Prohibición de Preasignaciones Inconstitucionales (Art. 298 CRE):**
    - Queda prohibido crear preasignaciones presupuestarias rígidas sobre ingresos tributarios generales. El financiamiento de infraestructura pública insular (BESS Grid-Forming centralizados, SCADA/EMS y Solar Comunitario de ELECGALÁPAGOS) se canaliza estrictamente vía **crédito BDE + banca multilateral (BID, CAF, GEF, Galápagos Life Fund)** y asignaciones plurianuales ordinarias del Presupuesto General del Estado (PGE), sin violar el Art. 298 CRE.
 3. **Principio Contaminador-Pagador (Art. 396 CRE) y Régimen Especial (Art. 258 CRE):**
-   - El subsidio estatal al diésel marino transportado en barcazas hacia un Patrimonio Natural de la Humanidad para sostener tarifas artificialmente bajas en hoteles de lujo, cruceros y consumos suntuarios es inconstitucional. La tarifa real paramétrica traslada el 100% del costo marginal térmico a quien decide continuar quemando diésel.
+   - El subsidio estatal al diésel marino transportado en barcazas hacia un Patrimonio Natural de la Humanidad para sostener tarifas artificialmente bajas en hoteles, cruceros y consumos intensivos es insostenible e inconstitucional. La tarifa real paramétrica traslada el 100% del costo marginal térmico a quien decide continuar quemando diésel.
 
 ---
 
@@ -26,17 +26,17 @@ La presente arquitectura normativa supera las vulnerabilidades de inconstitucion
 - **Umbral Estándar:** **200 kWh/mes marginal** por núcleo familiar residente permanente acreditado.
 - **Umbral con Cocción Limpia:** **250 kWh/mes marginal** exclusivamente para hogares con **cocina de inducción verificada** en campo e inspección de acometida 220 V.
 - **Regla Unívoca Anti-Airbnb y Anti-Fraccionamiento:** Se asigna estrictamente **1 solo medidor subsidiado por unidad habitacional verificada**, mediante cruce informático mensual obligatorio entre **CGREG (residencia permanente) + Registro Civil (núcleo familiar) + Catastro Municipal (predio habitacional)**. Cualquier segundo medidor, departamento de alquiler turístico (Airbnb informales), finca de recreo o fraccionamiento artificial familiar queda excluido de pleno derecho y tributa al régimen comercial/excedente desde el kWh 0.
-- **Solución para Inquilinos y Familias sin Techo Propio:** Los consumos excedentes de familias o arrendatarios que no disponen de cubierta propia se cubren mediante suscripción al programa de **Solar Comunitario de ELECGALÁPAGOS** a tarifa autosuficiente de **0.160 a 0.180 USD/kWh** (sin subsidio estatal).
+- **Solución para Inquilinos, Familias sin Techo Propio y Hostales Residentes (`<= 5 habitaciones`):** Los consumos excedentes de familias o arrendatarios sin cubierta propia, así como de **pequeños hostales familiares de residentes permanentes de hasta 5 habitaciones**, tienen cupo prioritario en el programa de **Solar Comunitario de ELECGALÁPAGOS** a tarifa autosuficiente de **0.160 a 0.180 USD/kWh** (sin subsidio estatal).
 
 ### 2.2. Bloque Productivo de Pesca Artesanal
 - **Cupo Protegido:** Hasta **500 kWh/mes** exclusivos para operación de **cadena de frío y congeladores** de conservación pesquera.
-- **Requisitos Verificables Obligatorios:** Permiso **PARMA** activo emitido por la autoridad pesquera/PNG y **registro verificable de desembarques de los últimos 6 meses**. La inactividad pesquera o desvío del suministro a uso comercial/turístico revoca automáticamente el bloque.
+- **Requisitos Verificables Obligatorios:** Permiso **PARMA** activo emitido por la autoridad pesquera/PNG y **registro verificable de desembarques de los últimos 12 meses** (ventana ampliada de 6 a 12 meses para contemplar vedas estacionales). La inactividad pesquera o desvío del suministro a uso comercial/turístico revoca automáticamente el bloque.
 
 ---
 
-## 3. Transición Tarifaria Diferenciada por Isla y Mecanismo de Hitos
+## 3. Transición Tarifaria Diferenciada por Isla, Condición Suspensiva 180d y Mecanismo de Hitos
 
-La transición abandona el esquema uniforme rígido y reconoce la asimetría logística de cada isla habitada:
+**Condición Suspensiva Expresa (180 días):** Ningún incremento de tarifa comercial, hotelera o excedente entrará en vigencia mientras no se encuentren operativamente habilitados y certificados por ARCONEL: (a) el cruce catastral CGREG–Registro Civil–Catastro, (b) el Mapa Digital de Capacidad de Alojamiento, (c) el programa de Solar Comunitario de ELECGALÁPAGOS, y (d) la ventanilla activa de crédito verde CFN/FOGAPE.
 
 | Isla / Sistema | Plazo de Transición | Estructura de Ajuste | Tarifa Incentivo (Con Compromiso Solar >= 50%) | Régimen de Quienes NO Firman |
 | :--- | :--- | :--- | :--- | :--- |
@@ -94,22 +94,18 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
    - CAPEX por kW (con arancel/IVA ordinario): ~1,437 USD/kW.
    - Ahorro anual neto (después de O&M, seguro y cargo fijo de red): ~410 USD/kW-año; después de impuestos (36.25%): ~261.4 USD/kW-año.
    - **Resultado Payback Crudo:** **~5.5 años** *(Proyecto 100% solvente y rentable en mercado abierto sin depender de exoneraciones)*.
-2. **Payback Acelerado por Negociación Estatal (*Fast-Track*, con 0% IVA/ISD/arancel vía Reformatoria Orgánica Art. 135 CRE):**
+2. **Payback Acelerado por Negociación Estatal (*Fast-Track*, con 0% IVA/ISD vía Art. 135 CRE y 0% arancel vía COMEX Art. 305 CRE):**
    - CAPEX por kW: **1,250 USD/kW**.
    - **Resultado Payback Acelerado:** **~3.0 a 3.5 años** (flujo de caja financiero neto positivo desde el Mes 1 con crédito CFN/FOGAPE al 8.5%–9.5%).
 
 ---
 
-## 5. Gobernanza CTTEI, Bioseguridad, Reciclaje EPR y Mano de Obra LOREG
+## 5. Gobernanza CTTEI, Bioseguridad, Reciclaje EPR (COA Ambiental) y Mano de Obra CGREG
 
-### 5.1. Comité Técnico de Transición Energética Insular (CTTEI)
-- **5 Votos Exclusivamente Estatales:**
-  1. **CGREG** (Preside y ejerce voto dirimente).
-  2. **Ministerio de Energía y Minas.**
-  3. **ARCONEL.**
-  4. **Dirección del Parque Nacional Galápagos (PNG).**
-  5. **Agencia de Regulación y Control de la Bioseguridad y Cuarentena para Galápagos (ABG)** *(voto independiente del PNG)*.
-- **Separación de Conflicto de Interés:** **ELECGALÁPAGOS** participa como brazo técnico ejecutor **sin voto**. Los gremios de **Turismo (CAPTURGAL)** y **Pesca Artesanal** integran un **Consejo Consultivo** con voz y veeduría ciudadana permanente, pero **sin voto vinculante sobre tarifas**.
+### 5.1. Comité Técnico de Transición Energética Insular (CTTEI — Órgano Coordinador)
+- **Naturaleza Jurídica (v4.0):** El CTTEI actúa como **órgano coordinador técnico-interinstitucional** (la potestad regulatoria y tarifaria permanece privativa de **ARCONEL** conforme a la LOSPEE, sin delegar fijación de tarifas a comités ad hoc).
+- **Integración Estatal + Alcaldes Insulares:** Presidido por el **CGREG**, con participación del **Ministerio de Energía y Minas**, **ARCONEL**, **PNG**, **ABG** y los **3 Alcaldes Insulares** (Santa Cruz, San Cristóbal e Isabela).
+- **Separación de Conflicto de Interés:** **ELECGALÁPAGOS** participa como brazo técnico ejecutor **sin voto**. Los gremios de **Turismo (CAPTURGAL)** y **Pesca Artesanal** integran un **Consejo Consultivo** con voz y veeduría ciudadana permanente, pero **sin voto vinculante**.
 
 ### 5.2. Bioseguridad Insular y Estándares Técnicos Abiertos
 - **Prohibición de Silencio Administrativo Positivo:** Queda terminantemente **prohibido el silencio administrativo positivo** en trámites de **ABG y PNG** para proteger los ecosistemas insulares contra especies invasoras.
@@ -119,12 +115,11 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
   - Resistencia a niebla salina extrema (ambiente marino): **IEC 61701 Severidad 5 o 6**.
   - Grado de protección envolvente: **IP65 / NEMA 4X**.
 
-### 5.3. Reciclaje Real por Responsabilidad Extendida del Productor (EPR)
-- **Cuota Fija Obligatoria:** **18.00 USD por panel fotovoltaico** y **35.00 USD por kWh de batería LFP** (o fianza bancaria irrevocable de repatriación al continente).
-- **Custodia Intangible Fuera de Caja Fiscal:** Los recursos se depositan en un **Subfondo Intangible de Gestión de Residuos Solares** administrado por el **Galápagos Life Fund / FIAS**, completamente aislado de la Cuenta Única del Tesoro Nacional.
+### 5.3. Reciclaje Real por Responsabilidad Extendida del Productor (EPR — Art. 231 COA Ambiental)
+- **Obligación Ambiental Privada (Sin Tributo Parafiscal Fuera de CUT):** Conforme al **Art. 231 del Código Orgánico del Ambiente (COA)**, todo importador o instalador de equipos fotovoltaicos y baterías LFP en Galápagos deberá constituir una **garantía ambiental privada** equivalente a **18.00 USD por panel fotovoltaico** y **35.00 USD por kWh de batería LFP**, instrumentada mediante **póliza de seguro / fianza bancaria irrevocable de repatriación al continente** o **fideicomiso mercantil privado certificado por MAATE** (evitando la inconstitucionalidad de cobrar una tasa pública a una ONG privada fuera de la CUT).
 
-### 5.4. Mano de Obra LOREG y O&M Anticorrosivo
-- **Visa Técnica Verde Temporal LOREG (90 a 180 días):** Habilitada exclusivamente para instaladores certificados continentales bajo la condición estricta de **capacitación y contratación 1:1 de técnicos residentes permanentes de Galápagos** (transferencia tecnológica obligatoria).
+### 5.4. Mano de Obra (Resolución CGREG Art. 42 LOREG) y O&M Anticorrosivo
+- **Visa Técnica Verde Temporal (90 a 180 días):** Habilitada mediante **Resolución del Pleno del CGREG** bajo las categorías de residencia temporal vigentes del **Art. 42 LOREG**, bajo la regla de **capacitación y contratación 1:1 de técnicos residentes permanentes**, con **cláusula de excepción operativa** si en **5 días hábiles** la bolsa de empleo del CGREG certifica ausencia de técnicos locales disponibles.
 - **Contrato Obligatorio de O&M Anticorrosivo:** Todo sistema comercial/hotelero requiere contrato de **O&M anticorrosivo de 7 a 10 años** con proveedores acreditados que mantengan un **stock local mínimo del 5% de inversores de repuesto** en las islas.
 
 ---
@@ -135,8 +130,8 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 | :--- | :--- | :--- | :--- | :--- |
 | **Crédito Verde CFN/BDE al 5% anual (v1.0/v2.0)** | **Descartada** | Cuota mensual artificialmente baja | Constituye subsidio financiero encubierto de 350–450 bps contra fondeo real; viola Mandamiento 7 | Descartada por insostenibilidad fiscal. Reemplazada por tasa verde de mercado (8.5%–9.5% anual a 7 años vía CFN segundo piso + garantía parcial FOGAPE), que sigue generando flujo neto positivo (+14 a +23 USD/kW-mes). |
 | **Obligatoriedad de BESS Privados Dispersos (~3,200 USD/kW) + Zero-Export** | **Descartada** | Parecía evitar inversión en red | CAPEX privado prohibitivo (2.5x más caro); riesgo de blackouts locales por paso de nubes en modo Zero-Export; residuos de litio dispersos | Descartada por ingeniería deficiente. Reemplazada por BESS Grid-Forming centralizados + SCADA/EMS en ELECGALÁPAGOS (financiados vía BDE/BID/CAF/GEF/Galápagos Life Fund) y FV privada IEEE 1547 (~1,250 USD/kW). |
-| **Esquema PAYS con Gravamen Inmobiliario en Planilla** | **Descartada** | Facilitaba acceso a inquilinos | Inconstitucionalidad por prelación de hipotecas previas y conflicto con derechos de propiedad de arrendadores | Descartada por riesgo jurídico. Reemplazada por Solar Comunitario de ELECGALÁPAGOS (~0.16–0.18 USD/kWh) y leasing operativo con garantía mobiliaria sobre los equipos. |
-| **Reformas LOREG/LORTI/COMEX dentro de Disposición Transitoria + Preasignación Tributaria** | **Descartada** | Rapidez aparente de redacción | Inconstitucionalidad directa (Art. 135 CRE iniciativa Ejecutiva tributaria; Art. 298 CRE prohibición de preasignaciones) | Descartada por vulnerabilidad ante la Corte Constitucional. Separada estrictamente en Disposiciones Reformatorias Orgánicas y fondeo vía BDE/multilaterales y PGE plurianual. |
+| **Esquema PAYS con Gravamen Inmobiliario en Planilla** | **Descartada** | Facilitaba acceso a inquilinos | Inconstitucionalidad por prelación de hipotecas previas y conflicto con derechos de propiedad de arrendadores | Descartada por riesgo jurídico. Reemplazada por Solar Comunitario de ELECGALÁPAGOS (~0.16–0.18 USD/kWh, incluyendo hostales residentes `<= 5 hab.`) y leasing operativo con garantía mobiliaria sobre los equipos. |
+| **Cuota EPR pagada como tasa pública a ONG fuera de CUT / Aranceles y Visa LOREG dentro de la ley eléctrica (v3.0)** | **Descartada (Corregida en v4.0)** | Rapidez aparente en un solo texto | Viola Arts. 136, 298, 299, 301 y 305 CRE | Reemplazada por garantía ambiental privada Art. 231 COA Ambiental (fianza/seguro o fideicomiso privado), Decreto Ejecutivo/COMEX (0% arancel) y Resolución Pleno CGREG (Visa Técnica Verde bajo Art. 42 LOREG). |
 | **Silencio Administrativo Positivo en ABG / PNG** | **Descartada** | Agilizaba trámites de importación | Riesgo catastrófico de ingreso de especies invasoras a Galápagos | Descartada por bioseguridad. Se prohíbe expresamente el silencio positivo en ABG/PNG y se exige embalaje NIMF-15 fumigado y pre-sellado ABG en Guayaquil. |
-| **Voto de Gremios (Turismo/Pesca) y ELECGALÁPAGOS en CTTEI** | **Descartada** | Aparente consenso gremial | Conflicto de interés directo en fijación tarifaria; captura regulatoria | Descartada por gobernanza. CTTEI queda con 5 votos exclusivamente estatales (CGREG preside con voto dirimente, Energía, ARCONEL, PNG y ABG); gremios en Consejo Consultivo con voz y veeduría sin voto. |
-| **Transición Uniforme 24 Meses sin Incentivo por Compromiso** | **Descartada** | Simplicidad administrativa | No diferenciaba la logística de Isabela ni premiaba al usuario cumplidor que instala solar de inmediato | Descartada. Se adopta transición diferenciada (24 m Santa Cruz/San Cristóbal; 30 m Isabela; microrred Floreana) y tarifa de 0.120 USD/kWh por 9 m (12 m Isabela) sujeta a 3 Hitos verificables. |
+| **Voto de Gremios y potestad tarifaria en CTTEI (v3.0)** | **Descartada (Corregida en v4.0)** | Aparente agilidad insular | Conflicto de interés e invasión de potestad exclusiva de ARCONEL | CTTEI queda como órgano coordinador con asiento de los 3 alcaldes insulares; potestad tarifaria exclusiva en ARCONEL; gremios en Consejo Consultivo con voz y veeduría sin voto. |
+| **Subida de tarifa sin condición suspensiva y PARMA de 6 meses (v3.0)** | **Descartada (Corregida en v4.0)** | Cronograma rígido | Castigaba a usuarios si el Estado se atrasaba en CFN/Solar Comunitario y a pescadores en vedas | Se establece condición suspensiva expresa de 180 días y se amplía ventana PARMA a 12 meses. |

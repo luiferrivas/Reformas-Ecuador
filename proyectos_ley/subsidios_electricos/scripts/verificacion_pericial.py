@@ -96,24 +96,25 @@ def test_series_historicas_ahorro():
     print(">>> TEST 2: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
 def test_deposito_garantia_medidor():
-    print("\n=== TEST 3: MODELO ECONÓMICO DEPÓSITO GARANTÍA (COSTO + 10%) ===")
+    print("\n=== TEST 3: MODELO ECONÓMICO DEPÓSITO GARANTÍA AMI (100% COSTO REEMBOLSABLE v4.0) ===")
     costo_compra_min = 55.0
     costo_compra_max = 65.0
-    recargo_pct = 0.10
     
-    deposito_min = costo_compra_min * (1 + recargo_pct)
-    deposito_max = costo_compra_max * (1 + recargo_pct)
+    # En v4.0 el depósito equivale al 100% del costo de adquisición (reembolsable);
+    # el 10% operativo se reconoce en el VAD y los recambios por conveniencia se amortizan con ahorro de lectura (0.51 USD/mes).
+    deposito_min = costo_compra_min
+    deposito_max = costo_compra_max
     
     cuota_36m_min = deposito_min / 36
     cuota_36m_max = deposito_max / 36
     
-    print(f"Depósito Total: ${deposito_min:.2f} a ${deposito_max:.2f} USD")
-    print(f"Cuota 36 meses: ${cuota_36m_min:.2f} a ${cuota_36m_max:.2f} USD/mes")
+    print(f"Depósito Reembolsable Total (nuevos suministros): ${deposito_min:.2f} a ${deposito_max:.2f} USD")
+    print(f"Cuota 36 meses sin intereses: ${cuota_36m_min:.2f} a ${cuota_36m_max:.2f} USD/mes")
     
-    assert abs(deposito_min - 60.50) < 0.01
-    assert abs(deposito_max - 71.50) < 0.01
-    assert abs(cuota_36m_min - 1.68) < 0.02
-    assert abs(cuota_36m_max - 1.99) < 0.02
+    assert abs(deposito_min - 55.00) < 0.01
+    assert abs(deposito_max - 65.00) < 0.01
+    assert abs(cuota_36m_min - 1.53) < 0.02
+    assert abs(cuota_36m_max - 1.81) < 0.02
     print(">>> TEST 3: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
 def test_lcoe_solar_industrial():
@@ -170,7 +171,7 @@ def test_conductores_awg_perdidas():
     print(">>> TEST 5: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
 def test_transitoria_galapagos():
-    print("\n=== TEST 6: MODELO FINANCIERO TRANSITORIA ESPECIAL GALÁPAGOS (v3.0 BLINDADA) ===")
+    print("\n=== TEST 6: MODELO FINANCIERO TRANSITORIA ESPECIAL GALÁPAGOS (v4.0 BLINDADA) ===")
     tarifa_historica = 0.10 # USD/kWh
     tarifa_real_insular = 0.38 # USD/kWh (Referencia base fórmula paramétrica WTI + flete)
     diferencial = tarifa_real_insular - tarifa_historica # 0.28 USD/kWh

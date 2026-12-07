@@ -11,7 +11,7 @@ Calcula con exactitud matemática el impacto Antes vs. Después en 12 casos real
 5. Agroexportadora Camaronera Intensiva (350 MWh/mes, 100% exportación)
 6. Gran Minería Metálica a Cielo Abierto (45 GWh/mes, alta tensión 230 kV)
 7. Adulto Mayor Vulnerable (48 kWh/mes, 1 solo medidor)
-8. Mansión Suntuaria con Fraude de Tercera Edad (450 kWh/mes)
+8. Residencia de Alto Consumo con Uso Indebido de Tercera Edad (450 kWh/mes)
 9. Planta Cantonal de Agua Potable y Saneamiento (450 MWh/mes, bombeo y cloración GAD)
 10. Junta Comunitaria de Riego Campesino (25 MWh/mes, agricultura familiar)
 11. Laboratorio Farmacéutico Nacional de Genéricos (120 MWh/mes, sueros y CNMB)
