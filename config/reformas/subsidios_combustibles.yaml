@@ -251,3 +251,18 @@ regimen_gnl_gas_natural_industrial_electrico:
     costo_generacion_gnl_estiaje_usd_kwh_max: 0.11
     costo_generacion_diesel_desplazado_usd_kwh_min: 0.28
     costo_generacion_diesel_desplazado_usd_kwh_max: 0.35
+
+fletes_especiales_y_derivados_menores:
+  buses_ocaso_vida_util:
+    desde_anio: 3
+    buses_nuevos_solo: ["electrico_0.082_usd_kwh", "gnc_iva_0"]
+    transferencia_diesel_buses_nuevos_usd: 0.0
+    extincion_total_anios: [10, 12]
+    monto_extinguido_usd_anio: 215000000
+  galapagos_amazonia:
+    monto_extinguido_usd_anio: 20600000
+    galapagos: "100% costo real puesto en isla desde Dia 1; transicion solar+BESS"
+    amazonia_profunda: "cabotaje fluvial licitado + microrredes solares"
+  clausula_escoba_paridad_wti_pct: 100
+  derivados: ["jet_fuel_a1", "avgas", "diesel_cabotaje_comercial", "asfaltos", "solventes"]
+  subsidio_final_usd: 0.0
