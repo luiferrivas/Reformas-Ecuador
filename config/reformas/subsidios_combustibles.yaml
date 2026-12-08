@@ -42,11 +42,7 @@ etapa_1_diesel_camaronero:
     payback_inversion_linea_transformador_anos_acelerado: 2.77
 
 etapa_2_glp_domestico_residencial:
-  mecanismo: "Sendero suave del 10% anual compuesto cada 1 de enero y cupo telemático por medidor"
-  cupo_anual_glp_por_cuen_residencial: 15 # 15 cilindros de 15 kg al año por medidor residencial
-  consumo_promedio_coccion_cilindros_ano: 10.1 # Demanda termodinámica base para 3.8 personas
-  margen_holgura_termodinamica_pct: 48.5 # Cobertura de holgura para familias numerosas
-  universo_medidores_residenciales_nacional: 5300000 # Techo físico de 79.5 M cilindros
+  variante_vigente: "Variante A (2026-12-07): +10% anual compuesto limpio en todo cilindro de 15 kg (sin cupo CUEN nacional ni filtro <15 kWh)"
   precio_base_inicial_usd_cilindro_15kg: 1.650
   tasa_incremento_anual_compuesta: 0.10
   precio_ano_1_usd: 1.815
@@ -55,34 +51,26 @@ etapa_2_glp_domestico_residencial:
   precio_ano_4_usd: 2.416
   precio_ano_5_usd: 2.657
   precio_objetivo_paridad_internacional_usd: 13.500
-  precio_cilindro_excedente_usd: 13.500 # A partir del cilindro #16 o compras no residenciales
-  sistema_validacion_distribucion: "CUEN - Código Único Eléctrico Nacional vía app móvil ARCH/ARCONEL/SRI en bodegas y camiones repartidores"
-  regimen_rural_offgrid: "CUEN Virtual / Código Social Rural georreferenciado por vivienda física con MIES y GADs Parroquiales"
-  candados_seguridad_antifraude:
-    cadencia_temporal_minima_dias: 20
-    despacho_maximo_mensual_cilindros: 2 # Zonas frías Sierra / estiaje
-    canje_fisico_uno_a_uno_envase_troquelado: true
-    alerta_sms_transaccional_doble_factor: true
-    consumo_electrico_activo_minimo_kwh_mes: 15
-    geocerca_bloqueo_descarga_multiple_ruc_gps: true
   plazo_convergencia_anos: 22.05
+  control_contrabando_fronterizo_km: 40 # Cupos cantonales históricos Petroecuador + GPS mayoristas en Carchi, Sucumbíos, El Oro y Loja
+  red_microbodegas_rurales_previas_min: 1000 # Baja PVP real campesino de 4.50-5.50 USD (fletero) a ~2.26 USD
+  tarifa_electrica_horaria_valle_coccion_usd_kwh_min: 0.055
+  tarifa_electrica_horaria_valle_coccion_usd_kwh_max: 0.065 # Adelanta cruce a inducción 220V a Años 14-16 sin subsidios
   demanda_nacional_cilindros_ano: 93000000
-  demanda_residencial_protegida_cilindros_ano: 69750000
   ahorro_fiscal_ano_1_neto_garantizado_m_usd: 11.51
-  ahorro_fiscal_ano_1_nominal_bruto_m_usd: 15.35
   ahorro_fiscal_ano_5_m_usd: 70.22
 
 etapa_2_glp_comercial_industrial:
-  estatus_subsidio: 0.0 # Desacople inmediato 100%
+  estatus_subsidio: 0.0 # Desacople inmediato 100% SOLO a granel, industrial y grandes cadenas (>50 cil./mes)
   precio_bodega_paridad_usd_cilindro: 13.50
+  umbral_consumo_mensual_cilindros: 50 # Micro-huecas y panaderías RIMPE quedan en sendero +10% para evitar estallido urbano
   sectores_desacoplados:
-    - "Restaurantes y servicios de comida"
-    - "Hoteles y balnearios"
-    - "Saunas y piscinas temperadas"
+    - "GLP a granel y tanques estacionarios"
+    - "Grandes cadenas de comida y restaurantes (>50 cil./mes)"
+    - "Hoteles, balnearios y saunas"
     - "Granjas avícolas y porcinas (calefacción)"
     - "Panaderías industriales y calderas"
-  volumen_cilindros_ano: 23250000
-  ahorro_fiscal_inmediato_m_usd: 180.00
+  ahorro_fiscal_inmediato_variante_a_m_usd: 110.00 # Captura inmediata ~105-115 M USD sin detonar almuerzo popular
 
 reforma_tributaria_iva_combustibles:
   normativa: "Reforma al Artículo 66 de la Ley de Régimen Tributario Interno (LORTI)"
@@ -156,7 +144,8 @@ colchon_contraciclico_estabilizacion:
   rentabilidad_ciclo_3_anos_con_rally_pct:
     gasolina: 5.40
     diesel: 5.52
-  regla_cierre_riesgo_extremo: "Suspensión temporal del techo +5% si déficit acumulado (incl. Año 1) supera 2% de facturación anual del combustible, sin aportes del PGE"
+  regla_cierre_riesgo_extremo: "Techo de emergencia acotado al +8% mensual si déficit acumulado (incl. Año 1) supera 2% de facturación anual del combustible, sin aportes del PGE"
+  dashboard_diario_bce_veeduria_universitaria: true
   candado_fiduciario_5_anos:
     rango_juridico: "Ley Orgánica (Art. 8) — fideicomiso irrevocable a prueba de derogatoria por decreto presidencial"
     subcuenta_bloqueada_por_combustible: true
@@ -172,7 +161,10 @@ colchon_contraciclico_estabilizacion:
   subsidio_fiscal_neto_estatal_usd: 0.00 # Garantía estricta de subsidio cero para el erario público
 
 transporte_pesado_carga_diesel_10_pct:
-  estatus_reforma: "Precio único universal en surtidor (+10% anual compuesto) para todo el diésel automotriz + aportes directos temporales (C2 rural y buses)"
+  estatus_reforma: "Precio único universal en surtidor (+10% anual compuesto) para todo el diésel automotriz + aportes directos BCE T+5 fuera de caja MEF"
+  gatillo_go_no_go_empadronamiento_c2_pct: 90.0 # Activación condicionada a >=90% de padrón físico C2 y prueba bancaria 0.01 USD
+  pago_automatico_bce_fuera_mef_dias_habiles: 5 # T+5 directo al dueño de la unidad; mora >5d genera nota de crédito IESS/SRI/peajes
+  arancel_0_neumaticos_filtros_mes_activacion: 1 # Alivio anticipado en Mes 1 (antes del alza)
   parque_automotor_unidades: 75000
   categorias_precio_unico_surtidor: ["C2", "C3", "C3S2", "C3S3", "Buses_Pasajeros", "Particulares_Diesel"] # Cero doble precio en bomba
   particulares_diesel_compensacion_usd: 0.00 # Autos, SUVs y camionetas particulares pagan sin subsidio
