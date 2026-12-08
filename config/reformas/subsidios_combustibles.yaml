@@ -157,9 +157,11 @@ colchon_contraciclico_estabilizacion:
   subsidio_fiscal_neto_estatal_usd: 0.00 # Garantía estricta de subsidio cero para el erario público
 
 transporte_pesado_carga_diesel_10_pct:
-  estatus_reforma: "Precio único en surtidor (+10% anual compuesto) para C2-C3S3 + compensación bancaria transitoria C2 rural (desmonte 1/36 mensual)"
+  estatus_reforma: "Precio único universal en surtidor (+10% anual compuesto) para todo el diésel automotriz + aportes directos temporales (C2 rural y buses)"
   parque_automotor_unidades: 75000
-  categorias_afectadas: ["C2", "C3", "C3S2", "C3S3"] # Precio único en bomba para evitar arbitraje y trasiego ilegal
+  categorias_precio_unico_surtidor: ["C2", "C3", "C3S2", "C3S3", "Buses_Pasajeros", "Particulares_Diesel"] # Cero doble precio en bomba
+  particulares_diesel_compensacion_usd: 0.00 # Autos, SUVs y camionetas particulares pagan sin subsidio
+  buses_pasajeros_aporte_directo: "Transferencia bancaria directa a operadoras contra GPS/frecuencias con desmonte ligado a migración a buses eléctricos (0.082 USD/kWh) o GNC (0% IVA)"
   compensacion_bancaria_c2_rural:
     elegibilidad: "Camiones C2 rurales reales (incl. placa blanca) empadronados en centros de acopio y GAD parroquiales sin fiscalización retroactiva SRI"
     mecanismo: "Transferencia bancaria directa con tope mensual de galones (cero doble precio en surtidor)"
