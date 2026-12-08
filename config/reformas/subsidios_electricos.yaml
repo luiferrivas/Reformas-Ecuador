@@ -406,8 +406,9 @@ tarifas_horarias_tou:
       prioridades_acceso_valle:
         valle_a: "Bombeo agua potable municipal, Transporte Público con BESS (Prioridad 4) y hogares AMI (climatización nocturna y VE domésticos)"
         valle_b: "Bloques 1, 2 y 3 (panaderías nocturnas, agroindustria canasta básica, universidades/clínicas con BESS)"
-        valle_c: "Gran industria, minería y agroexportación (Precio Marginal Horario Real CENACE; sin tarifa fija 0.065)"
-      regla_corte_anti_deficit: "Al superar 80% del superávit limpio disponible o en estiaje, CENACE/ARCONEL desconecta en orden inverso (C -> B -> A)"
+        valle_c: "Gran industria, minería y agroexportación (Precio Marginal Horario Real CENACE publicado abiertamente Day-Ahead cada día a las 15:00; sin tarifa fija 0.065)"
+      publicacion_day_ahead_cenace: "Curva horaria vinculante del día siguiente publicada diariamente hasta las 15:00 en portal/API abierta CENACE (+ peajes SNT/VAD) para que industrias flexibles absorban vertimientos nocturnos de centrales a filo de agua y excedentes solares sin drenar embalses de regulación (Mazar/Paute)"
+      regla_corte_anti_deficit: "Al superar 80% del superávit limpio no embalsable disponible o en estiaje, CENACE/ARCONEL eleva precio al valor del agua embalsada y desconecta en orden inverso (C -> B -> A)"
     llano:
       franjas:
         - "06:00 - 10:00"
