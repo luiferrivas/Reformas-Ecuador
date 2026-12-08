@@ -134,6 +134,7 @@ colchon_contraciclico_estabilizacion:
   subcuentas_separadas_cfec:
     - "CFEC_Gasolinas (Extra y Ecopaís 85 octanos)"
     - "CFEC_Diesel_Automotriz (post-convergencia a paridad WTI)"
+    - "CFEC_GLP (granel/industrial desde Día 1; cilindro 15 kg post-convergencia: margen +5% a +10%, subida máx. +10%/año y bajada lenta -3%)"
   margen_ganancia_minimo_objetivo_pct: 5.0
   banda_suavizada_prudencial_mensual:
     techo_subida_max_pct: 5.0

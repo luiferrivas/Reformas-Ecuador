@@ -112,7 +112,7 @@ Esta medida elimina la distorsión del crédito tributario irrecuperable en la g
 ### BLINDAJE LEGAL DEL FIDEICOMISO DE ESTABILIZACIÓN DE COMBUSTIBLES (CFEC) Y PROHIBICIÓN DE SAQUEO FISCAL
 
 **Artículo 8.- Régimen de Intangibilidad, Inversión Líquida AAA y Prohibición de Deuda Interna en la CFEC.-** La Cuenta Fiduciaria de Estabilización de Combustibles (CFEC) tendrá carácter de fideicomiso irrevocable de estabilización energética, regido por las siguientes reglas inviolables con rango de Ley Orgánica:
-1. **Subcuentas Estancas por Combustible:** Los recursos se administrarán en subcuentas estrictamente separadas por combustible (Gasolinas Extra/Ecopaís y Diésel Automotriz). Queda prohibida toda transferencia o subsidio cruzado entre combustibles.
+1. **Subcuentas Estancas por Combustible:** Los recursos se administrarán en subcuentas estrictamente separadas por combustible (Gasolinas Extra/Ecopaís, Diésel Automotriz y Gas Licuado de Petróleo — GLP). Queda prohibida toda transferencia o subsidio cruzado entre combustibles.
 2. **Inversión de Alta Liquidez en Dos Capas (Cero Capital Ocioso):**
    - **Capa 1 (Liquidez Inmediata, `0%` a `3%` de facturación anual del combustible, horizonte 0–12 meses):** Invertida en Letras del Tesoro de los Estados Unidos (*U.S. T-Bills* a 30–90 días) o depósitos *overnight* de calificación AAA, con disponibilidad en 24–48 horas ante picos del WTI.
    - **Capa 2 (Reserva de Mediano Plazo, `3%` a `10%` de facturación anual / dinero mayor a 2 años):** Invertida en bonos soberanos del Tesoro de los Estados Unidos (`6–24 meses`) y bonos líquidos supranacionales AAA (BID, Banco Mundial) en custodia externa, manteniendo alta liquidez secundaria (T+2 días).
