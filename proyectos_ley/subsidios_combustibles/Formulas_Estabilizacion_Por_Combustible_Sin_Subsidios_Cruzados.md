@@ -42,10 +42,13 @@ El precio de venta al público en surtidor del mes $t$ queda acotado suavemente 
 
 $$P_{\text{venta}, i}(t) = \min\!\Big( P_{\text{venta}, i}(t-1) \times (1 + 0.05),\ \max\!\big( P_{\text{venta}, i}(t-1) \times (1 - \delta_i(t)),\ P_{\text{obj}, i}(t) \big) \Big)$$
 
-### 3.3. Regla de Cierre de Riesgo Extremo (Garantía de Subsidio `0.00 USD`)
-- **Subcuenta $\text{CFEC}_i$ propia:** Al final de cada mes, el diferencial positivo o negativo respecto al costo real de importación de ese combustible se acredita o debita exclusivamente en su propia subcuenta $B_i(t)$.
-- **Cláusula de *Clawback* (No Bajada ante Déficit):** Si un choque petrolero empuja $B_i(t) < 0$, el precio en surtidor no se reduce ($\delta_i = 0\%$) cuando el WTI empiece a caer, sino que mantiene el precio estable hasta que la subcuenta $B_i$ recupere el equilibrio (`0.00 USD`).
-- **Tope de Seguridad Geopolítica:** Si ante una crisis internacional prolongada el déficit acumulado de la subcuenta $B_i$ supera el umbral prudencial de liquidez operativa de Petroecuador (ej. `2%` de la facturación anual del combustible $i$), el techo de subida del `+5%` se suspende temporalmente hasta cubrir el costo real de paridad, garantizando que el Presupuesto General del Estado aporte estrictamente **0.00 USD**.
+### 3.3. Regla de Cierre de Riesgo Extremo, Blindaje Fiduciario por Combustible y Excedentes (5 Años)
+- **Subcuenta $\text{CFEC}_i$ Estanca y Bloqueada por Combustible:** Al final de cada mes, el diferencial positivo o negativo respecto al costo real de importación de ese combustible se acredita o debita exclusivamente en su propia subcuenta $B_i(t)$ en el BCE. Queda **terminantemente prohibido** transferir fondos entre combustibles (cero subsidios cruzados) o utilizar la subcuenta para financiar gasto corriente del Presupuesto General del Estado.
+- **Cláusula de *Clawback* y Salvaguarda de Año 1 (Saldo Inicial `0.00 USD`):** Si un choque petrolero empuja $B_i(t) < 0$ (incluyendo un choque violento en el Año 1 antes de acumular reservas), el precio en surtidor no se reduce ($\delta_i = 0\%$) cuando el WTI empiece a caer hasta que la subcuenta $B_i$ recupere el equilibrio (`0.00 USD`). Si el déficit acumulado supera el umbral prudencial de liquidez operativa (`2%` de la facturación anual del combustible $i$), el techo de subida del `+5%` se suspende temporalmente hasta cubrir la paridad real, garantizando que el Presupuesto General del Estado aporte estrictamente **0.00 USD**.
+- **Regla de Retiro Exclusivo para Inversión (CAPEX) sobre Excedentes de 5 Años:**
+  1. **Bloqueo Total en los Primeros 5 Años:** No se autoriza ningún retiro de la subcuenta durante los primeros cinco (5) años de operación, a fin de blindar la estabilidad de precios frente a ciclos petroleros completos.
+  2. **Liberación Exclusiva para Inversión a partir del Año 6:** Únicamente podrá retirarse el **excedente que supere la reserva de seguridad acumulada de los últimos 5 años** (con un tope de reserva técnica prudencial equivalente al **`10%` de la facturación anual del combustible** —aprox. `~350 M USD` en gasolina y `~450 M USD` en diésel—, suficiente para absorber hasta dos choques consecutivos tipo 2026 sin inmovilizar capital ocioso excesivo).
+  3. **Destino Intangible:** Todo excedente liberado solo podrá destinarse a **inversión de capital productivo o infraestructura energética/vial (CAPEX)**, prohibiéndose expresamente su uso en gasto corriente o subsidios.
 
 ---
 

@@ -156,7 +156,13 @@ colchon_contraciclico_estabilizacion:
   rentabilidad_ciclo_3_anos_con_rally_pct:
     gasolina: 5.40
     diesel: 5.52
-  regla_cierre_riesgo_extremo: "Suspensión temporal del techo +5% si déficit acumulado supera 2% de facturación anual del combustible, sin aportes del PGE"
+  regla_cierre_riesgo_extremo: "Suspensión temporal del techo +5% si déficit acumulado (incl. Año 1) supera 2% de facturación anual del combustible, sin aportes del PGE"
+  candado_fiduciario_5_anos:
+    subcuenta_bloqueada_por_combustible: true
+    prohibicion_gasto_corriente_y_subsidio_cruzado: true
+    periodo_bloqueo_inicial_anos: 5
+    reserva_tecnica_prudencial_pct_facturacion_anual: 10.0 # ~350 M USD gasolina / ~450 M USD diésel (evita capital ocioso excesivo)
+    destino_excedentes_post_5_anos: "Exclusivamente inversión de capital productivo o infraestructura energética/vial (CAPEX)"
   subsidio_fiscal_neto_estatal_usd: 0.00 # Garantía estricta de subsidio cero para el erario público
 
 transporte_pesado_carga_diesel_10_pct:
