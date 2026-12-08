@@ -69,7 +69,7 @@ umbrales_consumo:
     demanda_estimada_gwh_mes: 38.0
     demanda_estimada_gwh_ano: 456.0
     tarifa_base_eficiente_usd_kwh: 0.078
-    condicion_inviolable_pago: "Telemetría AMI hora a hora abierta al GAD + Escudo MET proporcional certificado por eSIGEF + Payment Split eSIGEF->BCE (techo 25% / 35% si caduca convenio, COPLAFIP Art. 166.1 / COOTAD Art. 200) + prohibición CETES forzosos (subrogación >60d liquidada con cruce combustible Petroecuador + Notas Crédito SRI endosables Art. 51 CT + prelación Nivel 2 CUT) + Cero Solve et Repete con Piso Histórico 80% (Art. 229 COA) e independización en 180d de medidores desconectables respecto a servicios esenciales Art. 326.15 CRE"
+    condicion_inviolable_pago: "Telemetría AMI hora a hora abierta al GAD + débito automático granular suministro por suministro / cuenta por cuenta en BCE (un reclamo en un medidor no congela a los demás) + Escudo MET proporcional certificado por eSIGEF + Payment Split eSIGEF->BCE (techo 25% / 35% si caduca convenio, COPLAFIP Art. 166.1 / COOTAD Art. 200) + prohibición CETES forzosos (subrogación >60d liquidada con cruce combustible Petroecuador + Notas Crédito SRI endosables Art. 51 CT + prelación Nivel 2 CUT) + Cero Solve et Repete con Piso Histórico 80% (Art. 229 COA) e independización en 180d de medidores desconectables respecto a servicios esenciales Art. 326.15 CRE"
     modulacion_operativa: "Bombeo nocturno preferente a tanques y reservorios en horas valle (23:00 a 06:00)"
 
   juntas_riego_campesino_comunitario:
@@ -477,7 +477,7 @@ transicion_industrial:
 # 7. INFRAESTRUCTURA DE MEDICIÓN INTELIGENTE (AMI) Y GARANTÍA AUTOFINANCIADA
 # ------------------------------------------------------------------------------
 medicion_inteligente_ami:
-  principio: "Voluntario para hogares <= 200 kWh/mes con medidor funcional; recambio por conveniencia amortizado con ahorro de lectura (0.51 USD/mes); Depósito 100% costo reembolsable en nuevos suministros/solicitudes voluntarias (v4.0)"
+  principio: "Voluntario para hogares <= 200 kWh/mes con medidor funcional; recambio por conveniencia con precio techo ARCONEL <= 120 USD instalado y amortización máxima de 60 meses sin déficit combinando diferencial lectura (0.514 USD/mes = 30.84 USD) + captura auditada de pérdidas no técnicas recuperadas en el circuito (o copago voluntario para bajar de inmediato a ~0.90 USD/mes); Depósito 100% costo reembolsable en nuevos suministros/solicitudes voluntarias [C3]"
   voluntario_hogares_hasta_200_kwh: true
   modelo_costo_garantia:
     costo_adquisicion_escala_usd: 60.00 # Rango: 55.00 a 65.00 USD
