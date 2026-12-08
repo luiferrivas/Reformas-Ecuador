@@ -660,7 +660,7 @@ transitoria_galapagos_resiliencia:
       subsidio_estatal_pct: 0.0
       cupo_prioritario: "Inquilinos/familias sin techo propio y pequeños hostales residentes permanentes <= 5 habitaciones"
     pesca_artesanal_cadena_frio_kwh_mes: 500
-    pesca_artesanal_requisitos: ["Permiso PARMA activo", "Registro de desembarques de los últimos 12 meses (absorbe vedas estacionales)"]
+    pesca_artesanal_requisitos: ["Credencial PARMA vigente de la DPNG sin sanciones ambientales + residencia permanente CGREG", "Volumen real de desembarques RMG >= 500 kg/año pesca blanca o >= 150 kg/año langosta (o ventas SRI >= 4 SBU/año), con cláusula de ajuste por vedas DPNG o alerta ERFEN/INOCAR de El Niño (ENSO)", "1 cupo excluyente por pescador: cesión a planta de hielo/cuarto frío de cooperativa pesquera (COPROPAG/COPESAN/COPAHISA/COPESPRO) o medidor domiciliario único verificado con congelador pesquero (prohibido en predios turísticos MINTUR/GAD y techo <= 1,200 kWh/mes)"]
   transicion_diferenciada_por_isla:
     santa_cruz_y_san_cristobal:
       plazo_meses: 24
@@ -724,10 +724,14 @@ transitoria_galapagos_resiliencia:
     embalaje: "NIMF-15 fumigado y pre-sellado ABG en Guayaquil"
     estandares_abiertos: ["IEC 62619 / UL 9540A (LFP)", "IEC 61701 Sev 5/6", "IP65 / NEMA 4X"]
     reciclaje_epr:
-      base_legal: "Art. 231 Código Orgánico del Ambiente (COA Ambiental) — obligación ambiental privada"
-      cuota_fija_panel_usd: 18.0
-      cuota_fija_bateria_lfp_usd_kwh: 35.0
-      custodia: "Fideicomiso mercantil irrevocable de largo plazo (25a paneles / 12a LFP) administrado por fiduciaria regulada SuperCías; prohibidas pólizas anuales renovables"
+      base_legal: "Art. 231 Código Orgánico del Ambiente (COA Ambiental) — obligación patrimonial privada del Introductor (fabricante/importador/auto-importador, Trato Nacional OMC/CAN, no tributo)"
+      pisos_transitorios_actualizables_3a:
+        panel_fv_usd_unidad: 20.0 # O 0.75 USD/kg bruto para módulos > 600 Wp
+        bateria_litio_lfp_usd_kwh: 70.0 # Costo real IMDG Clase 9 UN 3480/3481 + Convenio de Basilea (revisable a la baja si existe reciclaje comercial en Ecuador continental)
+        bateria_plomo_acido_agm_usd_kwh: 18.0
+        inversores_usd_kg: 1.20
+      vias_privadas_equivalentes_sin_deadlock: ["SGC autorizado por MAATE con subcuenta en fideicomiso paraguas privado SCVS (comisión solo % AUM <= 40% rendimiento financiero neto; cero tarifa fija anual por adherente)", "Contrato Gestor Ambiental MAATE + póliza ambiental o garantía bancaria irrevocable SCVS/SB desde Día 1", "Garantía directa de repatriación para proyectos >= 50 kWp o >= 100 kWh"]
+      control_digital_sin_duplicidad: "Código Único CUTE-EPR validado por CGREG (ventanilla interoperable SPTMF/ABG, vacatio legis 180d, exentos portátiles < 100 Wp / < 0.3 kWh, cubre red/off-grid/embarcaciones; ABG solo bioseguridad) y cotejado en ELECGALÁPAGOS sin doble cobro"
     visa_tecnica_verde_cgreg_dias:
       instrumento: "Resolución del Pleno del CGREG bajo Art. 42 LOREG"
       min: 90
