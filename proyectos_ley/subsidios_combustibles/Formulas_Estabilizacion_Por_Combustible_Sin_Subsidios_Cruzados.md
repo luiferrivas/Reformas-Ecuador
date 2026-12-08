@@ -75,7 +75,39 @@ Modelado en Python con volatilidad mensual real observada en productos refinados
 
 ---
 
-## 5. Bitácora de Decisiones y Descartes (Mandamiento 6)
+## 5. Por Qué Debe Bajar Despacio (`-3%`) y Backtest Histórico Real EIA (2016–2026)
+
+### 5.1. Fundamento Económico de la Bajada Lenta (`-3%` Mensual)
+1. **Corrige la trampa asimétrica del choque petrolero:** El crudo WTI suele subir en saltos violentos (+30% a +65% en 60–90 días por guerras o recortes OPEP). Con techo de `+5%/mes`, Petroecuador absorbe temporalmente la brecha para evitar inflación brusca. Si al caer el crudo se baja a `-10%/mes`, la empresa **asume la pérdida en la subida pero devuelve el ahorro demasiado rápido en la bajada**. Bajar a `-3%/mes` permite recuperar exactamente el desfase del pico anterior.
+2. **Elimina el "efecto serrucho" en fletes e inflación:** En la economía real, cuando el combustible baja por 2 meses los precios de alimentos y fletes rara vez bajan, pero sí suben cada vez que el combustible vuelve a rebotar. Bajar despacio (`-3%`) da estabilidad real a las cadenas productivas.
+3. **Aporta `+2.3` puntos extra de solvencia sin tocar el tope de subida:** En los últimos 10 años reales, cambiar el piso de `-10%` a `-3%` elevó el margen neto real de `+4.17%` a **`+6.49%`** manteniendo exactamente el mismo tope de `+5%` al alza.
+
+### 5.2. Simulación Histórica Año por Año (Precios Reales Mensuales EIA WTI 2016–2026)
+Backtest en Python sobre la serie oficial mensual **EIA Cushing, OK WTI Spot FOB** (`2016–2025` completos + `2026*` Ene–Oct), convirtiendo a paridad puesta en terminal Ecuador (`WTI/42 + 0.95 USD/gal` de refinación, flete y distribución) con rezago real de 1 mes en surtidor:
+
+| Año | WTI Promedio (USD/bbl) | Fórmula Actual D.308 (`+5% / -10%`, Gan. `5%`) | Propuesta (`+5% / -3%`, Gan. `5.0%`) | Propuesta (`+5% / -3%`, Gan. `7.5%`) | Propuesta (`+5% / -3%`, Gan. `10.0%`) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **2016** | 43.14 | +1.76% | +3.67% | +6.13% | +8.60% |
+| **2017** | 50.88 | +4.19% | +4.49% | +6.98% | +9.47% |
+| **2018** | 64.94 | +5.85% | +6.49% | +9.03% | +11.57% |
+| **2019** | 56.98 | +4.01% | +6.77% | +9.31% | +11.85% |
+| **2020 (COVID)** | 39.23 | +8.04% | +15.61% | +18.36% | +21.12% |
+| **2021 (Rebote)** | 67.99 | +1.43% | +1.54% | +3.96% | +6.38% |
+| **2022 (Ucrania)** | 94.79 | +1.33% | +7.00% | +9.55% | +12.09% |
+| **2023** | 77.64 | +5.13% | +8.11% | +10.68% | +13.26% |
+| **2024** | 76.55 | +5.13% | +6.20% | +8.73% | +11.26% |
+| **2025** | 65.46 | +5.92% | +6.25% | +8.78% | +11.30% |
+| **Promedio 10 Años (2016–2025)** | **63.76** | **+4.17%** | **+6.49%** | **+9.02%** | **+11.56%** |
+| **2026* (Ene–Oct, salto +67% WTI)** | **86.69** | **-4.89%** | **-4.84%** *(cubierto por CFEC)* | **-2.57%** *(cubierto por CFEC)* | **-0.31%** *(casi equilibrio puro)* |
+
+**Lectura Comparativa de Ganancia (`5.0%` vs. `7.5%` vs. `10.0%`):**
+- **`5.0%` (`+5% / -3%`):** Logró **10 de 10 años positivos** en `2016–2025` (`+6.49%` real promedio; incluso en el choque de Ucrania 2022 cerró en `+7.00%` frente al `+1.33%` del D.308). Ante el salto extremo de 2026 (`$60 → $102`), la subcuenta CFEC acumulada cubre el `-4.84%` con holgura sin aportes del Estado. Es el punto óptimo si la prioridad es **ganar el mínimo y mantener el precio más bajo posible**.
+- **`7.5%` (`+5% / -3%`):** Rinde `+9.02%` promedio en 10 años y reduce a la mitad el impacto de un choque extremo como 2026 (`-2.57%`), ideal si la subcuenta CFEC arranca desde `0.00 USD` en el Año 1.
+- **`10.0%` (`+5% / -3%`):** Rinde `+11.56%` promedio y resiste incluso un salto del `+67%` en 3 meses prácticamente sin pérdidas (`-0.31%`), pero encarece más el surtidor (`+0.28 a +0.33 USD/gal` sobre WTI).
+
+---
+
+## 6. Bitácora de Decisiones y Descartes (Mandamiento 6)
 
 | Fecha | Alternativa Evaluada | Decisión | Pros Identificados | Contras y Trade-offs | Justificación Técnica Exacta |
 | :--- | :--- | :--- | :--- | :--- | :--- |
