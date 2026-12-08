@@ -59,12 +59,13 @@ En ejercicio de las facultades conferidas por el artículo 120, numeral 6, y los
 ### CAPÍTULO I
 ### OBJETO Y ÁMBITO DE APLICACIÓN
 
-**Artículo 1.- Objeto y Unidad de Materia Tributaria.-** La presente Ley Orgánica tiene por objeto reformar la Ley de Régimen Tributario Interno (LORTI) y la Ley Reformatoria para la Equidad Tributaria del Ecuador para:
-1. Prohibir el uso como crédito tributario del IVA pagado en combustibles fósiles líquidos y GLP, manteniéndolo como gasto deducible del Impuesto a la Renta;
-2. Establecer tarifa cero por ciento (0%) permanente de IVA universal y cero por ciento (0%) de Impuesto a la Salida de Divisas (ISD) con cláusula *sunset* de quince (15) años para el Gas Natural, el Gas Natural Licuado (GNL) y los equipos de regasificación y almacenamiento criogénico;
-3. Establecer la corresponsabilidad tributaria en el Impuesto a la Renta de los grandes generadores de carga frente al reconocimiento del recargo de combustible en facturación electrónica, y el blindaje de no fiscalización retroactiva para el empadronamiento rural de camiones `C2`.
+**Artículo 1.- Objeto y Unidad de Materia Tributaria y Fiduciaria.-** La presente Ley Orgánica tiene por objeto reformar la Ley de Régimen Tributario Interno (LORTI), la Ley Reformatoria para la Equidad Tributaria del Ecuador y el Código Orgánico de Planificación y Finanzas Públicas (COPLAFIP) para:
+1. Prohibir el uso como crédito tributario del IVA pagado en combustibles fósiles líquidos y GLP, manteniéndolo como gasto deducible del Impuesto a la Renta (generando además recaudación directa creciente de IVA para el Tesoro Nacional sin tocar reservas fiduciarias);
+2. Establecer tarifa cero por ciento (0%) permanente de IVA universal y cero por ciento (0%) de Impuesto a la Salida de Divisas (ISD) con cláusula *sunset* de quince (15) años y preferencia al gas nacional competitivo para el Gas Natural, el Gas Natural Licuado (GNL) y los equipos de regasificación y almacenamiento criogénico;
+3. Establecer la corresponsabilidad tributaria en el Impuesto a la Renta de los grandes generadores de carga frente al reconocimiento del recargo de combustible en facturación electrónica, y el blindaje de no fiscalización retroactiva para el empadronamiento rural de camiones `C2`;
+4. Blindar con rango de Ley Orgánica la intangibilidad, inversión externa líquida grado AAA y prohibición de saqueo fiscal de la Cuenta Fiduciaria de Estabilización de Combustibles (CFEC) por combustible, impidiendo su derogatoria o uso para gasto corriente por futuros gobiernos.
 
-*(La fijación de precios en terminal y surtidor, los senderos graduales de derivados, la Cuenta CFEC, el acceso abierto *Open Access* de GNL y el arancel 0% se regulan mediante Decretos Ejecutivos y Resoluciones COMEX/ARCH en ejercicio privativo de los artículos 147 y 305 de la Constitución y el artículo 72 de la Ley de Hidrocarburos).*
+*(La fijación mensual de precios en terminal y surtidor, la banda suavizada `+5% / -3%`, los senderos graduales de derivados, el acceso abierto *Open Access* de GNL y el arancel 0% se regulan mediante Decretos Ejecutivos y Resoluciones COMEX/ARCH en ejercicio privativo de los artículos 147 y 305 de la Constitución y el artículo 72 de la Ley de Hidrocarburos).*
 
 ---
 
@@ -104,6 +105,19 @@ Esta medida elimina la distorsión del crédito tributario irrecuperable en la g
 > "Los gastos por contratación de servicios de transporte pesado y comercial de carga (`C2`, `C3`, `C3S2` y `C3S3`) únicamente serán deducibles para la determinación de la base imponible del Impuesto a la Renta de los grandes generadores de carga cuando la factura electrónica y la guía de remisión correspondiente desglosen y reconozcan expresamente el recargo por ajuste de combustible conforme a la tabla técnica de costos operativos publicada por el Ministerio de Transporte y Obras Públicas (MTOP). Los pagos realizados bajo tarifas predatorias que desconozcan dicho costo operativo constituirán gasto no deducible."
 
 **Artículo 7.- Blindaje Legal de No Fiscalización Retroactiva para Empadronamiento Rural `C2`.-** Con el fin de facilitar la inclusión de pequeños productores agrícolas y lecheros que operan camiones livianos `C2` (incluso con placa blanca particular) en el esquema de compensación bancaria temporal establecido por Decreto Ejecutivo, los datos recopilados durante el empadronamiento físico en centros de acopio y Gobiernos Autónomos Descentralizados (GAD) Parroquiales gozarán de reserva exclusiva para dicho beneficio y **no podrán ser utilizados por el Servicio de Rentas Internas (SRI) para iniciar determinaciones, glosas o procesos sancionatorios tributarios retroactivos** por periodos fiscales anteriores a la entrada en vigor de esta Ley.
+
+---
+
+### CAPÍTULO V
+### BLINDAJE LEGAL DEL FIDEICOMISO DE ESTABILIZACIÓN DE COMBUSTIBLES (CFEC) Y PROHIBICIÓN DE SAQUEO FISCAL
+
+**Artículo 8.- Régimen de Intangibilidad, Inversión Líquida AAA y Prohibición de Deuda Interna en la CFEC.-** La Cuenta Fiduciaria de Estabilización de Combustibles (CFEC) tendrá carácter de fideicomiso irrevocable de estabilización energética, regido por las siguientes reglas inviolables con rango de Ley Orgánica:
+1. **Subcuentas Estancas por Combustible:** Los recursos se administrarán en subcuentas estrictamente separadas por combustible (Gasolinas Extra/Ecopaís y Diésel Automotriz). Queda prohibida toda transferencia o subsidio cruzado entre combustibles.
+2. **Inversión de Alta Liquidez en Dos Capas (Cero Capital Ocioso):**
+   - **Capa 1 (Liquidez Inmediata, `0%` a `3%` de facturación anual del combustible, horizonte 0–12 meses):** Invertida en Letras del Tesoro de los Estados Unidos (*U.S. T-Bills* a 30–90 días) o depósitos *overnight* de calificación AAA, con disponibilidad en 24–48 horas ante picos del WTI.
+   - **Capa 2 (Reserva de Mediano Plazo, `3%` a `10%` de facturación anual / dinero mayor a 2 años):** Invertida en bonos soberanos del Tesoro de los Estados Unidos (`6–24 meses`) y bonos líquidos supranacionales AAA (BID, Banco Mundial) en custodia externa, manteniendo alta liquidez secundaria (T+2 días).
+3. **Prohibición Absoluta de Deuda Interna Ecuatoriana (Candado Anti-Saqueo):** Queda terminantemente prohibido invertir, prestar o colocar un solo centavo de la CFEC en bonos del Estado ecuatoriano, papeles del Ministerio de Economía y Finanzas (MEF), préstamos a banca pública o financiamiento de gasto corriente del Presupuesto General del Estado. Todo funcionario que autorice o ejecute la violación de esta prohibición incurrirá en peculado y destitución inmediata.
+4. **Candado de Cinco (5) Años y Destino Exclusivo CAPEX:** Durante los primeros cinco (5) años de operación no podrá retirarse ningún saldo de cada subcuenta salvo para amortiguar picos reales de importación de ese mismo combustible. A partir del sexto (6) año, únicamente podrá retirarse el excedente que supere la reserva técnica prudencial (`10%` de la facturación anual del combustible), y **exclusivamente para inversión en infraestructura energética, vial o productiva (CAPEX)**. El Presupuesto General del Estado percibirá sus ingresos fiscales corrientes directamente a través de la recaudación mensual del IVA sin crédito tributario establecida en el Capítulo II.
 
 ---
 

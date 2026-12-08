@@ -50,6 +50,17 @@ $$P_{\text{venta}, i}(t) = \min\!\Big( P_{\text{venta}, i}(t-1) \times (1 + 0.05
   2. **Liberación Exclusiva para Inversión a partir del Año 6:** Únicamente podrá retirarse el **excedente que supere la reserva de seguridad acumulada de los últimos 5 años** (con un tope de reserva técnica prudencial equivalente al **`10%` de la facturación anual del combustible** —aprox. `~350 M USD` en gasolina y `~450 M USD` en diésel—, suficiente para absorber hasta dos choques consecutivos tipo 2026 sin inmovilizar capital ocioso excesivo).
   3. **Destino Intangible:** Todo excedente liberado solo podrá destinarse a **inversión de capital productivo o infraestructura energética/vial (CAPEX)**, prohibiéndose expresamente su uso en gasto corriente o subsidios.
 
+### 3.4. Inversión de Alta Liquidez (2 Capas AAA), Blindaje Anti-Saqueo por Ley e Ingreso Fiscal por IVA
+Para evitar capital ocioso y blindar el fideicomiso contra intentos de saqueo por gobiernos futuros (experiencia histórica del FEIREP), el **Artículo 8** de [`Proyecto_Ley_Subsidios_Combustibles.md`](file:///home/antigravity/luiferrivas/Reformas-Ecuador/proyectos_ley/subsidios_combustibles/Proyecto_Ley_Subsidios_Combustibles.md) eleva la intangibilidad de la CFEC a **rango de Ley Orgánica**:
+
+| Tramo del Fideicomiso CFEC | Horizonte | Instrumento Financiero Permitido | Liquidez / Rendimiento |
+| :--- | :--- | :--- | :--- |
+| **Capa 1 — Liquidez Inmediata** (`0%` a `3%` facturación anual) | 0 a 12 meses | *U.S. T-Bills* (30–90 días) y depósitos *overnight* AAA | Disponible en 24–48 horas (~4.0%–4.5% anual en USD) |
+| **Capa 2 — Reserva de Mediano Plazo** (`3%` a `10%` facturación anual / saldo > 2 años) | 1 a 5 años | *U.S. Treasuries* (6–24 meses) y bonos supranacionales líquidos AAA (BID / Banco Mundial) en custodia externa | Alta liquidez secundaria (T+2 días), cero dinero ocioso |
+
+- **Prohibición Absoluta de Deuda Interna (Anti-Saqueo):** Prohibido invertir un solo centavo en bonos del Estado ecuatoriano, papeles del MEF o préstamos a banca pública (tipificado como peculado).
+- **Ingreso Directo al Estado por IVA (Sin Tocar la CFEC):** Al prohibirse el crédito tributario de IVA en combustibles (Art. 2 de la Ley Urgente), el Tesoro Nacional recauda directamente el **15% de IVA** sobre las ventas a paridad WTI `+5%` (`~1,315 M USD/año` brutos al converger gasolinas + diésel), eliminando todo incentivo fiscal del MEF para saquear el fideicomiso.
+
 ---
 
 ## 4. Validación Empírica por Combustible (Simulación Monte Carlo — 2,000 Ciclos)

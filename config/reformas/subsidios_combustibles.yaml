@@ -158,11 +158,17 @@ colchon_contraciclico_estabilizacion:
     diesel: 5.52
   regla_cierre_riesgo_extremo: "Suspensión temporal del techo +5% si déficit acumulado (incl. Año 1) supera 2% de facturación anual del combustible, sin aportes del PGE"
   candado_fiduciario_5_anos:
+    rango_juridico: "Ley Orgánica (Art. 8) — fideicomiso irrevocable a prueba de derogatoria por decreto presidencial"
     subcuenta_bloqueada_por_combustible: true
     prohibicion_gasto_corriente_y_subsidio_cruzado: true
+    prohibicion_deuda_interna_mef: true # Prohibido comprar bonos del Estado ecuatoriano o prestar a banca pública
+    inversion_alta_liquidez_2_capas:
+      capa_1_liquidez_inmediata_0_3_pct: "U.S. T-Bills 30-90 días y overnight AAA (disponibilidad 24-48h)"
+      capa_2_reserva_mediano_plazo_3_10_pct: "U.S. Treasuries 6-24 meses y bonos supranacionales AAA líquidos (BID/BM) en custodia externa"
     periodo_bloqueo_inicial_anos: 5
     reserva_tecnica_prudencial_pct_facturacion_anual: 10.0 # ~350 M USD gasolina / ~450 M USD diésel (evita capital ocioso excesivo)
     destino_excedentes_post_5_anos: "Exclusivamente inversión de capital productivo o infraestructura energética/vial (CAPEX)"
+    recaudacion_iva_directa_tesoro_paridad_m_usd_ano: 1315.0 # 15% IVA sin crédito tributario sobre ventas a paridad WTI+5%
   subsidio_fiscal_neto_estatal_usd: 0.00 # Garantía estricta de subsidio cero para el erario público
 
 transporte_pesado_carga_diesel_10_pct:
