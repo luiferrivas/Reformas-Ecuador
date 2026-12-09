@@ -169,7 +169,7 @@ transporte_pesado_carga_diesel_10_pct:
   parque_automotor_unidades: 75000
   categorias_precio_unico_surtidor: ["C2", "C3", "C3S2", "C3S3", "Buses_Pasajeros", "Particulares_Diesel"] # Cero doble precio en bomba
   particulares_diesel_compensacion_usd: 0.00 # Autos, SUVs y camionetas particulares pagan sin subsidio
-  buses_pasajeros_aporte_directo: "Transferencia bancaria directa a operadoras contra GPS/frecuencias con desmonte ligado a migración a buses eléctricos (0.082 USD/kWh) o GNC (0% IVA)"
+  buses_pasajeros_aporte_directo: "Transferencia bancaria directa a operadoras contra GPS/frecuencias con desmonte lineal en 5 años, neutralidad tecnológica y contrato por km"
   compensacion_bancaria_c2_rural:
     elegibilidad: "Camiones C2 rurales reales (incl. placa blanca) empadronados en centros de acopio y GAD parroquiales sin fiscalización retroactiva SRI"
     mecanismo: "Transferencia bancaria directa con tope mensual de galones (cero doble precio en surtidor)"
@@ -253,12 +253,17 @@ regimen_gnl_gas_natural_industrial_electrico:
     costo_generacion_diesel_desplazado_usd_kwh_max: 0.35
 
 fletes_especiales_y_derivados_menores:
-  buses_ocaso_vida_util:
-    desde_anio: 3
-    buses_nuevos_solo: ["electrico_0.082_usd_kwh", "gnc_iva_0"]
-    transferencia_diesel_buses_nuevos_usd: 0.0
-    extincion_total_anios: [10, 12]
+  buses_pasajeros:
+    mandato_tecnologico: false
+    desmonte_lineal_anios: 5
+    desmonte_lineal_pct_anual: 20
     monto_extinguido_usd_anio: 215000000
+    tarifa_tecnica_indexada_semestral: true
+    contrato_por_km_operador_consolidado_spv: true
+    tecnologias_compiten_por_tco: ["diesel_euro_v_vi", "hibrido", "biodiesel_hvo", "gnc", "electrico"]
+    piloto_electrico_min_meses: 24
+    disponibilidad_min_pct: 90
+    garantia_bateria_min_anios: 8
   galapagos_amazonia:
     monto_extinguido_usd_anio: 20600000
     galapagos: "100% costo real puesto en isla desde Dia 1; transicion solar+BESS"
