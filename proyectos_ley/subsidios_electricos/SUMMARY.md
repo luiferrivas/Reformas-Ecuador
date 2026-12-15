@@ -95,3 +95,4 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu√
 - **Gal:** [`Transitoria_Especial_Galapagos.md`](./Transitoria_Especial_Galapagos.md) | **Placa 220V:** [`Especificacion_Tecnica_Placa_Induccion_HeavyDuty_220V.md`](./Especificacion_Tecnica_Placa_Induccion_HeavyDuty_220V.md)
 - **Mem:** [`Memoria_Tecnica_Economica.md`](./Memoria_Tecnica_Economica.md) | **Ley:** [`Proyecto_Ley_Subsidios_Electricos_Ecuador.md`](./Proyecto_Ley_Subsidios_Electricos_Ecuador.md)
 - **Aud:** [`Auditoria_Politica_y_Optimizacion_Electrica.md`](./Auditoria_Politica_y_Optimizacion_Electrica.md) | **YAML/Schema:** [`subsidios_electricos.yaml`](../../config/reformas/subsidios_electricos.yaml) | [`reforma_electrica.schema.json`](../../config/schemas/reforma_electrica.schema.json)
+- **M3 (En revisi√≥n):** [`m3_tributacion_y_financiamiento/SUMMARY.md`](./m3_tributacion_y_financiamiento/SUMMARY.md)
