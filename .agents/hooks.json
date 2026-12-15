@@ -1,0 +1,16 @@
+{
+  "doctrina-commit-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./scripts/pre_commit_guard.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

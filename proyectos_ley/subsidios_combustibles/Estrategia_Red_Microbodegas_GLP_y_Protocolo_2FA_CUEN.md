@@ -5,6 +5,9 @@
 > *Código de Estándar:* `KRN-GLP-2FA-CUEN-2026`  
 > *Sujeto a la Doctrina Mandatoria de Operación (AGENTS.md) — Mandamientos 1, 3, 4, 5, 6 y 8.*
 
+> [!NOTE]
+> **Estado Normativo Vigente (`2026-12-07`):** El cupo nacional por CUEN y el filtro `<15 kWh/mes` fueron supersedidos por **GLP Variante A** (`+10%` anual limpio a todo cilindro de 15 kg; ver [`SUMMARY.md`](./SUMMARY.md)). Permanece vigente la **Red de Micro-Bodegas Rurales** (`>= 1,000` puntos) y el protocolo 2FA/CUEN queda acotado exclusivamente como eventual refuerzo en la **franja fronteriza de 40 km**.
+
 ---
 
 ## 1. Misión y Propósito Operativo
@@ -167,12 +170,12 @@ En quebradas profundas, páramos aislados o recintos amazónicos donde no existe
 
 ## 5. Bitácora de Decisiones y Descartes Técnicos (Mandamiento 6)
 
-| Alternativa Evaluada | Decisión | Pros Identificados | Contras y Trade-offs | Justificación Técnica Exacta del Descarte |
-| :--- | :--- | :--- | :--- | :--- |
-| **Subsidio de GLP anclado exclusivamente al número de Cédula** | **Descartada** | Cobertura nominal a todo ciudadano mayor de edad. | Multiplica los cupos a más de 10 millones de unidades teóricas; incentiva el negocio de fotocopiar cédulas de indígenas; no coincide con el consumo de la cocina física. | Descartada. La cédula es un dato fácilmente falsificable y traficable en el mercado negro. El subsidio debe anclarse al medidor de la vivienda. |
-| **Venta Libre en Surtidor con Devolución Posterior en Cuenta Bancaria** | **Descartada** | Cero riesgo de contrabando en la calle (precio pleno en mostrador). | Exige que el campesino pobre pague 13.50 USD en efectivo por adelantado y espere semanas a que el MIES le devuelva el dinero; excluye a familias no bancarizadas. | Descartada por crueldad social e inviabilidad en el campo andino. El campesino no tiene 13.50 USD de liquidez semanal para financiar al Estado. |
-| **Protocolo Híbrido 2FA (SMS OTP + Biométrica Dactilar + Token Offline)** | **Aprobada** | Resuelve la falta de señal celular en quebradas; protege contra el robo de identidad; no exige efectivo por adelantado; permite comprar a 2.26 USD oficiales en el pueblo. | Exige dotación de terminales POS seguros a las micro-bodegas comunales y desarrollo de la app integrada ARCH-ARCONEL. | Aprobada como la cúspide de seguridad antifraude del país: cierra todas las compuertas de corrupción sin transferirle fricción financiera al ama de casa humilde. |
-| **Exclusividad de Venta en Camiones Repartidores Móviles** | **Descartada** | El gas llega supuestamente a la puerta de la choza. | Monopolio geográfico del chofer; cobro abusivo de 4.50 a 5.50 USD; maltrato al usuario rural y desabastecimiento crónico en caminos malos. | Descartada. Se democratiza y abarata el acceso mediante la Red de Micro-Bodegas en cabeceras parroquiales. |
+| Fecha | Alternativa Evaluada | Decisión | Pros Identificados | Contras y Trade-offs | Justificación Técnica Exacta del Descarte |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-11-17 | **Subsidio de GLP anclado exclusivamente al número de Cédula** | **Descartada** | Cobertura nominal a todo ciudadano mayor de edad. | Multiplica los cupos a más de 10 millones de unidades teóricas; incentiva el negocio de fotocopiar cédulas de indígenas; no coincide con el consumo de la cocina física. | Descartada. La cédula es un dato fácilmente falsificable y traficable en el mercado negro. El subsidio debe anclarse al medidor de la vivienda. |
+| 2026-11-17 | **Venta Libre en Surtidor con Devolución Posterior en Cuenta Bancaria** | **Descartada** | Cero riesgo de contrabando en la calle (precio pleno en mostrador). | Exige que el campesino pobre pague 13.50 USD en efectivo por adelantado y espere semanas a que el MIES le devuelva el dinero; excluye a familias no bancarizadas. | Descartada por crueldad social e inviabilidad en el campo andino. El campesino no tiene 13.50 USD de liquidez semanal para financiar al Estado. |
+| 2026-11-17 | **Protocolo Híbrido 2FA (SMS OTP + Biométrica Dactilar + Token Offline)** | **Aprobada (acotada a franja 40 km el 2026-12-07)** | Resuelve la falta de señal celular en quebradas; protege contra el robo de identidad; no exige efectivo por adelantado; permite comprar a 2.26 USD oficiales en el pueblo. | Exige dotación de terminales POS seguros a las micro-bodegas comunales y desarrollo de la app integrada ARCH-ARCONEL. | Aprobada como estándar antifraude; tras GLP Variante A (`2026-12-07`) su aplicación queda acotada a eventual refuerzo en franja fronteriza de 40 km. |
+| 2026-11-17 | **Exclusividad de Venta en Camiones Repartidores Móviles** | **Descartada** | El gas llega supuestamente a la puerta de la choza. | Monopolio geográfico del chofer; cobro abusivo de 4.50 a 5.50 USD; maltrato al usuario rural y desabastecimiento crónico en caminos malos. | Descartada. Se democratiza y abarata el acceso mediante la Red de Micro-Bodegas en cabeceras parroquiales. |
 
 ---
 

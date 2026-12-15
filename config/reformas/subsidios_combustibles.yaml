@@ -264,6 +264,16 @@ fletes_especiales_y_derivados_menores:
     piloto_electrico_min_meses: 24
     disponibilidad_min_pct: 90
     garantia_bateria_min_anios: 8
+    adhesion_voluntaria_gad_art_264_cre: true
+    canal_unico_pago_convenio_gad: true
+    vehiculo_financiero: "fideicomiso_por_ley"
+    fuente_pago_propia_gad_obligatoria: true
+    concesion_en_ley_transporte_publico: true
+    conflicto_art_14_ley_eficiencia_energetica_requiere_reforma: true
+    umbral_capex_bus_electrico_competitivo_usd: 248000
+    costo_combustible_paridad_bus_usd_anio: 22305
+    costo_mano_obra_bus_usd_anio: 47272
+    ahorro_cobro_electronico_bus_usd_anio: 20128
   galapagos_amazonia:
     monto_extinguido_usd_anio: 20600000
     galapagos: "100% costo real puesto en isla desde Dia 1; transicion solar+BESS"

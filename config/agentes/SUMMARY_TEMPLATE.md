@@ -1,6 +1,6 @@
 # SUMMARY — [NOMBRE DEL SUBPROYECTO O MÓDULO]
 > **L1 Cache Contractual, Técnico y Financiero — Sistema de Mesa de Mejoras a Largo Plazo (Olimpo)**  
-> *Fuente primaria obligatoria de consulta para agentes y modelos. Sujeta a la Regla de Cero Deriva.*
+> *Fuente primaria obligatoria de consulta (`<= 12 KB` máximo para lectura única). Sujeta a la Regla de Cero Deriva.*
 
 ---
 
@@ -9,31 +9,31 @@
 - **Identificador del Subproyecto:** `[ID_DEL_PROYECTO]` (ej. `07_subsidios_electricos`)
 - **Objetivo Concreto:** [Descripción concisa en 2 a 3 líneas del propósito físico, legal o industrial]
 - **Fase de Desarrollo:** `[En diseño | Auditado Red Team | Congelado | Descartado]`
-- **Última Actualización:** [YYYY-MM-DD]
+- **Última Actualización:** `[YYYY-MM-DD]`
 
 ---
 
 ## 2. Contrato de Interfaces (Simbiosis e Interconexión de Reformas)
 
 ### Insumos Requeridos (Entradas desde otros subproyectos o fuentes)
-- **Entrada 1:** [Descripción del insumo, flujo, cota, tensión o materia prima] $\rightarrow$ *Origen:* `[Proyecto Origen]`
-- **Entrada 2:** [Descripción del insumo] $\rightarrow$ *Origen:* `[Proyecto Origen]`
+- **Entrada 1:** [Descripción del insumo, flujo, cota, tensión o materia prima] → *Origen:* `[Proyecto Origen]`
+- **Entrada 2:** [Descripción del insumo] → *Origen:* `[Proyecto Origen]`
 
 ### Entregables y Subproductos Generados (Salidas hacia otros subproyectos o mercado)
-- **Salida 1:** [Descripción del producto final, energía o derivado] $\rightarrow$ *Destino:* `[Proyecto Destino / Mercado]`
-- **Salida 2:** [Subproducto o excedente] $\rightarrow$ *Destino:* `[Proyecto Destino / Almacenamiento]`
+- **Salida 1:** [Descripción del producto final, energía o derivado] → *Destino:* `[Proyecto Destino / Mercado]`
+- **Salida 2:** [Subproducto o excedente] → *Destino:* `[Proyecto Destino / Almacenamiento]`
 
 ---
 
 ## 3. Parámetros Técnicos Críticos Congelados
 
-*(Especificar estrictamente de 3 a 5 parámetros numéricos innegociables)*
+*(Formato de tabla compacta para preservar el presupuesto L1 `<= 12 KB` y líneas `<= 800 B`)*
 
-1. **[Parámetro 1]:** `[Valor]` [Unidad] (ej. `Capacidad de Generación Base: 1,150 MW`)
-2. **[Parámetro 2]:** `[Valor]` [Unidad] (ej. `Umbral Residencial Sierra: 250 kWh/mes`)
-3. **[Parámetro 3]:** `[Valor]` [Unidad] (ej. `Pérdidas Técnicas Máximas Reconocidas: 8.5%`)
-4. **[Parámetro 4]:** `[Valor]` [Unidad]
-5. **[Parámetro 5]:** `[Valor]` [Unidad]
+| Eje / Parámetro | Valor y Regla Congelada | Doc Fuente |
+| :--- | :--- | :--- |
+| **[Parámetro 1]** | `[Valor]` [Unidad] (ej. `Capacidad Base: 1,150 MW`) | `[Proyecto_Ley.md / YAML]` |
+| **[Parámetro 2]** | `[Valor]` [Unidad] (ej. `Umbral Residencial: 200/250 kWh/mes`) | `[Proyecto_Ley.md / YAML]` |
+| **[Parámetro 3]** | `[Valor]` [Unidad] (ej. `Pérdidas Máximas: 8.5%`) | `[Memoria_Tecnica.md]` |
 
 ---
 
@@ -51,7 +51,7 @@
 
 ### Estructura de OPEX
 - **Costo Operativo Anual Recurrente:** `[X.XX M USD/año]`
-- **Componentes Principales:** Personal técnico especializado, mantenimiento preventivo/correctivo, insumos químicos/repuestos y seguros de riesgo.
+- **Componentes Principales:** Personal técnico especializado, mantenimiento preventivo/correctivo, insumos/repuestos y seguros de riesgo.
 - **Cuellos de Botella Operativos / Mantenimiento:** [Frecuencia de paradas, repuestos importados críticos, etc.]
 
 ### Modelo de Ingresos y Rentabilidad Autosuficiente (Sin Subsidios)
@@ -68,23 +68,25 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
    - **Resultado:** **`[X.X años]`** *(Condición de solvencia innegociable)*.
 
 2. **Payback Acelerado por Negociación Estatal (*Fast-Track / Negotiated Payback*):**
-   - **Mecanismos de Negociación Soberana:** Contrato de Inversión con estabilidad tributaria, exención de aranceles e ISD para importación de bienes de capital, depreciación acelerada a 5 años y amortización de pérdidas preoperativas.
+   - **Mecanismos de Negociación Soberana:** Contrato de Inversión con estabilidad tributaria, exención de aranceles e ISD para importación de bienes de capital, depreciación acelerada y amortización de pérdidas preoperativas.
    - **Resultado:** **`[X.X años]`** *(Instrumento estratégico de pacto con autoridades)*.
 
 ---
 
 ## 5. Bitácora de Decisiones y Descartes Clave
 
-| Alternativa / Propuesta Evaluada | Decisión | Pros Identificados | Contras y Trade-offs | Justificación Técnica Exacta del Descarte |
-| :--- | :--- | :--- | :--- | :--- |
-| [Opción A] | **Aprobada** | [Ventajas técnicas y económicas] | [Riesgos asumidos controlables] | Cumple criterios de autosuficiencia y resiliencia. |
-| [Opción B (ej. Tarifa Plana con subsidio)] | **Descartada** | Parecía sencilla de administrar | Destruye el balance fiscal y desincentiva la eficiencia | Viola el Mandamiento 7 (Cero subsidios). Genera déficit crónico. |
-| [Opción C] | **Descartada** | [Supuesto beneficio] | [Falla termodinámica o de mercado] | Inconsistencia técnica en balance de masa / CAPEX inviable. |
+*(Mantener aquí solo las 5–8 decisiones vigentes más recientes; trasladar el historial completo verbatim a `BITACORA_DECISIONES.md`)*
+
+| Fecha | Alternativa / Propuesta Evaluada | Decisión | Pros Identificados | Contras y Trade-offs | Justificación Técnica Exacta del Descarte |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `YYYY-MM-DD` | [Opción A] | **Aprobada** | [Ventajas técnicas y económicas] | [Riesgos asumidos controlables] | Cumple criterios de autosuficiencia y resiliencia. |
+| `YYYY-MM-DD` | [Opción B (ej. Tarifa Plana con subsidio)] | **Descartada** | Parecía sencilla de administrar | Destruye el balance fiscal y desincentiva la eficiencia | Viola el Mandamiento 7 (Cero subsidios). Genera déficit crónico. |
 
 ---
 
 ## 6. Índice de Documentación Profunda
 
+- **Bitácora Completa de Decisiones y Descartes:** [`BITACORA_DECISIONES.md`](file:///path/to/BITACORA_DECISIONES.md)
 - **Memoria Técnica y Económica:** [`Memoria_Tecnica_Economica.md`](file:///path/to/Memoria_Tecnica_Economica.md)
 - **Proyecto Legal / Formato Oficial:** [`Proyecto_Ley.md`](file:///path/to/Proyecto_Ley.md)
 - **Configuración de Parámetros YAML:** [`config.yaml`](file:///path/to/config.yaml)

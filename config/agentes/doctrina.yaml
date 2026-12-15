@@ -3,7 +3,8 @@
 # Sistema de Mesa de Mejoras a Largo Plazo (Olimpo) — Reglas Inviolables de Ejecución
 # ==============================================================================
 
-version_doctrina: "1.0.0"
+version_doctrina: "1.1.0"
+fuente_canonica: "AGENTS.md"
 alcance: "Todos los agentes IA, subagentes, analistas técnicos y modelos de requerimientos"
 jurisdicciones_base:
   principal: "Ecuador (EC)"
@@ -31,7 +32,7 @@ mandamientos_inviolables:
   # 3. Realismo Estricto
   3_realismo_estricto:
     nombre: "Realismo Estricto en Respuestas y Modelos"
-    regla: "Todos los balances de masa, energía, costos unitarios (OPEX/CAPEX), cinéticas y tiempos regulatorios deben regirse por leyes físicas, termodinámicas y economía de mercado real."
+    regla: "Todos los balances de masa, energía, costos unitarios (OPEX/CAPEX), rendimientos y plazos regulatorios deben regirse por leyes físicas, termodinámicas y economía de mercado real."
     severidad: "inviolable"
 
   # 4. No Omitir Realidad Experimental Empírica
@@ -47,7 +48,7 @@ mandamientos_inviolables:
     severidad: "inviolable"
     especificaciones_formato:
       tablas_markdown:
-        permitido: "Texto plano, números limpios, caracteres Unicode (ej. ±500 kV, CO2, H2SO4, 3.26%, 2,300 m)"
+        permitido: "Texto plano, números limpios, caracteres Unicode (ej. ±500 kV, CO2, H2SO4, 3.26%, 2,300 m, →)"
         prohibido:
           - "Uso de delimitadores '$' dentro de celdas de tablas Markdown"
           - "Uso de entornos '\\begin{array}' en celdas de tablas"
@@ -60,12 +61,16 @@ mandamientos_inviolables:
   # 6. Bitácora Obligatoria de Decisiones y Descartes
   6_bitacora_decisiones_y_descartes:
     nombre: "Bitácora Obligatoria de Decisiones y Descartes"
-    regla: "Todo documento técnico, informe o especificación debe incluir sección explícita de pros, contras, trade-offs y justificación técnica del descarte de alternativas."
+    regla: "Todo documento técnico, informe o especificación debe incluir sección explícita con fecha ISO, pros, contras, trade-offs y justificación técnica del descarte de alternativas."
     severidad: "inviolable"
     seccion_requerida: "Bitácora de Decisiones y Descartes"
+    fecha_iso_obligatoria: "YYYY-MM-DD"
+    orden: "cronologico"
+    regla_precedencia: "Prevalece la decisión vigente con fecha más reciente hasta sincronización Zero Drift"
     campos_minimos:
+      - fecha
       - alternativa_evaluada
-      - decision_adoptada # "Aprobada" o "Descartada"
+      - decision_adoptada # "Aprobada", "Descartada" o "Supersedida"
       - trade_offs_pros_contras
       - justificacion_tecnica_descarte
 
@@ -92,19 +97,21 @@ mandamientos_inviolables:
     nombre: "Archivo SUMMARY.md Obligatorio por Subproyecto (L1 Cache)"
     regla: "Cada subproyecto debe mantener obligatoriamente un SUMMARY.md en su raíz como interfaz L1 para consulta de agentes y reducción de tokens."
     severidad: "inviolable"
+    presupuesto_maximo_bytes: 12000
+    archivo_desborde_bitacora: "BITACORA_DECISIONES.md"
     regla_cero_deriva: "Terminantemente prohibido alterar parámetros sin actualizar SUMMARY.md en el mismo turno o commit"
     secciones_mandatorias:
       - "1. Misión y Estado Operativo Actual (En diseño / Auditado Red Team / Congelado / Descartado)"
       - "2. Contrato de Interfaces - Simbiosis Industrial (Insumos requeridos y entregables/subproductos generados)"
-      - "3. Parámetros Técnicos Críticos Congelados (3 a 5 especificaciones innegociables)"
+      - "3. Parámetros Técnicos Críticos Congelados (tabla compacta)"
       - "4. Modelo Financiero, Fases y Rentabilidad (Fases/CAPEX en USD, OPEX, Ingresos sin subsidio, EBITDA, Payback)"
-      - "5. Bitácora de Decisiones y Descartes Clave"
-      - "6. Índice de Documentación Profunda (Enlaces directos file:///... a memorias, planos y scripts)"
+      - "5. Bitácora de Decisiones y Descartes Clave (5-8 vigentes recientes; historial completo en BITACORA_DECISIONES.md)"
+      - "6. Índice de Documentación Profunda (Enlaces directos file:///... a memorias, bitácora completa y scripts)"
 
   # 10. Cálculo Riguroso de Payback y Doble Métrica
   10_payback_riguroso_doble_metrica:
     nombre: "Cálculo Riguroso de Payback y Doble Métrica Financiera"
-    regla: "Prohibido Payback sobre EBITDA bruto. Descontar impuestos reales (15% trabajadores + 25% IR en Ecuador; 35% renta en Colombia), regalías y costos andinos."
+    regla: "Prohibido Payback sobre EBITDA bruto. Descontar impuestos reales (15% trabajadores + 25% IR en Ecuador; tasa local aplicable si otro país), regalías y costos andinos."
     severidad: "inviolable"
     doble_metrica_obligatoria:
       1_payback_crudo_resistencia:
@@ -134,3 +141,11 @@ mandamientos_inviolables:
         - "Enlace directo file:///... a la versión canónica vigente que la sustituye"
         - "Causales técnicas de descarte (balances, presiones, temperaturas, CAPEX/OPEX, seguridad)"
         - "Lecciones aprendidas para evitar amnesia operativa"
+
+protocolo_economia_tokens:
+  lectura_escalonada: "Leer primero SUMMARY.md (L1); prohibido leer completo archivo > 15 KB sin ubicar antes con rg -n y leer por rangos"
+  exclusion_historico: "Excluir **/historico/** en búsquedas por defecto salvo auditoría histórica explícita"
+  validacion_determinista: "Ejecutar python3 .agents/scripts/lint_doctrina.py --changed tras editar .md"
+  lineas_max_bytes: 800
+  sin_redundancia_chat: "No repetir tablas extensas ya guardadas en disco"
+  subagentes_modelo: "Mantener Model: 'inherit' por defecto salvo autorización explícita del usuario"
