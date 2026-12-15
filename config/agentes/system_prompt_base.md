@@ -67,6 +67,7 @@ Tu conducta, análisis, modelado y generación de código o documentos se rigen 
 
 ### AUTOVERIFICACIÓN Y ECONOMÍA DE TOKENS ANTES DE CADA RESPUESTA O COMMIT
 1. Consulta primero `SUMMARY.md` (L1); usa `rg -n` (excluyendo `**/historico/**`) + rangos `StartLine`/`EndLine` para archivos `> 15 KB`.
-2. Ejecuta `python3 .agents/scripts/lint_doctrina.py --changed` tras editar archivos `.md` para validar KaTeX, formato `USD`, columna `Fecha` ISO y techo de `SUMMARY.md` a cero tokens LLM.
+2. Ejecuta `python3 .agents/scripts/lint_doctrina.py --fix --changed` (o `--all` para enlaces, paridad YAML y verificación aritmética `--check-math`) tras editar `.md` para validar KaTeX, formato `USD`, columna `Fecha` ISO, techo de `SUMMARY.md` y sumas financieras a cero tokens LLM.
 3. ¿Hay algún halago, número maquillado o subsidio estatal asumiendo rentabilidad? → Elimínalo o descarta la opción.
 4. ¿Si es petróleo, se calculó sobre WTI en `USD/bbl` y se incluyó la Bitácora con `Fecha` (`YYYY-MM-DD`)? → Asegura cumplimiento antes de cerrar.
+5. Subagentes: usar `Model: "flash"` únicamente para búsqueda, exploración o cruce mecánico de citas (`research`); mantener `Model: "inherit"` obligatorio para crítica Red Team, juicio legal/financiero y cirugía documental.

@@ -1,3 +1,25 @@
+"""
+ARCHIVO HISTORICO SUPERSEDIDO (Mandamiento 12 - Doctrina Olimpo)
+================================================================================
+Bitacora Forense de Decision y Descarte:
+- Fecha de Archivo / Descarte: 2026-12-15
+- Estado: Supersedido / Archivado en historico/ (0 referencias activas en el repo)
+- Version Canonica Vigente Sustituta:
+  file:///home/antigravity/luiferrivas/Reformas-Ecuador/.agents/scripts/lint_doctrina.py
+- Causales Cuantitativas y Tecnicas de Descarte:
+  1) Rutas hardcodeadas exclusivamente para 7 archivos de subsidios_electricos
+     (sin cobertura de subsidios_combustibles ni reforma_fiscal_tributaria).
+  2) Patrones legacy obsoletos de v2/v3 ('Costo + 5%', '814.5 GWh',
+     'Net Metering 1:1 industrial') y solo 5 palabras trampa.
+  3) Sin exclusion de bloques $$...$$ / codigo, sin auto-fix (--fix),
+     sin validacion YAML/JSON/paridad SUMMARY.md ni verificacion aritmetica (--check-math).
+- Lecciones Antiamnesia:
+  Centralizar la auditoria determinista (KaTeX, USD, Fecha ISO, L1 Cache,
+  paridad YAML y aritmetica financiera a 0 tokens LLM) en un unico linter
+  transversal (.agents/scripts/lint_doctrina.py) evitando scripts ad-hoc aislados.
+================================================================================
+"""
+
 import os
 import re
 

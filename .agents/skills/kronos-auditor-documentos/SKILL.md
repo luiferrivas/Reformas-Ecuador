@@ -19,9 +19,9 @@ Orquesta auditorías técnicas, legales y financieras con rigor hostil y econom�
 
 | Nivel | Cuándo Usarlo | Flujo Ejecutado | Modelo |
 | :--- | :--- | :--- | :--- |
-| **`express`** | Ediciones puntuales o ajustes acotados | Fase 0 Python + revisión dirigida de secciones editadas + contraste `SUMMARY.md` y YAML | `inherit` (sesión única si < 3 archivos) |
-| **`estandar`** *(def.)* | Auditoría técnica/financiera normal | Fase 0 Python + `kronos_fiscal_hostil` + `kronos_cirujano_documental` (máx. 2 rondas) + cruce inter-doc | `inherit` |
-| **`redteam_cierre`** | Hito mayor o cierre pre-legislativo | Igual a `estandar` + `kronos_auditor_ciego` en contexto limpio (sin diff) + barrido completo inter-doc | `inherit` |
+| **`express`** | Ediciones puntuales o ajustes acotados | Fase 0 Python + revisión dirigida de secciones editadas + contraste `SUMMARY.md` y YAML | `inherit` roles críticos (`flash` opcional solo cruce citas) |
+| **`estandar`** *(def.)* | Auditoría técnica/financiera normal | Fase 0 Python + `kronos_fiscal_hostil` + `kronos_cirujano_documental` (máx. 2 rondas) + cruce inter-doc | `inherit` obligatorio críticos (`flash` solo `research`) |
+| **`redteam_cierre`** | Hito mayor o cierre pre-legislativo | Igual a `estandar` + `kronos_auditor_ciego` en contexto limpio (sin diff) + barrido completo inter-doc | `inherit` obligatorio críticos (`flash` solo `research`) |
 
 ---
 
@@ -30,10 +30,10 @@ Orquesta auditorías técnicas, legales y financieras con rigor hostil y econom�
 Ejecutar antes de invocar subagentes o leer documentos extensos completos:
 
 ```bash
-python3 .agents/scripts/lint_doctrina.py --traps <archivo1.md> <archivo2.md>
+python3 .agents/scripts/lint_doctrina.py --traps --check-math <archivo1.md> <archivo2.md>
 ```
 
-- Detecta mecánicamente violaciones de **Mandamiento 5** (`$` / `\begin{array}` en tablas), **Mandamiento 6** (`Fecha` `YYYY-MM-DD`), **Mandamiento 8** (`$` monetario en prosa), **Mandamiento 9** (`SUMMARY.md` > 12–14 KB) y trampas léxicas (*fácilmente, óptimo, se asume, aprovechando la sinergia, garantizado, marginal*).
+- Detecta mecánicamente violaciones de **Mandamiento 5** (`$` / `\begin{array}` en tablas), **Mandamiento 6** (`Fecha` `YYYY-MM-DD`), **Mandamiento 8** (`$` monetario en prosa), **Mandamiento 9** (`SUMMARY.md` > 12–14 KB), aritmética financiera/CAPEX/balances (`--check-math`) y trampas léxicas (*fácilmente, óptimo, se asume, aprovechando la sinergia, garantizado, marginal*).
 - Ejecutar también scripts periciales propios del subproyecto si existen (`verificacion_pericial.py`, `Modelo_Costo_Bus_Urbano.py`).
 
 ---
@@ -42,10 +42,11 @@ python3 .agents/scripts/lint_doctrina.py --traps <archivo1.md> <archivo2.md>
 
 | Rol | Permisos | Misión y Disciplina de Tokens |
 | :--- | :--- | :--- |
-| **Orquestador** *(sesión)* | Lectura/Escritura + Subagentes | Corre Fase 0, define nivel y umbral, entrega rutas y rangos (`rg -n`) y consolida el cierre. |
-| **`kronos_fiscal_hostil`** | Lectura + Python | Lee [`references/rubrica_forense.md`](./references/rubrica_forense.md). Audita **proposiciones sustantivas** (cuantitativas, técnicas, legales, financieras; omite prosa conectora), verifica en Python, formula 3 vectores letales y calcula Score Anillos O + Confianza. |
-| **`kronos_cirujano_documental`** | Lectura/Escritura + Python | Opera solo sobre hallazgos reprobados y rangos `StartLine`/`EndLine`. Recalcula con fricción entrópica (`+30%` a `+50%`) y edita cumpliendo Mandamientos 5, 6 y 9. |
-| **`kronos_auditor_ciego`** *(`redteam_cierre`)* | Lectura + Python | Contexto limpio (sin historial del Fiscal). Ataca el documento completo bajo peor escenario (sin diff), validando triangulación multimodal y coherencia vertical. |
+| **Orquestador** *(sesión)* | Lectura/Escritura + Subagentes | Corre Fase 0, fija nivel/umbral, entrega rutas y rangos (`rg -n`) y consolida el cierre. |
+| **`research`** *(apoyo mecánico opcional, `Model: "flash"`)* | Solo Lectura | **Exclusivo** para rastreo de archivos, conteos y cruce mecánico de citas/cifras en Fase Final. **Prohibido** emitir veredicto Red Team, juicio legal/financiero o editar documentos. |
+| **`kronos_fiscal_hostil`** *(`Model: "inherit"` oblig.)* | Lectura + Python | Lee [`references/rubrica_forense.md`](./references/rubrica_forense.md). Audita **proposiciones sustantivas** (cuantitativas, técnicas, legales, financieras; omite prosa conectora), verifica en Python, formula 3 vectores letales y calcula Score Anillos O + Confianza. |
+| **`kronos_cirujano_documental`** *(`Model: "inherit"` oblig.)* | Lectura/Escritura + Python | Opera solo sobre hallazgos reprobados y rangos `StartLine`/`EndLine`. Recalcula con fricción entrópica (`+30%` a `+50%`) y edita cumpliendo Mandamientos 5, 6 y 9. |
+| **`kronos_auditor_ciego`** *(`redteam_cierre`, `Model: "inherit"` oblig.)* | Lectura + Python | Contexto limpio (sin historial del Fiscal). Ataca el documento completo bajo peor escenario (sin diff), validando triangulación multimodal y coherencia vertical. |
 
 ---
 

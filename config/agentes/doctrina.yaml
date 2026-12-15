@@ -145,7 +145,7 @@ mandamientos_inviolables:
 protocolo_economia_tokens:
   lectura_escalonada: "Leer primero SUMMARY.md (L1); prohibido leer completo archivo > 15 KB sin ubicar antes con rg -n y leer por rangos"
   exclusion_historico: "Excluir **/historico/** en búsquedas por defecto salvo auditoría histórica explícita"
-  validacion_determinista: "Ejecutar python3 .agents/scripts/lint_doctrina.py --changed tras editar .md"
+  validacion_determinista: "Ejecutar python3 .agents/scripts/lint_doctrina.py --fix --changed (o --all para enlaces, paridad YAML y aritmética financiera) tras editar .md"
   lineas_max_bytes: 800
   sin_redundancia_chat: "No repetir tablas extensas ya guardadas en disco"
-  subagentes_modelo: "Mantener Model: 'inherit' por defecto salvo autorización explícita del usuario"
+  subagentes_modelo: "Autorizado Model: 'flash' exclusivamente para subagentes mecánicos de búsqueda, exploración y cruce de citas (research); Model: 'inherit' obligatorio para crítica Red Team, juicio legal/financiero y cirugía documental"

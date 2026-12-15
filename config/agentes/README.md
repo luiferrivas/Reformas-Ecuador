@@ -13,7 +13,7 @@ Este directorio contiene especificaciones de apoyo, plantillas y reglas operativ
 | **[`system_prompt_base.md`](./system_prompt_base.md)** | Prompt de sistema derivado para pipelines externos de análisis. |
 | **[`SUMMARY_TEMPLATE.md`](./SUMMARY_TEMPLATE.md)** | Plantilla estándar obligatoria del archivo `SUMMARY.md` (L1 Cache `<= 12 KB`, Mandamiento 9). |
 | **[`HISTORICO_HEADER_TEMPLATE.md`](./HISTORICO_HEADER_TEMPLATE.md)** | Plantilla de cabecera forense para archivos descartados en `historico/` (Mandamiento 12). |
-| **[`../../.agents/scripts/lint_doctrina.py`](../../.agents/scripts/lint_doctrina.py)** | Linter determinista (0 tokens LLM) para KaTeX, monedas USD, Fecha ISO y presupuesto L1. |
+| **[`../../.agents/scripts/lint_doctrina.py`](../../.agents/scripts/lint_doctrina.py)** | Linter determinista (0 tokens LLM) para KaTeX, monedas USD, Fecha ISO, presupuesto L1, paridad YAML y verificación aritmética (`--check-math`). |
 
 ---
 
