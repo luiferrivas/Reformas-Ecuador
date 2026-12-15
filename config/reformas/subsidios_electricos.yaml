@@ -614,17 +614,36 @@ hoja_ruta_hidroelectrica:
       vida_util_anos: 50
 
 # ------------------------------------------------------------------------------
-# 12. FIDEICOMISO MAESTRO CENTRALIZADO DE RECAUDACIÓN EN EL BANCO CENTRAL (BCE)
+# 12. FIDEICOMISO MERCANTIL IRREVOCABLE DE RECAUDACIÓN CON SUBCUENTAS ESTANCAS Y ARBITRAJE CONTRACTUAL (M1)
 # ------------------------------------------------------------------------------
-fideicomiso_maestro_recaudacion_bce:
-  entidad_depositaria: "Banco Central del Ecuador (BCE)"
+fideicomiso_mercantil_irrevocable_recaudacion:
+  naturaleza_juridica: "Fideicomiso Mercantil Irrevocable de Recaudación y Garantía (patrimonio autónomo bajo Libro II del COMYF — Ley de Mercado de Valores)"
+  administracion_fiduciaria: "CFN Fiduciaria o Administradora de Fondos y Fideicomisos privada regulada por la SCVS seleccionada mediante concurso competitivo"
+  rol_bce: "Exclusivamente banco depositario y agente pagador automático (Art. 36 COMYF; prohibido atribuir al BCE calidad o responsabilidad fiduciaria)"
+  flujo_recaudacion: "Ingreso directo del 100% de planillas desde bancos recaudadores hacia las subcuentas del fideicomiso sin paso por CUT ni cuentas discrecionales"
   cobertura_recaudacion_pct: 100.0
+  ring_fencing_subcuentas: "Subcuentas patrimoniales legalmente estancas e independientes por cada empresa distribuidora (desagregadas por unidad de negocio en CNEL EP); terminantemente prohibido el subsidio cruzado o cobertura de moras de CNEL con flujos de EEQ/Centrosur"
   orden_prelacion_legal_forzoso:
-    - "1. Compra de energía en bloque y potencia firme a CELEC EP y generadores privados habilitados"
-    - "2. Peaje de transporte del Sistema Nacional de Transmisión (Transelectric)"
-    - "3. Transferencia intangible de excedentes y rubros de resiliencia (0.01 USD/kWh) al Fondo FERRE"
-    - "4. Transferencia de remanente para VAD y costos operativos eficientes a empresas distribuidoras"
-  prohibicion_expresa: "Prohibido a distribuidoras retener fondos para gasto corriente o nómina antes de honrar generación y transmisión"
+    - "1. Generación y Transmisión: pago íntegro y oportuno de energía/potencia a PPAs privados habilitados, CELEC EP, liquidaciones CENACE y peajes SNT (Transelectric/transmisores privados)"
+    - "2. Reserva de Liquidez Revolvente (3 a 6 meses): constitución y reposición automática por subcuenta estanca desde recursos tarifarios/FERRE (cero PGE)"
+    - "3. FERRE y Reinversión Patrimonial (70%): transferencia intangible de excedentes y rubro <= 0.01 USD/kWh al FERRE + 70% del margen operativo del 10% a reinversión en cada concesionaria"
+    - "4. VAD y Liquidez Operativa: transferencia del remanente a la respectiva distribuidora para VAD, cuadrillas AMI/antifraude/LED y 30% restante del margen del 10% para reserva operativa y repuestos"
+  reserva_liquidez_revolvente:
+    meses_min: 3
+    meses_max: 6
+    fuente_fondeo: "Exclusivamente esquema tarifario regulado y FERRE por cada subcuenta estanca (cero transferencias del Presupuesto General del Estado)"
+  arbitraje_contractual_blindado:
+    marco_legal: ["Art. 190 CRE", "Art. 4 Ley de Arbitraje y Mediación (LAM)", "Art. 16.1 COPCI"]
+    requisito_habilitante: "Dictamen previo favorable obligatorio de la Procuraduría General del Estado (PGE)"
+    sedes_admitidas: ["CCI", "UNCITRAL", "Centros arbitrales internacionales reconocidos"]
+    deslinde_constitucional: "Arbitraje estrictamente contractual en derecho; no constituye ni invoca tratados internacionales de inversión proscritos por el Art. 422 CRE"
+  impacto_financiero_realista:
+    reduccion_wacc_bps_min: 200
+    reduccion_wacc_bps_max: 350
+    reduccion_lcoe_usd_kwh_min: 0.010
+    reduccion_lcoe_usd_kwh_max: 0.020
+    alcance_realista: "Elimina la prima de riesgo de caja y cobranza de distribuidoras/CNEL en subastas; no elimina el riesgo país macroeconómico soberano del Ecuador"
+  prohibicion_expresa: "Prohibido a distribuidoras retener, pignorar o desviar fondos recaudados para gasto corriente o nómina antes de honrar las prelaciones 1, 2 y 3"
   asignacion_margen_minimo_10pct:
     subcuentas_expansion_ferre_pct: 70.0 # 7 puntos: Cargo Regulatorio de Reinversión de Capital en Fideicomiso Intangible (subcuentas troncal + regional por área de concesión; blindado contra fuga al MEF, dividendos municipales y erosión IR/utilidades en S.A. como EEQ/Centrosur)
     reserva_liquidez_y_repuestos_operadoras_pct: 30.0 # 3 puntos: Capital de trabajo y repuestos críticos inmediatos en CELEC EP y distribuidoras (ej. turbinas Daule-Peripa)
