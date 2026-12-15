@@ -57,8 +57,8 @@ Esta propuesta legislativa resuelve estructuralmente estos tres problemas median
   - Preparar el almuerzo y la cena diaria para 4 personas en una cocina de inducción de alta eficiencia magnética consume entre **40 y 60 kWh/mes** (promedio: ~50 kWh/mes).
   - Al otorgar un umbral ampliado a **250 kWh/mes** exclusivamente a los hogares con cocina de inducción acreditada (circuito bifásico de 220V o telemetría AMI):
     1. Se elimina la penalización eléctrica a quienes apoyan la transición energética.
-    2. Se crea un incentivo potente para abandonar el Gas Licuado de Petróleo (GLP) importado subsidiado, ahorrándole a Petroecuador más de **$15 a $20 millones de USD anuales por cada 100,000 familias** que migran de gas a inducción.
-    3. Se recaudan más de **$64.8 millones de USD anuales adicionales** en el sector eléctrico de los hogares que consumen entre 200 y 250 kWh sin tener inducción (pagando costo real pleno sobre ese exceso).
+    2. Se crea un incentivo potente para abandonar el Gas Licuado de Petróleo (GLP) importado subsidiado, ahorrándole a Petroecuador más de **15 a 20 millones de USD anuales por cada 100,000 familias** que migran de gas a inducción.
+    3. Se recaudan más de **64.8 millones de USD anuales adicionales** en el sector eléctrico de los hogares que consumen entre 200 y 250 kWh sin tener inducción (pagando costo real pleno sobre ese exceso).
 - **Mecánica del Cobro Excedente:**
   - La liquidación se efectúa por tramos marginales, donde el límite $U$ es 200 kWh (o 250 kWh con inducción):
     $$\text{Factura Residencial} = (C_{\text{preferente}} \times \min(\text{Consumo}, U)) + (C_{\text{real}} \times \max(0, \text{Consumo} - U)) + \text{Cargos de Red y Alumbrado}$$
@@ -124,7 +124,7 @@ Esta propuesta legislativa resuelve estructuralmente estos tres problemas median
 - **Candados Antifraude Estrictos:**
   1. **Un solo medidor residencial por cédula:** El beneficio aplica de forma exclusiva al predio donde efectivamente resida el adulto mayor.
   2. **Interconexión en tiempo real con Registro Civil:** Depuración mensual automática del padrón para dar de baja de oficio el subsidio ante defunciones.
-  3. **Ahorro Fiscal Neto:** Esta medida recupera aproximadamente **$45.00 millones de USD anuales**, preservando íntegra la protección al adulto mayor humilde.
+  3. **Ahorro Fiscal Neto:** Esta medida recupera aproximadamente **45.00 millones de USD anuales**, preservando íntegra la protección al adulto mayor humilde.
 
 ---
 
@@ -176,7 +176,7 @@ Menor Costo                                                                     
 
 - **La Realidad Económica y Termodinámica Insular:**
   Galápagos es un sistema aislado no interconectado al continente:
-  - **Costo Real de la Generación Térmica a Diésel:** El costo nivelado de generar electricidad con diésel importado asciende a **35.0 a 42.0 centavos de dólar por kilovatio-hora ($0.35 a $0.42 USD/kWh)**. Este costo incluye: precio del combustible a paridad de importación internacional (marcador WTI), flete marítimo especializado en barcazas de doble casco desde Guayaquil, trasvase seguro en puerto, almacenamiento insular y mantenimiento electromecánico de grupos electrógenos.
+  - **Costo Real de la Generación Térmica a Diésel:** El costo nivelado de generar electricidad con diésel importado asciende a **35.0 a 42.0 centavos de dólar por kilovatio-hora (0.35 a 0.42 USD/kWh)**. Este costo incluye: precio del combustible a paridad de importación internacional (marcador WTI), flete marítimo especializado en barcazas de doble casco desde Guayaquil, trasvase seguro en puerto, almacenamiento insular y mantenimiento electromecánico de grupos electrógenos.
   - **Costo de las Renovables Locales (Eólica y Solar + BESS):** Los parques eólicos de San Cristóbal y Baltra, junto con las centrales solares fotovoltaicas y sistemas de baterías BESS en Santa Cruz e Isabela, generan energía limpia a un costo de **8.0 a 14.0 ¢USD/kWh**.
 
 - **Estructura Tarifaria Insular Sincera y Justa (v4.0 Blindada — Detalle en `Transitoria_Especial_Galapagos.md`):**
@@ -263,7 +263,7 @@ Uno de los errores más comunes en la política energética ecuatoriana es confu
 * **La Solución Estructural al Pico:** Para solucionar el cuello de botella de potencia sin subsidios, el proyecto introduce tres herramientas sinérgicas:
   1. Tarifas horarias dinámicas (TOU) que castigan el consumo prescindible de 18:00 a 22:00;
   2. Baterías BESS industriales cargadas con sol diurno; y,
-  3. El Fondo FERRE financiado con tarifas a costo real y el rubro de resiliencia de hasta $0.01 USD/kWh para instalar baterías BESS a gran escala en subestaciones del Estado.
+  3. El Fondo FERRE financiado con tarifas a costo real y el rubro de resiliencia de hasta 0.01 USD/kWh para instalar baterías BESS a gran escala en subestaciones del Estado.
 
 ---
 
@@ -327,9 +327,9 @@ Una auditoría macroeconómica rigurosa exige transparentar los subsidios indire
 
 ##### A. Subsidio en Combustibles Térmicos a Precios Internacionales (WTI Base)
 Las generadoras térmicas han operado con precios artificialmente deprimidos fijados por decretos ejecutivos:
-1. **Diésel Eléctrico No. 2:** Transferido a CELEC a 0.92 - 1.10 USD/galón, cuando el precio de paridad de importación internacional (marcador WTI + flete CIF) es de **2.90 a 3.20 USD/galón**. En estiaje severo (quema de 180 a 250 millones de galones), Petroecuador pierde entre **$360 y $525 millones de USD anuales** solo en este rubro.
-2. **Fuel Oil No. 4 y No. 6 (Búnker):** Transferido a 0.45 - 0.60 USD/galón (19 a 25 USD/barril), frente a una paridad internacional WTI de **1.35 a 1.55 USD/galón** (57 a 65 USD/barril). En 150 a 190 millones de galones quemados, el subsidio absorbido es de **$135 a $180 millones de USD anuales**.
-3. **Gas Natural Local (Campo Amistad):** Transferido a 1.50 - 2.00 USD/MMBTU frente a un costo de oportunidad de **8.00 a 11.00 USD/MMBTU**, representando un subsidio implícito de **$80 a $120 millones de USD anuales**.
+1. **Diésel Eléctrico No. 2:** Transferido a CELEC a 0.92 - 1.10 USD/galón, cuando el precio de paridad de importación internacional (marcador WTI + flete CIF) es de **2.90 a 3.20 USD/galón**. En estiaje severo (quema de 180 a 250 millones de galones), Petroecuador pierde entre **360 y 525 millones de USD anuales** solo en este rubro.
+2. **Fuel Oil No. 4 y No. 6 (Búnker):** Transferido a 0.45 - 0.60 USD/galón (19 a 25 USD/barril), frente a una paridad internacional WTI de **1.35 a 1.55 USD/galón** (57 a 65 USD/barril). En 150 a 190 millones de galones quemados, el subsidio absorbido es de **135 a 180 millones de USD anuales**.
+3. **Gas Natural Local (Campo Amistad):** Transferido a 1.50 - 2.00 USD/MMBTU frente a un costo de oportunidad de **8.00 a 11.00 USD/MMBTU**, representando un subsidio implícito de **80 a 120 millones de USD anuales**.
 
 ##### B. Ahorro Fiscal y Liberación de Recursos al Eliminar el 100% de Subsidios Directos e Indirectos
 Al obligar a que las generadoras térmicas paguen el 100% del combustible a precio real de mercado (marcador WTI), facturar a costo real los 18,600 GWh/año de demanda no protegida y activar los controles anti-fraude:
@@ -350,7 +350,7 @@ Al obligar a que las generadoras térmicas paguen el 100% del combustible a prec
 +-----------------------------------------------------------------------+-------------------------------+
 ```
 
-El Estado ecuatoriano se ahorra y recupera anualmente entre **$2,605 y $3,575 millones de USD**, equivalentes al 2.7% - 3.4% del Producto Interno Bruto (PIB), saneando de forma estructural el déficit fiscal de la República sin endeudamiento.
+El Estado ecuatoriano se ahorra y recupera anualmente entre **2,605 y 3,575 millones de USD**, equivalentes al 2.7% - 3.4% del Producto Interno Bruto (PIB), saneando de forma estructural el déficit fiscal de la República sin endeudamiento.
 
 ##### C. Evaluación Empírica del Subsidio Real y Ahorro Fiscal Trianual (Series 2023, 2024 y Proyección 2025)
 
@@ -378,8 +378,8 @@ Para contrastar el modelo teórico con la realidad económica de los últimos tr
 ```
 
 - **Lección del Año 2024 (El Colapso del Modelo Subsidiado):**
-  1. Durante 2024, el Estado ecuatoriano quemó más de **$3,535 millones de USD** en mantener el sistema eléctrico a flote a punta de subsidios de combustibles importados, contratos térmicos de emergencia y déficit tarifario, al tiempo que sometía al país a apagones de hasta 14 horas diarias.
-  2. Ese monto ($3,535 millones) representó el **78.5% de todo el déficit fiscal del Presupuesto General del Estado de 2024** (~$4,500 millones).
+  1. Durante 2024, el Estado ecuatoriano quemó más de **3,535 millones de USD** en mantener el sistema eléctrico a flote a punta de subsidios de combustibles importados, contratos térmicos de emergencia y déficit tarifario, al tiempo que sometía al país a apagones de hasta 14 horas diarias.
+  2. Ese monto (3,535 millones de USD) representó el **78.5% de todo el déficit fiscal del Presupuesto General del Estado de 2024** (~4,500 millones de USD).
   3. **Conclusión Forense:** Si la presente reforma de sinceramiento tarifario y eliminación total de subsidios hubiese estado vigente en 2024, **el Ecuador habría eliminado prácticamente el 80% de su déficit fiscal anual**, evitando la contratación caótica de barcazas y apagones mediante el incentivo oportuno a la inversión privada en baterías BESS y techos solares.
 
 ##### C.1. Comparativa Macroeconómica: Déficit Total del Estado (PGE / SPNF) vs. Alivio por Subsidios Eléctricos (2023 - 2025)
@@ -407,13 +407,13 @@ A fin de responder con exactitud cuánto falta para extinguir la totalidad del d
 
 ###### Desglose Forense: ¿Qué componentes explican la brecha remanente para llegar al Déficit Cero del Estado?
 
-Al eliminar el 100% de los subsidios eléctricos directos e indirectos, la economía fiscal del Ecuador experimenta un alivio colosal (eliminando entre el 36% y el 78% del déficit nacional). Para que el Estado ecuatoriano alcance un **Superávit Fiscal Absoluto (Déficit Cero)**, la política pública debe abordar los siguientes tres factores remanentes que explican la brecha restante de ~$1,000 M USD:
+Al eliminar el 100% de los subsidios eléctricos directos e indirectos, la economía fiscal del Ecuador experimenta un alivio colosal (eliminando entre el 36% y el 78% del déficit nacional). Para que el Estado ecuatoriano alcance un **Superávit Fiscal Absoluto (Déficit Cero)**, la política pública debe abordar los siguientes tres factores remanentes que explican la brecha restante de ~1,000 M USD:
 
-1. **Subsidio a los Combustibles del Transporte Terrestre Automotriz (~$950 a $1,400 M USD en 2024/2025):**
-   - Aunque en 2024 se sinceraron los precios de las gasolinas Extra y Ecopaís (ahorro de ~$500 M USD), persiste el subsidio al **diésel del transporte pesado y transporte público urbano/interprovincial**, así como el subsidio al **Gas Licuado de Petróleo (GLP en cilindro doméstico de 15 kg)** que se vende a 1.65 USD frente a un costo internacional de 14.50 USD.
-2. **Déficit Estructural y Aportes a la Seguridad Social (IESS) (~$1,200 a $1,500 M USD anuales):**
+1. **Subsidio a los Combustibles del Transporte Terrestre Automotriz (~950 a 1,400 M USD en 2024/2025):**
+   - Aunque en 2024 se sinceraron los precios de las gasolinas Extra y Ecopaís (ahorro de ~500 M USD), persiste el subsidio al **diésel del transporte pesado y transporte público urbano/interprovincial**, así como el subsidio al **Gas Licuado de Petróleo (GLP en cilindro doméstico de 15 kg)** que se vende a 1.65 USD frente a un costo internacional de 14.50 USD.
+2. **Déficit Estructural y Aportes a la Seguridad Social (IESS) (~1,200 a 1,500 M USD anuales):**
    - La obligación constitucional del Estado de transferir el 40% del financiamiento a las pensiones jubilares del IESS acumula retrasos crónicos y representa una presión recurrente de caja sobre el Tesoro Nacional.
-3. **Servicio e Intereses de la Deuda Pública Externa e Interna (~$3,000 a $3,500 M USD anuales):**
+3. **Servicio e Intereses de la Deuda Pública Externa e Interna (~3,000 a 3,500 M USD anuales):**
    - Amortizaciones de capital e intereses de bonos soberanos globales, préstamos multilaterales (FMI, Banco Mundial, BID) y deuda bilateral.
 4. **Veredicto:** El sector eléctrico era el principal responsable del descalabro fiscal del Ecuador durante las sequías. La presente reforma deja al país a las puertas del equilibrio fiscal, reduciendo el déficit soberano a niveles marginales y manejables (<1.0% del PIB).
 
@@ -434,11 +434,11 @@ Al eliminar el 100% de los subsidios eléctricos directos e indirectos, la econo
 
 - **Demostración Matemática Auditada: Costo Real Completo en Medidor Residencial (Sin Subsidios ni Márgenes Fantasma):**
   Separando el **Cargo Fijo Mensual de Comercialización** y el **Servicio de Alumbrado Público General (SAPG)** (que en Ecuador se facturan como rubros aparte en la planilla) e incluyendo pérdidas técnicas en cascada y servicios auxiliares del SNI:
-  1. Generación hidroeléctrica con **depreciación económica de reposición** puesta en medidor (`0.0365 USD/kWh` en barra × `1.1209` por 2.5% pérdidas SNT + 8.5% tope técnico BT): **$0.0409 USD/kWh**.
-  2. Peaje de transmisión SNT puesto en medidor (`0.0080` × `1.0929` pérdidas BT): **$0.0087 USD/kWh**.
-  3. Servicios auxiliares del SNI (CENACE, ARCONEL, regulación de frecuencia y reserva rodante): **$0.0025 USD/kWh**.
-  4. Valor Agregado de Distribución (VAD) eficiente en baja tensión residencial (tope 8.5% pérdidas, incluye reposición de redes): **$0.0450 USD/kWh**.
-  - **Costo Real Auditado por kWh (sin Comercialización ni SAPG):** **$0.0972 USD/kWh**.
+  1. Generación hidroeléctrica con **depreciación económica de reposición** puesta en medidor (`0.0365 USD/kWh` en barra × `1.1209` por 2.5% pérdidas SNT + 8.5% tope técnico BT): **0.0409 USD/kWh**.
+  2. Peaje de transmisión SNT puesto en medidor (`0.0080` × `1.0929` pérdidas BT): **0.0087 USD/kWh**.
+  3. Servicios auxiliares del SNI (CENACE, ARCONEL, regulación de frecuencia y reserva rodante): **0.0025 USD/kWh**.
+  4. Valor Agregado de Distribución (VAD) eficiente en baja tensión residencial (tope 8.5% pérdidas, incluye reposición de redes): **0.0450 USD/kWh**.
+  - **Costo Real Auditado por kWh (sin Comercialización ni SAPG):** **0.0972 USD/kWh**.
   - **Aplicación del Piso Mínimo del 10% de Margen Operativo (`× 1.10`):** **`0.107 USD/kWh`** (o **`0.111 USD/kWh`** si absorbe `+0.004 USD/kWh` de respaldo de potencia firme BESS en pico en lugar de fondearlo vía FERRE).
   - **Prohibición de Tarifas Bajo Costo:** Ninguna categoría —incluyendo Hospitales RPIS y Escuelas Fiscales (`0.075–0.078 USD/kWh` MT / `0.107` BT)— puede facturarse por debajo de su costo real auditado + 10%. Solo mediante reducción estructural futura del VAD (estándar `#4 AWG` aluminio + compensación reactiva + AMI) el piso residencial podrá converger orgánicamente hacia `~0.100 USD/kWh`.
   - **Trazabilidad del Cambio en la Tarifa Mínima (`0.095` -> `0.107 USD/kWh`, `+1.2 ¢/kWh`):** El ajuste respecto a la tarifa histórica subsidiada (`0.092–0.095 USD/kWh`) responde estrictamente a cuatro correcciones de contabilidad real para eliminar márgenes fantasma: (1) incorporar **depreciación de reposición hidroeléctrica** (`0.025` -> `0.0365 USD/kWh` en barra) para no descapitalizar las centrales; (2) aplicar el **factor de pérdidas técnicas en cascada** (`×1.1209`, `+0.0051 USD/kWh`) porque para entregar 1 kWh en medidor BT se generan 1.121 kWh; (3) incluir **servicios auxiliares del SNI** (`+0.0025 USD/kWh` para CENACE/ARCONEL y reserva rodante); y (4) asegurar el **10% de margen operativo real** sobre el costo completo (`0.0972 × 1.10 = 0.107 USD/kWh`). El impacto en un hogar promedio de 150 kWh/mes es de apenas **+1.80 USD/mes**, parcialmente compensado al migrar a Comercialización Optimizada AMI (`-0.51 USD/mes`) y Pronto Pago (`2%`).
@@ -470,11 +470,11 @@ A fin de blindar la soberanía alimentaria nacional y evitar que el sinceramient
 
 ##### A. Estructura de Costo Eficiente para la Agroindustria Interna (Sin Pérdida Estatal)
 La tarifa para la molienda de trigo, maíz, arroz y procesamiento lácteo de consumo local no es un regalo del Presupuesto General del Estado:
-1. Generación hidroeléctrica base amortizada asignada en cascada: **$0.025 USD/kWh**.
-2. Peaje de transmisión en alta tensión (TRANSELECTRIC): **$0.009 USD/kWh**.
-3. Valor Agregado de Distribución (VAD) en Media Tensión industrial (13.8 / 22 kV): **$0.028 USD/kWh**.
-4. Comercialización y margen regulado de rentabilidad (10%): **$0.008 USD/kWh**.
-- **Tarifa Base Eficiente Resultante en Media Tensión:** **$0.070 a $0.078 USD/kWh**.
+1. Generación hidroeléctrica base amortizada asignada en cascada: **0.025 USD/kWh**.
+2. Peaje de transmisión en alta tensión (TRANSELECTRIC): **0.009 USD/kWh**.
+3. Valor Agregado de Distribución (VAD) en Media Tensión industrial (13.8 / 22 kV): **0.028 USD/kWh**.
+4. Comercialización y margen regulado de rentabilidad (10%): **0.008 USD/kWh**.
+- **Tarifa Base Eficiente Resultante en Media Tensión:** **0.070 a 0.078 USD/kWh**.
 
 Esta tarifa es plenamente autosuficiente y rentable para CELEC EP y las distribuidoras, pero **aísla a la comida del pueblo ecuatoriano del sobrecosto térmico de 20 a 35 ¢USD/kWh durante los meses de estiaje**.
 
@@ -515,7 +515,7 @@ En el marco de la simplificación regulatoria y la aplicación estricta de la *N
 
 1. **Gran Minería e Industrias Extractivas (Cobertura Universal sin Bloque Especial):**
    - *Análisis:* En el diseño general de esta ley, **toda la gran industria, comercio y minería paga el 100% de la tarifa a costo real pleno ($T_{\text{real}}$ + TOU + Factor de Contingencia Climática)**. Mirador y Fruta del Norte son consumidores industriales en alta tensión (138/230 kV).
-   - *Razón de Descarte de una "Vía Especial de Minería":* Crear una categoría jurídica aislada ("Vía 2") con sobrecargas discriminatorias o mandatos rígidos de Take-or-Pay ajenos al resto de la industria genera vulnerabilidad ante litigios en tribunales internacionales de arbitraje (CIADI) por trato discriminatorio bajo Tratados Bilaterales de Inversión (TBI). La regla general universal es invulnerable: *ninguna empresa no vital recibe subsidio*. La recaudación de la gran minería (~$120 M USD/año) ya está plenamente contabilizada dentro del sinceramiento industrial general ($1,500 a $1,750 M USD/año).
+   - *Razón de Descarte de una "Vía Especial de Minería":* Crear una categoría jurídica aislada ("Vía 2") con sobrecargas discriminatorias o mandatos rígidos de Take-or-Pay ajenos al resto de la industria genera vulnerabilidad ante litigios en tribunales internacionales de arbitraje (CIADI) por trato discriminatorio bajo Tratados Bilaterales de Inversión (TBI). La regla general universal es invulnerable: *ninguna empresa no vital recibe subsidio*. La recaudación de la gran minería (~120 M USD/año) ya está plenamente contabilizada dentro del sinceramiento industrial general (1,500 a 1,750 M USD/año).
 
 2. **Recarga Residencial de Vehículos Eléctricos (Absorción Matemática Automática en el Tope de 250 kWh):**
    - *Análisis Energético:* La batería de un vehículo eléctrico típico oscila entre 50 kWh (BYD Dolphin, Nissan Leaf) y 80–100 kWh (Tesla Model Y, Audi e-tron, BYD Tang). Cargar el auto tan solo dos veces al mes consume entre 100 y 160 kWh. Cargar una vez por semana (4 veces al mes) demanda entre 200 y 320 kWh mensuales.
@@ -530,15 +530,15 @@ $$Consumo_{\text{total}} = 180\text{ kWh (base hogar)} + 240\text{ kWh (4 cargas
 
 1. **Exclusión de Segundas Residencias y Casas de Recreo:**
    - *Distorsión:* Cientos de miles de departamentos en la playa (Salinas, Tonsupa, Manta) y casas de campo permanecen desocupados 10 meses al año. Al registrar consumos de 20 a 60 kWh/mes, el sistema informático los categorizaba como "familias en pobreza extrema", otorgándoles la tarifa subsidiada más barata del país.
-   - *Solución:* El cruce catastral con DINARP y SRI restringe el bloque preferente a la vivienda principal habitual. La segunda residencia paga tarifa a costo real pleno ($T_{\text{real}}$) desde el primer kWh facturado, recuperando **$35.00 M USD/año**.
+   - *Solución:* El cruce catastral con DINARP y SRI restringe el bloque preferente a la vivienda principal habitual. La segunda residencia paga tarifa a costo real pleno ($T_{\text{real}}$) desde el primer kWh facturado, recuperando **35.00 M USD/año**.
 
 2. **Auditoría Forense Algorítmica y Termográfica a Macro-Fraude:**
-   - *Distorsión:* El 80% de los $300 M USD de pérdidas no técnicas de CNEL EP no ocurre en asentamientos informales de barrios pobres, sino en piladoras de arroz con conexiones clandestinas directas a líneas de 13.8 kV, haciendas bananeras con bombeo nocturno ilegal y galpones clandestinos de minería de criptoactivos que trucan transformadores.
-   - *Solución:* Detección satelital de anomalías de calor, balance algorítmico en transformadores de media tensión y cruce de datos de molienda y cosecha con los Ministerios de Agricultura y Producción. Cobro coactivo retroactivo de 5 años al 100% de recargo. Recuperación: **$150.00 a $220.00 M USD/año**.
+   - *Distorsión:* El 80% de los 300 M USD de pérdidas no técnicas de CNEL EP no ocurre en asentamientos informales de barrios pobres, sino en piladoras de arroz con conexiones clandestinas directas a líneas de 13.8 kV, haciendas bananeras con bombeo nocturno ilegal y galpones clandestinos de minería de criptoactivos que trucan transformadores.
+   - *Solución:* Detección satelital de anomalías de calor, balance algorítmico en transformadores de media tensión y cruce de datos de molienda y cosecha con los Ministerios de Agricultura y Producción. Cobro coactivo retroactivo de 5 años al 100% de recargo. Recuperación: **150.00 a 220.00 M USD/año**.
 
 3. **Infraestructura Eléctrica al 100% a Cargo de Promotores de Urbanizaciones de Lujo:**
    - *Distorsión:* Históricamente, las empresas distribuidoras invertían fondos públicos en tender alimentadores, subestaciones y cables subterráneos para proyectos inmobiliarios privados de alta plusvalía (Samborondón, Cumbayá, Vía a la Costa).
-   - *Solución:* El promotor privado asume el 100% del CAPEX de red interna y subestaciones, transfiriendo los activos a la distribuidora sin costo para el erario público. Ahorro: **$25.00 M USD/año**.
+   - *Solución:* El promotor privado asume el 100% del CAPEX de red interna y subestaciones, transfiriendo los activos a la distribuidora sin costo para el erario público. Ahorro: **25.00 M USD/año**.
 
 ---
 
@@ -656,8 +656,8 @@ Existe una paradoja económica y de competitividad fundamental: **retirar el sub
 2. **La Ecuación Nivelada a 25 Años:**
    - Al sincerar la tarifa a 16 - 18.5 ¢USD/kWh, el Estado obliga a las fábricas a salir de la inercia e invertir en solar fotovoltaica con crédito verde CFN/FOGAPE a tasa verde de mercado (8.5%–9.5% anual, con gestión activa de fondos internacionales verdes a tasas concesionales <= 5% anual financiados por terceros).
    - En un plazo de **3.5 a 4.5 años**, el ahorro en planillas paga el 100% del capital e intereses del crédito bancario.
-   - A partir del año 5, los paneles solares (cuya vida útil garantizada supera los 25 a 30 años) generan electricidad con un costo operativo marginal de solo **$0.015 a $0.020 USD/kWh** (limpieza e inspección de inversores).
-   - En el ciclo de vida completo del activo, el costo promedio nivelado (*LCOE*) de la energía de la empresa es de **~$0.050 USD/kWh**, es decir, **¡la mitad de lo que pagaban bajo la tarifa subsidiada histórica de 9.5 centavos!**
+   - A partir del año 5, los paneles solares (cuya vida útil garantizada supera los 25 a 30 años) generan electricidad con un costo operativo marginal de solo **0.015 a 0.020 USD/kWh** (limpieza e inspección de inversores).
+   - En el ciclo de vida completo del activo, el costo promedio nivelado (*LCOE*) de la energía de la empresa es de **~0.050 USD/kWh**, es decir, **¡la mitad de lo que pagaban bajo la tarifa subsidiada histórica de 9.5 centavos!**
 3. **Veredicto:** Forzar a la industria a instalar energía solar mediante la eliminación del subsidio es la política de competitividad más transformadora del Ecuador: no solo salva al Estado del déficit fiscal, sino que dota a las empresas de energía más barata y limpia que la de sus competidores de la región.
 
 #### 5.3.3. Sustento Fiscal y de Divisas para Legisladores y el MEF: Por Qué Exonerar IVA, Arancel e ISD (15 Años) Ahorra Mucho Más Dinero al Estado que Cobrarlos
@@ -809,12 +809,12 @@ En los Andes ecuatorianos (Pichincha, Azuay, Tungurahua, Chimborazo, Imbabura, L
 La fijación estricta de **250 kWh/mes como umbral único nacional** (eliminando cualquier excepción de 300 kWh en la Costa) se fundamenta en tres verdades de física y equidad:
 1. **Tratamiento Equitativo del Confort:** Tanto el enfriamiento por aire acondicionado en Guayaquil como el calentamiento por calefactores o duchas de alta resistencia en Quito constituyen consumos suntuarios de confort térmico que deben pagar su costo real si exceden el límite de subsistencia.
 2. **Suficiencia Vital Demostrada:** 250 kWh/mes cubren holgadamente refrigeración eficiente, iluminación LED, televisión, conectividad y hasta tres ventiladores de 60 W encendidos 12 horas al día en la Costa (64.8 kWh/mes), o duchas moderadas y electrodomésticos en la Sierra.
-3. **Señal Económica Universal en Estiaje:** Al unificar el techo en 250 kWh, se envía una señal idéntica a todo el país: durante la sequía, quien use la red para climatizar o calentar por encima de lo básico, asume el costo real pleno ($0.185 USD/kWh) más el recargo estacional de 2 centavos ($FCC = 0.020 USD/kWh).
+3. **Señal Económica Universal en Estiaje:** Al unificar el techo en 250 kWh, se envía una señal idéntica a todo el país: durante la sequía, quien use la red para climatizar o calentar por encima de lo básico, asume el costo real pleno (0.185 USD/kWh) más el recargo estacional de 2 centavos ($FCC = 0.020 USD/kWh).
 
 #### 7.5. El Recargo Estacional de Sequía (+0.02 USD/kWh) y la Bonificación por Ahorro del 10%
 - Durante los meses de estiaje declarados por CENACE, todo kWh excedente (>250 kWh) paga **0.205 USD/kWh** en horas llanas y hasta **0.280 USD/kWh** en horas pico (18:00 a 22:00).
 - **Gatillo de Exoneración Total (Premio al Ahorro):** Si el hogar reduce su consumo mensual en al menos un **10%** frente al mismo periodo del año previo, queda **100% exonerado del recargo de 2 centavos**, pagando únicamente la tarifa base sobre el volumen reducido.
-- **Resultado en Planilla:** Un hogar que sustituye split por ventilador en la Costa, o apaga el calefactor y optimiza duchas en la Sierra, reduce su consumo de 440 kWh a 240 kWh/mes, quedando por debajo de los 250 kWh y viendo caer su factura mensual de **$55 - $75 USD a solo $22.80 USD/mes (-58% a -69% de reducción en planilla)**.
+- **Resultado en Planilla:** Un hogar que sustituye split por ventilador en la Costa, o apaga el calefactor y optimiza duchas en la Sierra, reduce su consumo de 440 kWh a 240 kWh/mes, quedando por debajo de los 250 kWh y viendo caer su factura mensual de **55 - 75 USD a solo 22.80 USD/mes (-58% a -69% de reducción en planilla)**.
 
 ---
 
@@ -953,9 +953,9 @@ Uno de los aportes cardinales del proyecto es la gestión del excedente económi
 3. **Reforzamiento del Sistema Nacional de Transmisión (SNT):** Eliminar cuellos de botella en líneas de 230 kV y 500 kV para evacuar energía renovable desde las zonas de generación hacia los grandes centros de consumo.
 4. **Resiliencia en Galápagos:** Incrementar la penetración eólica y solar en el archipiélago para reducir al mínimo el consumo de combustibles fósiles.
 
-#### 11.3. Modelación Cuantitativa del Rubro de Resiliencia de 1 Centavo ($0.01 USD/kWh): Solución de Fondo y Ganancias de Reinversión
+#### 11.3. Modelación Cuantitativa del Rubro de Resiliencia de 1 Centavo (0.01 USD/kWh): Solución de Fondo y Ganancias de Reinversión
 
-Para transformar el sector eléctrico de un sistema crónicamente quebrado a uno solvente con capacidad de inversión continua, la incorporación de un rubro de resiliencia de **un centavo de dólar por kilovatio-hora ($0.01 USD/kWh)** representa una palanca financiera de enorme potencia:
+Para transformar el sector eléctrico de un sistema crónicamente quebrado a uno solvente con capacidad de inversión continua, la incorporación de un rubro de resiliencia de **un centavo de dólar por kilovatio-hora (0.01 USD/kWh)** representa una palanca financiera de enorme potencia:
 
 ```
 +-------------------------------------------------------------------------------------------------------+
@@ -973,12 +973,12 @@ Para transformar el sector eléctrico de un sistema crónicamente quebrado a uno
 * **Poder Adquisitivo del Fondo en el Mundo Real:**
   1. **Año 1:** Financiamiento e instalación de **250 MW / 1,000 MWh en sistemas de baterías BESS** en subestaciones críticas (Trinitaria, Pascuales, Dos Cerritos, Tisaleo). Esto inyecta 250 MW en la hora pico nocturna (18:00 a 22:00), eliminando de golpe los racionamientos por déficit de potencia.
   2. **Año 2:** Recuperación y modernización mayor de la central termoeléctrica a gas natural local Termogas Machala (incorporando ciclo combinado) y dragado/desarenado de sedimentos en Coca Codo Sinclair y Paute.
-  3. **Año 3:** Blindaje de redes de distribución, subestaciones y telemetría de CNEL EP, reduciendo pérdidas del 20% al 12% (ahorrando otros $150 M USD/año recurrentes).
+  3. **Año 3:** Blindaje de redes de distribución, subestaciones y telemetría de CNEL EP, reduciendo pérdidas del 20% al 12% (ahorrando otros 150 M USD/año recurrentes).
 * **Impacto en el usuario:**
   - Para un usuario que consume 200 kWh (dentro del bloque protegido), el impacto es de \$0.00 en el Escenario B o de apenas **\$2.00 USD al mes** en el Escenario A.
   - El usuario prefiere pagar \$2.00 USD más al mes antes que sufrir apagones que le queman los electrodomésticos, le pudren la comida en la refrigeradora o lo obligan a gastar \$150 USD en gasolina para un generador ruidoso.
 
-#### 11.4. Titularización de Flujos y Emisión de Bonos Verdes de Infraestructura: Apalancamiento Inmediato de $1,200 a $1,500 M USD
+#### 11.4. Titularización de Flujos y Emisión de Bonos Verdes de Infraestructura: Apalancamiento Inmediato de 1,200 a 1,500 M USD
 - **El Cuello de Botella del Flujo Corriente (Pay-as-you-go):**
   Aunque el FERRE recauda anualmente entre 240 y 345 M USD en efectivo, los megaproyectos de infraestructura eléctrica (como la hidroeléctrica en cascada Cardenillo de 596 MW que requiere un CAPEX de ~1,300 M USD o la repotenciación integral de alimentadores de CNEL que requiere ~400 M USD) sufrirían demoras de 6 a 8 años si se financian únicamente con los saldos corrientes anuales acumulados año tras año.
 - **La Estructuración Financiera:**
@@ -1210,11 +1210,11 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 
 5. **Caso 5: Gran Agroexportadora Camaronera (350 MWh/mes - 100% Exportación):**
    - *Comportamiento:* Finca de 120 ha con aireadores y bombeo trifásico continuo. Factura al 100% en costo real pleno de media tensión (0.112 USD/kWh = 39,200 USD/mes).
-   - *Ventaja Competitiva:* Aunque la tarifa eléctrica sube frente a los 8.2 ¢USD/kWh subsidiados anteriores, el productor sigue ahorrando **$23,800 USD/mes** frente a operar con motores diésel a precio internacional, mientras el Estado erradica el contrabando de combustible.
+   - *Ventaja Competitiva:* Aunque la tarifa eléctrica sube frente a los 8.2 ¢USD/kWh subsidiados anteriores, el productor sigue ahorrando **23,800 USD/mes** frente a operar con motores diésel a precio internacional, mientras el Estado erradica el contrabando de combustible.
 
 6. **Caso 6: Megaminería Metálica a Cielo Abierto (Mirador - 45 GWh/mes):**
    - *Comportamiento:* Demanda 62 MW continuos en 230 kV. Al facturarse al costo real pleno de alta tensión con recargo de estiaje (promedio 0.150 USD/kWh), su factura mensual pasa de 3.15 a 6.75 M USD/mes.
-   - *Impacto Fiscal:* El Fisco recupera más de **$43.2 M USD anuales** de una sola operación minera transnacional, incentivándola a construir sus propios parques solares y sistemas de baterías BESS en sitio.
+   - *Impacto Fiscal:* El Fisco recupera más de **43.2 M USD anuales** de una sola operación minera transnacional, incentivándola a construir sus propios parques solares y sistemas de baterías BESS en sitio.
 
 7. **Caso 7: Adulto Mayor Vulnerable (48 kWh/mes):**
    - *Comportamiento:* Mantiene su 50% de descuento vital íntegro en su único medidor residencial registrado ante el Registro Civil, pagando 2.28 USD/mes.
@@ -1249,11 +1249,11 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 ### 14. CONCLUSIONES TÉCNICAS Y BENEFICIOS PARA EL ECUADOR
 
 1. **Equidad Social Genuina y Ampliada:** Se garantiza a las familias ecuatorianas la energía más barata del país hasta 200 kWh/mes base (250 kWh/mes con inducción acreditada), a los alimentos populares (hasta 500 kWh en tiendas y 800 kWh en panaderías artesanales), a la agroindustria de alimentos internos (~85 GWh/mes a 0.075 USD/kWh), a los adultos mayores y personas con discapacidad (50% marginal hasta 100 kWh/mes con filtro `<= 2.5 SBU` en 1 solo medidor nacional), a los hospitales públicos de la RPIS y a las escuelas y colegios fiscales, con un piso tarifario legal que protege las finanzas de las distribuidoras bajo el **Principio de Cero Gratuidades**. Además, se ordenan los **Bloques Prioritarios 2, 3 y 4** (educación/universidades privadas con solar `>= 30%` en Prioridad 2 vs sin solar en Prioridad 3, salud complementaria, centros MIES, talleres `<= 1,000 kWh`, Bomberos/Policía y Transporte Público con BESS obligatorio en Prioridad 4).
-2. **Responsabilidad Fiscal y Finanzas Sanas:** Al cobrar tarifa a costo real pleno a la gran industria, agroexportación, minería y consumos residenciales excedentes, erradicar los subsidios al combustible térmico en Petroecuador y activar los mecanismos anti-fraude, el Estado recupera entre **$2,605 y $3,575 millones de USD anuales** (2.7% a 3.4% del PIB), saneando de raíz el déficit fiscal nacional sin recurrir a endeudamiento externo.
+2. **Responsabilidad Fiscal y Finanzas Sanas:** Al cobrar tarifa a costo real pleno a la gran industria, agroexportación, minería y consumos residenciales excedentes, erradicar los subsidios al combustible térmico en Petroecuador y activar los mecanismos anti-fraude, el Estado recupera entre **2,605 y 3,575 millones de USD anuales** (2.7% a 3.4% del PIB), saneando de raíz el déficit fiscal nacional sin recurrir a endeudamiento externo.
 3. **Erradicación de Subsidios Cruzados y Justicia Productiva:** Se prohíben las sobretasas artificiales a la industria; cada segmento responde a su costo real de servicio (*Cost-of-Service*), demostrándose que los bloques protegidos se autofinancian con la hidroelectricidad amortizada del Estado sin gravar al sector productivo.
 4. **Descarbonización Insular Acelerada en Galápagos (v4.0 Blindada):** Bajo el amparo de los Arts. 135, 258, 298 y 396 de la CRE y la LOREG, cobrar el Costo Marginal Térmico Paramétrico Real (referencia base 0.380 USD/kWh, indexado trimestralmente a WTI + flete marítimo) al turismo y consumos excedentes, mientras ELECGALÁPAGOS despliega BESS Grid-Forming centralizados y Solar Comunitario (vía BDE + multilaterales), permite que el sector privado instale fotovoltaica inteligente IEEE 1547 (~1,250 USD/kW) con flujo de caja neto positivo desde el Mes 1 bajo sinceramiento de préstamos a tasa verde de mercado (8.5%–9.5% CFN + FOGAPE; Payback Crudo ~5.5 años y Acelerado ~3.0–3.5 años; con gestión opcional de fondeo concesional externo de banca ecologista/multilateral hacia ~5% financiado por terceros), logrando la transición limpia sin subsidios estatales ecuatorianos de tasa ni combustibles fósiles.
-5. **Modernización Tecnológica Universal y No Gratuita:** El esquema de medidores inteligentes voluntarios (`<= 200 kWh`), amortizados en recambios y con depósito 100% costo reembolsable en nuevos suministros (~$1.80/mes) asegura la universalización de la medición formal, erradica tomas clandestinas y permite tarifas horarias sin desfinanciar a las empresas distribuidoras.
-6. **Ganancias Mínimas y Solución Estructural Continua:** La inclusión del margen regulado del 10% y el rubro de resiliencia de hasta 1 centavo/kWh ($0.01 USD/kWh) canalizado al FERRE genera entre $190 y $280 millones anuales en liquidez para mantenimiento de plantas y baterías BESS, acabando definitivamente con los apagones.
+5. **Modernización Tecnológica Universal y No Gratuita:** El esquema de medidores inteligentes voluntarios (`<= 200 kWh`), amortizados en recambios y con depósito 100% costo reembolsable en nuevos suministros (~1.80 USD/mes) asegura la universalización de la medición formal, erradica tomas clandestinas y permite tarifas horarias sin desfinanciar a las empresas distribuidoras.
+6. **Ganancias Mínimas y Solución Estructural Continua:** La inclusión del margen regulado del 10% y el rubro de resiliencia de hasta 1 centavo/kWh (0.01 USD/kWh) canalizado al FERRE genera entre 190 y 280 millones anuales en liquidez para mantenimiento de plantas y baterías BESS, acabando definitivamente con los apagones.
 
 ---
 

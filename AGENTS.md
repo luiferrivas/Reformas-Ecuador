@@ -38,7 +38,7 @@
 
 1. **Lectura escalonada:** Consultar primero `SUMMARY.md` (L1). Prohibido leer completo un archivo `> 15 KB` sin ubicar antes encabezados o claves con `rg -n` y leer por rangos (`StartLine`/`EndLine`).
 2. **Exclusión de `historico/`:** Toda búsqueda o escaneo por defecto excluye `**/historico/**` (`rg -g '!**/historico/**'`), salvo auditoría histórica explícita.
-3. **Validación determinista:** Ejecutar `python3 .agents/scripts/lint_doctrina.py --changed` tras editar archivos `.md` (verificación mecánica a cero tokens LLM).
+3. **Validación y corrección determinista:** Ejecutar `python3 .agents/scripts/lint_doctrina.py --fix --changed` (o `--all` para enlaces y paridad YAML) tras editar `.md` (a cero tokens LLM).
 4. **Líneas editables (`<= 800 B`):** Evitar líneas Markdown `> 800 B`; dividir párrafos densos en viñetas o tablas compactas para reducir tokens de salida en `replace_file_content`.
 5. **Respuestas sin redundancia:** Prohibido repetir en el chat tablas extensas ya guardadas en disco; entregar síntesis ejecutiva y ruta clickeable `file:///`.
 6. **Subagentes:** Mantener `Model: "inherit"` por defecto en invocaciones salvo autorización explícita del usuario.

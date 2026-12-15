@@ -180,7 +180,7 @@ Permitir a los usuarios que tengan medidor inteligente (AMI) comprar electricida
   * Se aplica un **2% de descuento en planilla** para usuarios que paguen en los primeros 5 días hábiles o mantengan débito bancario automático.
   * **Por qué es un excelente negocio para la distribuidora:** Cobrar en los primeros 5 días elimina el costo de capital de trabajo, erradica los intereses por mora de préstamos operativos y ahorra millones de dólares en logística de cuadrillas de corte y reconexión. El 2% se autofinancia con la eficiencia de recaudación y asegura liquidez inmediata para pagar generación y combustibles.
 
-#### 6.3. El Rubro de Resiliencia de 1 Centavo ($0.01 USD/kWh): Auditoría Política y Blindaje Comunicacional
+#### 6.3. El Rubro de Resiliencia de 1 Centavo (0.01 USD/kWh): Auditoría Política y Blindaje Comunicacional
 * **Diagnóstico Político:** Cualquier incremento tarifario en Ecuador es susceptible de demagogia y protesta. Sin embargo, la crisis de apagones de 14 horas al día cambió radicalmente la percepción ciudadana: hoy el costo de "no tener luz" (comida podrida, generadores a gasolina a \$150 USD/mes, delincuencia en la oscuridad) es infinitamente superior a un centavo por kilovatio-hora.
 * **El "Cómo Sí" Político:**
   1. **Narrativa de "Fondo Blindado Cero Apagones":** No se presenta como un impuesto ni como gasto fiscal para el gobierno, sino como una contribución tangible destinada exclusivamente a comprar baterías BESS y repuestos para que no se vuelva a cortar la luz.
@@ -194,7 +194,7 @@ Permitir a los usuarios que tengan medidor inteligente (AMI) comprar electricida
 ### 7. Alianzas de Gestión Corporativa / Tercerización de CNEL EP
 
 #### A. Diagnóstico Técnico y Económico
-En CNEL EP (empresa pública nacional con 11 unidades de negocio), las pérdidas de energía superan el **20% en promedio**, y en unidades como Los Ríos o Guayas-Los Ríos llegan al **26%**. Esto significa que uno de cada cuatro kilovatios inyectados en la red no se factura ni se cobra, generando pérdidas anuales superiores a **$300 millones de dólares**.
+En CNEL EP (empresa pública nacional con 11 unidades de negocio), las pérdidas de energía superan el **20% en promedio**, y en unidades como Los Ríos o Guayas-Los Ríos llegan al **26%**. Esto significa que uno de cada cuatro kilovatios inyectados en la red no se factura ni se cobra, generando pérdidas anuales superiores a **300 millones de dólares**.
 
 #### B. Auditoría de Choque Político, Legal y Sindical
 * **Bloqueo Constitucional a la Privatización:** Los artículos 314 y 315 de la Constitución ecuatoriana determinan que la prestación de servicios públicos domiciliarios corresponde de forma privativa a empresas públicas, reservando la delegación a empresas mixtas o privadas únicamente bajo causales excepcionales.
@@ -227,7 +227,7 @@ Instalación de macro-medidores inteligentes en los transformadores de distribuc
 
 #### D. La Adaptación Realista ("El Cómo Sí")
 * El macro-medidor se ubica a 8 metros de altura en el poste y transmite por telemetría celular/radio. La detección del fraude se realiza en el centro de control sin exponer físicamente al personal.
-* La regularización del barrio no se realiza mediante operativos punitivos aislados, sino a través de un **Plan de Inclusión Eléctrica Barrial**: se cambia la red vieja por cable concéntrico blindado, se entrega a cada hogar su medidor inteligente financiado a 36 meses ($1.80/mes) y se habilita la luz prepago de $1 dólar. Se legaliza a todo el barrio de una sola vez, erradicando el negocio de los "chulqueros de la luz" o intermediarios ilegales.
+* La regularización del barrio no se realiza mediante operativos punitivos aislados, sino a través de un **Plan de Inclusión Eléctrica Barrial**: se cambia la red vieja por cable concéntrico blindado, se entrega a cada hogar su medidor inteligente financiado a 36 meses (1.80 USD/mes) y se habilita la luz prepago de 1 USD. Se legaliza a todo el barrio de una sola vez, erradicando el negocio de los "chulqueros de la luz" o intermediarios ilegales.
 
 ---
 
@@ -343,9 +343,9 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
      - 10% para el peaje de acceso a la red de CELEC Transelectric y distribuidoras (SNT y VAD);
      - 10% para alimentar la caja fiduciaria del Fondo FERRE para resiliencia y baterías BESS públicas.
    * **Por qué la industria sigue ganando masivamente:**
-     - El costo de generación solar industrial en techo (*LCOE*) es de apenas **$0.045 a $0.055 USD/kWh**.
-     - Por cada kWh consumido en fábrica, la empresa evita pagar la tarifa de red de **$0.145 a $0.185 USD/kWh** (ahorro directo de ~12 centavos por kWh).
-     - Por los excedentes inyectados a la red, el 70% reconocido representa entre **$0.105 y $0.130 USD/kWh**, lo que genera una **ganancia neta superior al 100% sobre su costo de generación solar**. La industria amortiza sus techos solares en 3.5 a 4.5 años.
+     - El costo de generación solar industrial en techo (*LCOE*) es de apenas **0.045 a 0.055 USD/kWh**.
+     - Por cada kWh consumido en fábrica, la empresa evita pagar la tarifa de red de **0.145 a 0.185 USD/kWh** (ahorro directo de ~12 centavos por kWh).
+     - Por los excedentes inyectados a la red, el 70% reconocido representa entre **0.105 y 0.130 USD/kWh**, lo que genera una **ganancia neta superior al 100% sobre su costo de generación solar**. La industria amortiza sus techos solares en 3.5 a 4.5 años.
 3. **El Mandato Sistémico: Por qué es Vital que Todo el Sistema Industrial Inyecte:**
    * En el Ecuador, la matriz energética es hidrotérmica con grandes embalses de regulación estacional (Mazar, Amaluza).
    * **La Sinergia Hidro-Solar Diurna:** Cada megavatio-hora solar que las industrias inyectan a la red entre las 09:00 y las 16:00 horas permite **cerrar las compuertas de los embalses hidroeléctricos durante el día**. Esa agua no turbinada en la mañana queda almacenada para ser turbinada a máxima potencia durante el pico nocturno crítico (18:00 a 22:00), desplazando el encendido de barcazas y termoeléctricas contaminantes.
@@ -399,7 +399,7 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
 6. **Agilidad en Mecheros:** No esperar a que Petroecuador ejecute obras públicas; facultar la **autogeneración modular privada en boca de pozo**.
 7. **Medidores Inteligentes AMI Voluntarios (`<= 200 kWh`) y Autofinanciados (v4.0):** Voluntario para hogares básicos; recambios por conveniencia amortizados con ahorro de lectura manual (`0.51 USD/mes`) sin cuota extra; y Depósito de Garantía 100% costo reembolsable (`55–65 USD` a 36m = `1.53–1.81 USD/mes`) en nuevos suministros o solicitudes voluntarias, respetando la Ley de Defensa del Consumidor.
 8. **Sostenibilidad Financiera:** Prohibición de operar a pérdida, margen regulado del 10% y **descuento comercial del 2% por pronto pago o débito bancario**, acelerando la recaudación en los primeros 5 días del mes.
-9. **Rubro de Resiliencia de hasta 1 Centavo/kWh ($0.01 USD/kWh):** Genera entre \$190 y \$280 millones anuales en liquidez directa para el FERRE, financiando baterías BESS para aplanar el pico nocturno de 18:00 a 22:00 y terminar con los apagones.
+9. **Rubro de Resiliencia de hasta 1 Centavo/kWh (0.01 USD/kWh):** Genera entre \$190 y \$280 millones anuales en liquidez directa para el FERRE, financiando baterías BESS para aplanar el pico nocturno de 18:00 a 22:00 y terminar con los apagones.
 10. **Net Billing Asimétrico (Regla del 70/30):** Retención del 30% en inyección solar industrial para pérdidas y peajes del SNI, obligando a inyectar excedentes diurnos para embalsar agua hidroeléctrica, con 100% de reconocimiento tarifario en punta nocturna para baterías BESS.
 11. **Estandarización de Conductores Eficientes (`#4 AWG` Al / `#6 AWG` Cu / `PV Wire UL 4703`, v5.2):** `0% IVA` universal en conductores calificados (`5% ISD` y arancel vigente en cables terminados importados; `#8–#14 AWG` al 15% IVA) + `0% IVA/arancel/ISD` en materias primas y maquinaria `CIIU C2732`, conectores bimetálicos y Paridad de Pago CELEC/CNEL (30d BCE).
 
@@ -410,14 +410,14 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
 ### 15. Comparativa del Déficit Fiscal del Estado (2023 - 2025)
 
 Al contrastar las cuentas fiscales del Presupuesto General del Estado (PGE) frente al costo real de los subsidios eléctricos:
-- **En 2023:** El déficit fiscal del Estado fue de **-$5,450 M USD**. La reforma eléctrica habría liberado **$1,982 M USD**, cubriendo el **36.4%** de la brecha fiscal. La brecha restante de -$3,468 M USD correspondía a subsidios de combustibles de transporte terrestre (~$2,200M) y déficit previsional del IESS (~$1,300M).
-- **En 2024 (El colapso del estiaje):** El déficit fiscal del Estado cerró en **-$4,500 M USD**. La reforma eléctrica habría liberado **$3,535 M USD**, cubriendo el **78.5% de todo el déficit fiscal de la República**. La brecha remanente para alcanzar Déficit Cero era de apenas **-$965 M USD**.
-- **En 2025 (Proyección sin reforma):** El déficit presupuestado ronda **-$3,950 M USD**. La reforma eléctrica libera **$2,925 M USD**, cubriendo el **74.1%** del déficit, dejando una brecha residual de solo **-$1,025 M USD**.
+- **En 2023:** El déficit fiscal del Estado fue de **-5,450 M USD**. La reforma eléctrica habría liberado **1,982 M USD**, cubriendo el **36.4%** de la brecha fiscal. La brecha restante de -3,468 M USD correspondía a subsidios de combustibles de transporte terrestre (~2,200 M USD) y déficit previsional del IESS (~1,300 M USD).
+- **En 2024 (El colapso del estiaje):** El déficit fiscal del Estado cerró en **-4,500 M USD**. La reforma eléctrica habría liberado **3,535 M USD**, cubriendo el **78.5% de todo el déficit fiscal de la República**. La brecha remanente para alcanzar Déficit Cero era de apenas **-965 M USD**.
+- **En 2025 (Proyección sin reforma):** El déficit presupuestado ronda **-3,950 M USD**. La reforma eléctrica libera **2,925 M USD**, cubriendo el **74.1%** del déficit, dejando una brecha residual de solo **-1,025 M USD**.
 
 ### 16. Veredicto: ¿El plan es lo suficientemente bueno para quitar completamente los subsidios eléctricos?
 
 **SÍ, ES TÉCNICA Y ECONÓMICAMENTE SUFICIENTE.**  
 El plan no depende de supuestos optimistas ni de financiamiento externo:
 1. **La física lo avala:** La demanda protegida (879.5 GWh/mes) representa el 76% de la capacidad hidroeléctrica del país en el peor mes histórico de estiaje (1,150 GWh/mes), garantizando un colchón de seguridad de +270.5 GWh/mes sin quemar diésel.
-2. **Las finanzas lo avalan:** El piso residencial auditado (`0.107 USD/kWh`, con Comercialización fija y SAPG aparte) supera el costo real completo en medidor (`$0.0972/kWh`, incluyendo reposición hidroeléctrica, pérdidas en cascada y servicios auxiliares) con 10% de margen operativo real; la gran minería, agroexportación e industria pagan el 100% de la tarifa a costo real ($0.150 a $0.185/kWh); y la retención del 30% en inyección solar fondea la red.
-3. **Condición Crítica de Éxito:** El plan es invulnerable siempre y cuando el gobierno aplique con mano de hierro las cuatro salvaguardas operativas: inversores inteligentes con función de soporte de red, mantenimiento de la regla general sin excepciones a lobbies, tarifas TOU en punta nocturna ($0.26/kWh) para forzar la instalación de baterías BESS, y cobro coercitivo inmediato de tasas municipales en planilla para blindar la caja de las distribuidoras.
+2. **Las finanzas lo avalan:** El piso residencial auditado (`0.107 USD/kWh`, con Comercialización fija y SAPG aparte) supera el costo real completo en medidor (`$0.0972/kWh`, incluyendo reposición hidroeléctrica, pérdidas en cascada y servicios auxiliares) con 10% de margen operativo real; la gran minería, agroexportación e industria pagan el 100% de la tarifa a costo real (0.150 a 0.185 USD/kWh); y la retención del 30% en inyección solar fondea la red.
+3. **Condición Crítica de Éxito:** El plan es invulnerable siempre y cuando el gobierno aplique con mano de hierro las cuatro salvaguardas operativas: inversores inteligentes con función de soporte de red, mantenimiento de la regla general sin excepciones a lobbies, tarifas TOU en punta nocturna (0.26 USD/kWh) para forzar la instalación de baterías BESS, y cobro coercitivo inmediato de tasas municipales en planilla para blindar la caja de las distribuidoras.

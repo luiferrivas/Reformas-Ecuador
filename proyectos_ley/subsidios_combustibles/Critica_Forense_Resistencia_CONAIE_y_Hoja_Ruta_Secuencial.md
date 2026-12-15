@@ -154,7 +154,7 @@ flowchart TD
 
 Para neutralizar cualquier conato de agitación comunitaria durante la Fase 3, el Estado debe desplegar dos mecanismos de amortiguamiento directo:
 
-### Fusible A: Red Pública de Abastecimiento GLP a Precio Oficial ($1.815 USD)
+### Fusible A: Red Pública de Abastecimiento GLP a Precio Oficial (1.815 USD)
 * Convenio operativo entre Petroecuador, las Fuerzas Armadas y los Gobiernos Parroquiales Rurales para mantener **puntos fijos de despacho en las cabeceras parroquiales del páramo**.
 * El cilindro se despacha contra presentación de la planilla eléctrica pagada al precio oficial exacto en efectivo o canje biométrico, erradicando el cobro especulativo de 5.00 a 6.00 USD por parte de fleteros informales.
 
@@ -170,13 +170,13 @@ Para neutralizar cualquier conato de agitación comunitaria durante la Fase 3, e
 
 En cumplimiento estricto del Mandamiento 6 de la Doctrina Kronos, se registran los motivos técnicos de las decisiones tomadas y las alternativas descartadas:
 
-| Alternativa Evaluada | Decisión | Pros Identificados | Contras y Trade-offs | Justificación Técnica Exacta del Descarte |
-| :--- | :--- | :--- | :--- | :--- |
-| **Aplicación Simultánea de GLP, Diésel y Electricidad en un Solo Decreto-Ley** | **Descartada** | Ahorro fiscal bruto superior a 1,200 M USD en el Mes 1. | Aglutina a la CONAIE, transportistas y usuarios residenciales en una sola plataforma de protesta; alta probabilidad de caída del gobierno. | Descartada por suicidio político y operativo. La historia empírica de 2019 demuestra que las medidas agregadas detonan paros incontrolables. |
-| **Excepción al Diésel Camaronero para Proteger Fincas Pequeñas (<30 ha)** | **Descartada** | Simpatía con pequeños acuicultores del golfo. | Abre una compuerta masiva de elusión mediante subdivisión artificial de predios; perpetúa contrabando de 40M galones. | Descartada. Los pequeños camaroneros se benefician más al electrificarse (ahorro de 50.2% en bombeo vs diésel a costo real). |
-| **Inclusión de Camiones C2 Campesinos en el Sendero del 10% de Diésel** | **Descartada** | Recaudación adicional de ~65 M USD/año. | El chofer de carga pequeña rural es comunero indígena; traslada el alza al costo del flete de la papa/leche; reactiva la alianza transportistas-CONAIE. | Descartada. Es un fusible político de alta rentabilidad estratégica: se preserva la paz social en la Sierra Centro sacrificando un monto fiscal marginal. |
-| **Cupo de GLP Basado Exclusivamente en Cédula de Identidad** | **Descartada** | Supuesta cobertura individual a cada ciudadano. | Multiplica los cupos a más de 10 millones; incentiva mafias de compra y acopio de cédulas; no refleja la termodinámica del hogar. | Descartada. El subsidio debe anclarse a la cocina física y a la vivienda real. |
-| **Secuenciamiento en Tres Fases con la Reforma Eléctrica como Catalizador de Medidores** | **Aprobada** | Desarticula la coalición opositora; da 6 meses para que los solares rurales instalen medidores AMI independientes; garantiza legitimidad moral en Fase 1. | Requiere coordinación interinstitucional estricta y una ejecución disciplinada en el calendario. | Aprobada como la única arquitectura técnica, jurídica y políticamente viable para erradicar los subsidios en el Ecuador con cero días de paro. |
+| Fecha | Alternativa Evaluada | Decisión | Pros Identificados | Contras y Trade-offs | Justificación Técnica Exacta del Descarte |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-07 | **Aplicación Simultánea de GLP, Diésel y Electricidad en un Solo Decreto-Ley** | **Descartada** | Ahorro fiscal bruto superior a 1,200 M USD en el Mes 1. | Aglutina a la CONAIE, transportistas y usuarios residenciales en una sola plataforma de protesta; alta probabilidad de caída del gobierno. | Descartada por suicidio político y operativo. La historia empírica de 2019 demuestra que las medidas agregadas detonan paros incontrolables. |
+| 2026-12-07 | **Excepción al Diésel Camaronero para Proteger Fincas Pequeñas (<30 ha)** | **Descartada** | Simpatía con pequeños acuicultores del golfo. | Abre una compuerta masiva de elusión mediante subdivisión artificial de predios; perpetúa contrabando de 40M galones. | Descartada. Los pequeños camaroneros se benefician más al electrificarse (ahorro de 50.2% en bombeo vs diésel a costo real). |
+| 2026-12-07 | **Inclusión de Camiones C2 Campesinos en el Sendero del 10% de Diésel** | **Descartada** | Recaudación adicional de ~65 M USD/año. | El chofer de carga pequeña rural es comunero indígena; traslada el alza al costo del flete de la papa/leche; reactiva la alianza transportistas-CONAIE. | Descartada. Es un fusible político de alta rentabilidad estratégica: se preserva la paz social en la Sierra Centro sacrificando un monto fiscal marginal. |
+| 2026-12-07 | **Cupo de GLP Basado Exclusivamente en Cédula de Identidad** | **Descartada** | Supuesta cobertura individual a cada ciudadano. | Multiplica los cupos a más de 10 millones; incentiva mafias de compra y acopio de cédulas; no refleja la termodinámica del hogar. | Descartada. El subsidio debe anclarse a la cocina física y a la vivienda real. |
+| 2026-12-07 | **Secuenciamiento en Tres Fases con la Reforma Eléctrica como Catalizador de Medidores** | **Aprobada** | Desarticula la coalición opositora; da 6 meses para que los solares rurales instalen medidores AMI independientes; garantiza legitimidad moral en Fase 1. | Requiere coordinación interinstitucional estricta y una ejecución disciplinada en el calendario. | Aprobada como la única arquitectura técnica, jurídica y políticamente viable para erradicar los subsidios en el Ecuador con cero días de paro. |
 
 ---
 

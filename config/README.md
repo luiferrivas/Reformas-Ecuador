@@ -41,7 +41,7 @@ Define los valores cuantitativos y reglas del Proyecto de Ley Reformatoria a la 
 - **Estructura Tarifaria y Piso Mínimo:** Pliegos base, componentes de tarifa a costo real pleno ($T_{\text{real}}$), y fórmula de salvaguarda financiera para distribuidoras.
 - **Bloques Horarios (Time-of-Use - TOU):** Franjas valle, llana y pico (18:00 a 22:00).
 - **Mecanismos de Contingencia y Mitigación:** Factor de Contingencia Climática ($FCC$), bonificación de ahorro (descuento del 100% del $FCC$ al reducir $\ge 10\%$).
-- **Transición Productiva Escalonada:** Retiro gradual de subsidio a industrias en 3 trimestres (33% $\rightarrow$ 66% $\rightarrow$ 100%).
+- **Transición Productiva Escalonada:** Retiro gradual de subsidio a industrias en 3 trimestres (33% → 66% → 100%).
 - **Infraestructura AMI y Medidores Inteligentes:** Depósito de garantía (Costo $+ 5\%$) y plazos de amortización social (hasta 36 meses).
 - **Fondos Especiales:** Fondo de Reinversión y Resiliencia Eléctrica (FERRE).
 

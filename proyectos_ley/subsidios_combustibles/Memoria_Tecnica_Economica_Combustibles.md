@@ -428,13 +428,13 @@ El precio en surtidor para vehículos de carga pesada se incrementa automáticam
 
 $$P_{\text{diésel carga}}(t) = P_0 \times (1 + r)^t = 1.75 \times (1.10)^t$$
 
-- **Año 1:** 1.925 USD/gal (+0.175 USD) $\rightarrow$ Ahorro fiscal anual: **+220.50 M USD/año**.
-- **Año 2:** 2.118 USD/gal (+0.193 USD) $\rightarrow$ Ahorro fiscal acumulado: **+463.68 M USD/año**.
-- **Año 3:** 2.329 USD/gal (+0.211 USD) $\rightarrow$ Ahorro fiscal acumulado: **+729.54 M USD/año**.
-- **Año 4:** 2.562 USD/gal (+0.233 USD) $\rightarrow$ Ahorro fiscal acumulado: **+1,023.12 M USD/año**.
-- **Año 5:** 2.818 USD/gal (+0.256 USD) $\rightarrow$ Ahorro fiscal acumulado: **+1,345.68 M USD/año**.
-- **Año 6 (`3.100 USD/gal`):** Brecha cerrada `1.350 USD/gal` $\rightarrow$ Ahorro fiscal anual: **+1,701.29 M USD/año**.
-- **Año 6.5 (Paridad Plena `3.250 USD/gal`):** Brecha cerrada `1.500 USD/gal` $\rightarrow$ Extinción total del subsidio (**+1,890.00 M USD/año permanentes**).
+- **Año 1:** 1.925 USD/gal (+0.175 USD) → Ahorro fiscal anual: **+220.50 M USD/año**.
+- **Año 2:** 2.118 USD/gal (+0.193 USD) → Ahorro fiscal acumulado: **+463.68 M USD/año**.
+- **Año 3:** 2.329 USD/gal (+0.211 USD) → Ahorro fiscal acumulado: **+729.54 M USD/año**.
+- **Año 4:** 2.562 USD/gal (+0.233 USD) → Ahorro fiscal acumulado: **+1,023.12 M USD/año**.
+- **Año 5:** 2.818 USD/gal (+0.256 USD) → Ahorro fiscal acumulado: **+1,345.68 M USD/año**.
+- **Año 6 (`3.100 USD/gal`):** Brecha cerrada `1.350 USD/gal` → Ahorro fiscal anual: **+1,701.29 M USD/año**.
+- **Año 6.5 (Paridad Plena `3.250 USD/gal`):** Brecha cerrada `1.500 USD/gal` → Extinción total del subsidio (**+1,890.00 M USD/año permanentes**).
 
 ### 10.3. Microeconomía del Flete: Demostración Matemática del Nulo Impacto Inflacionario
 Para desmontar la narrativa de que el ajuste del diésel encarece de forma agresiva la alimentación popular, se modela el trayecto troncal más representativo del país:

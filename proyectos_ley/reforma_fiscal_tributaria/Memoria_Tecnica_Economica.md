@@ -103,9 +103,9 @@ $$
 P_t = 1.60 \times (1.10)^t
 $$
 
-* **Año 1:** Sube a **1.76 USD** (+0.16 USD) $\rightarrow$ Ahorro en volumen no subsidiado: **10.2 M USD**.
-* **Año 5:** Sube a **2.58 USD** (+0.98 USD) $\rightarrow$ Ahorro acumulado: **63.7 M USD**.
-* **Año 10:** Sube a **4.15 USD** (+2.55 USD) $\rightarrow$ Ahorro acumulado: **165.8 M USD**.
+* **Año 1:** Sube a **1.76 USD** (+0.16 USD) → Ahorro en volumen no subsidiado: **10.2 M USD**.
+* **Año 5:** Sube a **2.58 USD** (+0.98 USD) → Ahorro acumulado: **63.7 M USD**.
+* **Año 10:** Sube a **4.15 USD** (+2.55 USD) → Ahorro acumulado: **165.8 M USD**.
 * **Año 22:** Alcanza la paridad real de importación (**13.50 USD**).
 
 ### 3.3. Sistema de Cupos Antifraude y Despliegue Escalonado
@@ -153,8 +153,8 @@ Se aplican idénticas condiciones técnicas y cuantitativas a ambos colectivos:
    * Bienes esenciales de higiene y subsistencia primaria.
    * **Exclusión absoluta:** Prohibición para tecnología, electrodomésticos, vehículos, entretenimiento, turismo y gastos corporativos ajenos.
 3. **Rendimiento Fiscal Auditado:**
-   * **Tercera Edad:** El gasto desciende de 320 M USD a 80 M USD anuales $\rightarrow$ Ahorro neto de **240.0 M USD/año**.
-   * **Discapacidad:** El gasto se reduce de 70 M USD a 35 M USD anuales (protegiendo al 100% a la población vulnerable de bajos ingresos y eliminando fraudes) $\rightarrow$ Ahorro neto de **35.0 M USD/año**.
+   * **Tercera Edad:** El gasto desciende de 320 M USD a 80 M USD anuales → Ahorro neto de **240.0 M USD/año**.
+   * **Discapacidad:** El gasto se reduce de 70 M USD a 35 M USD anuales (protegiendo al 100% a la población vulnerable de bajos ingresos y eliminando fraudes) → Ahorro neto de **35.0 M USD/año**.
    * **Ahorro fiscal consolidado en Devolución de IVA:** **275.0 M USD anuales**.
 
 ### 4.4. Comparativa Cuantitativa de Umbrales y Descarte de 1.5 SBU
