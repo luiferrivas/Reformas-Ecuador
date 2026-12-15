@@ -1022,6 +1022,17 @@ Para transformar el sector eléctrico de un sistema crónicamente quebrado a uno
 - **Consecuencia Financiera y Patrimonial:**
   Cualquier pérdida energética que sobrepase el 8.5% no podrá bajo ningún concepto ser trasladada a la tarifa de los usuarios ni asumida por el Presupuesto General del Estado. Dicho quebranto debe ser absorbido directamente como **pérdida patrimonial en el balance contable de la distribuidora**, con causal expresa de remoción para sus directores y gerentes si no reducen las pérdidas al umbral normativo mediante telemetría AMI y blindaje de acometidas.
 
+#### 11.8. Agilización Constitucional de Permisología MAATE y Ocupación Judicial Sumaria de Servidumbres [M2]
+- **Diagnóstico de Tiempos Muertos:**
+  Tramitar licencias ambientales en el MAATE y liberar servidumbres de paso para líneas de transmisión o centrales renovables tarda hoy entre **18 y 42 meses**, elevando los intereses intercalarios y bloqueando proyectos incluso en terrenos industriales ya intervenidos.
+- **Descartes Constitucionales (Auditoría Legal):**
+  Se descartaron expresamente el **silencio administrativo positivo en licencias ambientales** (inconstitucional bajo Arts. 395–397 CRE y Art. 172 COA Ambiental), la **ocupación administrativa directa sin juez** (viola Arts. 321 y 323 CRE) y cualquier vía rápida sobre SNAP o territorios comunales sin consulta previa (Art. 57 num. 7 CRE).
+- **Arquitectura M2 Blindada:**
+  1. **Registro Ambiental Automático SUIA (`<= 10 MW`):** Proyectos solares y BESS `<= 10 MW` en techos, parques industriales o suelo urbano/agroindustrial ya intervenido acceden a Registro Ambiental automático en línea sin EsIA completo.
+  2. **Plazo Perentorio EsIA (`<= 90` Días Hábiles) + Sorteo Ciego de Peritos:** Informe consolidado único de observaciones (prohibido goteo); sin silencio positivo ambiental, pero con responsabilidad LOCGE y derivación automática en SUIA a **perito acreditado por sorteo ciego** remunerado con la tasa pre-asignada del promotor (cero subsidio estatal).
+  3. **Ocupación Judicial Sumaria COGEP (`10–15` Días Hábiles):** Reformando el Art. 51 LOSPEE + COGEP, consignado el **100% del avalúo comercial pericial** en cuenta judicial, el juez ordena la ocupación inmediata en 10–15 días hábiles; cualquier disputa de avalúo prosigue solo por el justo precio adicional sin paralizar la obra.
+  4. **Exclusión Expresa:** SNAP, ecosistemas frágiles (páramos, manglares, Galápagos) y territorios indígenas/comunales (consulta previa obligatoria Art. 57 num. 7 CRE).
+
 ---
 
 ### 12. PROPUESTAS DE INGENIERÍA ESTRUCTURAL Y OPTIMIZACIÓN DEL SISTEMA ELÉCTRICO NACIONAL

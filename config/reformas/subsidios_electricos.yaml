@@ -835,4 +835,32 @@ modernizacion_sapg_comercializacion_y_parque_medidores:
       - "Acceso exclusivo a Tarifa Horaria Valle de superávit (~0.065 USD/kWh para VE y cargas programables)"
       - "Acreditación telemática automática de cocina de inducción (250 kWh/mes con verificación de perfil de carga) y alertas de fugas en app/WhatsApp"
 
+# ------------------------------------------------------------------------------
+# 17. PERMISOLOGÍA AMBIENTAL MAATE Y OCUPACIÓN JUDICIAL SUMARIA DE SERVIDUMBRES (M2)
+# ------------------------------------------------------------------------------
+permisologia_ambiental_y_servidumbres_m2:
+  marco_legal: ["COA Ambiental (Art. 172)", "LOSPEE Art. 51", "COGEP", "CRE Arts. 57 num. 7, 321, 323, 395-397 y 407"]
+  registro_ambiental_automatico_suia:
+    capacidad_maxima_mw: 10.0
+    tecnologias: ["Solar fotovoltaica", "Almacenamiento estacionario BESS seguro"]
+    suelo_elegible: "Techos industriales, parques industriales, áreas urbanas consolidadas, canteras rehabilitadas o suelo agroindustrial ya intervenido"
+    requiere_esia_completo: false
+  revision_esia_proyectos_mayores:
+    plazo_maximo_dias_habiles: 90
+    informe_observaciones_consolidado_unico: true
+    silencio_administrativo_positivo_ambiental: false # Prohibido por Arts. 395-397 CRE y Art. 172 COA Ambiental
+    mecanismo_descongestión: "Sorteo ciego automático de perito ambiental acreditado en SUIA remunerado con la tasa ambiental pre-asignada del promotor (cero subsidio estatal) + responsabilidad administrativa LOCGE por mora"
+  ocupacion_judicial_sumaria_servidumbres:
+    via_procesal: "Orden judicial sumaria vía COGEP (prohibida ocupación administrativa directa sin juez)"
+    plazo_orden_ocupacion_dias_habiles_min: 10
+    plazo_orden_ocupacion_dias_habiles_max: 15
+    deposito_judicial_obligatorio_pct: 100.0 # 100% del avalúo comercial pericial consignado en cuenta judicial
+    regla_litigio_precio: "Discrepancia del propietario continúa únicamente para discutir justo precio adicional sin paralizar la obra eléctrica"
+  exclusiones_constitucionales_expresas:
+    - "Sistema Nacional de Áreas Protegidas (SNAP)"
+    - "Ecosistemas frágiles (páramos, manglares y Provincia de Galápagos)"
+    - "Territorios indígenas, afroecuatorianos y montubios comunales (consulta previa libre e informada obligatoria Art. 57 num. 7 CRE)"
+  impacto_realista: "Reduce plazos de permisos de 24-36 meses a semanas (solar/BESS <= 10 MW intervenido) y a 6-9 meses (proyectos mayores y líneas AT); no elimina consulta previa constitucional en territorios indígenas ni licenciamiento pleno en áreas protegidas"
+
+
 
