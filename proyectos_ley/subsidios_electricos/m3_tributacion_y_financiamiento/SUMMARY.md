@@ -8,9 +8,9 @@
 ## 1. Misión y Estado Operativo Actual
 
 - **Identificador del Módulo:** `reforma_subsidios_electricos_m3`
-- **Objetivo Concreto:** Llevar cerca de `0%` los impuestos directos e indirectos y costos de trámites sobre generación y transmisión eléctrica en Ecuador (`REIEE`: **Carril 1 Reversible `0%` total** vs. **Carril 2 Privado BOO solo Predial auditado**), eliminando los 6 tributos parásitos 2025–2026 (`SCVS 1‰`, `MAATE 1‰`, `FODINFA 0.5%`, `Dividendos 12%`, `Anticipo Utilidades No Distribuidas` y permisos municipales de obra) más `IVA obra civil/EPC (REIDI)`, sin subsidios PGE ni fuga Pilar Dos OCDE.
-- **Fase de Desarrollo:** `En revisión — Borrador REIEE listo para aprobación antes de integrar a Ley y YAML`
-- **Última Actualización:** `2026-12-16`
+- **Objetivo Concreto:** Llevar a `0%` los impuestos indirectos, sobre activos, dividendos y trámites en generación y transmisión (`REIEE v2`: **Carril 1 Reversible `0%` total** vs. **Carril 2 BOO solo Predial mínimo de América `0.25‰`**), consolidando todo aporte territorial y fiscal dentro de un **`IR Único Eléctrico del 15.0%` (`Covered Tax OCDE Art. 4.2.1`)** con preasignación directa `Art. 298 CRE` (`82.5%` GADs / `17.5%` PGE), bajando la carga multinacional de `50.07%` a **`17.55%–17.60%`**.
+- **Fase de Desarrollo:** `En revisión — REIEE v2 + Nota Ejecutiva Presidencial listos antes de integrar a Ley y YAML`
+- **Última Actualización:** `2026-12-17`
 
 ---
 
@@ -21,44 +21,43 @@
   - **Medida `M1` (Fideicomiso Mercantil Irrevocable ya vigente):** Reduce WACC en `200–350 bps` con subcuentas estancas y arbitraje contractual (`Art. 190 CRE`).
   - **Medida `M2` (Permisología MAATE y Servidumbres COGEP ya vigente):** Comprime plazos de EsIA (`<= 90d`) y servidumbres sumarias (`10–15d`).
 - **Entregables / Salidas hacia la Reforma Eléctrica:**
-  - Borrador orgánico de 10 artículos (`REIEE`), soporte tributario para futura concesión privada de transmisión **M4 (BOOT)** y salvaguarda expresa del **`12%` territorial (`45%` provincia / `35%` cantón / `20%` parroquias rurales)** al sustituir el `Art. 56 LOSPEE` en el `Art. 6` del Proyecto de Ley.
+  - Borrador orgánico `REIEE v2` (10 artículos), **Nota Ejecutiva Presidencial**, soporte tributario para **M4 (BOOT)** y salvaguarda `Art. 56 LOSPEE` / `Art. 298 CRE` en el `Art. 6` del Proyecto de Ley.
 
 ---
 
-## 3. Parámetros Técnicos y Tributarios Críticos Propuestos (Pendientes de Congelamiento)
+## 3. Parámetros Técnicos y Tributarios Críticos Propuestos (`REIEE v2`)
 
-1. **Doble Carril `REIEE` (`Sub-RUC` exclusivo):** **Carril 1 (`BOOT / APP Art. 38 LOSPEE`)** paga `0%` tributos, tasas y trámites hasta reversión al Estado; **Carril 2 (`BOO`)** paga únicamente **Predial auditado** (solo terreno colindante + edificios admin; excluye presas, túneles, turbinas, paneles, BESS y torres; `0%` en obra; tasa `<= 1.0‰`; tope `<= 300–500 USD/MW-año`).
-2. **`REIDI` Ecuatoriano (`LORTI 55/56`) y Frontera (`COPCI 125`, `LRET 159`):** `0% IVA` en materiales de obra civil y contratos EPC (co-habilitación + BoM ARCONEL–SRI), `0% FODINFA (0.5%)` y `0%` tasas SENAE (Carril 1), manteniendo blindaje `C2732`.
-3. **Financiamiento, Bonos y Dividendos (`LORTI 9.15.1, 13.2, 39.2, 39.2.1`):** `0% ISD` y `0% retención IR` en deuda externa `>= 5a`, **Bonos de Infraestructura Eléctrica `0%` IR** locales/externos (`Lei 12.431/14.801`), `0%` impuesto único `12%` a dividendos y exclusión total del Anticipo sobre Utilidades No Distribuidas (`2025`).
-4. **Renta Anti-Pilar Dos y Trámites Cero (`Art. 261.11 CRE`, `COOTAD 550/554/566`, `SCVS 449`, `AM 083-B`):** `0%` en `1.5‰`, Patente, Alcabala/Plusvalía y reversión; `SCVS 0 USD` (Carril 1) o tope `5,000 USD/a` op. (Carril 2); `MAATE 0 USD` (Carril 1) o `<= 10 SBU (4,700 USD)` (Carril 2); supresión licencia urbanística local; instrumento adm. `0 USD` o tarifa notarial plana `<= 1 SBU (470 USD)`; y **`0%` IR (Carril 1) / Depreciación 5a (`1x`, `20%/a`) + pérdidas ilimitadas + exenc. 10a / `15%` (Carril 2)** con **Cláusula `QDMTT` Condicional** anti-fuga OCDE (`>= 810 M USD (750 M EUR)`).
+1. **Predial Más Barato de América (`Carril 2 BOO` — `COOTAD 504/517`):** Fijado en **`0.25‰` (`0.025%`)** universal para **toda tecnología** sobre tierra comparable + edificios admin (avalúo nacional vinculante tipo Paraguay `Decreto 5181/2025`; tope `<= 15–20 USD/MW-a`; `0%` obra; *Hold-Harmless* `Art. 270 CRE`; prohibida reclasificación agrícola y `0 USD` en autogeneración). **Carril 1 (`BOOT`):** **`0%` absoluto**.
+2. **`REIDI` (`LORTI 55/56`) + Frontera (`COPCI 125`, `LRET 159`):** `0% IVA` en materiales civiles y EPC (co-habilitación + BoM), `0% FODINFA (0.5%)` y `0%` tasas SENAE (Carril 1), preservando `C2732`.
+3. **Financiamiento y Dividendos (`LORTI 9.15.1, 13.2, 39.2, 39.2.1`):** `0% ISD` y `0% IR` en deuda externa `>= 5a`, **Bonos Eléctricos `0%` IR**, `0%` impuesto único `12%` dividendos y exclusión total del Anticipo sobre Utilidades No Distribuidas.
+4. **Consolidación OCDE (`IR Único 15.0%` + `Art. 298 CRE` + Trámites `0 USD`):** Se elimina `1.5‰`, Patente, Alcabala/Plusvalía, `SCVS 1‰` (`0 USD` BOOT / tope `5,000 USD/a` BOO), `MAATE 1‰` (`0 USD` BOOT / `<= 10 SBU` BOO) y permisos urbanísticos (`Art. 261.11 CRE`). Tras **`3%` laboral** (`Art. 328 CRE`), rige **`IR Único 15.0%` (`Covered Tax Art. 4.2.1(a)` OCDE)** preasignado **`82.5%` a GADs en 30 días** (`45/35/20` = `12%` neto) y **`17.5%` al PGE** (exento en Carril 1 no-GloBE), con recuperación acelerada `1x` tope **`75%`/año (`Art. 4.4.5(a)-(b)` OCDE)**.
 
 ---
 
 ## 4. Modelo Financiero e Impacto Cuantitativo (Sin Subsidios)
 
-- **Evidencia Empírica BCE (Cuentas Nacionales 2024):** Apagones causaron **`1,916 M USD` de pérdida directa** (`1.4%` PIB) = **`158.3x`** la caja muerta preoperativa (`12.10 M USD`) de una megahidro `500 MW` y **`566.9x`** la de una hidro `150 MW` (`3.38 M USD`).
-- **Carga Efectiva sobre Capital (*Equity*):** Baja del **`43.90%` actual** (`15% PTU + 25% IR + 12% div.`) al **`15.00%` efectivo** (`3%` laboral + `12%` rural `Art. 56 LOSPEE`) sin Pilar Dos, o techo máximo **`27.75%`** bajo `QDMTT 15%`.
-- **Caja Muerta Preoperativa Eliminada (`1.5‰` + Parásitos + `REIDI` IVA civil/EPC):** **`3.12 M USD`** (Solar+BESS 100 MW), **`6.88 M USD`** (CCGN 200 MW), **`21.95 M USD`** (Hidro 150 MW) y **`77.35 M USD`** (Megahidro 500 MW), más **`1.69–15.50 M USD`** ahorrados de SCVS en operación.
-- **Reducción de `LCOE` (`M3 Ampliado REIEE`):** **`0.0030` a `0.0104 USD/kWh`** adicional (`0.025` a `0.050 USD/kWh` integral con `v5.2 + M0 + M1`).
-- **Doble Métrica de Payback Riguroso (Hidro 150 MW, `300 M USD`, PPA `0.065 USD/kWh`, OPEX+Seg.+WC `0.012 USD/kWh`):**
-  - *Payback Crudo (Ecuador 2026 actual, CAPEX inflado `345.2 M USD`):* **`11.15–12.06` años operativos** (`15.1–16.1` años desde inicio de obra) -> **NO BANCABLE**.
-  - *Payback Acelerado (REIEE Carril 2 / Carril 1):* **`7.88` años** (Carril 2 BOO) y **`7.85` años** (Carril 1 BOOT) desde COD (`11.85–11.88` años desde inicio de obra) -> **ALTAMENTE BANCABLE**.
+- **Evidencia BCE (Cuentas Nacionales 2024):** Apagones causaron **`1,916 M USD` de pérdida directa** (`1.4%` PIB) = **`158.3x`** caja muerta (`12.10 M`) de megahidro `500 MW` y **`566.9x`** de hidro `150 MW` (`3.38 M`).
+- **Carga Total Multinacional OCDE (`>= 810 M USD (750 M EUR)`):** Cae de **`50.07%` actual** (`54.24%` Colombia, `37.04%` Perú, `36.0%` Chile, `35.98%` Brasil, `27.79%` `REIEE v1`) a **`17.55%` (Carril 1) / `17.60%` (Carril 2)** con `ETR GloBE = 15.00%` exacto (`0 USD` fuga extranjera).
+- **Caja Muerta Preoperativa Eliminada (`REIDI` + Parásitos):** **`3.12 M USD`** (Solar 100 MW), **`6.88 M`** (CCGN 200 MW), **`21.95 M`** (Hidro 150 MW) y **`77.35 M`** (Megahidro 500 MW), más **`0.0030–0.0104 USD/kWh`** adicional (`0.025–0.050 USD/kWh` integral).
+- **Multiplicador Municipal (`0.25‰` + `Art. 298 CRE`):** Sube rentas locales **`662x–3,082x`** desde Año 1 (`1.30 M USD/a` iniciales y `119.5 M USD` en 30a en hidro 150 MW, más `25.3 M USD` al PGE).
+- **Doble Payback (Hidro `150 MW`, `300 M USD`, PPA `0.065 USD/kWh`):** *Crudo actual (`345.2 M`):* **`11.15–12.06a`** (no bancable) -> *Acelerado `REIEE v2`:* **`7.39a` (Carril 2 BOO)** / **`7.13a` (Carril 1 BOOT)**.
 
 ---
 
 ## 5. Bitácora de Decisiones y Descartes Clave
 
-| Alternativa Evaluada | Fecha | Decisión | Pros Identificados | Contras y Trade-offs | Justificación Técnica Exacta del Descarte o Propuesta |
+| Alternativa Evaluada | Fecha | Decisión | Pros | Contras / Trade-offs | Justificación Técnica |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **Exonerar por vía administrativa invocando `Art. 38 LOSPEE` sin reformar leyes** | 2026-12-15 | **Descartada** | Evitaba trámite legislativo | Ilegal bajo reserva de ley (`Art. 301 CRE`, `Art. 4 CT`, `CC 101-20-IN/23`); glosas seguras | Exige reforma orgánica expresa (`Art. 135 CRE`) en LORTI, LRET, COOTAD, COPCI y Ley de Compañías. |
-| **IR `0%` permanente incondicional para grandes multinacionales** | 2026-12-15 | **Descartada** | Baja nominal aparente | Detona *Top-Up Tax* **Pilar Dos (`15%`)** en grupos `>= 810 M USD (750 M EUR)`, regalando tributos al extranjero | Sustituida por `0%` IR / dep. acelerada 5a con **Cláusula `QDMTT` Condicional Anti-Fuga**. |
-| **Suprimir tasas municipales directamente o copiar doble deducción `150%` / *Direct Pay*** | 2026-12-16 | **Descartada** | Aparentaba mayor exención directa | Tasas violan `Art. 264.5 CRE`; deducción `150%` abre elusión; *Direct Pay* viola `Mandamiento 7` | Sustituida por supresión de licencia urbanística (`Art. 261.11 CRE`), `Art. 566 COOTAD`, `REIDI` y dep. `1x` (5a). |
-| **Borrador Integral `REIEE` Doble Carril (Comparativa Regional + 10 Artículos Orgánicos)** | 2026-12-16 | **En revisión del usuario** | Elimina hasta `77.35 M USD` de caja muerta; integra `REIDI`, Bonos `0%`, `D.L. 1058`, `Ley 60/90` y Predial auditado | Exige aprobación del usuario e iniciativa Ejecutiva (`Art. 135 CRE`) antes de integrar a Ley/YAML | Listo en `Borrador_Regimen_Tributario_Cero_Electrico.md` para revisión y decisión final. |
+| **Exonerar por interpretación administrativa (`Art. 38 LOSPEE`) sin reformar leyes** | 2026-12-15 | **Descartada** | Evitaba trámite legal | Ilegal bajo `Art. 301 CRE`, `Art. 4 CT`, `CC 101-20-IN/23` | Exige Ley Orgánica expresa (`Art. 135 CRE`). |
+| **IR `0%` permanente incondicional o doble deducción `150%` / *Direct Pay*** | 2026-12-16 | **Descartada** | Baja nominal aparente | Detona `Pilar Dos 15%`, elusión y viola `Mandamiento 7` | Sustituida por `REIDI` + recup. `1x` + cláusula `GloBE`. |
+| **Predial BOO `1.0‰` (`300–500 USD/MW-a`) y `12%` GADs fuera del IR (`NIC 19`)** | 2026-12-16 | **Supersedida (2026-12-17)** | Mejoraba régimen 2026 | Encarecía hidro y subía carga multinacional a `27.79%` | Superada por piso `0.25‰` y consolidación en `IR Único 15%`. |
+| **Predial `0.25‰` universal (*Hold-Harmless*) + Consolidación `IR Único 15% OCDE` (`Art. 298 CRE` + recup. `75%`/a) + Nota Presidencial** | 2026-12-17 | **En revisión del usuario** | Carga OCDE `17.55%–17.60%`, rentas GADs `662x–3,082x` desde Año 1, Payback `7.13–7.39a` | Exige reforma orgánica expresa (`LORTI/COOTAD/COPCI/LOSPEE`) | Optimiza simultáneamente competitividad OCDE, costo `kWh` y cero reclamos municipales. |
 
 ---
 
 ## 6. Índice de Documentación de la Carpeta
 
-- **Borrador Integral `REIEE` (`0%` Tributos, Comparativa Regional y 10 Artículos):** [Borrador_Regimen_Tributario_Cero_Electrico.md](file:///home/antigravity/luiferrivas/Reformas-Ecuador/proyectos_ley/subsidios_electricos/m3_tributacion_y_financiamiento/Borrador_Regimen_Tributario_Cero_Electrico.md)
+- **Nota Ejecutiva Presidencial (`REIEE v2`):** [Nota_Ejecutiva_Presidencial_Reforma_Tributaria_Electrica.md](file:///home/antigravity/luiferrivas/Reformas-Ecuador/proyectos_ley/subsidios_electricos/m3_tributacion_y_financiamiento/Nota_Ejecutiva_Presidencial_Reforma_Tributaria_Electrica.md)
+- **Borrador Integral `REIEE v2` (`0%` Indirectos, Predial `0.25‰`, `IR Único 15%`, 10 Artículos):** [Borrador_Regimen_Tributario_Cero_Electrico.md](file:///home/antigravity/luiferrivas/Reformas-Ecuador/proyectos_ley/subsidios_electricos/m3_tributacion_y_financiamiento/Borrador_Regimen_Tributario_Cero_Electrico.md)
 - **Comparativa Internacional (`1.5‰`, Canon Perú, Colombia, Chile, Brasil, Paraguay) y Pilares M3:** [M3_Comparativa_Internacional_y_Propuesta_Tributaria.md](file:///home/antigravity/luiferrivas/Reformas-Ecuador/proyectos_ley/subsidios_electricos/m3_tributacion_y_financiamiento/M3_Comparativa_Internacional_y_Propuesta_Tributaria.md)
 - **Auditoría Legal "Activos Estratégicos del Estado", Pilar Dos OCDE y OMC:** [Analisis_Impuesto_Cero_Activos_Estrategicos_Estado.md](file:///home/antigravity/luiferrivas/Reformas-Ecuador/proyectos_ley/subsidios_electricos/m3_tributacion_y_financiamiento/Analisis_Impuesto_Cero_Activos_Estrategicos_Estado.md)
