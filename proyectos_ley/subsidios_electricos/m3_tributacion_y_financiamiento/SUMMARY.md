@@ -27,10 +27,11 @@
 
 ## 3. Parámetros Técnicos y Tributarios Críticos Propuestos (`REIEE v2`)
 
-1. **Predial Más Barato de América (`Carril 2 BOO` — `COOTAD 504/517`):** Fijado en **`0.25‰` (`0.025%`)** universal para **toda tecnología** sobre tierra comparable + edificios admin (avalúo nacional vinculante tipo Paraguay `Decreto 5181/2025`; tope `<= 15–20 USD/MW-a`; `0%` obra; *Hold-Harmless* `Art. 270 CRE`; prohibida reclasificación agrícola y `0 USD` en autogeneración). **Carril 1 (`BOOT`):** **`0%` absoluto**.
+1. **Predial Más Barato de América (`Carril 2 BOO` — `COOTAD 504/517`):** Fijado en **`0.25‰` (`0.025%`)** perpetuo desde Año 1 (`40x` menor al `1.0%` de Panamá, sin moratoria 15–20a) para **toda tecnología** sobre tierra comparable + edif. admin (tope `<= 15–20 USD/MW-a`; `0%` obra; *Hold-Harmless* `Art. 270 CRE`; catastro general intacto; `0 USD` en autogeneración/arriendos). **Carril 1 (`BOOT`):** **`0%` absoluto**.
 2. **`REIDI` (`LORTI 55/56`) + Frontera (`COPCI 125`, `LRET 159`):** `0% IVA` en materiales civiles y EPC (co-habilitación + BoM), `0% FODINFA (0.5%)` y `0%` tasas SENAE (Carril 1), preservando `C2732`.
 3. **Financiamiento y Dividendos (`LORTI 9.15.1, 13.2, 39.2, 39.2.1`):** `0% ISD` y `0% IR` en deuda externa `>= 5a`, **Bonos Eléctricos `0%` IR**, `0%` impuesto único `12%` dividendos y exclusión total del Anticipo sobre Utilidades No Distribuidas.
 4. **Consolidación OCDE (`IR Único 15.0%` + `Art. 298 CRE` + Trámites `0 USD`):** Se elimina `1.5‰`, Patente, Alcabala/Plusvalía, `SCVS 1‰` (`0 USD` BOOT / tope `5,000 USD/a` BOO), `MAATE 1‰` (`0 USD` BOOT / `<= 10 SBU` BOO) y permisos urbanísticos (`Art. 261.11 CRE`). Tras **`3%` laboral** (`Art. 328 CRE`), rige **`IR Único 15.0%` (`Covered Tax Art. 4.2.1(a)` OCDE)** preasignado **`82.5%` a GADs en 30 días** (`45/35/20` = `12%` neto) y **`17.5%` al PGE** (exento en Carril 1 no-GloBE), con recuperación acelerada `1x` tope **`75%`/año (`Art. 4.4.5(a)-(b)` OCDE)**.
+5. **Candado Estricto de Unidad de Materia (`Art. 136 CRE`):** Toda regla tributaria, depuración catastral (`Art. 264.9 CRE` intacto), tarifa plana registral (`LOSPEE`, sin reformar `Ley Notarial`), usufructo estatal y estabilidad `30a` (`COPCI Art. 25` general `15a` intacto) aplica **exclusivamente al `Sub-RUC REIEE`**, sin alterar ningún otro sector.
 
 ---
 
@@ -52,6 +53,8 @@
 | **IR `0%` permanente incondicional o doble deducción `150%` / *Direct Pay*** | 2026-12-16 | **Descartada** | Baja nominal aparente | Detona `Pilar Dos 15%`, elusión y viola `Mandamiento 7` | Sustituida por `REIDI` + recup. `1x` + cláusula `GloBE`. |
 | **Predial BOO `1.0‰` (`300–500 USD/MW-a`) y `12%` GADs fuera del IR (`NIC 19`)** | 2026-12-16 | **Supersedida (2026-12-17)** | Mejoraba régimen 2026 | Encarecía hidro y subía carga multinacional a `27.79%` | Superada por piso `0.25‰` y consolidación en `IR Único 15%`. |
 | **Predial `0.25‰` universal (*Hold-Harmless*) + Consolidación `IR Único 15% OCDE` (`Art. 298 CRE` + recup. `75%`/a) + Nota Presidencial** | 2026-12-17 | **En revisión del usuario** | Carga OCDE `17.55%–17.60%`, rentas GADs `662x–3,082x` desde Año 1, Payback `7.13–7.39a` | Exige reforma orgánica expresa (`LORTI/COOTAD/COPCI/LOSPEE`) | Optimiza simultáneamente competitividad OCDE, costo `kWh` y cero reclamos municipales. |
+| **Moratoria predial 15–20 años en `Carril 2 BOO` (modelo Panamá / reforma `Art. 510 COOTAD`)** | 2026-12-17 | **Descartada** | Aparentaba dar gracia inicial | Ahorro nulo (`0.004%` CAPEX, `<= 0.000003 USD/kWh`), rompe *Hold-Harmless* si recorta suelo gravado y toca `Art. 136 CRE` | Panamá grava `1.0%` (`40x` más) y solo exonera mejoras; `0.25‰` perpetuo ya gana desde Año 1. |
+| **Candado estricto de Unidad de Materia (`Art. 136 CRE`: cierre `Sub-RUC` sin tocar `Ley Notarial`, catastro ni `COPCI` gral.)** | 2026-12-17 | **Aprobada** | Blindaje total ante Corte Constitucional (`CC 32-21-IN/21`) | Restringe tarifa registral `<= 1 SBU LOSPEE` y estabilidad `30a` solo a `Sub-RUC REIEE` | Garantiza cero alteraciones legales fuera del sistema eléctrico sin perder ahorro energético. |
 
 ---
 
