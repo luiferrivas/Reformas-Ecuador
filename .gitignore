@@ -35,3 +35,4 @@ scratch/
 
 # **/scripts/*.py
 # !.agents/**/scripts/*.*
+dist/
