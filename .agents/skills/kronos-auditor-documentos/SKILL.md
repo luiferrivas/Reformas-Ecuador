@@ -31,6 +31,7 @@ Ejecutar antes de invocar subagentes o leer documentos extensos completos:
 
 ```bash
 python3 .agents/scripts/lint_doctrina.py --traps --check-math <archivo1.md> <archivo2.md>
+python3 .agents/scripts/lint_doctrina.py --outline [--outline-depth 2] <archivo_grande.md>   # mapa L<ini>-<fin> bytes !N(>800 B); luego view_file por rango
 ```
 
 - Detecta mecánicamente violaciones de **Mandamiento 5** (`$` / `\begin{array}` en tablas), **Mandamiento 6** (`Fecha` `YYYY-MM-DD`), **Mandamiento 8** (`$` monetario en prosa), **Mandamiento 9** (`SUMMARY.md` > 12–14 KB), aritmética financiera/CAPEX/balances (`--check-math`) y trampas léxicas (*fácilmente, óptimo, se asume, aprovechando la sinergia, garantizado, marginal*).

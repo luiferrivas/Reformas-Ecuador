@@ -133,6 +133,14 @@ def main() -> int:
         "--traps", action="store_true", help="Reportar palabras trampa léxica (Fase 0)"
     )
     parser.add_argument(
+        "--outline",
+        action="store_true",
+        help="Mapa de secciones (rango de líneas, bytes, !N líneas >800 B) de los archivos dados",
+    )
+    parser.add_argument(
+        "--outline-depth", type=int, default=3, help="Nivel máximo de encabezado (def. 3)"
+    )
+    parser.add_argument(
         "--fix",
         action="store_true",
         help="Autocorregir monedas USD, símbolos KaTeX y Fecha ISO en Bitácoras",
@@ -141,6 +149,13 @@ def main() -> int:
         "--dry-run", action="store_true", help="Con --fix, mostrar diff sin escribir cambios"
     )
     args = parser.parse_args()
+
+    if args.outline:
+        from doctrina.outline import build_outline
+
+        for f in args.files:
+            print("\n".join(build_outline(Path(f), args.outline_depth)))
+        return 0
 
     root = _sync_root()
     all_errors: list[str] = []
