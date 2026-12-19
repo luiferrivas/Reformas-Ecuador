@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+python3 .agents/scripts/lint_doctrina.py --staged-diff
+
+if git diff --cached --name-only --diff-filter=ACMR | grep -qE '(^config/.*\.yaml$|SUMMARY\.md$|^AGENTS\.md$)'; then
+  python3 .agents/scripts/lint_doctrina.py --check-configs --check-parity --check-math --check-doctrina
+fi
