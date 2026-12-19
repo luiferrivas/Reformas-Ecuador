@@ -862,5 +862,54 @@ permisologia_ambiental_y_servidumbres_m2:
     - "Territorios indígenas, afroecuatorianos y montubios comunales (consulta previa libre e informada obligatoria Art. 57 num. 7 CRE)"
   impacto_realista: "Reduce plazos de permisos de 24-36 meses a semanas (solar/BESS <= 10 MW intervenido) y a 6-9 meses (proyectos mayores y líneas AT); no elimina consulta previa constitucional en territorios indígenas ni licenciamiento pleno en áreas protegidas"
 
+# ------------------------------------------------------------------------------
+# 18. RÉGIMEN ESPECIAL DE INFRAESTRUCTURA ELÉCTRICA ESTRATÉGICA (M3 — REIEE v2)
+# ------------------------------------------------------------------------------
+regimen_tributario_reiee_m3:
+  version: "REIEE_v2"
+  marco_constitucional: ["Art. 135 CRE", "Art. 136 CRE (Unidad de Materia Sub-RUC)", "Art. 190 CRE", "Art. 261 num. 11 CRE", "Art. 270 CRE", "Art. 298 CRE", "Art. 301 CRE", "Art. 313 CRE", "Art. 328 CRE"]
+  modalidades_excluyentes:
+    carril_1_boot_reversible: "Infraestructura afecta a servicio público con reversión gratuita al Estado (Art. 38 LOSPEE): 0% absoluto en IVA, arancel, FODINFA, tasas SENAE, ISD toda la concesión, 1.5 por mil, Patente, Predial, SCVS, MAATE, permisos cantonales y escritura administrativa"
+    carril_2_boo_privado: "Infraestructura privada perpetua sin reversión: 0% indirectos/activos/dividendos/permisos obra y Predial piso COOTAD 0.25 por mil"
+  reidi_obra_civil_epc:
+    iva_materiales_civiles_y_epc_pct: 0.0
+    mecanismo_control: "Sub-RUC contable exclusivo + co-habilitación contractual y Lista de Materiales (BoM) ARCONEL-SRI"
+    fodinfa_pct: 0.0
+  financiamiento_y_dividendos:
+    retencion_ir_deuda_externa_5a_pct: 0.0
+    ir_bonos_electricos_5a_pct: 0.0
+    impuesto_unico_dividendos_pct: 0.0
+    anticipo_utilidades_no_distribuidas: false
+  consolidacion_ocde_y_pacto_territorial:
+    participacion_laboral_trabajadores_pct: 3.0
+    ir_unico_electrico_pct: 15.0 # Covered Tax Art. 4.2.1(a) GloBE (NIC 12)
+    preasignacion_art_298_gads_pct: 82.5 # Equivale a 12.00% de utilidad previa, transferencia CUT en 30 días
+    reparto_territorial_gads_pct:
+      prefectura_provincial: 45.0
+      gad_cantonal: 35.0
+      gads_parroquiales_rurales: 20.0
+    preasignacion_art_298_pge_pct: 17.5 # Exento (0 USD) en Carril 1 no-GloBE (< 810 M USD)
+    depreciacion_acelerada_1x_pct_anio: 20.0 # 5 años (Art. 4.4.5(a)-(b) GloBE, incluye CINIIF 12)
+    tope_deduccion_anual_carril_2_pct: 75.0 # Garantiza >= 25% base gravable y flujo GADs desde Año 1
+  predial_y_tasas_carril_2:
+    tarifa_predial_por_mil: 0.25 # 0.025%, piso Arts. 504 y 517 COOTAD (sin moratoria 15-20a)
+    techo_predial_usd_mw_anio_max: 20.0
+    base_imponible: "Suelo comparable sin destino energético + edificios admin (0% presas, túneles, paneles, turbinas, BESS, torres; catastro general Art. 264.9 CRE intacto)"
+    clausula_hold_harmless: true # Art. 270 CRE: 0 USD pérdida presupuestaria municipal
+    scvs_techo_operativo_usd_anio: 5000.0
+    maate_tasa_unica_max_sbu: 10 # 4,700 USD
+    registro_norma_especial_lospee_max_sbu: 1 # 470 USD, sin reformar Ley Notarial
+  mercado_y_estabilidad:
+    clientes_libres_kw_min: 500
+    estabilidad_contractual_max_anios: 30 # Excepción sectorial REIEE; COPCI Art. 25 general (15a) intacto
+    recaptura_anti_abuso_recargo_pct: 50.0
+  impacto_financiero_verificado:
+    carga_multinacional_ocde_actual_pct: 50.07
+    carga_multinacional_ocde_reiee_v2_carril_1_pct: 17.55
+    carga_multinacional_ocde_reiee_v2_carril_2_pct: 17.60
+    etr_globe_pct: 15.00
+    payback_hidro_150mw_actual_anios: "11.15-12.06"
+    payback_hidro_150mw_reiee_v2_anios: "7.13-7.39"
+
 
 

@@ -1,12 +1,12 @@
 # SUMMARY — Reforma al Régimen Tarifario y Subsidios Eléctricos
 
-> *L1 Cache Contractual, Técnico y Financiero (`<= 14 KB`, Cero Deriva). Bitácora (31 filas): [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md).*
+> *L1 Cache Contractual, Técnico y Financiero (`<= 14 KB`, Cero Deriva). Bitácora (32 filas): [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md).*
 
 ---
 
 ## 1. Misión y Estado
 
-- **ID:** `reforma_subsidios_electricos` | **Fase:** `Auditado Red Team` | **Actualización:** `2026-12-15`
+- **ID:** `reforma_subsidios_electricos` | **Fase:** `Auditado Red Team` | **Actualización:** `2026-12-19`
 - **Objetivo:** Reestructurar LOSPEE asignando hidro amortizada a hogares (`200/250 kWh/mes`) y soberanía alimentaria (`500/800 kWh/mes`), eliminando subsidios cruzados con paridad solar+BESS sin subsidio estatal.
 
 ---
@@ -18,7 +18,7 @@
 
 ---
 
-## 3. Parámetros Técnicos Críticos Congelados (26 Ejes)
+## 3. Parámetros Técnicos Críticos Congelados (27 Ejes)
 
 *(Ref: `Ley`, `Mem`, `Gal`, `Dec4`, `Plan`, `Aud` — ver Sec. 6)*
 
@@ -51,8 +51,9 @@
 | **23a. Conductores v5.2 Fiscal/LME** | Prohibido `#8 AWG` acometidas. `0% IVA/arancel/ISD` perm. (mientras rija ISD) en mat. primas (alambrón, Cu estañado, XLPE UV `1,500 V DC`) + maq. **CIIU C2732** INEN (`PV Wire UL 4703/EN 50618`, Art. 66 LORTI *ring-fencing*, `15%` IVA `#8–#14`); `0% IVA` univ. `>= #4 Al`/`>= #6 Cu`/`UL 4703`; **`5%` ISD y arancel en cable terminado importado**; paridad pago `70/30` 30d/`ISO 17025` 25d; **LME LOSNCP 47** (`<= 99%`, `-1%` vecino sin ISD, carretes `0.00`, Art. 159 LRETE `24m` SCE). | `Ley` |
 | **23b. Conductores OMC/CAN B4** | Perfil Riesgo LME (Dec. 571), Cert. Molino + garantía `100%` NMF Dec. 416 / `100%` IVA primera puesta, OCP `ISO 17065`/Lab `ISO 17025`, `IEC 60228` `20 °C`, **`ILAC-G8` (`U <= 0.5%`)**, prohibido `CCA` `#14–#8` MPCEIP/LSEC. | `Ley` |
 | **24. SAPG LED y Dual AMI** | SAPG cuota GIS (`0.00 USD/mes` sin postes), sin sodio/mercurio, LED Heavy-Duty (100k h IP66/IK08, SPD 10–20 kV, >275 V, 1:3, 3–5 s); comercialización `1.414` vs **`~0.90 USD/mes`** AMI+débito; censo `90d` + retrofit. | `Plan` |
-| **25. Fideicomiso Irrevocable (M1)** | `100%` recaudación directa sin CUT a Fideicomiso Mercantil Irrevocable (Libro II COMYF, CFN/fiduciaria SCVS por concurso; BCE solo banco depositario/agente pagador Art. 36 COMYF); subcuentas estancas por distribuidora; cascada 4 niveles (1. Gen/PPAs+SNT → 2. Reserva Liquidez 3–6m sin PGE → 3. FERRE+70% reinv. → 4. VAD+30% repuestos); arbitraje contractual CCI/UNCITRAL (Art. 190 CRE, Art. 4 LAM, Art. 16.1 COPCI, dictamen PGE); baja WACC `200–350 bps` (`-0.010` a `-0.020 USD/kWh`). | `Ley` |
-| **26. Permisología MAATE/COGEP (M2)** | Registro Ambiental automático SUIA (`<= 10 MW` solar/BESS suelo intervenido); EsIA `<= 90d` hábiles informe único sin silencio positivo (Arts. 395–397 CRE / Art. 172 COA) + sorteo ciego perito acreditado (tasa pre-asignada, 0 subsidio) + LOCGE; ocupación judicial sumaria COGEP `10–15d` hábiles (Art. 51 LOSPEE) tras depósito `100%` avalúo; excl. SNAP, ecosistemas frágiles y territorios comunales (Art. 57.7 CRE). | `Ley` |
+| **25. Fideicomiso Irrevocable (M1)** | `100%` recaudo directo sin CUT a Fideicomiso COMYF (CFN/fiduciaria SCVS concurso; BCE agente pagador Art. 36); subcuentas estancas; cascada 4 niveles (Gen+SNT → Liq. 3–6m sin PGE → FERRE+70% reinv. → VAD+30%); arbitraje CCI/UNCITRAL (Art. 190 CRE/4 LAM/16.1 COPCI, PGE); `-200–350 bps` WACC. | `Ley` |
+| **26. Permisología MAATE/COGEP (M2)** | SUIA automático (`<= 10 MW` solar/BESS suelo intervenido); EsIA `<= 90d` hábiles informe único sin silencio positivo (Arts. 395–397 CRE / 172 COA) + sorteo ciego perito + LOCGE; ocupación sumaria COGEP `10–15d` (Art. 51 LOSPEE) tras depósito `100%`; excl. SNAP/frágiles/comunas Art. 57.7. | `Ley` |
+| **27. Régimen Tributario `REIEE v2` (M3)** | `Sub-RUC` (`Art. 136 CRE`): `0%` BOOT vs. BOO Predial `0.25‰` (`<= 20 USD/MW-a`, *Hold-Harmless* `Art. 270`, catastro `264.9` intacto, sin moratoria); `REIDI` `0%` IVA obra/EPC; `0%` FODINFA/`1.5‰`/Patente/SCVS(`<=5k`)/div. `12%`/deuda `>=5a`; `3%` trab. + **`IR Único 15%`** (`Art. 298 CRE` `82.5%` GADs/`17.5%` PGE, tope `75%`/a); OCDE `17.55–17.60%` (`Payback 7.13–7.39a`). | `Ley` |
 
 ---
 
@@ -69,30 +70,30 @@
 $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Después de Impuestos}}$$
 
 1. **Payback Crudo (`36.25%` tasa = `15%` laboral + `25%` IR):** **`4.8 años`**.
-2. **Payback Acelerado (Blindaje v5.2 + M0: 4 reformas Arts. 10/55/56/66 LORTI + Art. 159 LRET, Carril A incl. AMI `9028.30`, Carril B 48h sin silencio positivo incl. `DCU`/módems `DLMS/COSEM`/`ANSI C12.19`/antenas/`TC-TP 0.2S/0.5S` exclusivo Distribuidoras/CELEC/CENACE y contratistas, `0% IVA` neutro GATT Art. III, `0% arancel` COMEX 10d Art. 72 COPCI 3–5a, `0% ISD` perm. en `CIIU C2732` y AMI, derogada doble deducción IR Art. 10):** **`3.2 años`**.
+2. **Payback Acelerado (`v5.2 + M0`: `0% IVA` GATT III, `0% arancel` COMEX 10d, `0% ISD` perm. `C2732`/AMI `9028.30`/Carril B 48h `DCU`/módems/`TC-TP`, derogada doble deducción IR Art. 10):** **`3.2 años`** (Hidro `150 MW REIEE v2`: **`7.13–7.39 años`**).
 
 ---
 
 ## 5. Bitácora de Decisiones y Descartes Clave (6 Recientes)
 
-*(Historial completo de 31 decisiones verbatim en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md))*
+*(Historial completo de 32 decisiones verbatim en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md))*
 
 | Fecha | Alternativa Evaluada | Decisión | Pros | Contras | Justificación Técnica |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-06 | **LOPAM/LOD `100 kWh/mes` + `<= 2.5 SBU`** | **Aprobada** | Ahorra `45–75 M/a` sin corte | `180d` multi-medidor | Corta abuso; DIGERCIC `12m` sin multa. |
 | 2026-12-08 | **Galápagos v5.3/C4 (DPNG, EPR 25a, CUTE-EPR)** | **Aprobada** | Sin subsidio; `<= 40%` rend. | `270d` hoteles/cruceros | `70 USD/kWh` LFP IMDG 9 y `0.120 USD/kWh` 3 Hitos. |
 | 2026-12-08 | **C2/C3 BCE + P4 + Valle C *Day-Ahead* `15:00`** | **Aprobada** | *Split* `25/35%`, cohorte CNEL | Reforma COPLAFIP/COOTAD | Piso `80%` sin *Solve et Repete*; `C->B->A`. |
 | 2026-12-15 | **Blindaje Tributario v5.2 + M0 (AMI `9028.30`/Carril B)** | **Aprobada** | Sin IVA hundido; `C2732` + AMI `0% ISD` | Nandina 10d / trazabilidad MAC | `0% IVA` GATT III; `5%` ISD cable importado. |
 | 2026-12-15 | **M1: Fideicomiso Irrevocable COMYF + Arbitraje Contractual** | **Aprobada (sustituye 2026-12-06)** | Subcuentas estancas; baja WACC `200–350 bps` | Dictamen PGE obligatorio | BCE solo agente pagador Art. 36; Art. 190 CRE. |
 | 2026-12-15 | **M2: SUIA `<= 10 MW`, EsIA `<= 90d` y COGEP `10–15d`** | **Aprobada** | Destraba 18–42m sin silencio positivo | Excluye SNAP y comunas Art. 57.7 | Sorteo ciego perito + depósito `100%` avalúo. |
+| 2026-12-19 | **M3 (`REIEE v2`): `IR Único 15%`, `REIDI` y `0.25‰`** | **Aprobada (sustituye `v1`)** | Carga OCDE `17.55%–17.60%`; GADs `662x–3,082x` | Reforma orgánica `Art. 135/136 CRE` | `Art. 298 CRE` `82.5%/17.5%`; `0%` BOOT / `0.25‰` BOO. |
 
 ---
 
 ## 6. Índice Profundo
 
-- **Bitácora (31 Decisiones):** [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md) | **Histórico:** [`historico/`](./historico/)
+- **Bitácora (32 Decisiones):** [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md) | **Histórico:** [`historico/`](./historico/)
 - **Dec4:** [`Decisiones_Correcciones_y_Retos_v4.md`](./Decisiones_Correcciones_y_Retos_v4.md) | **Plan:** [`Plan_Trabajo_Modernizacion_Electrica.md`](./Plan_Trabajo_Modernizacion_Electrica.md)
 - **Gal:** [`Transitoria_Especial_Galapagos.md`](./Transitoria_Especial_Galapagos.md) | **Placa 220V:** [`Especificacion_Tecnica_Placa_Induccion_HeavyDuty_220V.md`](./Especificacion_Tecnica_Placa_Induccion_HeavyDuty_220V.md)
 - **Mem:** [`Memoria_Tecnica_Economica.md`](./Memoria_Tecnica_Economica.md) | **Ley:** [`Proyecto_Ley_Subsidios_Electricos_Ecuador.md`](./Proyecto_Ley_Subsidios_Electricos_Ecuador.md)
 - **Aud:** [`Auditoria_Politica_y_Optimizacion_Electrica.md`](./Auditoria_Politica_y_Optimizacion_Electrica.md) | **YAML/Schema:** [`subsidios_electricos.yaml`](../../config/reformas/subsidios_electricos.yaml) | [`reforma_electrica.schema.json`](../../config/schemas/reforma_electrica.schema.json)
-- **M3 (En revisión):** [`m3_tributacion_y_financiamiento/SUMMARY.md`](./m3_tributacion_y_financiamiento/SUMMARY.md)
+- **M3 (`Integrado — REIEE v2`):** [`m3_tributacion_y_financiamiento/SUMMARY.md`](./m3_tributacion_y_financiamiento/SUMMARY.md)

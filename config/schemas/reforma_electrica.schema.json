@@ -180,6 +180,7 @@
     "transitoria_galapagos_resiliencia": { "type": "object" },
     "estandarizacion_conductores_eficientes": { "type": "object" },
     "modernizacion_sapg_comercializacion_y_parque_medidores": { "type": "object" },
-    "permisologia_ambiental_y_servidumbres_m2": { "type": "object" }
+    "permisologia_ambiental_y_servidumbres_m2": { "type": "object" },
+    "regimen_tributario_reiee_m3": { "type": "object" }
   }
 }
