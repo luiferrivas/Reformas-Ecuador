@@ -42,3 +42,4 @@
 4. **Líneas editables (`<= 800 B`):** Evitar líneas Markdown `> 800 B`; dividir párrafos densos en viñetas o tablas compactas para reducir tokens de salida en `replace_file_content`.
 5. **Respuestas sin redundancia:** Prohibido repetir en el chat tablas extensas ya guardadas en disco; entregar síntesis ejecutiva y ruta clickeable `file:///`.
 6. **Subagentes:** Autorizado `Model: "flash"` **exclusivamente** para subagentes mecánicos de búsqueda, exploración y cruce de citas (`research`); mantener `Model: "inherit"` obligatorio para crítica Red Team, juicio legal/financiero y cirugía documental.
+7. **Sincronización Git obligatoria:** Al iniciar toda tarea ejecutar `git pull --rebase --autostash` y, al terminar (tras `lint_doctrina.py --all` en 0 errores y commit), `git push`. Siempre, en toda conversación. Si hay conflicto o rechazo: resolver sin `--force` y reportarlo; nunca omitir el paso.

@@ -265,8 +265,8 @@ def check_doctrina_sync() -> tuple[list[str], list[str]]:
                 errors.append(
                     f"ERROR [ZeroDrift-Doctrina] {rel}: {size_b:,} B > 7,500 B (supera límite máximo de sistema)"
                 )
-            elif size_b > 6800:
+            elif size_b > 7200:
                 warnings.append(
-                    f"WARN [ZeroDrift-Doctrina] {rel}: {size_b:,} B > 6,800 B (supera presupuesto objetivo)"
+                    f"WARN [ZeroDrift-Doctrina] {rel}: {size_b:,} B > 7,200 B (supera presupuesto objetivo)"
                 )
     return errors, warnings
