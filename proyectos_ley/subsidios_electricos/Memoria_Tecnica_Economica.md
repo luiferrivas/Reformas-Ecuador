@@ -99,7 +99,7 @@ Esta propuesta legislativa resuelve estructuralmente estos tres problemas median
 
 - **Veredicto Técnico:**
   1. Para **tiendas de barrio, micromercados y fruterías**, el umbral de **500 kWh/mes es plenamente suficiente**, cubriendo entre el 110% y el 150% de sus requerimientos normales.
-  2. Para **panaderías artesanales con obrador electromecánico**, el umbral original de 500 kWh/mes resultaba **insuficiente**, cubriendo únicamente el 45% al 55% de su gasto eléctrico indispensable. Dejar el 50% de su energía a tarifa comercial plena (~18 ¢USD/kWh) generaría un sobrecosto mensual de \$50 a \$80 dólares por panadería, forzando un aumento inmediato en el precio del "pan popular de batalla" (de 15 a 20 centavos por unidad).
+  2. Para **panaderías artesanales con obrador electromecánico**, el umbral original de 500 kWh/mes resultaba **insuficiente**, cubriendo únicamente el 45% al 55% de su gasto eléctrico indispensable. Dejar el 50% de su energía a tarifa comercial plena (~18 ¢USD/kWh) generaría un sobrecosto mensual de 50 a 80 USD por panadería, forzando un aumento inmediato en el precio del "pan popular de batalla" (de 15 a 20 centavos por unidad).
 
 - **Estructuración en Dos Niveles de Soberanía Alimentaria:**
   En virtud de esta evidencia técnica, la ley adopta una diferenciación categórica:
@@ -123,7 +123,7 @@ Esta propuesta legislativa resuelve estructuralmente estos tres problemas median
 - **Mecánica Matemática de Liquidación:**
   Para un adulto mayor con un consumo real, la facturación mensual responde a:
 
-  $$\text{Factura}_{\text{3ra Edad}} = (0.50 \times T_{\text{preferente}} \times \min(C, 50)) + (T_{\text{preferente}} \times \max(0, \min(C, 250) - 50)) + (T_{\text{real}} \times \max(0, C - 250))$$
+  $$\text{Factura}_{\text{3ra Edad}} = (0.50 \times T_{\text{preferente}} \times \min(C, 100)) + (T_{\text{preferente}} \times \max(0, \min(C, 250) - 100)) + (T_{\text{real}} \times \max(0, C - 250))$$
 
 - **Candados Antifraude Estrictos:**
   1. **Un solo medidor residencial por cédula:** El beneficio aplica de forma exclusiva al predio donde efectivamente resida el adulto mayor.
@@ -713,11 +713,17 @@ La demanda eléctrica en el Ecuador experimenta tres fases horarias claramente d
 2. **Horas Llanas (06:00 a 18:00 y 22:00 a 23:00):** Demanda moderada comercial e industrial continua (~2,200 a 2,400 MW).
 3. **Horas Pico o de Máxima Demanda (18:00 a 22:00):** Coincide el retorno de las familias a los hogares con el comercio activo. La demanda trepa bruscamente hasta **4,800 a 5,000 MW**. Al no haber sol y descender los embalses, el sistema debe encender termoeléctricas caras a diésel e importar desde Colombia a costos de 25 a 35 ¢USD/kWh.
 
-**Impacto del Esquema Horario (Time-of-Use - TOU):**
-- Al declarar una tarifa diferenciada por horas, se genera un fuerte incentivo para el **desplazamiento de carga (Load Shifting)**:
-  - Panaderías artesanales desplazan parte de su proceso de amasado hacia las horas valle de la madrugada (02:00 a 06:00) o de mediodía, reduciendo sensiblemente su planilla mensual.
-  - Industrias y comercios cargan sus baterías BESS en horas valle diurnas o nocturnas y las descargan de 18:00 a 22:00, ahorrando dinero y evitando apagones.
-  - Hogares programan lavadoras, bombas de agua o recarga de autos eléctricos fuera del pico nocturno.
+**Impacto del Esquema Horario (Time-of-Use - TOU) y Prioridades Nocturnas `Valle A / B / C` (`Art. 7`):**
+- La tarifa económica de red ociosa en ventanas de superávit (`23:00–06:00` y `10:00–14:00`) **no es plana ni ilimitada**. Se asigna estrictamente en tres niveles con sub-orden interno, desconectando en orden inverso (`C → B → A`) cuando la demanda supera el **`80%` del superávit limpio no embalsable** o en estiaje:
+
+| Nivel | Orden Interno de Prioridad | Tarifa en Superávit | Fundamento Técnico y Social |
+| :--- | :--- | :--- | :--- |
+| **Valle A** *(Máxima)* | 1.º Bombeo de agua potable municipal a reservorios; 2.º **Alimentación micro** (panaderías, tiendas, carnicerías, centros lecheros — N1/N2); 3.º Transporte Público Masivo Eléctrico (`P4`: Metro, Tranvía, buses urbanos) | `~0.065 USD/kWh` (`~0.085–0.095` P4) | Servicios vitales + alimento popular de madrugada (`~95–120 MW` nacionales) + transporte masivo que solo carga en cochera nocturna. |
+| **Valle B** *(Intermedia)* | 1.º **Agroindustria grande de alimentos de consumo interno** (N3: molinos, piladoras, lácteos, balanceados); 2.º Salud/educación con BESS; 3.º **Hogares AMI** (recarga de VE particulares y climatización nocturna) | `~0.065 USD/kWh` | Protege canasta básica industrial y desplaza carga residencial/VE sin anteponer autos particulares al pan popular. |
+| **Valle C** *(Day-Ahead `15:00`)* | **Industria general**, agroexportación, minería y BESS comerciales | **Precio Marginal Horario Real CENACE** (sin tarifa fija `0.065`) | Aprovechan excedentes nocturnos de centrales a filo de agua (Coca Codo) vía curva *Day-Ahead* publicada a las `15:00`, sin drenar embalses (Mazar/Paute). |
+
+- **Física del Bombeo Nocturno de Agua Potable:** Bombear agua de `23:00 a 06:00` a tanques elevados no reduce los `kWh` físicos necesarios para vencer la gravedad (`E = m · g · h / η`), pero utiliza los reservorios existentes como almacenamiento gravitatorio gratuito: se llenan con energía ociosa (`~0.065 USD/kWh`) y se descargan por gravedad en hora pico (`18:00–22:00`), evitando la tarifa punta (`0.20–0.26 USD/kWh`) y liberando `~80–120 MW` de potencia firme. *(En cantones planos sin reservorio elevado rige la tarifa preferente MT de agua `~0.078 USD/kWh`, incentivando construir tanques de reserva).*
+- **Desplazamiento de Carga (*Load Shifting*):** Panaderías artesanales amasan de madrugada (`02:00–06:00`), industrias flexibles programan turnos según la curva *Day-Ahead* `15:00` y los hogares AMI programan recarga de VE o climatización fuera del pico nocturno.
 
 #### 9.2. Infraestructura de Medición Avanzada (AMI - Medidores Inteligentes)
 Para que el usuario pueda facturar con tarifas horarias y aprovechar el net metering solar 1:1, es indispensable la transición tecnológica de los antiguos medidores electromecánicos a **medidores inteligentes bidireccionales con telemetría**:

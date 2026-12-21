@@ -1,6 +1,6 @@
 # SUMMARY — Reforma al Régimen Tarifario y Subsidios Eléctricos
 
-> *L1 Cache Contractual, Técnico y Financiero (`<= 12 KB`, Cero Deriva). Bitácora (34 filas): [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md).*
+> *L1 Cache Contractual, Técnico y Financiero (`<= 12 KB`, Cero Deriva). Bitácora (35 filas): [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md).*
 
 ---
 
@@ -46,7 +46,7 @@
 | **18. Bonos Verdes FERRE** | Titularización hasta `50%` FERRE a 15a (`6.0%–6.5%` BID/CAF/IFC): `1,200–1,500 M USD` CAPEX Año 1. | `Comp` |
 | **19. Obras por Impuestos** | Subestaciones `138/69 kV` precios techo ARCONEL/CELEC, subasta `>= 3` EPC no vinculados, cupo MEF y NC SRI 5a. | `Comp` |
 | **20. Hoja de Ruta Hidro** | Sin filo de agua; prioridad **Cardenillo (`596 MW`, `3,350 GWh/año`, LCOE `< 0.038`)** + Bombeo Reversible (`300–500 MW`, `76%–80%`). | `Comp` |
-| **21. Valle A/B/C Day-Ahead** | Valle `~0.065` (`23–06`, `10–14`): A (agua, P4, VE), B (B1–3, BESS), **C** (industria a Marginal CENACE `15:00`); `> 80%` corta `C->B->A`. | `Ley` |
+| **21. Valle A/B/C Day-Ahead** | Valle `~0.065` (`23–06`, `10–14`): A (agua → alim. micro → `P4`), B (agroind. N3 → BESS → VE/clima), **C** (industria Marginal `15:00`); `> 80%` corta `C→B→A`. | `Ley` |
 | **22. P4 Transporte Eléctrico** | `~35 GWh/mes` AMI `<= 60d`: **Valle A (`~0.085–0.095`)** y **Pico (`0.200–0.260+FCC+FERRE`)** `18–22h`; `24m` garantía M3+*Clawback* `100%`. | `Ley` |
 | **23a. Conductores v5.2 Fiscal** | Sin `#8 AWG`. `0% IVA/arancel/ISD` perm. mat. primas/maq. **C2732** (`Art. 66` *ring-fencing*, `15%` `#8–#14`); `0% IVA` univ. `>= #4 Al`/`>= #6 Cu`/`UL 4703`; **`5%` ISD cable imp.**; `70/30` 30d/`ISO 17025` 25d; LME `<= 99%`, carretes `0.00`, SCE `24m`. | `Comp` |
 | **23b. Conductores OMC/CAN** | Riesgo LME (Dec. 571), Cert. Molino + gar. `100%` NMF Dec. 416 / `100%` IVA 1ra puesta, `ISO 17065`/`17025`, `IEC 60228` `20 °C`, **`ILAC-G8` (`U <= 0.5%`)**, sin `CCA` `#14–#8`. | `Comp` |
@@ -74,24 +74,24 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 
 ---
 
-## 5. Bitácora de Decisiones y Descartes Clave (7 Recientes)
+## 5. Bitácora de Decisiones y Descartes Clave (6 Recientes)
 
-*(Historial completo de 34 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md))*
+*(Historial completo de 35 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md))*
 
 | Fecha | Alternativa Evaluada | Decisión | Pros | Contras | Justificación Técnica |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-15 | **Blindaje Tributario `v5.2 + M0` (Ref. 2.ª)** | **Aprobada** | Sin IVA hundido; `C2732`+AMI `0% ISD` | Nandina 10d / trazabilidad MAC | `0% IVA` GATT III; `5%` ISD cable imp. |
 | 2026-12-15 | **M1: Fideicomiso Irrevocable COMYF + Arbitraje** | **Aprobada (sust. 2026-12-06)** | Subcuentas estancas; `-200–350 bps` WACC | Dictamen PGE obligatorio | BCE solo agente Art. 36; Art. 190 CRE. |
 | 2026-12-15 | **M2: SUIA `<= 10 MW`, EsIA `<= 90d` y COGEP `10–15d`** | **Aprobada** | Destraba `18–42m` sin silencio pos. | Excluye SNAP y comunas `57.7` | Sorteo ciego + depósito `100%` avalúo. |
 | 2026-12-19 | **M3 (`REIEE v2`): `IR Único 15%`, `REIDI` y `0.25‰`** | **Aprobada (sust. `v1`)** | Carga OCDE `17.55–17.60%`; GADs `662–3,082x` | Reforma `Art. 135/136 CRE` | `Art. 298` `82.5%/17.5%`; `0%` BOOT/`0.25‰` BOO. |
 | 2026-12-20 | **Separar Memoria Tarifas vs. Competitividad** | **Aprobada** | Aísla `~115 KB` vs. `~60 KB` | Sincronizar remisiones | Evita mezclar subsidios con ingeniería de costos. |
 | 2026-12-20 | **Galápagos `v5.4 Salida 1` + Ref. 2.ª / 7.ª** | **Aprobada (sust. 2026-12-08)** | Blindaje `Arts. 136/258 CRE` | `EPR`/visa/`ABG`/`PARMA` secund. | Núcleo en LOSPEE; EPR `20/70 USD` sincr. |
+| 2026-12-20 | **Reordenar `Valle A / B / C` (`Art. 7`)** | **Aprobada (sust. 2026-12-08)** | Alim. micro (`N1/N2`) antes que `P4`/VE | VE partic. baja a `Valle B` | A: agua→micro→`P4`; B: agro N3→BESS→VE; C: ind. |
 
 ---
 
 ## 6. Índice Profundo
 
-- **Bitácora (34):** [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md) | **Histórico:** [`historico/`](./historico/)
+- **Bitácora (35):** [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md) | **Histórico:** [`historico/`](./historico/)
 - **Mem (Tarifas):** [`Memoria_Tecnica_Economica.md`](./Memoria_Tecnica_Economica.md) | **Comp (Optimización):** [`Memoria_Tecnica_Competitividad_y_Optimizacion.md`](./Memoria_Tecnica_Competitividad_y_Optimizacion.md)
 - **Ley:** [`Proyecto_Ley_Subsidios_Electricos_Ecuador.md`](./Proyecto_Ley_Subsidios_Electricos_Ecuador.md) | **Gal:** [`Transitoria_Especial_Galapagos.md`](./Transitoria_Especial_Galapagos.md)
 - **Dec4:** [`Decisiones_Correcciones_y_Retos_v4.md`](./Decisiones_Correcciones_y_Retos_v4.md) | **Plan:** [`Plan_Trabajo_Modernizacion_Electrica.md`](./Plan_Trabajo_Modernizacion_Electrica.md) | **Placa 220V:** [`Especificacion_Tecnica_Placa_Induccion_HeavyDuty_220V.md`](./Especificacion_Tecnica_Placa_Induccion_HeavyDuty_220V.md)
