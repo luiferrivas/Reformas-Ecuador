@@ -227,19 +227,23 @@ Para sustentar la medida frente a objeciones de caja recaudatoria del Servicio d
   3. **Cascada Automática de Prelación Forzosa (4 Niveles por Subcuenta):**
      - *Prelación 1 (Generación y Transmisión):* Pago íntegro de facturas de PPAs privados/concesiones, CELEC EP, liquidaciones CENACE y peajes SNT (Transelectric/transmisores privados).
      - *Prelación 2 (Reserva de Liquidez Revolvente de 3 a 6 Meses):* Reposición automática del colchón de 3 a 6 meses por subcuenta, fondeado con los propios flujos del esquema tarifario/FERRE (**cero transferencias del PGE**) para absorber desfases temporales de cobro o estiajes sin mora técnica.
-     - *Prelación 3 (FERRE y Reinversión 70%):* Transferencia intangible de excedentes y rubro `<= 0.01 USD/kWh` al FERRE + acreditación del 70% del margen del 10% a reinversión patrimonial.
-     - *Prelación 4 (VAD y Liquidez Operativa):* Transferencia del saldo remanente a la distribuidora para cubrir su VAD, cuadrillas AMI/antifraude/LED y el 30% restante del margen como reserva operativa y de repuestos.
+     - *Prelación 3 (FERRE y Reinversión 70%):* Transferencia intangible de excedentes y rubro `<= 0.01 USD/kWh` al FERRE + acreditación del 70% del retorno real regulado y ahorro de eficiencia compartido (`5.0%` base hasta `8.0%` por eficiencia; `4.0%` activos térmicos) a reinversión patrimonial.
+     - *Prelación 4 (VAD y Liquidez Operativa):* Transferencia del saldo remanente a la respectiva distribuidora para cubrir su VAD, cuadrillas AMI/antifraude/LED y el 30% restante del retorno regulado como reserva operativa y de repuestos.
   4. **Arbitraje Internacional Estrictamente Contractual:** Se habilitan cláusulas arbitrales de sede neutra (CCI / UNCITRAL) en PPAs y concesiones al amparo exclusivo del **Art. 190 CRE**, **Art. 4 de la LAM** y **Art. 16.1 del COPCI**, previo **dictamen favorable obligatorio de la PGE**, sin tocar ni invocar el Art. 422 CRE.
 - **Impacto Realista:** Aísla el riesgo de caja de CNEL/distribuidoras y permite reducir el WACC en **`200–350 puntos básicos` (`-0.010` a `-0.020 USD/kWh` en subastas)**; sin embargo, bajo estricto realismo económico, **no elimina el riesgo país macroeconómico soberano** del Ecuador, el cual depende de la disciplina fiscal general.
 
-#### 3.4. Capping Regulatorio de Pérdidas de Distribución en el VAD (Eficiencia por Desempeño a 8.5%)
+#### 3.4. Capping Regulatorio de Pérdidas de Distribución en el VAD (Eficiencia por Desempeño a 8.5%) y 5 Candados CNEL EP
 
 - **Diagnóstico del Traslado de Ineficiencias:**
-  Diversas unidades de negocio de CNEL EP registran pérdidas totales de energía de entre el 16% y el 22% (explicadas primordialmente por hurto masivo, tomas clandestinas en zonas urbanomarginales e ineficiencia en cuadrillas de fiscalización). Históricamente, las empresas presionaban para que el pliego tarifario reconociera estas mermas como "costo del sistema", castigando a los usuarios honestos o generando déficit estatal.
+  Diversas unidades de negocio de CNEL EP registran pérdidas totales de energía de entre el 16% y el 22% (hurto masivo, tomas clandestinas y baja productividad de fiscalización; `~306 M USD/año` en pérdidas negras 2025). Históricamente, las empresas trasladaban estas mermas y burocracia al pliego tarifario o al déficit estatal.
 - **La Regulación de Desempeño ARCONEL:**
-  Se impone un **límite máximo legal de pérdidas técnicas reconocibles del ocho coma cinco por ciento (8.5%)** en la fijación del VAD (con senda gradual de `36 meses` para CNEL EP: `18% → 15% → 12% → 8.5%`).
-- **Consecuencia Financiera y Patrimonial:**
-  Cualquier pérdida energética que sobrepase el 8.5% no podrá bajo ningún concepto ser trasladada a la tarifa de los usuarios ni asumida por el Presupuesto General del Estado. Dicho quebranto debe ser absorbido directamente como **pérdida patrimonial en el balance contable de la distribuidora**, con causal expresa de remoción para sus directores y gerentes si no reducen las pérdidas al umbral normativo mediante telemetría AMI y blindaje de acometidas.
+  Se impone un **límite máximo legal de pérdidas técnicas reconocibles del ocho coma cinco por ciento (8.5%)** en el VAD (senda gradual de `36 meses` para CNEL EP: `18% → 15% → 12% → 8.5%`). Cualquier pérdida excedente se absorbe como **pérdida patrimonial** en el balance contable, prohibiendo cargarla a la tarifa o al PGE.
+- **Cinco Candados Jurídico-Operativos para Reformar CNEL EP sin Privatizar:**
+  1. **Techo de OPEX/Nómina (*Benchmarking* ARCONEL):** Referenciado por cliente y km de red a las empresas públicas eficientes (`EEQ`, `Centrosur`, `EEASA`), ajustado por dispersión rural; cero traslado de exceso al usuario o al PGE.
+  2. **Blindaje de `Sentencia 1788-24-EP/25` (CC, feb. 2025):** Prohibido cargar a tarifa beneficios de contrato colectivo extendidos a servidores `LOEP` (`Art. 326.16 CRE`). Futuras renovaciones de obreros requieren dictamen vinculante `ARCONEL + MEF` y metas de pérdidas / `SAIDI-SAIFI`.
+  3. **Ajuste Orgánico de Nómina (3–5 años):** Congelamiento (`0` reposición) de vacantes administrativas (solo técnicos de campo), reconversión de lecturadores a cuadrillas AMI/antifraude y centralización del *back-office* (ERP, compras, jurídico, MDM) de las 11 Unidades de Negocio.
+  4. **Contratos por Éxito `ESCO/EPCm` (100% pública):** Bajar pérdidas de `~20%` a `8.5%` (`~1,650 GWh/año` = `+180–215 M USD/año` brutos) genera **`+120–155 M USD/año` netos** tras comisión de éxito `20%–30%`, financiando la brecha de transición (`~75 M USD/año`).
+  5. **Subcuentas Estancas y Remoción (`M1`):** Estados financieros separados por Unidad de Negocio; desvío `>= 2%` en pérdidas o incumplimiento del techo OPEX por 2 semestres consecutivos activa intervención `ARCONEL`, remoción `EMCO (LOEP Art. 10)` y examen especial `CGE`.
 
 #### 3.5. Agilización Constitucional de Permisología MAATE y Ocupación Judicial Sumaria de Servidumbres [M2]
 

@@ -226,24 +226,43 @@ def test_transitoria_galapagos():
     print(">>> TEST 6: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
 def test_piso_tarifario_auditado_y_aluminio4():
-    print("\n=== TEST 7: PISO TARIFARIO AUDITADO (0.107 USD/kWh) Y ALUMINIO #4 AWG ===")
+    print("\n=== TEST 7: PISO TARIFARIO EFICIENTE (BT 0.107 / MT 0.082), CRF 5%/4% Y ALUMINIO #4 AWG ===")
     factor_perd_total = 1.0 / ((1.0 - 0.025) * (1.0 - 0.085)) # 1.1209
-    factor_perd_bt = 1.0 / (1.0 - 0.085) # 1.0929
-    costo_real = (0.0365 * factor_perd_total) + (0.0080 * factor_perd_bt) + 0.0025 + 0.0450
-    piso_10 = costo_real * 1.10
-    piso_con_bess = (costo_real + 0.0040) * 1.10
+    factor_perd_mt = 1.0 / ((1.0 - 0.025) * (1.0 - 0.035))    # 1.0628
+    # BT Empresa Modelo Eficiente (Opción 2B anclada a INF-DTRET-2025-087; incluye retorno 5.0% real e incobrables <=1.5%)
+    gen_bt = 0.0365 * factor_perd_total # 0.0409
+    trans_bt = 0.0101                   # 270.6 M USD / 26,867 GWh (ARCONEL 2026)
+    aux_sni = 0.0025
+    vad_bt_ef = 0.0535
+    piso_bt = gen_bt + trans_bt + aux_sni + vad_bt_ef
+    piso_con_bess = piso_bt + 0.0040
+
+    # MT homogeneizado (corrige arrastre 0.025 -> 0.0365 con reposición + 5.0% real)
+    gen_mt = 0.0365 * factor_perd_mt    # 0.0388
+    trans_mt = 0.0096
+    vad_mt_ef = 0.0310
+    piso_mt = gen_mt + trans_mt + aux_sni + vad_mt_ef
+
+    # Anualidades CRF (vida útil 25 años) sobre activos físicos eficientes
+    def crf(r, n=25):
+        return 1.0 / n if r == 0 else r / (1.0 - (1.0 + r) ** (-n))
+    crf_0, crf_142, crf_4, crf_5, crf_8 = crf(0.0), crf(0.0142), crf(0.04), crf(0.05), crf(0.08)
 
     r_cu8 = 2.06
     r_al4 = 1.34
     reduccion_al4_vs_cu8 = (1.0 - (r_al4 / r_cu8)) * 100
 
-    print(f"Costo Real Auditado BT (sin Comercialización ni SAPG): ${costo_real:.4f} USD/kWh")
-    print(f"Piso Residencial (+10% EBIT):                          ${piso_10:.4f} USD/kWh (con BESS pico: ${piso_con_bess:.4f})")
-    print(f"Aluminio #4 AWG (1.34 ohm/km) vs Cobre #8 (2.06):      -{reduccion_al4_vs_cu8:.1f}% resistencia")
+    print(f"Piso BT Eficiente (5% real activos, 0% combustible): ${piso_bt:.4f} USD/kWh (con BESS pico: ${piso_con_bess:.4f})")
+    print(f"Piso MT Homogeneizado (0.0365 barra + 5% real):      ${piso_mt:.4f} USD/kWh (ref. 0.082)")
+    print(f"CRF 25a: 0%={crf_0*100:.2f}% | 1.42%={crf_142*100:.2f}% | 4%={crf_4*100:.2f}% | 5%={crf_5*100:.2f}% | 8%={crf_8*100:.2f}%")
+    print(f"Aluminio #4 AWG (1.34 ohm/km) vs Cobre #8 (2.06):    -{reduccion_al4_vs_cu8:.1f}% resistencia")
 
-    assert abs(costo_real - 0.0972) < 0.001
-    assert abs(piso_10 - 0.107) < 0.001
-    assert abs(piso_con_bess - 0.111) < 0.001
+    assert abs(piso_bt - 0.1070) < 0.0005
+    assert abs(piso_con_bess - 0.1110) < 0.0005
+    assert abs(piso_mt - 0.0819) < 0.0005
+    assert abs(crf_4 - 0.0640) < 0.0005
+    assert abs(crf_5 - 0.0710) < 0.0005
+    assert abs(crf_8 - 0.0937) < 0.0005
     assert reduccion_al4_vs_cu8 >= 34.5
     print(">>> TEST 7: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 

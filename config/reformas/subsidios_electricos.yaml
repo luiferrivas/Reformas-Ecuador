@@ -188,8 +188,8 @@ umbrales_consumo:
     principio_cero_gratuidades: true
     demanda_estimada_gwh_mes_min: 120.0
     demanda_estimada_gwh_mes_max: 168.0
-    tarifa_referencial_mt_usd_kwh: "0.105 a 0.120 (cubre deuda hidro no amortizada + SNT + VAD MT + 10% margen)"
-    tarifa_referencial_bt_usd_kwh: "0.130 a 0.145 (cubre deuda hidro no amortizada + SNT + VAD BT + 10% margen)"
+    tarifa_referencial_mt_usd_kwh: "0.105 a 0.120 (cubre deuda hidro no amortizada + SNT + VAD MT + retorno real 5% activos, 0% combustible)"
+    tarifa_referencial_bt_usd_kwh: "0.130 a 0.145 (cubre deuda hidro no amortizada + SNT + VAD BT + retorno real 5% activos, 0% combustible)"
     grupos_incluidos:
       - "Escuelas, colegios y universidades privadas/fiscomisionales con autogeneración/PPA solar >= 30% de su consumo diurno (25-35 GWh/mes; escuelas estatales permanecen permanentes en Prioridad 1)"
       - "Red Complementaria de Salud: clínicas privadas generales, centros de diálisis, laboratorios clínicos y rehabilitación (20-30 GWh/mes; excluye estética)"
@@ -349,21 +349,26 @@ balance_energetico_nacional:
 modelo_tarifario:
   piso_tarifario_minimo_legal:
     activo: true
-    descripcion: "Prohibición absoluta de tarifas por debajo de costos reales: toda tarifa incluye generación con depreciación de reposición afectada por pérdidas en cascada (×1.121), transmisión (×1.093), servicios auxiliares CENACE/ARCONEL, VAD eficiente + margen mínimo operativo del 10%; Comercialización fija y SAPG aparte en planilla"
-    formula: "T_energia_minima = ((C_gen_reposicion * 1.121) + (C_trans * 1.093) + C_aux_CENACE + C_dist_VAD) * 1.10"
+    descripcion: "Empresa Modelo Eficiente (Opción 2B anclada a INF-DTRET-2025-087): 0% margen sobre energía/combustible pass-through, incobrables eficientes <= 1.5%, retorno real base 5.0% hidro/renovables/redes y 4.0% activos térmicos públicos, y reparto Price Cap 50/50 hasta 8.0% real; Comercialización fija y SAPG aparte"
+    formula: "T_energia_minima = (C_gen_reposicion_5pct * 1.1209) + C_trans_SNT_emp + C_aux_CENACE + C_dist_VAD_eficiente_5pct"
     desglose_auditado_bt_residencial_usd_kwh:
-      generacion_hidro_reposicion_en_medidor: 0.0409 # 0.0365 en barra * 1.1209 (2.5% SNT + 8.5% BT)
-      transmision_snt_en_medidor: 0.0087 # 0.0080 * 1.0929
+      generacion_hidro_reposicion_en_medidor: 0.0409 # 0.0365 en barra (reposición + 5.0% real) * 1.1209 (2.5% SNT + 8.5% BT)
+      transmision_snt_en_medidor: 0.0101 # Empírico ARCONEL 2026 INF-DTRET-2025-087 (270.6 M USD / 26,867 GWh)
       servicios_auxiliares_cenace_arconel: 0.0025
-      distribucion_vad_bt_eficiente: 0.0450
-      subtotal_costo_real_auditado: 0.0972
+      distribucion_vad_bt_eficiente: 0.0535 # Benchmarking EEQ/Centrosur/EEASA ponderado rural (incl. 5.0% real e incobrables <=1.5%)
+      subtotal_costo_real_auditado: 0.1070
       respaldo_potencia_firme_pico_bess_opcional: 0.0040 # Si se carga en bloque base en vez de FERRE
-    margen_minimo_operativo_ebit_pct: 10.0
+    margen_sobre_combustible_passthrough_pct: 0.0
+    retorno_real_activos_hidro_renovables_redes_pct: 5.0
+    retorno_real_activos_termicos_publicos_pct: 4.0
+    techo_retorno_eficiencia_compartida_50_50_pct: 8.0
+    provision_incobrables_eficiente_max_pct: 1.5
+    referencia_empirica_arconel: "INF-DTRET-2025-087 (ARCONEL-021/25) y ARCONEL-016/25 (tasa 1.42% -> 5.0%/4.0% real)"
     rubros_separados_en_planilla: ["Cargo Fijo Mensual de Comercialización", "Servicio de Alumbrado Público General (SAPG)"]
-    objetivo: "Erradicar márgenes fantasma y descapitalización en CELEC EP y distribuidoras"
-    tarifa_residencial_piso_usd_kwh: 0.107 # 0.0972 * 1.10 = 0.1069 USD/kWh (o 0.111 USD/kWh incluyendo +0.004 respaldo pico BESS)
+    objetivo: "Erradicar márgenes fantasma, descapitalización y sobreprecios en sequía"
+    tarifa_residencial_piso_usd_kwh: 0.107 # 0.1070 USD/kWh (o 0.1110 USD/kWh con +0.0040 respaldo pico BESS)
     tarifa_hospitales_escuelas_minima_usd_kwh:
-      media_tension: 0.078 # Rango 0.075-0.078 USD/kWh (prohibido cobrar 0.045-0.055 por debajo de costo)
+      media_tension: 0.082 # Rango 0.080-0.085 USD/kWh (0.0388 gen + 0.0096 SNT + 0.0025 aux + 0.0310 VAD MT)
       baja_tension: 0.107
 
   tarifa_costo_real_pleno:
@@ -628,8 +633,8 @@ fideicomiso_mercantil_irrevocable_recaudacion:
   orden_prelacion_legal_forzoso:
     - "1. Generación y Transmisión: pago íntegro y oportuno de energía/potencia a PPAs privados habilitados, CELEC EP, liquidaciones CENACE y peajes SNT (Transelectric/transmisores privados)"
     - "2. Reserva de Liquidez Revolvente (3 a 6 meses): constitución y reposición automática por subcuenta estanca desde recursos tarifarios/FERRE (cero PGE)"
-    - "3. FERRE y Reinversión Patrimonial (70%): transferencia intangible de excedentes y rubro <= 0.01 USD/kWh al FERRE + 70% del margen operativo del 10% a reinversión en cada concesionaria"
-    - "4. VAD y Liquidez Operativa: transferencia del remanente a la respectiva distribuidora para VAD, cuadrillas AMI/antifraude/LED y 30% restante del margen del 10% para reserva operativa y repuestos"
+    - "3. FERRE y Reinversión Patrimonial (70%): transferencia intangible de excedentes y rubro <= 0.01 USD/kWh al FERRE + 70% del retorno real regulado y ahorro compartido 50/50 (5.0%-8.0% real; 4.0% activos térmicos) a reinversión en cada concesionaria"
+    - "4. VAD y Liquidez Operativa: transferencia del remanente a la respectiva distribuidora para VAD, cuadrillas AMI/antifraude/LED y 30% restante del retorno regulado para reserva operativa y repuestos"
   reserva_liquidez_revolvente:
     meses_min: 3
     meses_max: 6
@@ -646,18 +651,24 @@ fideicomiso_mercantil_irrevocable_recaudacion:
     reduccion_lcoe_usd_kwh_max: 0.020
     alcance_realista: "Elimina la prima de riesgo de caja y cobranza de distribuidoras/CNEL en subastas; no elimina el riesgo país macroeconómico soberano del Ecuador"
   prohibicion_expresa: "Prohibido a distribuidoras retener, pignorar o desviar fondos recaudados para gasto corriente o nómina antes de honrar las prelaciones 1, 2 y 3"
-  asignacion_margen_minimo_10pct:
-    subcuentas_expansion_ferre_pct: 70.0 # 7 puntos: Cargo Regulatorio de Reinversión de Capital en Fideicomiso Intangible (subcuentas troncal + regional por área de concesión; blindado contra fuga al MEF, dividendos municipales y erosión IR/utilidades en S.A. como EEQ/Centrosur)
-    reserva_liquidez_y_repuestos_operadoras_pct: 30.0 # 3 puntos: Capital de trabajo y repuestos críticos inmediatos en CELEC EP y distribuidoras (ej. turbinas Daule-Peripa)
+  asignacion_retorno_regulado_y_eficiencia:
+    subcuentas_expansion_ferre_pct: 70.0 # Reserva Obligatoria de Reinversión en patrimonio de cada concesionaria (0% IR / 0% utilidades laborales en >50% estatal)
+    reserva_liquidez_y_repuestos_operadoras_pct: 30.0 # Capital de trabajo y repuestos críticos inmediatos en CELEC EP y distribuidoras
 
 # ------------------------------------------------------------------------------
-# 13. CAPPING REGULATORIO DE PÉRDIDAS DE DISTRIBUCIÓN EN EL VAD
+# 13. CAPPING REGULATORIO DE PÉRDIDAS DE DISTRIBUCIÓN EN EL VAD Y 5 CANDADOS CNEL
 # ------------------------------------------------------------------------------
 capping_perdidas_distribucion_vad:
   limite_maximo_perdidas_reconocidas_pct: 8.5
   entidad_reguladora: "ARCONEL"
   tratamiento_perdidas_excedentes: "Pérdida patrimonial directa contra balance contable de la distribuidora; prohibido trasladar a tarifa de abonados o Presupuesto del Estado"
-  sancion_administrativa: "Causal de remoción para Directorio y Gerencia General de la empresa eléctrica distribuidora"
+  sancion_administrativa: "Causal de remoción para Directorio y Gerencia General (EMCO / Art. 10 LOEP) y examen especial CGE"
+  cinco_candados_cnel_ep:
+    - "1. Techo OPEX/nómina benchmarking EEQ/Centrosur/EEASA (ajustado por dispersión rural; cero exceso a tarifa/PGE)"
+    - "2. Blindaje Sentencia 1788-24-EP/25 CC (Art. 326.16 CRE: LOEP fuera de contrato colectivo; futuras renovaciones obreras con dictamen vinculante ARCONEL/MEF y metas de pérdidas/SAIDI-SAIFI)"
+    - "3. Ajuste orgánico 3-5 años: congelamiento vacantes administrativas (0 reposición), reconversión lecturadores a AMI/antifraude y back-office unificado (11 UN)"
+    - "4. Contratos por éxito ESCO/EPCm (100% pública): recuperación ~20%->8.5% (~1,650 GWh/a = +120-155 M USD/a netos tras comisión 20-30%) financia transición (~75 M USD/a)"
+    - "5. Subcuentas y contabilidad estanca por Unidad de Negocio (M1); desvío >= 2% pérdidas o exceso OPEX por 2 semestres activa intervención ARCONEL, remoción EMCO y CGE"
 
 # ------------------------------------------------------------------------------
 # 14. RÉGIMEN DE TRANSICIÓN DIFERENCIADA PARA GALÁPAGOS (v4.0 BLINDADA)
@@ -824,11 +835,13 @@ modernizacion_sapg_comercializacion_y_parque_medidores:
         proteccion_voltaje_rayos_spd: ">= 10 kV/10 kA (Sierra) y >= 20 kV/10 kA (Costa/Amazonía) reemplazable + corte sobrevoltaje > 275 V AC"
         fotocelula_antiparpadeo: "Electrónica digital ANSI C136.10/C136.41, histéresis >= 1:3 (<=10-15 lux ON / >=30-45 lux OFF), retardo 3-5 s y cruce por cero (elimina ciclado 6:00 PM)"
   comercializacion_fija_dual:
-    principio: "Cargo fijo mensual por medidor (NO proporcional al kWh), con margen mínimo neto del 10%"
+    principio: "Cargo fijo mensual por medidor (NO proporcional al kWh), retorno real 5.0% sobre activos eficientes (0.0% combustible) y reparto 50/50 hasta 8.0%"
     tarifa_actual_manual_residencial_usd_mes: 1.414
-    tarifa_futura_optimizada_ami_digital_usd_mes: 0.90 # Rango: 0.85 a 0.95 USD/mes (-35% a -40%)
+    tarifa_transicion_3_5_anos_ami_usd_mes: "1.00-1.15"
+    tarifa_futura_optimizada_ami_digital_usd_mes: 0.90 # Rango consolidado: 0.85 a 0.95 USD/mes (-35% a -40%)
+    arquitectura_telemetria_sin_lte_m: "FAN RF-Mesh/Wi-SUN (915 MHz) o G3-PLC hacia 1 concentrador DCU (200-500 medidores) con 1 enlace WAN 4G LTE/fibra (~0.02-0.05 USD/medidor-mes); 4G LTE Cat-1 bis solo en aislados"
     capex_software_mdm_pagos_digitales_usd: 11500000 # Rango: 8M a 15M USD
-    condicion_habilitante_rebaja: "Aplicación individual automática al ciclo siguiente para cada usuario que active AMI + factura digital + débito automático (sin depender de lectura manual en el resto del circuito)"
+    condicion_habilitante_rebaja: "Transición 1.00-1.15 USD/mes (3-5a) y convergencia a ~0.90 USD/mes tras retiro de nómina de lectura manual, factura digital y débito directo BCE SCI/SPI"
   censo_medidores_e_incentivos_ami:
     censo_obligatorio_dias: 90
     regla_no_desperdicio:

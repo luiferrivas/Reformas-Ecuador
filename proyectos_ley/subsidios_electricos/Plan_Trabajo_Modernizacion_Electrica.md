@@ -48,11 +48,13 @@ No es necesario ni eficiente reemplazar 5.4 millones de medidores el Día 1. El 
 
 ## 3. Eje 2: Comercialización Dual (Actual vs. Futura Optimizada AMI)
 
-* **Principio Económico:** La comercialización es un costo administrativo fijo por suministro/medidor (NO proporcional al kWh), manteniendo el margen mínimo neto del 10%.
+* **Principio Económico:** La comercialización es un costo administrativo fijo por suministro/medidor (NO proporcional al kWh), con retorno real regulado `5.0%` sobre activos eficientes (`0.0%` sobre combustible) y reparto `50/50` de ahorros hasta `8.0%`.
 * **Esquema Dual de Transición:**
-  * **Tarifa Comercialización Actual (Lectura manual en campo / factura física / pago en ventanilla):** **`1.414 USD/mes`** (residencial BT) y cargos fijos vigentes en MT/AT.
-  * **Tarifa Comercialización Futura Optimizada (AMI activo + factura 100% digital + débito automático):** **`0.85 a 0.95 USD/mes`** (referencia **`0.90 USD/mes`**, reducción de 35%–40%).
-* **Salvaguarda Anti-Déficit (Trampa de Nómina):** La rebaja a `~0.90 USD/mes` se activa **exclusivamente** en las zonas y circuitos donde la distribuidora haya extinguido efectivamente los contratos tercerizados de lectura manual y cortes en moto. Quienes paguen en efectivo en corresponsales no bancarios asumen el costo real de la comisión de recaudación (`~0.30–0.50 USD`) sin cargarlo a los usuarios digitales.
+  * **Tarifa Comercialización Actual (Lectura manual en campo / factura física / pago en ventanilla):** **`1.414 USD/mes`** (residencial BT, Pliego ARCONEL 2025/2026) y cargos fijos vigentes en MT/AT.
+  * **Transición AMI (3–5 años):** **`1.00 a 1.15 USD/mes`** mientras convive nómina rígida `LOEP` y se extingue la lectura manual.
+  * **Régimen Consolidado (AMI activo + factura 100% digital + débito BCE `SCI/SPI`):** **`0.85 a 0.95 USD/mes`** (ref. **`0.90 USD/mes`**, `-35%` a `-40%`).
+* **Arquitectura Real de Telecomunicaciones (Sin Dependencia de `LTE-M`):** Los medidores residenciales **no requieren `LTE-M` ni SIM individual por hogar**. Operan con red vecinal FAN **`RF-Mesh / Wi-SUN` (915 MHz libre)** o **`G3-PLC`** hacia **1 concentrador `DCU` por transformador (200–500 medidores)**, ya desplegada por CNEL y Centrosur (BID-RSND). Solo el `DCU` usa **1 enlace WAN `4G LTE` ordinario (Claro/Movistar/CNT) o fibra** (`~0.02–0.05 USD/medidor-mes`); en zonas rurales aisladas se usa **`4G LTE Cat-1 bis`**.
+* **Salvaguarda Anti-Déficit (Trampa de Nómina):** La convergencia a `~0.90 USD/mes` se consolida conforme se extinguen contratos tercerizados de lectura manual y cortes en moto. Quienes paguen en efectivo en corresponsales no bancarios asumen la comisión externa (`~0.40 USD`) sin cargarla a usuarios digitales.
 
 ---
 

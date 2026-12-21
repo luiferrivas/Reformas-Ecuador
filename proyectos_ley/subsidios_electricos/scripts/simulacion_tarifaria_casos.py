@@ -26,8 +26,8 @@ def simular_casos():
             "desc": "Consumo familiar básico (refrigerador, luces LED, TV, lavadora)",
             "factura_antes": 180 * 0.095,
             "factura_despues": 180 * 0.107,
-            "ahorro_ami_sci_spi": 0.91,  # 0.51 USD AMI + 0.40 USD comisión bancaria externa
-            "notas": "+12.6% (+2.16 USD/mes por reposición+pérdidas+10%). Con AMI (-0.51 USD) y débito directo BCE SCI/SPI (-0.40 USD comisión banco) queda en ~18.35 USD netos comparables."
+            "ahorro_ami_sci_spi": 0.91,  # 0.51 USD AMI (régimen) + 0.40 USD comisión bancaria externa
+            "notas": "+12.6% (+2.16 USD/mes por reposición+pérdidas+5% real activos). Con AMI (-0.51 USD) y débito directo BCE SCI/SPI (-0.40 USD comisión banco) queda en ~18.35 USD netos comparables."
         },
         {
             "id": "2. Hogar Confort / Auto Eléctrico (VE)",
@@ -52,8 +52,8 @@ def simular_casos():
             "kwh_mes": 1500000,
             "desc": "3.5 MW en MT. 70% mercado local canasta básica, 30% exportación DAE",
             "factura_antes": 1500000 * 0.078,
-            "factura_despues": (1050000 * 0.075) + (450000 * 0.145),
-            "notas": "+23.1% de incremento total, pero 100% absorbido por la exportación en divisas. Harina local a $0.075/kWh."
+            "factura_despues": (1050000 * 0.082) + (450000 * 0.145),
+            "notas": "+29.4% de incremento total; grueso absorbido por exportación en divisas. Harina local a 0.082 USD/kWh (reposición + 5% real)."
         },
         {
             "id": "5. Agroexportadora Camaronera (100% Exp)",
@@ -93,24 +93,24 @@ def simular_casos():
             "kwh_mes": 450000,
             "desc": "Estaciones de captación y bombeo municipal a reservorios en MT",
             "factura_antes": 450000 * 0.082,
-            "factura_despues": 450000 * 0.078,
-            "notas": "-4.9% en factura con despacho hidro base eficiente. Condición sine qua non: débito automático MEF/BCE."
+            "factura_despues": 450000 * 0.082,
+            "notas": "+0.0% en factura base MT eficiente (0.082 USD/kWh; ahorra -20.7% bombeando en Valle A 0.065). Débito BCE."
         },
         {
             "id": "10. Junta Riego Campesino Comunitario",
             "kwh_mes": 25000,
             "desc": "Bombeo comunal para agricultura familiar (papas, legumbres, hortalizas)",
             "factura_antes": 25000 * 0.078,
-            "factura_despues": 25000 * 0.075,
-            "notas": "-3.8% blindado. Desactiva paros rurales y protege costo de hortalizas campesinas."
+            "factura_despues": 25000 * 0.082,
+            "notas": "+5.1% MT eficiente (0.082 USD/kWh; ahorra modulando riego a Valle nocturno)."
         },
         {
             "id": "11. Farmacéutica Nacional de Genéricos",
             "kwh_mes": 120000,
             "desc": "Planta de sueros parenterales y genéricos esenciales del CNMB",
             "factura_antes": 120000 * 0.080,
-            "factura_despues": 120000 * 0.078,
-            "notas": "-2.5% protegido. Mantiene estables los costos de medicamentos del sistema de salud."
+            "factura_despues": 120000 * 0.082,
+            "notas": "+2.5% protegido en MT eficiente (0.082 USD/kWh). Estabiliza costos CNMB."
         },
         {
             "id": "12. Cemento / Industria Pesada No Protegida",

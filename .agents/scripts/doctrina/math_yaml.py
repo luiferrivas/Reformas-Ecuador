@@ -74,7 +74,10 @@ def _check_electricos_yaml(errors: list[str], warnings: list[str]) -> None:
         d = pt["desglose_auditado_bt_residencial_usd_kwh"]
         sub = d["generacion_hidro_reposicion_en_medidor"] + d["transmision_snt_en_medidor"] + d["servicios_auxiliares_cenace_arconel"] + d["distribucion_vad_bt_eficiente"]
         _chk_close(errors, tag, rel, "piso subtotal BT", sub, d["subtotal_costo_real_auditado"], 0.0002)
-        _chk_close(errors, tag, rel, "piso residencial +10% EBIT", d["subtotal_costo_real_auditado"] * (1.0 + pt["margen_minimo_operativo_ebit_pct"] / 100.0), pt["tarifa_residencial_piso_usd_kwh"], 0.0005)
+        _chk_close(errors, tag, rel, "piso residencial eficiente BT", d["subtotal_costo_real_auditado"], pt["tarifa_residencial_piso_usd_kwh"], 0.0005)
+        _chk_close(errors, tag, rel, "margen_sobre_combustible_passthrough_pct", pt["margen_sobre_combustible_passthrough_pct"], 0.0, 0.001)
+        _chk_close(errors, tag, rel, "retorno_real_activos_hidro_renovables_redes_pct", pt["retorno_real_activos_hidro_renovables_redes_pct"], 5.0, 0.001)
+        _chk_close(errors, tag, rel, "retorno_real_activos_termicos_publicos_pct", pt["retorno_real_activos_termicos_publicos_pct"], 4.0, 0.001)
 
     ami = y.get("medicion_inteligente_ami", {})
     if ami:
