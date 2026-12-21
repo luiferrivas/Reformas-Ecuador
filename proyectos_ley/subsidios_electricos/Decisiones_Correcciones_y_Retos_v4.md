@@ -71,7 +71,7 @@ Tras someter la reforma a dos agentes adversarios hostiles, quedó demostrado qu
 
 ## 5. Blindaje Anti-Abuso v5.0 / v5.2 — Parches Contra Exploits del Red Team Explotador
 
-Tras lanzar agentes adversarios hostiles (*Explotador Adversario de Vacíos Legales* v5.0, *Red Team Explotador Fiscal/Aduanero P1-P2* v5.1 y *Red Team Integral Cables CAN–China* v5.2) simulando perfiles de abuso real en Ecuador, se cerraron las siguientes brechas de evasión, arbitraje y sabotaje en la Ley, `Transitoria_Especial_Galapagos.md`, `SUMMARY.md`, `Memoria_Tecnica_Economica.md` y `subsidios_electricos.yaml`:
+Tras lanzar agentes adversarios hostiles (*Explotador Adversario de Vacíos Legales* v5.0, *Red Team Explotador Fiscal/Aduanero P1-P2* v5.1 y *Red Team Integral Cables CAN–China* v5.2) simulando perfiles de abuso real en Ecuador, se cerraron las siguientes brechas de evasión, arbitraje y sabotaje en la Ley, `Transitoria_Especial_Galapagos.md`, `SUMMARY.md`, `Memoria_Tecnica_Economica.md`, `Memoria_Tecnica_Competitividad_y_Optimizacion.md` y `subsidios_electricos.yaml`:
 
 | # | Exploit Detectado (Red Team v5.0 / v5.2) | Parche Anti-Abuso Aplicado |
 | :--- | :--- | :--- |

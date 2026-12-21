@@ -1,22 +1,23 @@
-# DISPOSICIÓN TRANSITORIA ESPECIAL PARA LA PROVINCIA DE GALÁPAGOS (v5.0 BLINDADA ANTI-ABUSO)
+# DISPOSICIÓN TRANSITORIA ESPECIAL PARA LA PROVINCIA DE GALÁPAGOS (`v5.4` BLINDADA ANTI-ABUSO — SALIDA 1)
 
-> **Régimen de Transición Energética, Sinceramiento Tarifario Paramétrico, Ingeniería de Microrred Centralizada y Descarbonización Insular**  
-> *Versión 5.0 Blindada Anti-Abuso — Resultado de Auditoría Red Team 1, Red Team 2, Agente Arbitrario Ciego 3.0, Doble Auditoría Constitucional/Social v4.0 y Red Team Explotador de Vacíos Legales v5.0*  
-> *Cumplimiento estricto de AGENTS.md (Doctrina Kronos / Olimpo): Cero Subsidios Ocultos, Realismo Termodinámico, Benchmark WTI, Doble Métrica de Payback y Blindaje Constitucional CRE/LOREG.*
+> **Régimen de Transición Energética, Sinceramiento Tarifario Paramétrico, Microrred Centralizada y Normativa Secundaria Coordinada**  
+> *Versión 5.4 (`Salida 1`): Núcleo eléctrico-tarifario en la `LOSPEE` (`Art. 5.3`, Transitoria Octava y Reformatoria Séptima `LOREG`) + materias no eléctricas en normativa secundaria coordinada (`Arts. 136 y 258 CRE`).*  
+> *Cumplimiento estricto de `AGENTS.md` (Doctrina Kronos / Olimpo): Cero Subsidios Ocultos, Realismo Termodinámico, Benchmark `WTI`, Doble Métrica de Payback y Blindaje Constitucional `CRE/LOREG`.*
 
 ---
 
-## 1. Fundamentación Constitucional y Separación Orgánica (Arts. 135, 136, 258, 298, 305 y 396 CRE)
+## 1. Fundamentación Constitucional y Separación en Dos Planos (`Arts. 135, 136, 258, 298, 305 y 396 CRE`)
 
-La presente arquitectura normativa supera las vulnerabilidades de inconstitucionalidad de versiones preliminares mediante una **separación orgánica en 4 instrumentos coordinados**:
+Para blindar la unidad de materia (`Art. 136 CRE`, especialmente ante trámite económico-urgente `Art. 140 CRE`) sin engavetar el fin del subsidio fósil insular, la arquitectura `v5.4 (Salida 1)` separa el régimen en **dos planos coordinados**:
 
-1. **Separación de Competencias Constitucionales (Sin Ley Ómnibus):**
-   - La **Disposición Transitoria Especial (Octava)** de la Ley Reformatoria a la LOSPEE regula el cronograma de transición tarifaria, los hitos verificables de instalación solar, la gobernanza coordinadora del CTTEI y la **condición suspensiva expresa de 180 días** (ningún incremento tarifario entra en vigencia hasta que estén operativos la línea CFN/FOGAPE, el Solar Comunitario de ELECGALÁPAGOS y el Mapa Digital de Capacidad).
-   - Las exenciones nacionales (aplicables a **todo el Ecuador, Continente y Galápagos**, mediante **4 reformas codificadas expresas** en Arts. 10, 55 y 56 LORTI y Art. 159 LRET bajo **iniciativa privativa del Ejecutivo Art. 135 CRE**, con Arquitectura de Doble Carril Aduanero y conciliación DAI Banco–SRI–SENAE) fijan **0% IVA permanente** y **0% ISD con cláusula *sunset* automática a quince (15) años**, coordinadas con **Decreto Ejecutivo / Resolución COMEX (Art. 305 CRE)** para el **0% arancel** de equipos no fabricados en el país; y la **Visa Técnica Verde Temporal (90–180 días)** se habilita mediante **Resolución del Pleno del CGREG** bajo las categorías de residencia temporal existentes en el **Art. 42 de la LOREG** (Art. 258 CRE).
-2. **Prohibición de Preasignaciones Inconstitucionales (Art. 298 CRE):**
-   - Queda prohibido crear preasignaciones presupuestarias rígidas sobre ingresos tributarios generales. El financiamiento de infraestructura pública insular (BESS Grid-Forming centralizados, SCADA/EMS y Solar Comunitario de ELECGALÁPAGOS) se canaliza estrictamente vía **crédito BDE + banca multilateral (BID, CAF, GEF, Galápagos Life Fund)** y asignaciones plurianuales ordinarias del Presupuesto General del Estado (PGE), sin violar el Art. 298 CRE.
-3. **Principio Contaminador-Pagador (Art. 396 CRE) y Régimen Especial (Art. 258 CRE):**
-   - El subsidio estatal al diésel marino transportado en barcazas hacia un Patrimonio Natural de la Humanidad para sostener tarifas artificialmente bajas en hoteles, cruceros y consumos intensivos es insostenible e inconstitucional. La tarifa real paramétrica traslada el 100% del costo marginal térmico a quien decide continuar quemando diésel.
+1. **Plano 1 — Rango de Ley Orgánica en la `LOSPEE` (Núcleo Eléctrico-Tarifario):**
+   - `Art. 5 num. 3`, **Disposición Transitoria Octava** y **Disposición Reformatoria Séptima** (reforma tarifaria puntual al `Art. 71 LOREG`) regulan exclusivamente: tarifas a costo real insular (`WTI + flete`), bloques vitales (`200/250 kWh` y `500 kWh` pesca remitido al padrón `DPNG/CGREG`), transición (`24m/30m/Floreana`), condición suspensiva desacoplada (`180/270d`), incentivo `0.120 USD/kWh` + *escrow* + *Clawback* `15%`, microrred `BESS Grid-Forming` + Solar Comunitario `ELECGALÁPAGOS`, crédito `CFN/FOGAPE` (`8.5%–9.5%`), tarifa binómica (`5–8 USD/kW-mes`), mapa *hosting capacity* y estándares eléctricos de interconexión.
+   - Se apoya en las exenciones tributarias **nacionales** de la **Disposición Reformatoria Segunda** (desacoplada de la `LOREG`, `Art. 135 CRE`: `0% IVA` permanente y `0% ISD` `15a` / perm. `AMI` y `C2732`) y en **Decreto Ejecutivo / Resolución `COMEX` (`Art. 305 CRE`)** para `0% arancel`.
+2. **Plano 2 — Normativa Secundaria Habilitada por Leyes Vigentes (Fuera de la `LOSPEE`):**
+   - Las 5 materias ajenas a la `LOSPEE` salen del articulado legal y se expiden en `<= 180 días` bajo sus leyes vigentes (ver **Sección 5**): (i) **Acuerdo Interinstitucional `CTTEI`**; (ii) **Resoluciones `ABG/PNG/CGREG`** de bioseguridad y carga; (iii) **Acuerdo `MAATE` + Resolución `CGREG`** de reciclaje privado `CUTE-EPR` (`Art. 231 COA Ambiental`, sincronizado `v5.3/v5.4`); (iv) **Resolución Pleno `CGREG` (`Art. 42 LOREG`)** de Visa Técnica Verde; y (v) criterios **`PARMA/DPNG`** y cruces **`MINTUR/LUAE`**.
+3. **Prohibición de Preasignaciones (`Art. 298 CRE`) y Principio Contaminador-Pagador (`Art. 396 CRE`):**
+   - No se crean preasignaciones rígidas sobre impuestos generales; la infraestructura pública insular se fondea con **`BDE` + multilaterales (`BID, CAF, GEF, Galápagos Life Fund`)** y presupuesto plurianual ordinario.
+   - Subsidiar diésel marino en barcazas para hoteles y cruceros en un Patrimonio Natural de la Humanidad es insostenible e inconstitucional (`Art. 396 CRE`); la tarifa paramétrica traslada el `100%` del costo marginal térmico a quien siga quemando diésel.
 
 ---
 
@@ -29,8 +30,8 @@ La presente arquitectura normativa supera las vulnerabilidades de inconstitucion
 - **Solución para Inquilinos, Familias sin Techo Propio y Hostales Residentes (`<= 5 habitaciones`):** Los consumos excedentes de familias o arrendatarios sin cubierta propia, así como de **pequeños hostales familiares de residentes permanentes de hasta 5 habitaciones** (limitados estrictamente a **un (1) solo cupo por clave catastral/edificio y por grupo familiar hasta segundo grado**, cruzado con MINTUR/LUAE para evitar pitufeo hotelero), tienen cupo prioritario en el programa de **Solar Comunitario de ELECGALÁPAGOS** a tarifa autosuficiente de **0.160 a 0.180 USD/kWh** (sin subsidio estatal).
 
 ### 2.2. Bloque Productivo de Pesca Artesanal
-- **Cupo Protegido:** Hasta **500 kWh/mes** exclusivos para operación de **cadena de frío y congeladores** de conservación pesquera.
-- **Requisitos Verificables Obligatorios:** Permiso **PARMA** activo emitido por la autoridad pesquera/PNG y **registro verificable de desembarques de los últimos 12 meses** (ventana ampliada de 6 a 12 meses para contemplar vedas estacionales). La inactividad pesquera o desvío del suministro a uso comercial/turístico revoca automáticamente el bloque.
+- **Cupo Protegido (Plano 1 — `LOSPEE` / Reformatoria Séptima `LOREG`):** Hasta **500 kWh/mes** exclusivos para operación de **cadena de frío y congeladores** de conservación pesquera, remitido al padrón oficial vigente de la **`DPNG` y el `CGREG`**, en modalidad excluyente (cooperativa pesquera o medidor domiciliario único no turístico `<= 1,200 kWh/mes`).
+- **Requisitos Verificables Operativos (Plano 2 — Normativa Secundaria `DPNG/CGREG`, Sec. 5.4):** Credencial **`PARMA`** vigente de la `DPNG` sin sanciones ambientales, residencia permanente `CGREG` y registro verificable de desembarques de los últimos **12 meses** (`>= 500 kg/año` pesca blanca o `>= 150 kg/año` langosta, o ventas `SRI >= 4 SBU/año`, con ajuste ante vedas o alerta `ERFEN/INOCAR` de El Niño). La inactividad o desvío comercial/turístico revoca automáticamente el bloque.
 
 ---
 
@@ -102,27 +103,39 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 
 ---
 
-## 5. Gobernanza CTTEI, Bioseguridad, Reciclaje EPR (COA Ambiental) y Mano de Obra CGREG
+## 5. Plano 2 — Paquete de Normativa Secundaria Coordinada (Fuera de la `LOSPEE` por `Arts. 136 y 258 CRE`)
 
-### 5.1. Comité Técnico de Transición Energética Insular (CTTEI — Órgano Coordinador)
-- **Naturaleza Jurídica (v4.0/v5.0):** El CTTEI actúa como **órgano coordinador técnico-interinstitucional** (la potestad regulatoria y tarifaria permanece privativa de **ARCONEL** conforme a la LOSPEE, sin delegar fijación de tarifas a comités ad hoc).
-- **Integración Estatal + Alcaldes Insulares:** Presidido por el **CGREG**, con participación del **Ministerio de Energía y Minas**, **ARCONEL**, **PNG**, **ABG** y los **3 Alcaldes Insulares** (Santa Cruz, San Cristóbal e Isabela).
-- **Separación de Conflicto de Interés:** **ELECGALÁPAGOS** participa como brazo técnico ejecutor **sin voto**. Los gremios de **Turismo (CAPTURGAL)** y **Pesca Artesanal** integran un **Consejo Consultivo** con voz y veeduría ciudadana permanente, pero **sin voto vinculante**.
+Las cinco materias no eléctricas se expiden mediante **normativa secundaria bajo leyes orgánicas ya vigentes**, evitando contaminar la unidad de materia de la `LOSPEE` ni invadir competencias del régimen especial insular:
 
-### 5.2. Bioseguridad Insular y Estándares Técnicos Abiertos
-- **Prohibición de Silencio Administrativo Positivo:** Queda terminantemente **prohibido el silencio administrativo positivo** en trámites de **ABG y PNG** para proteger los ecosistemas insulares contra especies invasoras.
-- **Protocolo Logístico Guayaquil–Galápagos:** Todo cargamento solar/BESS exige **embalaje de madera certificado NIMF-15 fumigado** y **pre-sellado obligatorio por ABG en puerto de Guayaquil**.
-- **Estándares Técnicos Abiertos (Sin Monopolio de Marca):**
-  - **Seguridad Química BESS (Prohibidas NMC y NCA):** Solo se autorizan **LFP (`LiFePO4`)**, **Flujo Redox de Vanadio/Hierro** o **Sodio-Ion (`Na-ion`)** certificadas bajo **UL 9540 / UL 9540A, IEC 62619 y NFPA 855**.
-  - Resistencia a niebla salina extrema (ambiente marino): **IEC 61701 Severidad 5 o 6**.
-  - Grado de protección envolvente: **IP65 / NEMA 4X**.
+### 5.1. Acuerdo Interinstitucional `CTTEI` (Órgano Coordinador sin Potestad Tarifaria)
+- **Naturaleza Jurídica (`v4.0/v5.4`):** El **Comité Técnico de Transición Energética Insular (`CTTEI`)** se crea por acuerdo interinstitucional como **órgano coordinador técnico-interinstitucional** (la potestad regulatoria y tarifaria permanece privativa de **ARCONEL** conforme a la `LOSPEE`).
+- **Integración Estatal + Alcaldes Insulares:** Presidido por el **CGREG**, con participación del **Ministerio de Energía y Minas**, **ARCONEL**, **PNG**, **ABG** y los **3 Alcaldes Insulares** (Santa Cruz, San Cristóbal e Isabela vía `AME-Galápagos`).
+- **Separación de Conflicto de Interés:** **ELECGALÁPAGOS** participa como brazo técnico ejecutor **sin voto**. Los gremios de **Turismo (CAPTURGAL)** y **Pesca Artesanal** integran un **Consejo Consultivo** con voz y veeduría ciudadana permanente, **sin voto vinculante**.
 
-### 5.3. Reciclaje Real por Responsabilidad Extendida del Productor (EPR — Art. 231 COA Ambiental v5.0)
-- **Fideicomiso Mercantil Irrevocable de Largo Plazo (Prohibidas Pólizas Anuales):** Conforme al **Art. 231 del Código Orgánico del Ambiente (COA)**, todo importador o instalador constituirá un depósito único equivalente a **18.00 USD por panel fotovoltaico** y **35.00 USD por kWh de batería LFP** en un **fideicomiso mercantil irrevocable de largo plazo** (25 años paneles / 12 años LFP) administrado por fiduciaria regulada por la Superintendencia de Compañías, liberado únicamente contra manifiesto de repatriación certificado por ABG/MAATE (**prohibidas pólizas anuales renovables**).
+### 5.2. Resoluciones `ABG` / `PNG` / `CGREG` (Bioseguridad y Carga) y Estándares Eléctricos Abiertos
+- **Bioseguridad (Resolución `ABG` / `PNG` / `CGREG`, fuera de `LOSPEE`):** Se prohíbe el silencio administrativo positivo en trámites de **ABG y PNG** para impedir ingreso de especies invasoras. Todo cargamento exige **embalaje de madera certificado `NIMF-15` fumigado**, **pre-sellado `ABG` en puerto de Guayaquil** y tramitación vía ventanilla interoperable `CGREG / SPTMF / ABG` (dejando a `ABG` exclusivamente bioseguridad).
+- **Estándares Técnicos Eléctricos Abiertos (permanecen como requisito eléctrico de red en `LOSPEE`):**
+  - **Seguridad Química BESS (Prohibidas `NMC` y `NCA`):** Solo se autorizan **`LFP (LiFePO4)`**, **Flujo Redox de Vanadio/Hierro** o **Sodio-Ion (`Na-ion`)** certificadas bajo **`UL 9540 / UL 9540A`, `IEC 62619` y `NFPA 855`**.
+  - Resistencia a niebla salina extrema (ambiente marino): **`IEC 61701` Severidad 5 o 6**.
+  - Grado de protección envolvente: **`IP65 / NEMA 4X`**.
 
-### 5.4. Mano de Obra (Resolución CGREG Art. 42 LOREG) y O&M Anticorrosivo
-- **Visa Técnica Verde Temporal (90 a 180 días):** Habilitada mediante **Resolución del Pleno del CGREG** bajo las categorías de residencia temporal vigentes del **Art. 42 LOREG**, bajo la regla de **capacitación y contratación 1:1 de técnicos residentes permanentes**, con **cláusula de excepción operativa** si en **5 días hábiles** la bolsa de empleo del CGREG certifica ausencia de técnicos locales disponibles.
-- **Contrato Obligatorio de O&M Anticorrosivo:** Todo sistema comercial/hotelero requiere contrato de **O&M anticorrosivo de 7 a 10 años** con proveedores acreditados que mantengan un **stock local mínimo del 5% de inversores de repuesto** en las islas.
+### 5.3. Acuerdo Ministerial `MAATE` + Resolución `CGREG` — Reciclaje Privado `EPR` (`Art. 231 COA Ambiental`, Sincronizado `v5.3/v5.4`)
+- **Obligación Patrimonial Privada del Introductor (no tributo):** Conforme al **`Art. 231` del Código Orgánico del Ambiente (`COA`)**, la gestión de fin de vida `EPR` grava al **Introductor** (fabricante, importador o auto-importador, nacional o extranjero sin discriminación, trato nacional OMC/CAN) como patrimonio privado de afectación, **cumplible desde el Día 1 mediante cualquiera de 3 vías privadas equivalentes** (sin monopolio ni BCE):
+  1. Adhesión a un **Sistema de Gestión Colectiva (`SGC`)** autorizado por el **MAATE**, con subcuenta segregada en **fideicomiso mercantil paraguas privado supervisado por la `SCVS`**, comisión exclusivamente en `% AUM` (prohibida tarifa fija anual por adherente) sujeta a la **Regla de Preservación de Capital Real (`gastos fiduciarios <= 40%` del rendimiento financiero neto)**;
+  2. Contrato con **Gestor Ambiental Calificado `MAATE`** respaldado por **póliza de cumplimiento ambiental o garantía bancaria irrevocable `SCVS/SB`** a favor del `MAATE/CGREG`; o,
+  3. **Garantía directa de repatriación** para proyectos `>= 50 kWp` o `>= 100 kWh`.
+- **Pisos Transitorios (actualizables cada 3 años por estudio actuarial público `MAATE–CGREG`):**
+  - **Paneles fotovoltaicos:** **`20.00 USD/panel`** (o `0.75 USD/kg` bruto para módulos `> 600 Wp`).
+  - **Baterías ion-litio / `LFP`:** **`70.00 USD/kWh`** (costo real **`IMDG Clase 9 UN 3480/3481` + Convenio de Basilea**; revisable a la baja si existe reciclaje hidrometalúrgico comercial en Ecuador continental).
+  - **Baterías plomo-ácido / `AGM`:** **`18.00 USD/kWh`**.
+  - **Inversores:** **`1.20 USD/kg`**.
+- **Trazabilidad Digital `CUTE-EPR` (sin doble cobro):** Con `vacatio legis` de **180 días** (exentos equipos portátiles `< 100 Wp / < 0.3 kWh`), la Autorización de Ingreso de Carga del **`CGREG`** (ventanilla interoperable `SPTMF/ABG`) valida digitalmente el **Código Único de Trazabilidad (`CUTE-EPR`)** cubriendo sistemas en red, *off-grid* y embarcaciones. **`ELECGALÁPAGOS` solo coteja el mismo `CUTE-EPR` de origen** previo a energizar (**prohibido doble cobro** al usuario final).
+
+### 5.4. Resolución del Pleno del `CGREG` (`Art. 42 LOREG`), Padrón `DPNG` y Cruces `MINTUR/LUAE`
+- **Visa Técnica Verde Temporal (`90 a 180 días`):** Habilitada por **Resolución del Pleno del `CGREG`** bajo las categorías de residencia temporal vigentes del **`Art. 42 LOREG`**, con regla de **capacitación y contratación `1:1` de técnicos residentes permanentes** y **cláusula de excepción operativa** si en **5 días hábiles** la bolsa de empleo del `CGREG` certifica ausencia de oferta local.
+- **Criterios del Padrón Pesquero (`DPNG` + `CGREG`):** Acreditación de credencial **`PARMA` vigente de la `DPNG`** sin sanciones ambientales, residencia permanente `CGREG` y desembarques efectivos en muelles RMG **`>= 500 kg/año`** pesca blanca/pelágica o **`>= 150 kg/año`** langosta espinosa (o ventas pesqueras `SRI >= 4 SBU/año`), con cláusula de ajuste por vedas `DPNG` o alerta **`ERFEN/INOCAR` de El Niño (`ENSO`)**.
+- **Cruces Catastrales/Turísticos (`ARCONEL–CGREG` + `MINTUR/LUAE`):** Operacionalizan el control de `1` cupo por predio/edificio y por grupo familiar hasta segundo grado en hostales residentes `<= 5 habitaciones` y bloquean el uso de cupos de pesca en predios turísticos o restaurantes.
+- **Contrato de O&M Anticorrosivo:** Exigible a sistemas comerciales/hoteleros por **7 a 10 años** con proveedores acreditados que mantengan un **stock local mínimo del `5%` de inversores de repuesto** en las islas.
 
 ---
 
@@ -133,7 +146,8 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 | 2026-12-07 | **Crédito Verde CFN/BDE al 5% anual (v1.0/v2.0)** | **Descartada** | Cuota mensual artificialmente baja | Constituye subsidio financiero encubierto de 350–450 bps contra fondeo real; viola Mandamiento 7 | Descartada por insostenibilidad fiscal. Reemplazada por tasa verde de mercado (8.5%–9.5% anual a 7 años vía CFN segundo piso + garantía parcial FOGAPE), que sigue generando flujo neto positivo (+14 a +23 USD/kW-mes). |
 | 2026-12-07 | **Obligatoriedad de BESS Privados Dispersos (~3,200 USD/kW) + Zero-Export** | **Descartada** | Parecía evitar inversión en red | CAPEX privado prohibitivo (2.5x más caro); riesgo de blackouts locales por paso de nubes en modo Zero-Export; residuos de litio dispersos | Descartada por ingeniería deficiente. Reemplazada por BESS Grid-Forming centralizados + SCADA/EMS en ELECGALÁPAGOS (financiados vía BDE/BID/CAF/GEF/Galápagos Life Fund) y FV privada IEEE 1547 (~1,250 USD/kW). |
 | 2026-12-07 | **Esquema PAYS con Gravamen Inmobiliario en Planilla** | **Descartada** | Facilitaba acceso a inquilinos | Inconstitucionalidad por prelación de hipotecas previas y conflicto con derechos de propiedad de arrendadores | Descartada por riesgo jurídico. Reemplazada por Solar Comunitario de ELECGALÁPAGOS (~0.16–0.18 USD/kWh, incluyendo hostales residentes `<= 5 hab.`) y leasing operativo con garantía mobiliaria sobre los equipos. |
-| 2026-12-07 | **Cuota EPR pagada como tasa pública a ONG fuera de CUT / Aranceles y Visa LOREG dentro de la ley eléctrica (v3.0)** | **Descartada (Corregida en v4.0)** | Rapidez aparente en un solo texto | Viola Arts. 136, 298, 299, 301 y 305 CRE | Reemplazada por garantía ambiental privada Art. 231 COA Ambiental (fianza/seguro o fideicomiso privado), Decreto Ejecutivo/COMEX (0% arancel) y Resolución Pleno CGREG (Visa Técnica Verde bajo Art. 42 LOREG). |
+| 2026-12-07 | **Cuota EPR pagada como tasa pública a ONG fuera de CUT / Aranceles y Visa LOREG dentro de la ley eléctrica (v3.0)** | **Descartada (Corregida en v4.0)** | Rapidez aparente en un solo texto | Viola Arts. 136, 298, 299, 301 y 305 CRE | Reemplazada por garantía ambiental privada Art. 231 COA Ambiental, Decreto Ejecutivo/COMEX (0% arancel) y Resolución Pleno CGREG (Visa Técnica Verde bajo Art. 42 LOREG). |
 | 2026-12-07 | **Silencio Administrativo Positivo en ABG / PNG** | **Descartada** | Agilizaba trámites de importación | Riesgo catastrófico de ingreso de especies invasoras a Galápagos | Descartada por bioseguridad. Se prohíbe expresamente el silencio positivo en ABG/PNG y se exige embalaje NIMF-15 fumigado y pre-sellado ABG en Guayaquil. |
 | 2026-12-07 | **Voto de Gremios y potestad tarifaria en CTTEI (v3.0)** | **Descartada (Corregida en v4.0)** | Aparente agilidad insular | Conflicto de interés e invasión de potestad exclusiva de ARCONEL | CTTEI queda como órgano coordinador con asiento de los 3 alcaldes insulares; potestad tarifaria exclusiva en ARCONEL; gremios en Consejo Consultivo con voz y veeduría sin voto. |
 | 2026-12-07 | **Subida de tarifa sin condición suspensiva y PARMA de 6 meses (v3.0)** | **Descartada (Corregida en v4.0)** | Cronograma rígido | Castigaba a usuarios si el Estado se atrasaba en CFN/Solar Comunitario y a pescadores en vedas | Se establece condición suspensiva expresa de 180 días y se amplía ventana PARMA a 12 meses. |
+| 2026-12-20 | **Salida 1 (`v5.4`): adelgazar `LOSPEE` al núcleo eléctrico + sincronizar `EPR` (`20/70 USD` + 3 vías)** | **Aprobada (sustituye redacción unificada `v5.0/v5.3` en ley)** | Blindaje `Arts. 136 y 258 CRE` sin engavetar reforma tarifaria insular; corrige deriva vieja `18/35 USD` | `CUTE-EPR`, `ABG/PNG`, visa `Art. 42`, criterios `PARMA` y `CTTEI` pasan a rango secundario | Mantiene tarifas/bloques/`BESS` en `Art. 5.3`, Transitoria Octava y Reformatoria Séptima `LOREG`; separa Reformatoria Segunda tributaria nacional. |

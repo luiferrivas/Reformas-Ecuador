@@ -5,6 +5,8 @@
 # Documentos vinculados:
 #   - proyectos_ley/subsidios_electricos/Proyecto_Ley_Subsidios_Electricos_Ecuador.md
 #   - proyectos_ley/subsidios_electricos/Memoria_Tecnica_Economica.md
+#   - proyectos_ley/subsidios_electricos/Memoria_Tecnica_Competitividad_y_Optimizacion.md
+#   - proyectos_ley/subsidios_electricos/Transitoria_Especial_Galapagos.md
 # ==============================================================================
 
 reforma_id: "reforma_subsidios_electricos"
@@ -661,7 +663,11 @@ capping_perdidas_distribucion_vad:
 # 14. RÉGIMEN DE TRANSICIÓN DIFERENCIADA PARA GALÁPAGOS (v4.0 BLINDADA)
 # ------------------------------------------------------------------------------
 transitoria_galapagos_resiliencia:
-  version: "5.0_blindada_anti_abuso"
+  version: "5.4_salida1_nucleo_electrico"
+  arquitectura_legal_salida_1:
+    plano_1_lospee_nucleo_electrico: "Art. 5 num. 3, Disposición Transitoria Octava y Disposición Reformatoria Séptima (reforma puntual Art. 71 LOREG): tarifas WTI+flete, bloques 200/250 y 500 kWh (padrón DPNG/CGREG), transición 24m/30m/Floreana, 180/270d, 0.120 USD/kWh + escrow + Clawback 15%, BESS Grid-Forming ELECGALÁPAGOS, CFN/FOGAPE 8.5-9.5% y estándares eléctricos abiertos."
+    plano_2_normativa_secundaria: "Fuera de la LOSPEE (Arts. 136 y 258 CRE, <= 180d bajo leyes vigentes): Acuerdo CTTEI (sin potestad tarifaria), Resoluciones ABG/PNG/CGREG (bioseguridad/NIMF-15/ventanilla carga), Acuerdo MAATE + Resolución CGREG (CUTE-EPR Art. 231 COA: 20 USD/panel, 70 USD/kWh LFP IMDG 9, 3 vías privadas), Resolución Pleno CGREG Art. 42 LOREG (Visa Técnica Verde 90-180d) y criterios PARMA/DPNG + MINTUR/LUAE."
+    desacople_reformatoria_segunda: "Disposición Reformatoria Segunda queda 100% tributaria/aduanera nacional (Arts. 10, 55, 56 LORTI, Art. 159 LRET y Art. 190 COPCI); Galápagos LOREG pasa a Disposición Reformatoria Séptima."
   plazo_habilitacion_estatal_dias: 180
   condicion_suspensiva_desacoplada_v5: "Hoteles >5 hab., cruceros y comercio arrancan con certificación SuperBancos/ARCONEL de CFN/FOGAPE + plazo fatal 270d (>5,000 kWh/mes); Solar Comunitario solo condiciona inquilinos y hostales <=5 hab. (1 cupo por catastro y grupo familiar)"
   base_constitucional:
