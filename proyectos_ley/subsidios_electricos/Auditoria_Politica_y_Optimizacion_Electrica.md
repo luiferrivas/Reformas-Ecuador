@@ -35,7 +35,7 @@
 | **III. COBRANZAS Y DEUDAS:**      |                    |                    |                         |
 | 10. Cruce de Deuda Municipios     | Muy Alta           | Crítica / Nula     | Retención tasa basura   |
 | 11. Electricidad Prepago Digital  | Muy Alta           | Muy Alta           | Recarga barrial + SOS   |
-| 12. Pronto Pago (Descuento 2%)    | Muy Alta           | Muy Alta           | Descuento en red        |
+| 12. Débito Directo BCE SCI/SPI    | Muy Alta           | Muy Alta           | 0.00 USD comisión banco |
 |                                   |                    |                    |                         |
 | **IV. RED Y DISTRIBUCIÓN:**       |                    |                    |                         |
 | 13. Compensación Reactiva CNEL    | Muy Alta           | Muy Alta           | Bancos de capacitores   |
@@ -173,12 +173,12 @@ Permitir a los usuarios que tengan medidor inteligente (AMI) comprar electricida
 * **Crédito de Emergencia "Luz Segura" (Respaldo SOS):** Para evitar que una familia se quede a oscuras a medianoche o que se descongele la insulina de un diabético, el medidor inteligente nunca cortará la energía entre las 20:00 y las 08:00 del día siguiente, otorgando un margen de reserva de 5 kWh que se descontará de la próxima recarga.
 * **Red de Distribución de Saldo en la Tienda de Barrio:** Utilización de las redes ya existentes de corresponsales no bancarios (Banco del Barrio, Tu Banco Banco, Mi Vecino, Servipagos) y billeteras móviles (Deuna, Peigo).
 
-#### 6.2. Sostenibilidad Financiera: Prohibición de Servicio a Pérdida y Descuento del 2% por Pronto Pago
+#### 6.2. Sostenibilidad Financiera: Prohibición de Servicio a Pérdida y Débito Directo sin Comisión (BCE SCI/SPI)
 * **Diagnóstico de Negocio:** Ninguna empresa pública puede sobrevivir operando a pérdida o con márgenes insignificantes. Cuando el Estado congela tarifas artificialmente por demagogia, la empresa deja de hacer mantenimiento y el resultado inevitable son apagones masivos y termoeléctricas descompuestas.
 * **Margen Mínimo Regulatorio:** La ley consagra la obligación de que la ARCONEL reconozca costos reales más un **margen operativo no inferior al diez por ciento (10%)**, garantizando el flujo de caja para repuestos y expansión.
-* **Incentivo de Recaudación Acelerada (Descuento del 2%):**
-  * Se aplica un **2% de descuento en planilla** para usuarios que paguen en los primeros 5 días hábiles o mantengan débito bancario automático.
-  * **Por qué es un excelente negocio para la distribuidora:** Cobrar en los primeros 5 días elimina el costo de capital de trabajo, erradica los intereses por mora de préstamos operativos y ahorra millones de dólares en logística de cuadrillas de corte y reconexión. El 2% se autofinancia con la eficiencia de recaudación y asegura liquidez inmediata para pagar generación y combustibles.
+* **Descarte del Descuento del `2%` y Reemplazo por Débito Directo BCE `SCI/SPI`:**
+  * Se descartó el descuento del `2%` sobre el kWh por filtrar **`30–57 M USD/año`** hacia grandes consumidores ya automatizados (o exigir sobreprecios artificiales tipo "Black Friday").
+  * En su lugar, la ley ordena domiciliación directa vía BCE `SCI/SPI` con **`0.00 USD` de comisión externa trasladada al usuario**, ahorrándole **`~0.40 USD/mes`** inmediato frente a corresponsales bancarios (o **`~0.91 USD/mes`** junto a comercialización AMI), sin mermar la tarifa.
 
 #### 6.3. El Rubro de Resiliencia de 1 Centavo (0.01 USD/kWh): Auditoría Política y Blindaje Comunicacional
 * **Diagnóstico Político:** Cualquier incremento tarifario en Ecuador es susceptible de demagogia y protesta. Sin embargo, la crisis de apagones de 14 horas al día cambió radicalmente la percepción ciudadana: hoy el costo de "no tener luz" (comida podrida, generadores a gasolina a \$150 USD/mes, delincuencia en la oscuridad) es infinitamente superior a un centavo por kilovatio-hora.
@@ -398,7 +398,7 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
 5. **Evitar la trampa discursiva de la privatización de CNEL:** No plantear concesiones de empresas eléctricas en la ley; adoptar **contratos de ingeniería y blindaje por éxito (ESCO/EPCm)**.
 6. **Agilidad en Mecheros:** No esperar a que Petroecuador ejecute obras públicas; facultar la **autogeneración modular privada en boca de pozo**.
 7. **Medidores Inteligentes AMI Voluntarios (`<= 200 kWh`) y Autofinanciados (v4.0):** Voluntario para hogares básicos; recambios por conveniencia amortizados con ahorro de lectura manual (`0.51 USD/mes`) sin cuota extra; y Depósito de Garantía 100% costo reembolsable (`55–65 USD` a 36m = `1.53–1.81 USD/mes`) en nuevos suministros o solicitudes voluntarias, respetando la Ley de Defensa del Consumidor.
-8. **Sostenibilidad Financiera:** Prohibición de operar a pérdida, margen regulado del 10% y **descuento comercial del 2% por pronto pago o débito bancario**, acelerando la recaudación en los primeros 5 días del mes.
+8. **Sostenibilidad Financiera:** Prohibición de operar a pérdida, margen regulado del 10% y **débito automático directo BCE `SCI/SPI` con `0.00 USD` de comisión externa** (descartando el `2%` sobre el kWh para evitar fugas de `30–57 M USD/año` y ahorrar `~0.40 USD/mes` al usuario frente a corresponsales bancarios).
 9. **Rubro de Resiliencia de hasta 1 Centavo/kWh (0.01 USD/kWh):** Genera entre \$190 y \$280 millones anuales en liquidez directa para el FERRE, financiando baterías BESS para aplanar el pico nocturno de 18:00 a 22:00 y terminar con los apagones.
 10. **Net Billing Asimétrico (Regla del 70/30):** Retención del 30% en inyección solar industrial para pérdidas y peajes del SNI, obligando a inyectar excedentes diurnos para embalsar agua hidroeléctrica, con 100% de reconocimiento tarifario en punta nocturna para baterías BESS.
 11. **Estandarización de Conductores Eficientes (`#4 AWG` Al / `#6 AWG` Cu / `PV Wire UL 4703`, v5.2):** `0% IVA` universal en conductores calificados (`5% ISD` y arancel vigente en cables terminados importados; `#8–#14 AWG` al 15% IVA) + `0% IVA/arancel/ISD` en materias primas y maquinaria `CIIU C2732`, conectores bimetálicos y Paridad de Pago CELEC/CNEL (30d BCE).

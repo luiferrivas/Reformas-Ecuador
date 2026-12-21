@@ -837,7 +837,7 @@ modernizacion_sapg_comercializacion_y_parque_medidores:
       - "Electromecánicos viejos: reemplazo progresivo por AMI integrado"
     incentivos_migracion_voluntaria_sin_subsidio:
       - "Ahorro directo individual automático en comercialización (~0.51 USD/mes al pasar de 1.414 a ~0.90 USD/mes)"
-      - "Descuento automático de Pronto Pago (2%) con débito bancario"
+      - "Débito automático directo vía BCE SCI/SPI sin comisión bancaria externa (ahorro ~0.40 USD/mes frente a corresponsales bancarios, sin descuento sobre el kWh)"
       - "Acceso exclusivo a Tarifa Horaria Valle de superávit (~0.065 USD/kWh para VE y cargas programables)"
       - "Acreditación telemática automática de cocina de inducción (250 kWh/mes con verificación de perfil de carga) y alertas de fugas en app/WhatsApp"
 

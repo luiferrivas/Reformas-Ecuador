@@ -26,8 +26,8 @@ def simular_casos():
             "desc": "Consumo familiar básico (refrigerador, luces LED, TV, lavadora)",
             "factura_antes": 180 * 0.095,
             "factura_despues": 180 * 0.107,
-            "con_pronto_pago": (180 * 0.107) * 0.98,
-            "notas": "+12.6% (+2.16 USD/mes por reposición+pérdidas+10%). Con Pronto Pago (2%) y AMI (-0.51 USD) queda en ~$18.37 USD."
+            "ahorro_ami_sci_spi": 0.91,  # 0.51 USD AMI + 0.40 USD comisión bancaria externa
+            "notas": "+12.6% (+2.16 USD/mes por reposición+pérdidas+10%). Con AMI (-0.51 USD) y débito directo BCE SCI/SPI (-0.40 USD comisión banco) queda en ~18.35 USD netos comparables."
         },
         {
             "id": "2. Hogar Confort / Auto Eléctrico (VE)",
@@ -44,8 +44,8 @@ def simular_casos():
             "desc": "Amasadora espiral 4 HP + batidora + frío continuo (Soberanía Alimentaria)",
             "factura_antes": 750 * 0.100,
             "factura_despues": 750 * 0.107,
-            "con_pronto_pago": (750 * 0.107) * 0.98,
-            "notas": "Protegida bajo el umbral de 800 kWh a tarifa base auditada ($80.25; $78.65 con pronto pago)."
+            "ahorro_ami_sci_spi": 0.91,
+            "notas": "Protegida bajo el umbral de 800 kWh a tarifa base auditada (80.25 USD/mes; ahorro adicional -0.91 USD/mes con AMI + débito directo BCE SCI/SPI, sin descuento sobre el kWh)."
         },
         {
             "id": "4. Molino Harina/Trigo (Consumo Local)",

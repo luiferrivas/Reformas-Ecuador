@@ -449,7 +449,8 @@ Al eliminar el 100% de los subsidios eléctricos directos e indirectos, la econo
   - **Costo Real Auditado por kWh (sin Comercialización ni SAPG):** **0.0972 USD/kWh**.
   - **Aplicación del Piso Mínimo del 10% de Margen Operativo (`× 1.10`):** **`0.107 USD/kWh`** (o **`0.111 USD/kWh`** si absorbe `+0.004 USD/kWh` de respaldo de potencia firme BESS en pico en lugar de fondearlo vía FERRE).
   - **Prohibición de Tarifas Bajo Costo:** Ninguna categoría —incluyendo Hospitales RPIS y Escuelas Fiscales (`0.075–0.078 USD/kWh` MT / `0.107` BT)— puede facturarse por debajo de su costo real auditado + 10%. Solo mediante reducción estructural futura del VAD (estándar `#4 AWG` aluminio + compensación reactiva + AMI) el piso residencial podrá converger orgánicamente hacia `~0.100 USD/kWh`.
-  - **Trazabilidad del Cambio en la Tarifa Mínima (`0.095` -> `0.107 USD/kWh`, `+1.2 ¢/kWh`):** El ajuste respecto a la tarifa histórica subsidiada (`0.092–0.095 USD/kWh`) responde estrictamente a cuatro correcciones de contabilidad real para eliminar márgenes fantasma: (1) incorporar **depreciación de reposición hidroeléctrica** (`0.025` -> `0.0365 USD/kWh` en barra) para no descapitalizar las centrales; (2) aplicar el **factor de pérdidas técnicas en cascada** (`×1.1209`, `+0.0051 USD/kWh`) porque para entregar 1 kWh en medidor BT se generan 1.121 kWh; (3) incluir **servicios auxiliares del SNI** (`+0.0025 USD/kWh` para CENACE/ARCONEL y reserva rodante); y (4) asegurar el **10% de margen operativo real** sobre el costo completo (`0.0972 × 1.10 = 0.107 USD/kWh`). El impacto en un hogar promedio de 150 kWh/mes es de apenas **+1.80 USD/mes**, parcialmente compensado al migrar a Comercialización Optimizada AMI (`-0.51 USD/mes`) y Pronto Pago (`2%`).
+  - **Trazabilidad del Cambio en la Tarifa Mínima (`0.095` -> `0.107 USD/kWh`, `+1.2 ¢/kWh`):** El ajuste frente a la tarifa histórica (`0.092–0.095 USD/kWh`) elimina márgenes fantasma mediante cuatro correcciones contables: (1) **depreciación de reposición hidroeléctrica** (`0.025` -> `0.0365 USD/kWh` en barra); (2) **factor de pérdidas técnicas en cascada** (`×1.1209`, `+0.0051 USD/kWh`, pues se generan `1.121 kWh` por cada `kWh` en medidor BT); (3) **servicios auxiliares del SNI** (`+0.0025 USD/kWh`, CENACE/ARCONEL y reserva rodante); y (4) **10% de margen operativo real** (`0.0972 × 1.10 = 0.107 USD/kWh`).
+  - **Impacto en Hogar Promedio (`150 kWh/mes`):** Sube `+1.80 USD/mes` en energía, parcialmente compensado al migrar a Comercialización Optimizada AMI (`-0.51 USD/mes`) y Débito Automático Directo BCE `SCI/SPI` (ahorro `~0.40 USD/mes` en comisión bancaria externa, sin descuento sobre el kWh).
 
 #### 4.4.1. Priorización de la Cadena Agroalimentaria de Consumo Interno vs. Tarifa Plena a Agroexportación y Minería
 
@@ -757,9 +758,10 @@ Históricamente, en el Ecuador la provisión de medidores ha sufrido escasez cr�
 #### 9.4. Viabilidad Jurídica: Respeto a la Ley de Defensa del Consumidor
 Al establecer el carácter voluntario para hogares `<= 200 kWh/mes`, la amortización interna en recambios por conveniencia de la distribuidora y la figura de depósito 100% reembolsable (no venta mercantil) para nuevos suministros, la reforma **respeta íntegramente la Ley Orgánica de Defensa del Consumidor (Art. 40)** y queda blindada ante la Corte Constitucional.
 
-#### 9.5. Sostenibilidad Financiera: Prohibición de Servicio a Pérdida y Descuento del 2% por Pronto Pago
+#### 9.5. Sostenibilidad Financiera: Prohibición de Servicio a Pérdida y Recaudación Directa sin Comisión (BCE SCI/SPI)
 - **Finanzas Sanas para Invertir (0% Fuga IR/Utilidades):** La ley fija un **margen operativo de rentabilidad y reinversión del sector no inferior al diez por ciento (10%)** (70% Reserva Obligatoria de Reinversión en el patrimonio de cada empresa concesionaria — con 0% IR por Art. 9.2 LORTI / Art. 41 LOEP y 0% utilidades laborales por Art. 328 inciso final CRE en empresas con >50% participación estatal — y 30% liquidez/repuestos críticos).
-- **Estrategia de Liquidez Acelerada (Descuento del 2% por Pronto Pago):** Descuento del 2% en la planilla por pago dentro de los primeros 5 días hábiles o débito bancario automático.
+- **Descarte del Descuento del `2%` por Pronto Pago (Cero Fugas ni Efecto "Black Friday"):** Un descuento del `2%` sobre la facturación nacional (`~2,450–2,849 M USD/año`) genera una fuga de **`30 a 57 M USD/año`** (concentrada en grandes usuarios ya automatizados) o fuerza a inflar la tarifa base para compensarlo. Por rigor financiero (Mandamientos 2 y 7) queda prohibido todo descuento sobre el kWh.
+- **Incentivo Real sin Subsidio (Débito Directo BCE `SCI/SPI` a `0.00 USD`):** Al habilitar domiciliación directa sin comisión externa trasladada al usuario, cada hogar ahorra **`~0.40 USD/mes` (`~4.80 USD/año`)** frente a corresponsales/ventanillas bancarias hoy mismo (superior al antiguo `2%` en planillas básicas) y **`~0.91 USD/mes`** sumado a la rebaja AMI en comercialización (`-0.51 USD/mes`), con `0 USD` de merma tarifaria.
 
 #### 9.6. Pago Automático Mensual Preventivo BCE para GADs y Régimen Coercitivo con Debido Proceso (v4.1)
 Para erradicar la cartera incobrable municipal sin violar la autonomía de los GADs (Arts. 238/270 CRE), el debido proceso (Art. 76 CRE) ni confiscar fondos bomberiles, la reforma v4.1 implementa cinco mecanismos coordinados:
@@ -886,11 +888,11 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 +----------------------------------------+----------------+--------------+---------------+------------+-------------+
 | CASO / CATEGORÍA DE USUARIO            | CONSUMO MENSUAL| ANTES (USD)  | DESPUÉS (USD) | VARIACIÓN  | IMPACTO     |
 +----------------------------------------+----------------+--------------+---------------+------------+-------------+
-| 1. Hogar Vulnerable / Clase Media      | 180 kWh/mes    | 17.10 USD    | 17.10 USD     | +0.0%      | BLINDADO    |
-|    (Con pronto pago 2% / débito)       | 180 kWh/mes    | 17.10 USD    | 16.76 USD     | -2.0%      | AHORRO      |
+| 1. Hogar Vulnerable / Clase Media      | 180 kWh/mes    | 17.10 USD    | 19.26 USD     | +12.6%     | AUDITADO    |
+|    (Con AMI + Débito BCE SCI/SPI)      | 180 kWh/mes    | 17.10 USD    | 18.35 USD*    | +7.3%      | AHORRO -0.91|
 | 2. Hogar Confort / Auto Eléctrico (VE) | 420 kWh/mes    | 44.10 USD    | 55.20 USD     | +25.2%     | REAL        |
 |    (Modulando recarga a Horas Valle)   | 420 kWh/mes    | 44.10 USD    | 34.80 USD     | -21.1%     | EFICIENTE   |
-| 3. Panadería Artesanal de Barrio       | 750 kWh/mes    | 75.00 USD    | 73.50 USD     | -2.0%      | PROTEGIDO   |
+| 3. Panadería Artesanal de Barrio       | 750 kWh/mes    | 75.00 USD    | 80.25 USD     | +7.0%      | PROTEGIDO   |
 | 4. Molino Harina/Trigo (Consumo Local) | 1,500,000 kWh  | 117,000 USD  | 144,000 USD   | +23.1%     | SECTORIAL   |
 |    (70% harina local / 30% exportación)| (1.5 GWh/mes)  | (Plana subv.)| (Desagregada) | (Solo exp.)| EXTERNO     |
 | 5. Agroexportadora Camaronera (100%)   | 350,000 kWh    | 28,700 USD   | 39,200 USD    | +36.6%     | COSTO REAL  |
@@ -912,10 +914,12 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 +----------------------------------------+----------------+--------------+---------------+------------+-------------+
 ```
 
+*(Nota Caso 1: `19.26 USD` de energía a `0.107 USD/kWh` menos `0.91 USD/mes` de ahorro real en comercialización AMI `-0.51` y eliminación de comisión bancaria externa `-0.40` vía BCE `SCI/SPI` = `18.35 USD` netos comparables).*
+
 #### Análisis Detallado de los Estudios de Caso:
 
 1. **Caso 1: Hogar Familiar Típico (180 kWh/mes):**
-   - *Comportamiento:* Permanece bajo el techo de 200 kWh/mes base (250 kWh con inducción). Se liquida al piso auditado (`0.107 USD/kWh` = `19.26 USD/mes`, incluyendo reposición + pérdidas en cascada + 10% operativo). Con Pronto Pago (2%) y Comercialización Optimizada AMI (`-0.51 USD/mes`), el impacto neto frente a la tarifa histórica es mínimo (`~18.37 USD/mes`).
+   - *Comportamiento:* Permanece bajo el techo de 200 kWh/mes base (250 kWh con inducción). Se liquida al piso auditado (`0.107 USD/kWh` = `19.26 USD/mes`, incluyendo reposición + pérdidas en cascada + 10% operativo). Con Comercialización Optimizada AMI (`-0.51 USD/mes`) y Débito Automático Directo BCE `SCI/SPI` (`-0.40 USD/mes` al eliminar la comisión de corresponsal bancario), el usuario ahorra `0.91 USD/mes` reales (equivalente comparable de `~18.35 USD/mes` sin tocar ni subsidiar el precio del kWh).
 
 2. **Caso 2: Hogar con Movilidad Eléctrica o Confort Intensivo (420 kWh/mes):**
    - *Física del Consumo:* 180 kWh base del hogar + 240 kWh por 4 recargas completas de un vehículo eléctrico con batería de 60 kWh.
@@ -923,7 +927,7 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
    - *Efecto Eficiente con TOU (con medidor AMI):* Si programa el cargador para operar de madrugada en Horas Valle (23:00 a 06:00 a `0.065 USD/kWh`, costo marginal de red ociosa), el excedente vehicular cuesta solo `11.05 USD`, logrando una planilla final de **`37.80 USD/mes`**, ahorrando `6.30 USD` frente a la tarifa histórica mientras ayuda a estabilizar la red nacional.
 
 3. **Caso 3: Panadería Artesanal Popular (750 kWh/mes):**
-   - *Comportamiento:* Amparada bajo el Bloque de Soberanía Alimentaria Nivel 2 (hasta 800 kWh/mes) para cubrir amasadoras industriales de 4 HP y cuartos de fermentación al piso auditado (`80.25 USD/mes`; `78.65 USD/mes` con pronto pago), blindando el pan popular.
+   - *Comportamiento:* Amparada bajo el Bloque de Soberanía Alimentaria Nivel 2 (hasta 800 kWh/mes) para cubrir amasadoras industriales de 4 HP y cuartos de fermentación al piso auditado (`80.25 USD/mes`, con ahorro adicional de `0.91 USD/mes` al activar AMI + débito directo BCE `SCI/SPI`, sin subsidiar el kWh), blindando el pan popular.
 
 4. **Caso 4: Gran Molino de Trigo y Harina Nacional (1.5 GWh/mes con Cruce SRI-SENAE):**
    - *Mecanismo:* La empresa destina el 70% a abastecer panaderías locales y exporta el 30% a mercados andinos.

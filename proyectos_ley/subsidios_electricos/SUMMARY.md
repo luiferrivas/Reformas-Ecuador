@@ -1,12 +1,12 @@
 # SUMMARY — Reforma al Régimen Tarifario y Subsidios Eléctricos
 
-> *L1 Cache Contractual, Técnico y Financiero (`<= 12 KB`, Cero Deriva). Bitácora (36 filas): [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md).*
+> *L1 Cache Contractual, Técnico y Financiero (`<= 12 KB`, Cero Deriva). Bitácora (37 filas): [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md).*
 
 ---
 
 ## 1. Misión y Estado
 
-- **ID:** `reforma_subsidios_electricos` | **Fase:** `Auditado Red Team` | **Actualización:** `2026-12-20`
+- **ID:** `reforma_subsidios_electricos` | **Fase:** `Auditado Red Team` | **Actualización:** `2026-12-21`
 - **Objetivo:** Reestructurar LOSPEE asignando hidro amortizada a hogares (`200/250 kWh/mes`) y soberanía alimentaria (`500/800 kWh/mes`), eliminando subsidios cruzados con paridad solar+BESS sin subsidio estatal.
 
 ---
@@ -36,7 +36,7 @@
 | **8b. Galápagos Secundaria** | Fuera `LOSPEE` (`Arts. 136/258 CRE`): `CUTE-EPR` `MAATE/CGREG` (`Art. 231 COA`, 3 vías, `<= 40%` rend., `20 USD/panel`, `70 USD/kWh` LFP IMDG 9, `180d`), Visa `Art. 42 LOREG`, `ABG/PNG`, `PARMA`, `CTTEI`; Ref. 2.ª `100%` tributaria nacional. | `Gal` |
 | **9. Orden Mérito P1–P4** | **P1** (`879.5 GWh/mes`, `0.075–0.078 MT/0.107 BT`); **P2** (`~0.105–0.120 MT/~0.130–0.145 BT`, `>= 30%` solar); **P3** (`~0.120–0.135 MT/~0.145–0.160 BT`); **P4** (#22). | `Ley` |
 | **10. AMI Autofinanciado** | Voluntario `<= 200 kWh`. Recambio: techo `<= 120 USD` inst., `60m` (ahorro `0.514 USD/mes` + pérdidas o copago `~0.90`). Nuevos: depósito `55–65 USD` (`36m` = `1.53–1.81`). | `Dec4` |
-| **11. Pronto Pago** | Descuento `2%` primeros 5 días hábiles o débito automático. | `Ley` |
+| **11. Recaudación BCE SCI/SPI** | Débito directo `0.00 USD` comisión externa (ahorra `~0.40 USD/mes`); prohibido desc. `2%` kWh. | `Ley` |
 | **12. FERRE y CNEL (C3)** | `FERRE 0.01 USD/kWh`; `70/30` margen `10%` (`0%` IR/util.). CNEL `18%->15%->12%->8.5%` (`36m`, Prel. 4; desvío `>= 2%` 2 sem. → EMCO/CGE). | `Ley` |
 | **13. Débito Granular BCE** | Portal AMI; débito por cuenta BCE; MET eSIGEF; *split* `25%/35%` (COPLAFIP 166.1/COOTAD 200, sin CETES); mora `> 60d` cruce Petroecuador+NC SRI+CUT N2; Piso `80%` (COA 229), `180d`. | `Ley` |
 | **14. 8 Optimizaciones** | Machala CC (`+150 MW`), `500 kV` Perú (`1,000 MW`), *Flare-to-Power* (`350–450 MW`), Reactiva CNEL (`+150 MW`), Camaroneras, IA CENACE, Cardenillo/PSH, Conductores `v5.2`. | `Comp` |
@@ -76,22 +76,22 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 
 ## 5. Bitácora de Decisiones y Descartes Clave (6 Recientes)
 
-*(Historial completo de 36 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md))*
+*(Historial completo de 37 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md))*
 
 | Fecha | Alternativa Evaluada | Decisión | Pros | Contras | Justificación Técnica |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-15 | **M2: SUIA `<= 10 MW`, EsIA `<= 90d` y COGEP `10–15d`** | **Aprobada** | Destraba `18–42m` sin silencio pos. | Excluye SNAP y comunas `57.7` | Sorteo ciego + depósito `100%` avalúo. |
 | 2026-12-19 | **M3 (`REIEE v2`): `IR Único 15%`, `REIDI` y `0.25‰`** | **Aprobada (sust. `v1`)** | Carga OCDE `17.55–17.60%`; GADs `662–3,082x` | Reforma `Art. 135/136 CRE` | `Art. 298` `82.5%/17.5%`; `0%` BOOT/`0.25‰` BOO. |
 | 2026-12-20 | **Separar Memoria Tarifas vs. Competitividad** | **Aprobada** | Aísla `~115 KB` vs. `~60 KB` | Sincronizar remisiones | Evita mezclar subsidios con ingeniería de costos. |
 | 2026-12-20 | **Galápagos `v5.4 Salida 1` + Ref. 2.ª / 7.ª** | **Aprobada (sust. 2026-12-08)** | Blindaje `Arts. 136/258 CRE` | `EPR`/visa/`ABG`/`PARMA` secund. | Núcleo en LOSPEE; EPR `20/70 USD` sincr. |
 | 2026-12-20 | **Reordenar `Valle A / B / C` (`Art. 7`)** | **Aprobada (sust. 2026-12-08)** | Alim. micro (`N1/N2`) antes que `P4`/VE | VE partic. baja a `Valle B` | A: agua→micro→`P4`; B: agro N3→BESS→VE; C: ind. |
 | 2026-12-20 | **Termotanques solares `8419.12` `0% IVA` (Ref. 2.ª)** | **Aprobada** | Desplaza duchas `3.5–5.5 kW`; Payback `2–3.5a` | Excluye inquilinos sin losa | `Art. 301 CRE` exige ley; microcrédito sin regalos. |
+| 2026-12-21 | **Descartar desc. `2%` pronto pago → BCE `SCI/SPI`** | **Aprobada (sust. `2%`)** | Cierra fuga `30–57 M/a`; ahorra `~0.40/m` banco | Sin rebaja en kWh | `Art. 60`: `0.00 USD` comisión externa; `~0.91/m` con AMI. |
 
 ---
 
 ## 6. Índice Profundo
 
-- **Bitácora (36):** [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md) | **Histórico:** [`historico/`](./historico/)
+- **Bitácora (37):** [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md) | **Histórico:** [`historico/`](./historico/)
 - **Mem (Tarifas):** [`Memoria_Tecnica_Economica.md`](./Memoria_Tecnica_Economica.md) | **Comp (Optimización):** [`Memoria_Tecnica_Competitividad_y_Optimizacion.md`](./Memoria_Tecnica_Competitividad_y_Optimizacion.md)
 - **Ley:** [`Proyecto_Ley_Subsidios_Electricos_Ecuador.md`](./Proyecto_Ley_Subsidios_Electricos_Ecuador.md) | **Gal:** [`Transitoria_Especial_Galapagos.md`](./Transitoria_Especial_Galapagos.md)
 - **Dec4:** [`Decisiones_Correcciones_y_Retos_v4.md`](./Decisiones_Correcciones_y_Retos_v4.md) | **Plan:** [`Plan_Trabajo_Modernizacion_Electrica.md`](./Plan_Trabajo_Modernizacion_Electrica.md) | **Placa 220V:** [`Especificacion_Tecnica_Placa_Induccion_HeavyDuty_220V.md`](./Especificacion_Tecnica_Placa_Induccion_HeavyDuty_220V.md)
