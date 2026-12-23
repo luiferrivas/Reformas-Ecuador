@@ -37,7 +37,7 @@ Para que los usuarios soliciten voluntariamente el cambio a AMI sin imposiciones
 No es necesario ni eficiente reemplazar 5.4 millones de medidores el Día 1. El despliegue se ordena por retorno técnico y demanda real:
 * **Prioridad 1 — Habilitación de Tarifa Dinámica (TOU) y Autogeneración:** Todo usuario (industrial, comercial o residencial) que requiera tarifa dinámica (recarga de vehículo eléctrico en Valle `0.065 USD/kWh`, paneles solares Net Billing 70/30, BESS en pico o modulación horaria) activa su cambio voluntario a AMI (o módem *retrofit* en trifásicos) como condición técnica habilitante.
 * **Prioridad 2 — Circuitos de Alto Hurto y Consumos Excedentes (`>250 kWh/mes`):** Despliegue dirigido junto a macro-medidores en transformadores para cerrar pérdidas no técnicas y facturar picos reales.
-* **Prioridad 3 (Baja Prioridad) — Residencial Básico (`<= 200 kWh/mes`) y Rural sin Señal:** Al operar dentro del bloque base (`0.107 USD/kWh`) sin necesidad de tarifa dinámica, su migración es progresiva por fin de vida útil del medidor o cierre integral de circuito urbano para eliminar la lectura manual.
+* **Prioridad 3 (Baja Prioridad) — Residencial Básico (`<= 200 kWh/mes`) y Rural sin Señal:** Al operar dentro del bloque base (`0.102 USD/kWh`) sin necesidad de tarifa dinámica, su migración es progresiva por fin de vida útil del medidor o cierre integral de circuito urbano para eliminar la lectura manual.
 
 ### 2.3. Control Antifraude por Transformador (Macro-Medidores + Denuncia 100% Anónima con Recompensa)
 * **Balance Algorítmico en Transformadores:** Instalación de **macro-medidores totalizadores** en transformadores de distribución críticos para comparar en tiempo real la energía entregada contra la suma de los medidores AMI del circuito.
@@ -48,7 +48,7 @@ No es necesario ni eficiente reemplazar 5.4 millones de medidores el Día 1. El 
 
 ## 3. Eje 2: Comercialización Dual (Actual vs. Futura Optimizada AMI)
 
-* **Principio Económico:** La comercialización es un costo administrativo fijo por suministro/medidor (NO proporcional al kWh), con retorno real regulado `5.0%` sobre activos eficientes (`0.0%` sobre combustible) y reparto `50/50` de ahorros hasta `8.0%`.
+* **Principio Económico:** La comercialización es un costo administrativo fijo por suministro/medidor (NO proporcional al kWh), bajo `1C-Híbrida` (`5.0%` hidro/renovables, `4.0%` térmicos, `3.0%` base redes `SNT/VAD`, `0.0%` combustible) y reparto `50/50` de ahorros hasta `8.0%`.
 * **Esquema Dual de Transición:**
   * **Tarifa Comercialización Actual (Lectura manual en campo / factura física / pago en ventanilla):** **`1.414 USD/mes`** (residencial BT, Pliego ARCONEL 2025/2026) y cargos fijos vigentes en MT/AT.
   * **Transición AMI (3–5 años):** **`1.00 a 1.15 USD/mes`** mientras convive nómina rígida `LOEP` y se extingue la lectura manual.
@@ -107,7 +107,7 @@ En lugar de endeudarse en un cambio masivo apresurado de todo el parque a la vez
    - Promulgación LOSPEE + Reformatorias Orgánicas (LOREG, LORTI Art. 135 CRE, COMEX).
    - Censo nacional de medidores existentes (clasificación 4 categorías) y activación de AMI ya instalados.
    - Habilitación estatal Galápagos v5.0 Blindada (condición suspensiva desacoplada 180/270d: certificación SuperBancos/ARCONEL de CFN/FOGAPE para grandes hoteles y Solar Comunitario para inquilinos/hostales <= 5 hab.).
-   - Emisión de pliegos ARCONEL: piso residencial auditado `0.107 USD/kWh` (reposición + pérdidas en cascada + servicios auxiliares + 10% operativo), SAPG cuota fija territorial, norma técnica LED Heavy-Duty (prohibiendo compras de sodio/mercurio) y Comercialización dual (`1.414` / `~0.90 USD/mes`).
+   - Emisión de pliegos ARCONEL: piso `1C-Híbrida` `0.102 BT / 0.082 MT` (`ARCONEL-029/25`; `5%/4%/3%→8%` `50/50`, `0%` comb., fin Tarifa Dignidad `0.04`), SAPG cuota fija territorial, norma LED Heavy-Duty (sin compras de sodio/mercurio) y Comercialización dual (`1.414` / `~0.90 USD/mes`).
 2. **Fase 1 — Infraestructura Crítica y Eficiencia Rápida (Meses 6 a 18):**
    - Arranque de reposición por falla con LED Heavy-Duty en barrios, cambio prioritario en avenidas 250–400W y estandarización obligatoria de conductores (`#4 AWG` aluminio aéreo bifásico 220V + conectores bimetálicos, cobre aislado `>= #6 AWG` INEN y `PV Wire UL 4703` con `0% IVA` universal; cables terminados importados mantienen arancel vigente y `5% ISD`; materias primas y maquinaria `CIIU C2732` con `0% IVA/arancel/ISD`, acuerdos LME y pago 30d BCE; `#8–#14 AWG` al 15% IVA).
    - Despliegue inicial de BESS Grid-Forming + SCADA/EMS + Solar Comunitario en ELECGALÁPAGOS (BDE + multilaterales).

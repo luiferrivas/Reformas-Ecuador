@@ -112,12 +112,12 @@ Esta propuesta legislativa resuelve estructuralmente estos tres problemas median
   La Ley Orgánica de las Personas Adultas Mayores (LOPAM, Art. 14) y la Ley Orgánica de Discapacidades (LOD, Art. 79) otorgaron históricamente una exoneración del 50% en las planillas eléctricas sin filtro de ingresos ni límite de medidores, generando fugas de **45.00 a 65.00 millones de USD anuales** por propiedades de alto consumo (800 a 2,500 kWh/mes) registradas a nombre de familiares mayores, múltiples medidores por cédula y beneficiarios fallecidos.
 
 - **Estructura Constitucional y Socialmente Justa por Tramos (Blindaje v4.0/v4.1):**
-  Para blindar la reforma contra demandas de regresividad (Art. 11.8 CRE) y proteger hogares multigeneracionales sin desfinanciar a las empresas eléctricas, rigen tres reglas estrictas: (a) **50% de descuento marginal sobre los primeros 100 kWh/mes** (sin guillotina ni *cliff* abrupto en 400 kWh); (b) **filtro socioeconómico automático** (`ingresos <= 2.5 SBU` y patrimonio `<= 500 SBU`, **1 solo medidor nacional por cédula**, cruce mensual SRI/IESS/Registro Civil/MSP-CONADIS); y (c) **cero pérdida para empresas eléctricas**, que cobran el 100% de `0.107 USD/kWh` vía **débito automático BCE sobre el presupuesto del MIES el día 5 de cada mes** (o crédito tributario automático SRI).
+  Para blindar la reforma contra demandas de regresividad (Art. 11.8 CRE) y proteger hogares multigeneracionales sin desfinanciar a las empresas eléctricas, rigen tres reglas estrictas: (a) **50% de descuento marginal sobre los primeros 100 kWh/mes** (sin guillotina ni *cliff* abrupto en 400 kWh); (b) **filtro socioeconómico automático** (`ingresos <= 2.5 SBU` y patrimonio `<= 500 SBU`, **1 solo medidor nacional por cédula**, cruce mensual SRI/IESS/Registro Civil/MSP-CONADIS); y (c) **cero pérdida para empresas eléctricas**, que cobran el 100% de `0.102 USD/kWh` vía **débito automático BCE sobre el presupuesto del MIES el día 5 de cada mes** (o crédito tributario automático SRI).
 
 | Tramo de Consumo Mensual | Tratamiento Tarifario | Valor Estimado y Justificación |
 | :--- | :--- | :--- |
-| **Tramo 1: 0 a 100 kWh/mes** *(Vital, ingresos <= 2.5 SBU)* | 50% de Descuento Marginal sobre Piso Auditado | **5.35 USD/mes** (`0.0535 USD/kWh` usuario; el 50% restante lo compensa MIES/BCE día 5). |
-| **Tramo 2: 101 a 200/250 kWh/mes** *(Bloque Familiar)* | Tarifa Preferencial Residencial Ordinaria | **0.107 USD/kWh** (piso auditado con reposición + retorno real 5% activos; 0% combustible; FCC = 0.00 en mes normal). |
+| **Tramo 1: 0 a 100 kWh/mes** *(Vital, ingresos <= 2.5 SBU)* | 50% de Descuento Marginal sobre Piso Auditado | **5.10 USD/mes** (`0.051 USD/kWh` usuario; el 50% restante lo compensa MIES/BCE día 5). |
+| **Tramo 2: 101 a 200/250 kWh/mes** *(Bloque Familiar)* | Tarifa Preferencial Residencial Ordinaria | **0.102 USD/kWh** (piso 1C-Híbrida: `5%` hidro/renov., `3%` base redes; `0%` combustible; FCC = 0.00 en mes normal). |
 | **Tramo 3: Más de 200/250 kWh/mes** *(Excedente)* | Tarifa a Costo Real Pleno BT (con transición 12m en 201–350 kWh) | **0.140 a 0.180 USD/kWh** en normal (+ TOU y FCC en estiaje; acceso a Valle nocturna AMI `~0.065`). |
 
 - **Mecánica Matemática de Liquidación:**
@@ -165,7 +165,7 @@ Menor Costo                                                                     
 | **TOTAL HIDRO + RENOVABLE** | **~5,124 MW** | — | **~1,950–2,150 GWh/mes** | **~1,150–1,290 GWh/mes** |
 
 - **Realismo de Orden de Mérito (Nadie Tiene Tarifa Plana Congelada en Sequía Extrema):**
-  - En **meses hidrológicos normales**, la hidroelectricidad amortizada (`800–900 GWh/mes`) cubre el 100% del bloque residencial (`600 GWh/mes`) y prácticamente toda la demanda protegida (`879.5 GWh/mes`) al piso auditado de **`0.107 USD/kWh`**.
+  - En **meses hidrológicos normales**, la hidroelectricidad amortizada (`800–900 GWh/mes`) cubre el 100% del bloque residencial (`600 GWh/mes`) y prácticamente toda la demanda protegida (`879.5 GWh/mes`) al piso auditado de **`0.102 USD/kWh`**.
   - En el **peor mes de estiaje histórico**, la hidroeléctrica amortizada pura cae a **`480–550 GWh/mes`**, por lo que no alcanza por sí sola para los `879.5 GWh/mes` protegidos. Los `~350–400 GWh/mes` faltantes del bloque protegido se completan siguiendo el orden de mérito real con **Estrato 2 (renovables)** y **Estrato 3 (Sopladora / Coca Codo Sinclair a `~0.060–0.075 USD/kWh`)**, elevando temporalmente el costo ponderado del bloque residencial en **~1.0 a 1.5 ¢/kWh** (hacia **`~0.118–0.122 USD/kWh`**) hasta que retornan las lluvias, mientras el resto del país (`~1,720 GWh/mes` no protegidos) absorbe gas, búnker, diésel e importaciones.
 
 #### 3.2. Régimen Especial de la Provincia de Galápagos: Constitucionalidad, Principio Contaminador-Pagador y Descarbonización por Fuerzas de Mercado
@@ -440,16 +440,16 @@ Al eliminar el 100% de los subsidios eléctricos directos e indirectos, la econo
   - **Comercio y Media Tensión:** Pagan sus costos nivelados auditados correspondientes.
   - **Bloque Residencial y Alimentario Protegido:** Se abastecen de la hidroelectricidad amortizada más barata del Estado (LCOE de 1.5 a 3.5 ¢USD/kWh).
 
-- **Demostración Matemática Auditada: Costo Real Completo en Medidor Residencial (Empresa Modelo Eficiente — Opción 2B Anclada a `INF-DTRET-2025-087`):**
-  Separando el **Cargo Fijo Mensual de Comercialización** y el **Servicio de Alumbrado Público General (SAPG)** (rubros aparte en planilla) e incluyendo pérdidas técnicas en cascada y retorno real regulado sobre activos eficientes (`VNR`, corrigiendo `0%` histórico / `1.42%` de `ARCONEL-016/25`):
-  1. Generación hidroeléctrica con **depreciación de reposición + retorno `5.0%` real** puesta en medidor (`0.0365 USD/kWh` en barra × `1.1209` por `2.5%` SNT + `8.5%` tope BT): **0.0409 USD/kWh**.
-  2. Peaje de transmisión SNT empírico `ARCONEL 2026` (`270.6 M USD / 26,867 GWh`, incluye retorno `5.0%` real): **0.0101 USD/kWh**.
-  3. Servicios auxiliares del SNI (CENACE, ARCONEL, regulación de frecuencia y reserva rodante): **0.0025 USD/kWh**.
-  4. Valor Agregado de Distribución (`VAD`) BT eficiente nacional ponderado (*Benchmarking* `EEQ/Centrosur/EEASA`: `~0.047` urbano denso a `~0.060` rural disperso; incluye anualidad `VNR` al **`5.0%` real** y provisión incobrables **`<= 1.5%`**, tope `8.5%` pérdidas): **0.0535 USD/kWh**.
-  - **Piso Residencial BT Auditado (sin Comercialización ni SAPG):** **`0.1070 USD/kWh`** (o **`0.1110 USD/kWh`** si absorbe `+0.0040 USD/kWh` de respaldo firme BESS en pico en lugar de `FERRE`).
-  - **Régimen de Rentabilidad sin Inflar Sequías (Sustituye al `10%` Plano sobre el kWh):** **`0.0%` de margen sobre combustible/energía *pass-through***; **`5.0%` real** sobre activos públicos hidro/renovables/redes y **`4.0%` real** sobre activos térmicos públicos; e incentivo ***Price Cap* `50/50`** (todo ahorro auditado bajo techo `ARCONEL` se reparte `50%` rebaja tarifaria / `50%` retorno retenido hasta techo **`8.0%` real**).
-  - **Prohibición de Tarifas Bajo Costo y Transparencia `CNEL EP`:** Ninguna categoría —incluyendo Hospitales RPIS y Escuelas Fiscales (`0.080–0.085 USD/kWh` MT, ref. `0.082`; `0.107` BT)— puede facturarse bajo su costo eficiente. Frente al costo empírico actual `ARCONEL 2026` (`1,283.14 M USD`, implícito BT `0.058–0.064 USD/kWh`), la brecha de transición de `CNEL EP` (`~75 M USD/año`) **no se traslada al usuario**: se cubre mediante recuperación `ESCO/EPCm` de pérdidas (`+120–155 M USD/año` netos) y 5 candados anti-burocracia (ver Memoria de Competitividad Sec. 3.4).
-  - **Impacto en Hogar Promedio (`150 kWh/mes`):** Frente a `0.095 USD/kWh`, sube `+1.80 USD/mes` en energía, parcialmente compensado con Comercialización AMI (`-0.26` a `-0.36 USD/mes` en transición; `-0.51` en régimen) y Débito Directo BCE `SCI/SPI` (`-0.40 USD/mes` comisión bancaria externa, sin descuento sobre el kWh).
+- **Demostración Matemática Auditada: Costo Real Completo en Medidor Residencial (Opción 1C-Híbrida — Pliego Base `ARCONEL-029/25`):**
+  Separando **Cargo Fijo de Comercialización** y **SAPG**, sobre **RAB neto `80%`** (excl. `20%` redes donadas/FERUM) y `-115 M USD` de grasa `CNEL`:
+  1. Generación `E1` hidro amortizada (`VNR 1,000 USD/kW`, 30a, FC `55%`, AOM `0.0110`, retorno **`5.0%` real** → `0.0245 USD/kWh` barra × `1.1209`): **0.0275 USD/kWh**.
+  2. Peaje SNT `Transelectric` (`VNR 3,945.4 M`, 30a, `CRF 3% = 5.10%`, `309.6 M USD/a`, × `1.035`): **0.0119 USD/kWh**.
+  3. Servicios auxiliares del SNI (CENACE, ARCONEL, frecuencia y reserva rodante): **0.0025 USD/kWh**.
+  4. `VAD` BT eficiente (`1,184.7 M USD/a` sin comerc. `99.3 M`, `VNR 9,906.8 M`, 25a, `CRF 3% = 5.74%`, RAB neto `80%`, incobrables `<= 1.5%` / `55.0 M`): **0.0600 USD/kWh**.
+  - **Piso Residencial BT Auditado:** **`0.1019 ≈ 0.102 USD/kWh`** (**`0.1059 ≈ 0.106`** con `+0.0040` respaldo pico BESS).
+  - **Rentabilidad `1C-Híbrida` y Colchón Intocable M1:** **`0.0%`** sobre combustible *pass-through*; **`5.0%`** hidro/renovables, **`4.0%`** activos térmicos públicos (`CRF 25a = 6.40%`), **`3.0%`** base redes `SNT/VAD` → escalable a **`8.0%` real** vía *Price Cap* **`50/50`** (techo `EEQ/Centrosur/EEASA`). Genera **`532.8 M USD/año`** (`~555 M/a` con excedente piso MT): **`70%`** CAPEX obra certificada y **`30%` (`~160–167 M/a`) Colchón Intocable M1** (meta **`600–750 M USD`** AAA/BCE en `~3.6–3.8a`; 3 gatillos técnicos objetivos, prohibido nómina/MEF).
+  - **Derogatoria Tarifa Dignidad (`0.04 USD/kWh`):** Eliminada del pliego eléctrico (bajo costo de cables `6.00 ¢`, subsidia predios sin filtro y crea *cliff* `+134%`). Distribuidora cobra `100%` de `0.102`; pobreza extrema (Quintil 1) pasa a **MIES** con débito BCE día 5.
+  - **Impacto en Hogar Promedio (`150 kWh/mes`):** `15.30 USD` vs `13.95 USD` real 2026 (`ARCONEL-029/25`) = **`+1.35 USD/mes`**; neto con AMI (`-0.51` en régimen) + BCE `SCI/SPI` (`-0.40`): **`+0.44 USD/mes`**.
 
 #### 4.4.1. Priorización de la Cadena Agroalimentaria de Consumo Interno vs. Tarifa Plena a Agroexportación y Minería
 
@@ -476,13 +476,13 @@ A fin de blindar la soberanía alimentaria nacional y evitar que el sinceramient
 +---------------------------------------------+-------------------------------+-------------------------+
 ```
 
-##### A. Estructura de Costo Eficiente para la Agroindustria Interna (Sin Pérdida Estatal — Corrección `0.025 -> 0.0365`)
-La tarifa para la molienda de trigo, maíz, arroz y procesamiento lácteo de consumo local no es un regalo del Presupuesto General del Estado (corrige el arrastre previo de hidro a `0.025 USD/kWh` homogeneizándola con reposición + `5.0%` real):
-1. Generación hidroeléctrica con reposición + `5.0%` real en barra puesta en MT (`0.0365 × 1.0628`, pérdidas `2.5%` SNT + `3.5%` MT): **0.0388 USD/kWh**.
-2. Peaje de transmisión SNT puesto en MT: **0.0096 USD/kWh**.
+##### A. Estructura de Costo Eficiente para la Agroindustria Interna (`1C-Híbrida` + Piso Legal `ARCONEL-029/25`)
+La tarifa para molienda de trigo, maíz, arroz y procesamiento lácteo local cubre el `100%` del costo real `1C-Híbrida` y conserva el piso legal vigente:
+1. Generación `E1` hidro amortizada en MT (`0.0245 × 1.0628`, pérdidas `2.5%` SNT + `3.5%` MT, retorno `5.0%` real): **0.0260 USD/kWh**.
+2. Peaje SNT `Transelectric` puesto en MT (`CRF 3% = 5.10%`, × `0.980`): **0.0113 USD/kWh**.
 3. Servicios auxiliares del SNI (CENACE, ARCONEL, reserva rodante): **0.0025 USD/kWh**.
-4. Valor Agregado de Distribución (`VAD`) eficiente en Media Tensión (`13.8 / 22 kV`, incluye `5.0%` real e incobrables `<= 1.5%`): **0.0310 USD/kWh**.
-- **Tarifa Base Eficiente Resultante en Media Tensión:** **0.0819 ≈ 0.082 USD/kWh** (rango **0.080 a 0.085 USD/kWh**).
+4. `VAD` eficiente en Media Tensión (`13.8 / 22 kV`, `CRF 3% = 5.74%`, RAB neto `80%`, incobrables `<= 1.5%`): **0.0331 USD/kWh**.
+- **Costo Real `1C-Híbrida` MT:** **`0.0729 USD/kWh`** → por candado legal *"nunca inferior a la actual"* rige **piso `0.0820 USD/kWh`** (`0.080–0.085`), destinando **`+0.0091 USD/kWh` (`~22 M USD/año`) al Colchón Intocable M1**.
 
 Esta tarifa es plenamente autosuficiente y rentable para CELEC EP y las distribuidoras, pero **aísla a la comida del pueblo ecuatoriano del sobrecosto térmico de 20 a 35 ¢USD/kWh durante los meses de estiaje**.
 
@@ -644,7 +644,7 @@ En las provincias del Litoral (Guayas, Manabí, El Oro, Los Ríos, Santa Elena),
 | Costo mensual a Tarifa Real Plena  |                             |                                    |
 | con Recargo Sequía (20.5 ¢USD/kWh) | 59.04 USD / mes             | 2.95 USD / mes                     |
 | Costo dentro del Bloque Base       |                             |                                    |
-| (piso tarifario auditado 0.107 USD/kWh)   | N/A (Excede umbral de 250k) | 1.37 USD / mes                     |
+| (piso tarifario auditado 0.102 USD/kWh)   | N/A (Excede umbral de 250k) | 1.47 USD / mes                     |
 +------------------------------------+-----------------------------+------------------------------------+
 | AHORRO ENERGÉTICO Y MONETARIO      | Reducción del 95% en consumo y 56.09 USD de ahorro mensual        |
 +------------------------------------+------------------------------------------------------------------+
@@ -758,7 +758,7 @@ Históricamente, en el Ecuador la provisión de medidores ha sufrido escasez cr�
 Al establecer el carácter voluntario para hogares `<= 200 kWh/mes`, la amortización interna en recambios por conveniencia de la distribuidora y la figura de depósito 100% reembolsable (no venta mercantil) para nuevos suministros, la reforma **respeta íntegramente la Ley Orgánica de Defensa del Consumidor (Art. 40)** y queda blindada ante la Corte Constitucional.
 
 #### 9.5. Sostenibilidad Financiera: Prohibición de Servicio a Pérdida y Recaudación Directa sin Comisión (BCE SCI/SPI)
-- **Retorno Real Regulado y *Price Cap* `50/50` (0% Fuga IR/Utilidades):** La ley fija **`0.0%` sobre energía/combustible *pass-through***, provisión eficiente de incobrables **`<= 1.5%`**, retorno real base sobre activos eficientes de **`5.0%`** (hidro/renovables/redes) y **`4.0%`** (activos térmicos públicos), y reparto **`50/50`** de ahorros bajo techo `ARCONEL` hasta **`8.0%` real** (`70%` Reserva de Reinversión patrimonial con `0%` IR Art. 9.2 LORTI / Art. 41 LOEP y `0%` utilidades laborales Art. 328 CRE en empresas con `>50%` participación estatal; `30%` liquidez/repuestos críticos).
+- **Retorno `1C-Híbrida`, *Price Cap* `50/50` y Colchón Intocable M1 (0% Fuga IR/Utilidades):** La ley fija **`0.0%`** sobre combustible *pass-through*, incobrables **`<= 1.5%`**, **`5.0%`** hidro/renovables, **`4.0%`** térmicos públicos y **`3.0%`** base redes `SNT/VAD` (escalable a **`8.0%` real** vía **`50/50`** bajo techo `ARCONEL`): **`70%`** CAPEX obra certificada (`0%` IR Art. 9.2 LORTI / Art. 41 LOEP y `0%` utilidades Art. 328 CRE en empresas `>50%` estatales) y **`30%` Colchón Intocable M1** (`600–750 M USD` AAA/BCE, 3 gatillos técnicos objetivos).
 - **Descarte del Descuento del `2%` por Pronto Pago (Cero Fugas ni Efecto "Black Friday"):** Un descuento del `2%` sobre la facturación nacional (`~2,450–2,849 M USD/año`) genera una fuga de **`30 a 57 M USD/año`** (concentrada en grandes usuarios ya automatizados) o fuerza a inflar la tarifa base para compensarlo. Por rigor financiero (Mandamientos 2 y 7) queda prohibido todo descuento sobre el kWh.
 - **Incentivo Real sin Subsidio (Débito Directo BCE `SCI/SPI` a `0.00 USD`):** Al habilitar domiciliación directa sin comisión externa trasladada al usuario, cada hogar ahorra **`~0.40 USD/mes` (`~4.80 USD/año`)** frente a corresponsales/ventanillas bancarias hoy mismo (superior al antiguo `2%` en planillas básicas) y **`~0.91 USD/mes`** sumado a la rebaja AMI en comercialización (`-0.51 USD/mes` en régimen), con `0 USD` de merma tarifaria.
 
@@ -887,11 +887,11 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 +----------------------------------------+----------------+--------------+---------------+------------+-------------+
 | CASO / CATEGORÍA DE USUARIO            | CONSUMO MENSUAL| ANTES (USD)  | DESPUÉS (USD) | VARIACIÓN  | IMPACTO     |
 +----------------------------------------+----------------+--------------+---------------+------------+-------------+
-| 1. Hogar Vulnerable / Clase Media      | 180 kWh/mes    | 17.10 USD    | 19.26 USD     | +12.6%     | AUDITADO    |
-|    (Con AMI + Débito BCE SCI/SPI)      | 180 kWh/mes    | 17.10 USD    | 18.35 USD*    | +7.3%      | AHORRO -0.91|
-| 2. Hogar Confort / Auto Eléctrico (VE) | 420 kWh/mes    | 44.10 USD    | 55.20 USD     | +25.2%     | REAL        |
-|    (Modulando recarga a Horas Valle)   | 420 kWh/mes    | 44.10 USD    | 34.80 USD     | -21.1%     | EFICIENTE   |
-| 3. Panadería Artesanal de Barrio       | 750 kWh/mes    | 75.00 USD    | 80.25 USD     | +7.0%      | PROTEGIDO   |
+| 1. Hogar Vulnerable / Clase Media      | 180 kWh/mes    | 17.10 USD    | 18.36 USD     | +7.4%      | AUDITADO    |
+|    (Con AMI + Débito BCE SCI/SPI)      | 180 kWh/mes    | 17.10 USD    | 17.45 USD*    | +2.0%      | AHORRO -0.91|
+| 2. Hogar Confort / Auto Eléctrico (VE) | 420 kWh/mes    | 44.10 USD    | 56.95 USD     | +29.1%     | REAL        |
+|    (Modulando recarga a Horas Valle)   | 420 kWh/mes    | 44.10 USD    | 36.55 USD     | -17.1%     | EFICIENTE   |
+| 3. Panadería Artesanal de Barrio       | 750 kWh/mes    | 75.00 USD    | 76.50 USD     | +2.0%      | PROTEGIDO   |
 | 4. Molino Harina/Trigo (Consumo Local) | 1,500,000 kWh  | 117,000 USD  | 151,350 USD   | +29.4%     | SECTORIAL   |
 |    (70% harina local / 30% exportación)| (1.5 GWh/mes)  | (Plana subv.)| (Desagregada) | (Solo exp.)| EXTERNO     |
 | 5. Agroexportadora Camaronera (100%)   | 350,000 kWh    | 28,700 USD   | 39,200 USD    | +36.6%     | COSTO REAL  |
@@ -899,9 +899,9 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 |                                        |                |              | diésel 23.8k)| diésel)    |             |
 | 6. Gran Minería Metálica (Mirador)     | 45,000,000 kWh | 3,150,000 USD| 6,750,000 USD | +114.3%    | RENTA       |
 |    (62 MW continuos en 230 kV)         | (45 GWh/mes)   | (7.0 ¢/kWh)  | (15.0 ¢ en AT)| (+43.2M/a)| EXTRACTIVA  |
-| 7. Adulto Mayor Vulnerable (1 medidor) | 48 kWh/mes     | 2.28 USD     | 2.28 USD      | +0.0%      | VITAL       |
-| 8. Mansión con Fraude 3ra Edad         | 450 kWh/mes    | 21.38 USD    | 58.38 USD     | +173.1%    | FIN AL      |
-|    (Sauna, piscina, aire acondicionado)| (450 kWh/mes)  | (Fraude LOPAM| (Fin de trampa| (+37/mes) | FRAUDE      |
+| 7. Adulto Mayor Vulnerable (1 medidor) | 48 kWh/mes     | 2.28 USD     | 2.45 USD      | +7.4%      | VITAL       |
+| 8. Mansión con Fraude 3ra Edad         | 450 kWh/mes    | 21.38 USD    | 61.55 USD     | +188.0%    | FIN AL      |
+|    (Sauna, piscina, aire acondicionado)| (450 kWh/mes)  | (Fraude LOPAM| (Fin de trampa| (+40.17)   | FRAUDE      |
 | 9. Agua Potable y Saneamiento (GAD)    | 450,000 kWh    | 36,900 USD   | 36,900 USD    | +0.0%      | PRIORITARIO |
 |    (Bombeo cantonal y cloración MT)    | (450 MWh/mes)  | (8.2 ¢/kWh)  | (8.2 ¢ hidro) | (Valle A)  | CERO MORA   |
 | 10. Junta Riego Campesino Comunitario  | 25,000 kWh     | 1,950 USD    | 2,050 USD     | +5.1%      | SOBERANÍA   |
@@ -913,20 +913,20 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 +----------------------------------------+----------------+--------------+---------------+------------+-------------+
 ```
 
-*(Nota Caso 1: `19.26 USD` de energía a `0.107 USD/kWh` menos `0.91 USD/mes` de ahorro real en comercialización AMI `-0.51` en régimen y eliminación de comisión bancaria externa `-0.40` vía BCE `SCI/SPI` = `18.35 USD` netos comparables).*
+*(Nota Caso 1: `18.36 USD` de energía a `0.102 USD/kWh` menos `0.91 USD/mes` de ahorro real en comercialización AMI `-0.51` en régimen y eliminación de comisión bancaria externa `-0.40` vía BCE `SCI/SPI` = `17.45 USD` netos comparables).*
 
 #### Análisis Detallado de los Estudios de Caso:
 
 1. **Caso 1: Hogar Familiar Típico (180 kWh/mes):**
-   - *Comportamiento:* Permanece bajo el techo de 200 kWh/mes base (250 kWh con inducción). Se liquida al piso auditado (`0.107 USD/kWh` = `19.26 USD/mes`, incluyendo reposición + pérdidas en cascada + retorno real `5.0%` sobre activos eficientes, `0.0%` combustible). Con Comercialización Optimizada AMI (`-0.51 USD/mes` en régimen; `-0.26` a `-0.36` en transición) y Débito Automático Directo BCE `SCI/SPI` (`-0.40 USD/mes` comisión de corresponsal bancario), ahorra hasta `0.91 USD/mes` reales (equivalente comparable `~18.35 USD/mes`).
+   - *Comportamiento:* Permanece bajo el techo de 200 kWh/mes base (250 kWh con inducción). Se liquida al piso `1C-Híbrida` (`0.102 USD/kWh` = `18.36 USD/mes`, incluyendo reposición + pérdidas en cascada + `5.0%` hidro/renovables y `3.0%` base redes, `0.0%` combustible). Con Comercialización Optimizada AMI (`-0.51 USD/mes` en régimen; `-0.26` a `-0.36` en transición) y Débito Automático Directo BCE `SCI/SPI` (`-0.40 USD/mes` comisión de corresponsal bancario), ahorra hasta `0.91 USD/mes` reales (equivalente comparable `~17.45 USD/mes`).
 
 2. **Caso 2: Hogar con Movilidad Eléctrica o Confort Intensivo (420 kWh/mes):**
    - *Física del Consumo:* 180 kWh base del hogar + 240 kWh por 4 recargas completas de un vehículo eléctrico con batería de 60 kWh.
-   - *Liquidación sin Modulación:* Los primeros 250 kWh (con inducción) pagan `0.107 USD/kWh` (`26.75 USD`) y los 170 kWh excedentes pagan tarifa real plena a `0.185 USD/kWh` (`31.45 USD`), totalizando **`58.20 USD/mes`**. El usuario asume el costo real de su movilidad.
-   - *Efecto Eficiente con TOU (con medidor AMI):* Si programa el cargador para operar de madrugada en Horas Valle (23:00 a 06:00 a `0.065 USD/kWh`, costo marginal de red ociosa), el excedente vehicular cuesta solo `11.05 USD`, logrando una planilla final de **`37.80 USD/mes`**, ahorrando `6.30 USD` frente a la tarifa histórica mientras ayuda a estabilizar la red nacional.
+   - *Liquidación sin Modulación:* Los primeros 250 kWh (con inducción) pagan `0.102 USD/kWh` (`25.50 USD`) y los 170 kWh excedentes pagan tarifa real plena a `0.185 USD/kWh` (`31.45 USD`), totalizando **`56.95 USD/mes`**. El usuario asume el costo real de su movilidad.
+   - *Efecto Eficiente con TOU (con medidor AMI):* Si programa el cargador para operar de madrugada en Horas Valle (23:00 a 06:00 a `0.065 USD/kWh`, costo marginal de red ociosa), el excedente vehicular cuesta solo `11.05 USD`, logrando una planilla final de **`36.55 USD/mes`**, ahorrando `7.55 USD` frente a la tarifa histórica mientras ayuda a estabilizar la red nacional.
 
 3. **Caso 3: Panadería Artesanal Popular (750 kWh/mes):**
-   - *Comportamiento:* Amparada bajo el Bloque de Soberanía Alimentaria Nivel 2 (hasta 800 kWh/mes) para cubrir amasadoras industriales de 4 HP y cuartos de fermentación al piso auditado (`80.25 USD/mes`, con ahorro adicional de `0.91 USD/mes` al activar AMI + débito directo BCE `SCI/SPI`, sin subsidiar el kWh), blindando el pan popular.
+   - *Comportamiento:* Amparada bajo el Bloque de Soberanía Alimentaria Nivel 2 (hasta 800 kWh/mes) para cubrir amasadoras industriales de 4 HP y cuartos de fermentación al piso auditado (`76.50 USD/mes`, con ahorro adicional de `0.91 USD/mes` al activar AMI + débito directo BCE `SCI/SPI`, sin subsidiar el kWh), blindando el pan popular.
 
 4. **Caso 4: Gran Molino de Trigo y Harina Nacional (1.5 GWh/mes con Cruce SRI-SENAE):**
    - *Mecanismo:* La empresa destina el 70% a abastecer panaderías locales y exporta el 30% a mercados andinos.
@@ -942,11 +942,11 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
    - *Impacto Fiscal:* El Fisco recupera más de **43.2 M USD anuales** de una sola operación minera transnacional, incentivándola a construir sus propios parques solares y sistemas de baterías BESS en sitio.
 
 7. **Caso 7: Adulto Mayor Vulnerable (48 kWh/mes):**
-   - *Comportamiento:* Mantiene su 50% de descuento vital íntegro en su único medidor residencial registrado ante el Registro Civil, pagando 2.28 USD/mes.
+   - *Comportamiento:* Mantiene su 50% de descuento vital íntegro en su único medidor residencial registrado ante el Registro Civil, pagando `2.45 USD/mes` (`48 × 0.051 USD/kWh`; `+7.4%` frente a `2.28 USD`).
 
 8. **Caso 8: Residencia de Alto Consumo con Uso Indebido de 3era Edad (450 kWh/mes):**
    - *Comportamiento:* Residencia de alto estrato con sauna, piscina y climatización.
-   - *Liquidación:* 0-50 kWh a descuento vital (2.38 USD); 51-250 kWh a tarifa ordinaria (19.00 USD); 251-450 kWh a costo real pleno (37.00 USD). Factura final: 58.38 USD/mes (+173.1% de incremento), eliminando el abuso histórico de la Ley del Anciano.
+   - *Liquidación:* 0–100 kWh a descuento vital LOPAM (`5.10 USD`); 101–200 kWh a tarifa ordinaria (`10.20 USD`); 201–450 kWh (250 kWh) a costo real pleno (`46.25 USD`). Factura final: `61.55 USD/mes` (`+188.0%` frente a `21.38 USD`), eliminando el abuso histórico de la Ley del Anciano.
 
 9. **Caso 9: Planta Cantonal de Agua Potable y Saneamiento Municipal (450 MWh/mes):**
    - *Comportamiento:* Sistema de captación y bombeo electromecánico de agua potable cantonal.
@@ -978,7 +978,7 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 3. **Erradicación de Subsidios Cruzados y Justicia Productiva:** Se prohíben las sobretasas artificiales a la industria; cada segmento responde a su costo real de servicio (*Cost-of-Service*), demostrándose que los bloques protegidos se autofinancian con la hidroelectricidad amortizada del Estado sin gravar al sector productivo.
 4. **Descarbonización Insular Acelerada en Galápagos (`v5.4 Salida 1`):** En la `LOSPEE` (`Art. 5.3`, Transitoria Octava y Reformatoria Séptima `LOREG`) permanece el núcleo eléctrico (`WTI + flete`, ref. `0.380 USD/kWh`, bloques `200/250` y `500 kWh`, `BESS Grid-Forming` + Solar Comunitario en `ELECGALÁPAGOS` y FV `IEEE 1547` con `CFN/FOGAPE` `8.5%–9.5%`, Payback Crudo `~5.5a` / Acelerado `~3.0–3.5a`), mientras `CUTE-EPR`, bioseguridad `ABG/PNG`, Visa `Art. 42 LOREG`, criterios `PARMA` y `CTTEI` pasan a normativa secundaria coordinada ([`Transitoria_Especial_Galapagos.md`](./Transitoria_Especial_Galapagos.md)).
 5. **Modernización Tecnológica Universal y No Gratuita:** El esquema de medidores inteligentes voluntarios (`<= 200 kWh`), amortizados en recambios y con depósito 100% costo reembolsable en nuevos suministros (~1.80 USD/mes) asegura la universalización de la medición formal, erradica tomas clandestinas y permite tarifas horarias sin desfinanciar a las empresas distribuidoras.
-6. **Retorno Regulado Moderado y Solución Estructural Continua:** El retorno real regulado (`5.0%` hidro/renovables/redes, `4.0%` activos térmicos públicos, `0.0%` combustible *pass-through*, eficiencia `50/50` hasta `8.0%`) y el rubro de resiliencia de hasta `0.01 USD/kWh` canalizado al FERRE generan liquidez continua (`190–280 M USD/año` FERRE) para mantenimiento y baterías BESS, acabando definitivamente con los apagones.
+6. **Retorno `1C-Híbrida` y Solución Estructural Continua:** El retorno regulado (`5.0%` hidro/renovables, `4.0%` térmicos públicos, `3.0%` base redes `SNT/VAD`, `0.0%` comb., `50/50` hasta `8.0%`, `70%` CAPEX / `30%` Colchón Intocable M1 `600–750 M USD`) y el rubro de resiliencia de hasta `0.01 USD/kWh` al FERRE generan liquidez continua (`190–280 M USD/año` FERRE) para mantenimiento y baterías BESS.
 
 ---
 
@@ -990,7 +990,7 @@ En observancia estricta del **Mandamiento 1 (No Complacencia)** y **Mandamiento 
 
 El plan es técnica y financieramente suficiente para erradicar los subsidios al 100% debido a cinco pilares de física y contabilidad inalterables:
 1. **Suficiencia Física Demostrada:** La demanda de los sectores protegidos (879.5 GWh/mes) está 100% respaldada por la oferta hidroeléctrica de bajo costo incluso en el peor mes histórico de estiaje (1,150 GWh/mes = 130.8% de cobertura). El Estado no requiere quemar un solo galón de combustible para suministrar energía a hogares vulnerables, red alimentaria, agua potable, riego campesino, escuelas y hospitales.
-2. **Autosuficiencia Financiera sin Subsidios Cruzados ni Márgenes Fantasma:** Con un piso tarifario eficiente de **`0.1070 USD/kWh`** (`0.1110 USD/kWh` con respaldo pico BESS; Comercialización fija `1.414 → 1.00–1.15 → ~0.90 USD/mes` y SAPG aparte), el bloque protegido residencial cubre el `100%` de su costo eficiente (reposición, SNT empírico `0.0101`, pérdidas en cascada, auxiliares, VAD `0.0535` con incobrables `<= 1.5%` y **`5.0%` real** sobre activos; **`0.0%`** sobre combustible *pass-through*).
+2. **Autosuficiencia Financiera sin Subsidios Cruzados ni Márgenes Fantasma:** Con un piso `1C-Híbrida` de **`0.1019 ≈ 0.102 USD/kWh`** (`0.1059 ≈ 0.106` con respaldo pico BESS; Comercialización fija `1.414 → 1.00–1.15 → ~0.90 USD/mes` y SAPG aparte), el bloque protegido residencial cubre el `100%` de su costo eficiente (SNT `0.0119`, VAD `0.0600` sobre RAB neto `80%`, incobrables `<= 1.5%`, **`5.0%`** hidro/renovables y **`3.0%`** base redes; **`0.0%`** combustible *pass-through*) y elimina la Tarifa Dignidad `0.04`.
 3. **Corte Total a la Transferencia Gratuita de Combustibles:** Petroecuador deja de entregar diésel, fuel oil y gas a precios deprimidos. Las generadoras térmicas pagan paridad internacional WTI, trasladando su costo al Factor de Contingencia (FCC) pagado por los consumidores no protegidos.
 4. **Captura Asimétrica de Energía y Peajes (Regla del 70/30):** Al reconocer el 70% de la energía solar inyectada por industrias y retener el 30% para pérdidas técnicas, peaje del SNT y margen para el FERRE, el Estado convierte la autogeneración privada en un activo neto de liquidez y energía limpia para la red pública.
 5. **Régimen Coercitivo Contra la Deuda Pública:** Se erradica la acumulación de deudas incobrables de municipios y ministerios mediante el esquema de 4 vías (retención de tasas de aseo en planilla, corte remoto a oficinas burocráticas y débito automático en MEF/BCE con destitución).

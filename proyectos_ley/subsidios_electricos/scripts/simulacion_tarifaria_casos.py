@@ -25,27 +25,27 @@ def simular_casos():
             "kwh_mes": 180,
             "desc": "Consumo familiar básico (refrigerador, luces LED, TV, lavadora)",
             "factura_antes": 180 * 0.095,
-            "factura_despues": 180 * 0.107,
+            "factura_despues": 180 * 0.102,
             "ahorro_ami_sci_spi": 0.91,  # 0.51 USD AMI (régimen) + 0.40 USD comisión bancaria externa
-            "notas": "+12.6% (+2.16 USD/mes por reposición+pérdidas+5% real activos). Con AMI (-0.51 USD) y débito directo BCE SCI/SPI (-0.40 USD comisión banco) queda en ~18.35 USD netos comparables."
+            "notas": "+7.4% (+1.26 USD/mes por reposición+pérdidas+5%/3% real activos). Con AMI (-0.51 USD) y débito directo BCE SCI/SPI (-0.40 USD comisión banco) queda en ~17.45 USD netos comparables."
         },
         {
             "id": "2. Hogar Confort / Auto Eléctrico (VE)",
             "kwh_mes": 420,
             "desc": "180 kWh base hogar + 240 kWh (4 recargas VE o split continuo)",
             "factura_antes": 420 * 0.105,
-            "factura_despues": (250 * 0.107) + (170 * 0.185), # Sin TOU (con inducción 250 kWh)
-            "factura_despues_tou": (250 * 0.107) + (170 * 0.065), # Carga en horas valle 23:00-06:00 con AMI
-            "notas": "+32.0% sin modulación ($58.20). Si recarga en horas valle (madrugada con AMI), cae a $37.80 (-14.3%)."
+            "factura_despues": (250 * 0.102) + (170 * 0.185), # Sin TOU (con inducción 250 kWh)
+            "factura_despues_tou": (250 * 0.102) + (170 * 0.065), # Carga en horas valle 23:00-06:00 con AMI
+            "notas": "+29.1% sin modulación (56.95 USD). Si recarga en horas valle (madrugada con AMI), cae a 36.55 USD (-17.1%)."
         },
         {
             "id": "3. Panadería Artesanal con Amasadora",
             "kwh_mes": 750,
             "desc": "Amasadora espiral 4 HP + batidora + frío continuo (Soberanía Alimentaria)",
             "factura_antes": 750 * 0.100,
-            "factura_despues": 750 * 0.107,
+            "factura_despues": 750 * 0.102,
             "ahorro_ami_sci_spi": 0.91,
-            "notas": "Protegida bajo el umbral de 800 kWh a tarifa base auditada (80.25 USD/mes; ahorro adicional -0.91 USD/mes con AMI + débito directo BCE SCI/SPI, sin descuento sobre el kWh)."
+            "notas": "Protegida bajo el umbral de 800 kWh a tarifa base auditada (76.50 USD/mes; ahorro adicional -0.91 USD/mes con AMI + débito directo BCE SCI/SPI, sin descuento sobre el kWh)."
         },
         {
             "id": "4. Molino Harina/Trigo (Consumo Local)",
@@ -75,18 +75,18 @@ def simular_casos():
         {
             "id": "7. Adulto Mayor Vulnerable (1 medidor)",
             "kwh_mes": 48,
-            "desc": "Hogar único, consumo esencial bajo 50 kWh",
+            "desc": "Hogar único, consumo esencial bajo 100 kWh",
             "factura_antes": 48 * 0.0475,
-            "factura_despues": 48 * 0.0535,
-            "notas": "50% de subsidio vital intacto hasta 50 kWh sobre tarifa auditada ($2.57 USD/mes)."
+            "factura_despues": 48 * 0.051,
+            "notas": "50% de subsidio vital intacto hasta 100 kWh sobre piso 1C-Híbrida (2.45 USD/mes)."
         },
         {
             "id": "8. Mansión con Fraude de Tercera Edad",
             "kwh_mes": 450,
             "desc": "Residencia de lujo con piscina y sauna registrada a nombre de anciano",
             "factura_antes": 450 * 0.0475, # 50% de descuento fraudulento irrestricto previo
-            "factura_despues": (50 * 0.0535) + (200 * 0.107) + (200 * 0.185),
-            "notas": "+185.7% de incremento (de $21.38 a $61.08 USD). Erradica la evasión de estratos pudientes."
+            "factura_despues": (100 * 0.051) + (100 * 0.102) + (250 * 0.185),
+            "notas": "+188.0% de incremento (de 21.38 a 61.55 USD; 100 kWh LOPAM + 100 kWh base + 250 kWh excedente). Erradica la evasión."
         },
         {
             "id": "9. Agua Potable y Saneamiento (GAD)",

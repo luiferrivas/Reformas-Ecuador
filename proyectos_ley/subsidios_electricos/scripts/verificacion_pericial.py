@@ -101,7 +101,7 @@ def test_deposito_garantia_medidor():
     costo_compra_max = 65.0
     
     # En v4.0 el depósito equivale al 100% del costo de adquisición (reembolsable);
-    # el 10% operativo se reconoce en el VAD y los recambios por conveniencia se amortizan con ahorro de lectura (0.51 USD/mes).
+    # el retorno real regulado sobre activos (1C-Híbrida) se reconoce en el VAD y los recambios por conveniencia se amortizan con ahorro de lectura (0.51 USD/mes).
     deposito_min = costo_compra_min
     deposito_max = costo_compra_max
     
@@ -226,40 +226,48 @@ def test_transitoria_galapagos():
     print(">>> TEST 6: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
 def test_piso_tarifario_auditado_y_aluminio4():
-    print("\n=== TEST 7: PISO TARIFARIO EFICIENTE (BT 0.107 / MT 0.082), CRF 5%/4% Y ALUMINIO #4 AWG ===")
+    print("\n=== TEST 7: PISO TARIFARIO 1C-HIBRIDA (BT 0.102 / MT 0.082), CRF 3%/4%/5%/8% Y ALUMINIO #4 AWG ===")
     factor_perd_total = 1.0 / ((1.0 - 0.025) * (1.0 - 0.085)) # 1.1209
     factor_perd_mt = 1.0 / ((1.0 - 0.025) * (1.0 - 0.035))    # 1.0628
-    # BT Empresa Modelo Eficiente (Opción 2B anclada a INF-DTRET-2025-087; incluye retorno 5.0% real e incobrables <=1.5%)
-    gen_bt = 0.0365 * factor_perd_total # 0.0409
-    trans_bt = 0.0101                   # 270.6 M USD / 26,867 GWh (ARCONEL 2026)
+    # BT Opción 1C-Híbrida (5.0% hidro/renovables, 4.0% térmicos, 3.0% base redes SNT/VAD; RAB neto 80%; incobrables <=1.5%)
+    gen_bt = 0.0245 * factor_perd_total # 0.0275 (E1 VNR 1,000 USD/kW, 30a, FC 55%, AOM 0.0110)
+    trans_bt = 0.0119                   # SNT 309.6 M USD/a (VNR 3,945.4 M, 30a, CRF 3%=5.10%) x 1.035
     aux_sni = 0.0025
-    vad_bt_ef = 0.0535
+    vad_bt_ef = 0.0600                  # VAD sin comerc., -115 M grasa CNEL, RAB neto 80%, CRF 3%=5.74%
     piso_bt = gen_bt + trans_bt + aux_sni + vad_bt_ef
     piso_con_bess = piso_bt + 0.0040
 
-    # MT homogeneizado (corrige arrastre 0.025 -> 0.0365 con reposición + 5.0% real)
-    gen_mt = 0.0365 * factor_perd_mt    # 0.0388
-    trans_mt = 0.0096
-    vad_mt_ef = 0.0310
-    piso_mt = gen_mt + trans_mt + aux_sni + vad_mt_ef
+    # MT Opción 1C-Híbrida (costo real 0.0729; por piso legal vigente ARCONEL-029/25 rige 0.0820)
+    gen_mt = 0.0245 * factor_perd_mt    # 0.0260
+    trans_mt = 0.0113                   # x 0.980
+    vad_mt_ef = 0.0331
+    costo_real_mt = gen_mt + trans_mt + aux_sni + vad_mt_ef
+    piso_legal_mt = max(0.0820, costo_real_mt)
+    excedente_colchon_mt = piso_legal_mt - costo_real_mt
 
-    # Anualidades CRF (vida útil 25 años) sobre activos físicos eficientes
+    # Anualidades CRF sobre activos físicos eficientes (vida útil 25a y 30a)
     def crf(r, n=25):
         return 1.0 / n if r == 0 else r / (1.0 - (1.0 + r) ** (-n))
-    crf_0, crf_142, crf_4, crf_5, crf_8 = crf(0.0), crf(0.0142), crf(0.04), crf(0.05), crf(0.08)
+    crf_0, crf_142 = crf(0.0), crf(0.0142)
+    crf_3_25, crf_3_30 = crf(0.03, 25), crf(0.03, 30)
+    crf_4, crf_5, crf_8 = crf(0.04, 25), crf(0.05, 25), crf(0.08, 25)
 
     r_cu8 = 2.06
     r_al4 = 1.34
     reduccion_al4_vs_cu8 = (1.0 - (r_al4 / r_cu8)) * 100
 
-    print(f"Piso BT Eficiente (5% real activos, 0% combustible): ${piso_bt:.4f} USD/kWh (con BESS pico: ${piso_con_bess:.4f})")
-    print(f"Piso MT Homogeneizado (0.0365 barra + 5% real):      ${piso_mt:.4f} USD/kWh (ref. 0.082)")
-    print(f"CRF 25a: 0%={crf_0*100:.2f}% | 1.42%={crf_142*100:.2f}% | 4%={crf_4*100:.2f}% | 5%={crf_5*100:.2f}% | 8%={crf_8*100:.2f}%")
+    print(f"Piso BT 1C-Híbrida (5%/4%/3%->8%, 0% comb.):        ${piso_bt:.4f} USD/kWh (con BESS pico: ${piso_con_bess:.4f})")
+    print(f"Costo real MT 1C-Híbrida:                            ${costo_real_mt:.4f} | Piso legal MT: ${piso_legal_mt:.4f} (+${excedente_colchon_mt:.4f} Colchón)")
+    print(f"CRF 25a: 0%={crf_0*100:.2f}% | 1.42%={crf_142*100:.2f}% | 3%={crf_3_25*100:.2f}% | 4%={crf_4*100:.2f}% | 5%={crf_5*100:.2f}% | 8%={crf_8*100:.2f}% | 3%(30a)={crf_3_30*100:.2f}%")
     print(f"Aluminio #4 AWG (1.34 ohm/km) vs Cobre #8 (2.06):    -{reduccion_al4_vs_cu8:.1f}% resistencia")
 
-    assert abs(piso_bt - 0.1070) < 0.0005
-    assert abs(piso_con_bess - 0.1110) < 0.0005
-    assert abs(piso_mt - 0.0819) < 0.0005
+    assert abs(piso_bt - 0.1019) < 0.0005
+    assert abs(piso_con_bess - 0.1059) < 0.0005
+    assert abs(costo_real_mt - 0.0729) < 0.0005
+    assert abs(piso_legal_mt - 0.0820) < 0.0001
+    assert abs(excedente_colchon_mt - 0.0091) < 0.0005
+    assert abs(crf_3_25 - 0.0574) < 0.0005
+    assert abs(crf_3_30 - 0.0510) < 0.0005
     assert abs(crf_4 - 0.0640) < 0.0005
     assert abs(crf_5 - 0.0710) < 0.0005
     assert abs(crf_8 - 0.0937) < 0.0005
