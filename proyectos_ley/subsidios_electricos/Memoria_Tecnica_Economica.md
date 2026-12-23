@@ -99,7 +99,7 @@ Esta propuesta legislativa resuelve estructuralmente estos tres problemas median
 
 - **Veredicto Técnico:**
   1. Para **tiendas de barrio, micromercados y fruterías**, el umbral de **500 kWh/mes es plenamente suficiente**, cubriendo entre el 110% y el 150% de sus requerimientos normales.
-  2. Para **panaderías artesanales con obrador electromecánico**, el umbral original de 500 kWh/mes resultaba **insuficiente**, cubriendo únicamente el 45% al 55% de su gasto eléctrico indispensable. Dejar el 50% de su energía a tarifa comercial plena (~18 ¢USD/kWh) generaría un sobrecosto mensual de 50 a 80 USD por panadería, forzando un aumento inmediato en el precio del "pan popular de batalla" (de 15 a 20 centavos por unidad).
+  2. Para **panaderías artesanales con obrador electromecánico**, el umbral original de 500 kWh/mes resultaba **insuficiente**, cubriendo únicamente el 45% al 55% de su gasto eléctrico indispensable. Dejar el 50% de su energía a tarifa comercial plena (`0.190 USD/kWh` BT normal; `0.244` estiaje) generaría un sobrecosto mensual de 50 a 80 USD por panadería, forzando un aumento inmediato en el precio del "pan popular de batalla" (de 15 a 20 centavos por unidad).
 
 - **Estructuración en Dos Niveles de Soberanía Alimentaria:**
   En virtud de esta evidencia técnica, la ley adopta una diferenciación categórica:
@@ -118,7 +118,7 @@ Esta propuesta legislativa resuelve estructuralmente estos tres problemas median
 | :--- | :--- | :--- |
 | **Tramo 1: 0 a 100 kWh/mes** *(Vital, ingresos <= 2.5 SBU)* | 50% de Descuento Marginal sobre Piso Auditado | **5.10 USD/mes** (`0.051 USD/kWh` usuario; el 50% restante lo compensa MIES/BCE día 5). |
 | **Tramo 2: 101 a 200/250 kWh/mes** *(Bloque Familiar)* | Tarifa Preferencial Residencial Ordinaria | **0.102 USD/kWh** (piso 1C-Híbrida: `5%` hidro/renov., `3%` base redes; `0%` combustible; FCC = 0.00 en mes normal). |
-| **Tramo 3: Más de 200/250 kWh/mes** *(Excedente)* | Tarifa a Costo Real Pleno BT (con transición 12m en 201–350 kWh) | **0.140 a 0.180 USD/kWh** en normal (+ TOU y FCC en estiaje; acceso a Valle nocturna AMI `~0.065`). |
+| **Tramo 3: Más de 200/250 kWh/mes** *(Excedente)* | Tarifa a Costo Real Pleno BT (con transición 12m en 201–350 kWh) | **0.190 USD/kWh** en normal / **0.244 USD/kWh** en estiaje (+ TOU y FCC; acceso a Valle nocturna AMI `~0.065`). |
 
 - **Mecánica Matemática de Liquidación:**
   Para un adulto mayor con un consumo real, la facturación mensual responde a:
@@ -140,7 +140,7 @@ El despacho eléctrico y la asignación contable-regulatoria en el marco de la p
                         ORDEN DE MÉRITO CONTINENTAL (Costo Nivelado Contable Real LCOE)
 Menor Costo                                                                              Mayor Costo
    │                                                                                         │
-   ├── [1. Hidroeléctrica Amortizada + Reposición] (Paute-Molino, Daule-Peripa, Agoyán, San Francisco, Mazar) ── 3.0 - 3.8 ¢/kWh
+   ├── [1. Hidroeléctrica Amortizada + Reposición] (Paute-Molino, Daule-Peripa, Agoyán, San Francisco, Mazar) ── 2.45 - 3.8 ¢/kWh (0.0245 barra 1C-Híbrida; hasta 3.8 con reposición mayor)
    │
    ├── [2. Renovables No Convencionales Continentales] (Solar PV, Eólica, Biomasa) ── 4.5 - 6.5 ¢/kWh
    │
@@ -154,19 +154,19 @@ Menor Costo                                                                     
 ```
 
 #### 3.1. Territorio Continental Ecuatoriano: Separación entre Hidroelectricidad Amortizada y Centrales en Amortización (Caso Coca Codo Sinclair)
-- **Centrales Amortizadas (`0.030 a 0.038 USD/kWh` con reposición de equipos):** Paute-Molino, Daule-Peripa (Marcel Laniado), Agoyán, San Francisco, Pucará y Mazar. Constituyen la base contable más económica para el bloque residencial vital (`200/250 kWh/mes`) y servicios esenciales.
+- **Centrales Amortizadas (`0.0245 a 0.038 USD/kWh`: `0.0245` barra bajo `1C-Híbrida` al `5.0%` real sobre `VNR 1,000 USD/kW` y `AOM 0.0110`; hasta `0.038` con reposición mayor/overhaul):** Paute-Molino, Daule-Peripa (Marcel Laniado), Agoyán, San Francisco, Pucará y Mazar. Constituyen la base contable más económica para el bloque residencial vital (`200/250 kWh/mes`) y servicios esenciales.
 - **Centrales No Amortizadas o de Alto Riesgo Geológico (`0.055 a 0.085 USD/kWh`):** **Coca Codo Sinclair** (deuda soberana vigente, >7,600 fisuras, sedimentos y riesgo de erosión regresiva del río Coca), Sopladora, Minas San Francisco y Delsitanisagua. Aunque en despacho físico se turbinan antes que el diésel (costo marginal de agua ~0), **contablemente NO pueden registrarse a 0.025 USD/kWh**: su amortización acelerada y reserva de reemplazo se asignan al costo ponderado real del sistema.
 
 | Estrato (Orden de Mérito Real) | Potencia Instalada | Costo Contable (LCOE) | Oferta Mes Normal | Oferta Peor Estiaje |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Hidroeléctrica Amortizada** (Paute-Molino, Daule-Peripa, Agoyán, San Francisco, Pucará, Mazar) | ~1,924 MW | 0.030–0.038 USD/kWh | ~800 a 900 GWh/mes | ~480 a 550 GWh/mes |
+| **1. Hidroeléctrica Amortizada** (Paute-Molino, Daule-Peripa, Agoyán, San Francisco, Pucará, Mazar) | ~1,924 MW | 0.0245–0.038 USD/kWh | ~800 a 900 GWh/mes | ~480 a 550 GWh/mes |
 | **2. Renovables No Convencionales** (Eólica, Solar, Biomasa actuales) | ~250 MW | 0.045–0.065 USD/kWh | ~80 a 100 GWh/mes | ~70 a 90 GWh/mes |
 | **3. Hidroeléctrica No Amortizada / Riesgo** (Coca Codo Sinclair, Sopladora, Minas SF, Delsitanisagua + menores) | ~2,950 MW | 0.055–0.085 USD/kWh | ~1,050 a 1,150 GWh/mes | ~600 a 650 GWh/mes |
 | **TOTAL HIDRO + RENOVABLE** | **~5,124 MW** | — | **~1,950–2,150 GWh/mes** | **~1,150–1,290 GWh/mes** |
 
 - **Realismo de Orden de Mérito (Nadie Tiene Tarifa Plana Congelada en Sequía Extrema):**
   - En **meses hidrológicos normales**, la hidroelectricidad amortizada (`800–900 GWh/mes`) cubre el 100% del bloque residencial (`600 GWh/mes`) y prácticamente toda la demanda `P1` (`841.5 GWh/mes`, ya sin Agua Potable en `P2-2`) al piso auditado de **`0.102 USD/kWh`**.
-  - En el **peor mes de estiaje histórico**, la hidroeléctrica amortizada pura cae a **`480–550 GWh/mes`**, por lo que los `~290–360 GWh/mes` faltantes de `P1` se completan siguiendo el orden de mérito real con **Estrato 2 (renovables)** y **Estrato 3 (Sopladora / Coca Codo Sinclair a `~0.060–0.075 USD/kWh`)**, elevando temporalmente el costo ponderado del bloque residencial en **~1.0 a 1.5 ¢/kWh** (hacia **`~0.118–0.122 USD/kWh`**) hasta que retornan las lluvias, mientras el resto del país (`~1,758 GWh/mes`) absorbe `P2/P3`, gas, búnker, diésel e importaciones.
+  - En el **peor mes de estiaje histórico**, la hidroeléctrica amortizada pura cae a **`480–550 GWh/mes`**, por lo que los `~290–360 GWh/mes` faltantes de `P1` se completan siguiendo el orden de mérito real con **Estrato 2 (renovables)** y **Estrato 3 (Sopladora / Coca Codo Sinclair a `~0.060–0.075 USD/kWh`)**, elevando temporalmente el costo ponderado del bloque residencial en **~1.2 a 2.0 ¢/kWh** sobre el piso `0.102` (hacia **`~0.114–0.122 USD/kWh`**) hasta que retornan las lluvias, mientras el resto del país (`~1,758 GWh/mes`) absorbe `P2/P3`, gas, búnker, diésel e importaciones.
 
 #### 3.2. Régimen Especial de la Provincia de Galápagos: Constitucionalidad, Principio Contaminador-Pagador y Descarbonización por Fuerzas de Mercado
 
@@ -278,36 +278,36 @@ Uno de los errores más comunes en la política energética ecuatoriana es confu
 
 #### 4.1. Estructura de Tarifa a Costo Real Pleno ($T_{\text{real}}$)
 
-Para todos los consumidores no amparados por los bloques preferentes (comercio de media y gran escala, industrias, bancos, telecomunicaciones, minería, sector público, grandes consumidores) y para los consumos residenciales y alimentarios en la porción que exceda los 250 kWh y 500/800 kWh respectivamente, se aplicará la **Tarifa a Costo Real Pleno ($T_{\text{real}}$)**:
+Para todos los consumidores no amparados por los bloques preferentes (comercio de media y gran escala, industrias, bancos, telecomunicaciones, minería, sector público, grandes consumidores) y para los consumos residenciales y alimentarios en la porción que exceda los 200 kWh/mes base (250 kWh/mes con inducción acreditada) y 500/800 kWh respectivamente, se aplicará la **Tarifa a Costo Real Pleno ($T_{\text{real}}$)** estrictamente monotónica por tensión (`AV2 0.122 < AV1 0.132 < MT 0.157 < BT 0.190 USD/kWh` normal; `0.171–0.244` estiaje):
 
-$$T_{\text{real}} = C_{\text{gen,real}} + C_{\text{trans}} + C_{\text{dist}} + C_{\text{com}} + C_{\text{pérdidas}} + C_{\text{SAPG}}$$
+$$T_{\text{real}} = (C_{\text{gen,real}} \times f_{\text{pérd}}) + C_{\text{trans}} + C_{\text{aux}} + C_{\text{dist}} + C_{\text{FERRE}}$$
 
 Donde:
-- $C_{\text{gen,real}}$: Costo medio ponderado real o costo marginal de generación eficiente del sistema, sin subsidio estatal de combustibles ni subvenciones al capital.
-- $C_{\text{trans}}$: Peaje de transmisión del Sistema Nacional de Transmisión (SNT), auditado por ARCONEL.
-- $C_{\text{dist}}$: Valor agregado de distribución (VAD) eficiente según nivel de tensión.
-- $C_{\text{com}}$: Costo de medición, lectura, facturación y recaudación.
-- $C_{\text{pérdidas}}$: Reconocimiento exclusivo de pérdidas técnicas eficientes (máximo 8-9%, castigando la ineficiencia empresarial).
-- $C_{\text{SAPG}}$: Servicio de Alumbrado Público General proporcional.
+- $C_{\text{gen,real}}$: Costo medio ponderado real o costo marginal de generación eficiente del sistema (`0.0%` margen sobre combustibles *pass-through*, sin subsidio estatal).
+- $f_{\text{pérd}}$: Factor de pérdidas técnicas eficientes reconocidas por tensión (`AV2 1.0256 | AV1 1.0413 | MT 1.0628 | BT 1.1209`, tope distribución `8.5%`).
+- $C_{\text{trans}}$: Peaje de transmisión del Sistema Nacional de Transmisión (`SNT`, `CRF 3%`).
+- $C_{\text{aux}}$: Servicios auxiliares (`CENACE/ARCONEL` y reserva rodante, `0.0025 USD/kWh`).
+- $C_{\text{dist}}$: Valor Agregado de Distribución (`VAD`) eficiente según nivel de tensión (`RAB neto 80%`, `CRF 3%`, incobrables `<= 1.5%`).
+- $C_{\text{FERRE}}$: Componente de expansión y confiabilidad `FERRE` (`<= 0.0100 USD/kWh`).
+- *Cargos fijos desacoplados del kWh (`Art. 60`):* **Comercialización** (cargo fijo mensual `1.414 → 1.00–1.15 → ~0.90 USD/mes`) y **SAPG** (cuota fija territorial GIS; `0.00 USD/mes` en rural sin postes) se facturan por separado.
 
 **Resultado Económico:** Se eliminan las transferencias ciegas del Estado que antes subvencionaban a empresas altamente rentables o a viviendas de alto consumo, liberando cientos de millones de dólares anuales en el Presupuesto General del Estado y recapitalizando el flujo de caja del sector eléctrico.
 
 #### 4.2. El Piso Tarifario Mínimo Legal: Blindaje Financiero de las Empresas Distribuidoras
 
 - **Riesgo Financiero Identificado:**
-  Si la tarifa preferente se calculara exclusivamente deduciendo el costo marginal o nivelado de la hidroelectricidad amortizada (1.5 a 3.0 ¢USD/kWh) más peajes de transmisión y distribución eficiente, la tarifa resultante en baja tensión podría situarse matemáticamente en torno a los 7.0 – 8.0 ¢USD/kWh.
-  Si bien esto parecería atractivo para el consumidor, una caída por debajo de las tarifas reguladas actuales (que promedian ~9.2 ¢USD/kWh residencial) provocaría un **descalce financiero y desfinanciamiento inmediato de las 20 empresas distribuidoras del país** (CNEL EP, EEQ, Centrosur, etc.), imposibilitando el pago de nóminas operativas, mantenimiento de cuadrillas, reposición de transformadores y luminarias.
+  En Baja Tensión, el costo real eficiente `1C-Híbrida` desacoplado de Comercialización fija y `SAPG` es **`0.1019 ≈ 0.102 USD/kWh`** (`ARCONEL-029/25`). En Media Tensión, el costo real eficiente `1C-Híbrida` (`0.0729 USD/kWh`) cae por debajo del pliego base ordinario vigente (`0.0820 USD/kWh`), por lo que reducir la tarifa MT o mantener la **Tarifa de la Dignidad (`0.04 USD/kWh`)** provocaría un descalce financiero inmediato en las distribuidoras.
 
-- **Fórmula con Piso Tarifario Legal:**
-  La ley establece con claridad meridiana que la tarifa preferente final ($T_{\text{preferente}}$) tendrá como **límite inferior irreductible** el pliego tarifario regulado actual a la fecha de promulgación:
+- **Fórmula con Piso Tarifario Legal (Desacoplada de Comercialización y SAPG):**
+  La ley establece como límite inferior irreductible el pliego base ordinario `ARCONEL-029/25` (`0.102 BT / 0.082 MT`, excluyendo recargos temporales de emergencia como `ARCONEL-009/26` y eliminando la Tarifa de la Dignidad `0.04 USD/kWh` del pliego):
 
-  $$T_{\text{preferente}} = \max\left(T_{\text{actual, regulada}}, \; C_{\text{gen,barato}} + C_{\text{trans}} + C_{\text{dist}} + C_{\text{com}} + C_{\text{SAPG}}\right)$$
+$$T_{\text{preferente}} = \max\left(T_{\text{piso, ARCONEL-029/25}}, \; (C_{\text{gen,E1}} \times f_{\text{pérd}}) + C_{\text{trans}} + C_{\text{aux}} + C_{\text{dist,VAD}}\right)$$
 
 - **Beneficio Sistémico:**
-  1. **Para la ciudadanía:** Las familias y panaderías mantienen su tarifa base habitual sin aumentos en condiciones hidrológicas ordinarias.
-  2. **Para las distribuidoras:** Se preserva el 100% de su flujo de caja y recaudación histórica, garantizando su solvencia.
-  3. **En sequías:** Si el costo de abastecimiento sube por sustitución térmica, la tarifa se ajusta temporalmente con el Factor de Contingencia Climática ($FCC$) hasta pagar el déficit.
-  4. **En abundancia hídrica:** Al cobrarse costo real a la industria y grandes consumidores, los excedentes recaudados fluyen directamente a nutrir el Fondo Especial de Reinversión y Resiliencia Eléctrica (FERRE).
+  1. **Para la ciudadanía:** En un hogar promedio (`150 kWh/mes`), el ajuste a `0.102 USD/kWh` frente a `13.95 USD` real 2026 es `+1.35 USD/mes` (`+0.44 USD/mes` neto con AMI en régimen `-0.51` y débito BCE `SCI/SPI` `-0.40`). La pobreza extrema (Quintil 1) se protege vía transferencia focalizada del **MIES** con débito BCE día 5.
+  2. **Para las distribuidoras:** Preserva el 100% de su flujo eficiente y el excedente del piso MT (`+0.0091 USD/kWh` sobre `0.0729`) nutre el **Colchón Intocable M1 (`600–750 M USD`)**.
+  3. **En sequías:** Si el costo de abastecimiento sube por sustitución térmica, la tarifa se ajusta temporalmente con el Factor de Contingencia Climática (`FCC`) hasta pagar el déficit.
+  4. **En abundancia hídrica:** Los excedentes del Régimen General (`FERRE 0.01 USD/kWh`) financian baterías BESS y mantenimiento mayor.
 
 #### 4.3. Auditoría Forense del Subsidio Real Total: Combustibles de Petroecuador y Ahorro Fiscal Consolidado
 
@@ -437,7 +437,7 @@ Al eliminar el 100% de los subsidios eléctricos directos e indirectos, la econo
   La ley consagra la prohibición absoluta de subsidios cruzados intersectoriales. Cada categoría tarifaria se liquida estrictamente con base en los costos eficientes requeridos para su abastecimiento:
   - **Industria y Alta Tensión:** Pagan costos de generación real eficiente, peaje de transmisión troncal y una fracción mínima de distribución (ya que no utilizan la red de baja tensión de los barrios residenciales). No pagan ni un solo centavo de sobretasa para cubrir a los hogares ni a los comercios.
   - **Comercio y Media Tensión:** Pagan sus costos nivelados auditados correspondientes.
-  - **Bloque Residencial y Alimentario Protegido:** Se abastecen de la hidroelectricidad amortizada más barata del Estado (LCOE de 1.5 a 3.5 ¢USD/kWh).
+  - **Bloque Residencial y Alimentario Protegido:** Se abastecen de la hidroelectricidad amortizada más barata del Estado (costo eficiente en barra de 2.45 ¢USD/kWh bajo `1C-Híbrida`; rango 2.45–3.8 ¢ con reposición mayor).
 
 - **Demostración Matemática Auditada: Costo Real Completo en Medidor Residencial (Opción 1C-Híbrida — Pliego Base `ARCONEL-029/25`):**
   Separando **Cargo Fijo de Comercialización** y **SAPG**, sobre **RAB neto `80%`** (excl. `20%` redes donadas/FERUM) y `-115 M USD` de grasa `CNEL`:
@@ -489,11 +489,11 @@ A fin de blindar la soberanía alimentaria nacional y evitar que el sinceramient
 |    Volumen: ~85.0 GWh/mes (1,020 GWh/año)   | Modulación horaria fuera pico.| arroz, pollo y huevos.  |
 | 2. Agroexportación Intensiva                | Tarifa a Costo Real Pleno     | Facturan en USD en      |
 |    (Camarón, banano, flores, cacao, pesca)  | (T_real + TOU +               | mercados mundiales.     |
-|    Volumen: ~180.0 GWh/mes (2,160 GWh/año)  | FCC en estiaje). 14 a 22 ¢/kWh| Tienen alta capacidad de|
+|    Volumen: ~180.0 GWh/mes (2,160 GWh/año)  | FCC en estiaje). 15.7–20.8 ¢ MT | Tienen alta capacidad de|
 |                                             |                               | pago y cobertura de red.|
 | 3. Gran Minería Metálica e Hidrocarburos    | Tarifa a Costo Real Pleno     | Actividades extractivas |
 |    (Mirador, Fruta del Norte, bombeo crudo) | (T_real + TOU +               | de gran escala. Cero    |
-|    Volumen: ~100.0 GWh/mes (1,200 GWh/año)  | FCC en estiaje). 13 a 20 ¢/kWh| subsidio del Estado.    |
+|    Volumen: ~100.0 GWh/mes (1,200 GWh/año)  | FCC en estiaje). 12.2–17.1 ¢ AV2| subsidio del Estado.    |
 +---------------------------------------------+-------------------------------+-------------------------+
 ```
 
@@ -552,8 +552,8 @@ En el marco de la simplificación regulatoria y la aplicación estricta de la *N
 
 $$Consumo_{\text{total}} = 180\text{ kWh (base hogar)} + 240\text{ kWh (4 cargas VE)} = 420\text{ kWh/mes}$$
 
-   - *Mecanismo Autoejecutable:* Al existir un **tope residencial inviolable de 250 kWh/mes**, los 170 kWh excedentes (o el total del volumen automotriz) caen **automática y matemáticamente en el tramo de exceso facturado al 100% de la tarifa a costo real pleno ($T_{\text{real}}$ + FCC)**.
-   - *Razón de Descarte de la Submedición Dedicada ("Vía 3"):* Imponer a cada dueño de un vehículo eléctrico la compra obligatoria de un submedidor homologado (\$66 a \$150 USD), trámites de doble contrato ante CNEL/EEQ e inspecciones domiciliarias es una traba burocrática inútil. El tope de 250 kWh diseñado por la propuesta original actúa como una barrera física natural: ningún vehículo eléctrico puede "tanquearse" con tarifa preferente porque su propia masa energética lo empuja de inmediato a la tarifa real.
+   - *Mecanismo Autoejecutable:* Al existir un **tope residencial inviolable de 200 kWh/mes base (250 kWh/mes con inducción acreditada)**, los 170 kWh excedentes (o el total del volumen automotriz) caen **automática y matemáticamente en el tramo de exceso facturado al 100% de la tarifa a costo real pleno ($T_{\text{real}}$ + FCC)**.
+   - *Razón de Descarte de la Submedición Dedicada ("Vía 3"):* Imponer a cada dueño de un vehículo eléctrico la compra obligatoria de un submedidor homologado (55 a 150 USD), trámites de doble contrato ante CNEL/EEQ e inspecciones domiciliarias es una traba burocrática inútil. El tope de 250 kWh diseñado por la propuesta original actúa como una barrera física natural: ningún vehículo eléctrico puede "tanquearse" con tarifa preferente porque su propia masa energética lo empuja de inmediato a la tarifa real.
 
 ##### Detalle de los Tres Mecanismos Quirúrgicos Activos:
 
@@ -563,7 +563,7 @@ $$Consumo_{\text{total}} = 180\text{ kWh (base hogar)} + 240\text{ kWh (4 cargas
 
 2. **Auditoría Forense Algorítmica y Termográfica a Macro-Fraude:**
    - *Distorsión:* El 80% de los 300 M USD de pérdidas no técnicas de CNEL EP no ocurre en asentamientos informales de barrios pobres, sino en piladoras de arroz con conexiones clandestinas directas a líneas de 13.8 kV, haciendas bananeras con bombeo nocturno ilegal y galpones clandestinos de minería de criptoactivos que trucan transformadores.
-   - *Solución:* Detección satelital de anomalías de calor, balance algorítmico en transformadores de media tensión y cruce de datos de molienda y cosecha con los Ministerios de Agricultura y Producción. Cobro coactivo retroactivo de 5 años al 100% de recargo. Recuperación: **150.00 a 220.00 M USD/año**.
+   - *Solución:* Detección satelital de anomalías de calor, balance algorítmico en transformadores de media tensión y cruce de datos de molienda y cosecha con los Ministerios de Agricultura y Producción. Reliquidación verificable de 12 a 24 meses más recargo sancionatorio proporcional previo Procedimiento Administrativo Sancionador (Arts. 248–260 COA). Recuperación: **150.00 a 220.00 M USD/año**.
 
 3. **Infraestructura Eléctrica al 100% a Cargo de Promotores de Urbanizaciones de Lujo:**
    - *Distorsión:* Históricamente, las empresas distribuidoras invertían fondos públicos en tender alimentadores, subestaciones y cables subterráneos para proyectos inmobiliarios privados de alta plusvalía (Samborondón, Cumbayá, Vía a la Costa).
@@ -584,9 +584,9 @@ Uno de los efectos económicos y transformadores más potentes de esta reforma e
 | PARÁMETRO / INDICADOR                   | CON ESQUEMA SUBSIDIADO     | CON TARIFA A COSTO REAL      |
 |                                         | (ANTERIOR)                 | (NUEVA LEY)                  |
 +-----------------------------------------+----------------------------+------------------------------+
-| Tarifa eléctrica de red pagada          | 8.5 a 10.0 ¢USD/kWh        | 16.0 a 22.0 ¢USD/kWh         |
+| Tarifa eléctrica de red pagada          | 8.5 a 10.0 ¢USD/kWh        | 15.7 a 24.4 ¢USD/kWh (MT–BT) |
 | Costo nivelado solar (LCOE en cubierta) | 6.0 a 7.5 ¢USD/kWh         | 6.0 a 7.5 ¢USD/kWh           |
-| Ahorro neto por kWh autogenerado        | 1.5 a 2.5 ¢USD/kWh         | 10.0 a 14.5 ¢USD/kWh         |
+| Ahorro neto por kWh autogenerado        | 1.5 a 2.5 ¢USD/kWh         | 9.7 a 16.9 ¢USD/kWh          |
 | Periodo de Recuperación (Payback)       | **9.5 a 12.0 años**        | **3.2 a 4.5 años**           |
 | Tasa Interna de Retorno (TIR)           | 7.5% - 9.0%                | **24.0% - 31.5%**            |
 | Viabilidad financiera para empresas     | Desincentivada             | **Altamente Rentable**       |
@@ -594,8 +594,8 @@ Uno de los efectos económicos y transformadores más potentes de esta reforma e
 ```
 
 - **Por qué no despegaba la energía solar:** Cuando el Estado subsidiaba artificialmente la electricidad industrial y comercial a 9 ¢USD/kWh, un empresario que evaluaba invertir 50,000 USD en paneles solares obtenía un retorno a más de 10 años, prefiriendo mantener el suministro convencional.
-- **El detonante de la paridad:** Al eliminarse el subsidio y pagar la tarifa a costo real pleno (18 ¢USD/kWh en promedio), el ahorro mensual se cuadruplica. La inversión solar se amortiza en menos de 4 años, generando 20 años adicionales de electricidad prácticamente gratuita para la empresa.
-- **Incentivo para el Consumidor Residencial de Alto Consumo:** Un hogar de clase media-alta que consume 600 kWh/mes pagará los primeros 250 kWh con la tarifa barata preferencial y los 350 kWh restantes a costo real pleno (~18 ¢USD/kWh). Esto incentiva inmediatamente la instalación de un microkit solar de 1.5 a 2.5 kWp (4 a 6 paneles), borrando el exceso y reduciendo la factura al mínimo.
+- **El detonante de la paridad:** Al eliminarse el subsidio y pagar la tarifa a costo real pleno (`0.157` MT / `0.190` BT normal; `0.208–0.244` estiaje), el ahorro mensual se cuadruplica. La inversión solar se amortiza en menos de 4 años, generando 20 años adicionales de electricidad prácticamente gratuita para la empresa.
+- **Incentivo para el Consumidor Residencial de Alto Consumo:** Un hogar de clase media-alta que consume 600 kWh/mes pagará los primeros 200 kWh base (250 kWh con inducción acreditada) al piso preferencial (`0.102 USD/kWh`) y el excedente a costo real pleno BT (`0.190 USD/kWh` normal; `0.244` estiaje). Esto incentiva inmediatamente la instalación de un microkit solar de 1.5 a 2.5 kWp (4 a 6 paneles), borrando el exceso y reduciendo la factura al mínimo.
 
 #### 5.2. Remisión a la Memoria de Competitividad y Optimización
 
@@ -608,13 +608,13 @@ El diseño operativo de *Net Billing* `70/30` (+`100%` *Peak Injection*), gesti�
 #### 6.1. Diagnóstico del Riesgo Inflacionario de Segunda Ronda
 Si bien la ley blinda a las familias (hasta 200 kWh/mes base; 250 kWh/mes con inducción acreditada) y a los comercios de alimentos básicos (hasta 500 kWh en tiendas y 800 kWh en panaderías), un encarecimiento intempestivo de la electricidad industrial podría trasladarse a los precios de bienes intermedios (envases, harinas procesadas, cadenas de frío logísticas).
 
-#### 6.2. Estrategia Escalonada en 3 Trimestres (Curva de Adaptación)
-Para evitar un shock inflacionario, el retiro del subsidio a industrias se dosifica en un año:
-- **Trimestre 1:** Absorción de solo el 33% del diferencial real.
-- **Trimestre 2:** Absorción del 66% del diferencial.
-- **Trimestre 3:** 100% Costo Real Pleno.
+#### 6.2. Estrategia Escalonada en 3 Trimestres (9 Meses General / Hasta 18 Meses con Garantía)
+Para evitar un shock inflacionario, el retiro del subsidio a industrias se dosifica en **9 meses (3 trimestres)** como regla general, ampliable hasta **18 meses escalonados** exclusivamente con garantía bancaria del **10% del CAPEX** e hitos solares/PPA (`+ Clawback 15%`):
+- **Trimestre 1 (Meses 1–3):** Absorción de solo el 33% del diferencial real.
+- **Trimestre 2 (Meses 4–6):** Absorción del 66% del diferencial.
+- **Trimestre 3 (Meses 7–9):** 100% Costo Real Pleno.
 
-**Ventana de Inversión:** Este plazo de 9 a 12 meses coincide exactamente con el tiempo necesario para que las empresas contraten e instalen plantas solares en techo y baterías BESS o firmen contratos bilaterales PPA con autogeneradores limpios, neutralizando el impacto del costo antes de que llegue al 100%.
+**Ventana de Inversión:** Esta ventana de 9 meses (o hasta 18 meses con compromiso auditable) coincide con el tiempo necesario para contratar e instalar plantas solares en techo y baterías BESS o firmar contratos bilaterales PPA con autogeneradores limpios.
 
 #### 6.3. Financiamiento Verde "Techo Solar y Baterías Productivas"
 La CFN (segundo piso + garantía parcial FOGAPE) y BanEcuador dispondrán de líneas de crédito verde sinceradas a tasa verde de mercado (8.5%–9.5% anual a 7 años plazo, sin subsidio fiscal ecuatoriano), gestionando activamente fondos internacionales de banca ecologista y multilateral (BID, CAF, GEF, GCF, KfW) con tasas preferenciales <= 5.0% anual (o incluso menores) asumidas por terceros internacionales. Dado que la cuota mensual del crédito solar/BESS es inferior al ahorro generado en la factura eléctrica, la inversión genera flujo de caja positivo inmediato para la empresa desde el primer mes.
@@ -663,16 +663,16 @@ En las provincias del Litoral (Guayas, Manabí, El Oro, Los Ríos, Santa Elena),
 | Uso nocturno estimado (8 horas)    | 9.60 kWh / noche            | 0.48 kWh / noche                   |
 | Consumo mensual acumulado          | 288 kWh / mes               | 14.4 kWh / mes                     |
 | Costo mensual a Tarifa Real Plena  |                             |                                    |
-| con Recargo Sequía (20.5 ¢USD/kWh) | 59.04 USD / mes             | 2.95 USD / mes                     |
+| con Recargo Sequía (21.0 ¢USD/kWh) | 60.48 USD / mes             | 3.02 USD / mes                     |
 | Costo dentro del Bloque Base       |                             |                                    |
 | (piso tarifario auditado 0.102 USD/kWh)   | N/A (Excede umbral de 250k) | 1.47 USD / mes                     |
 +------------------------------------+-----------------------------+------------------------------------+
-| AHORRO ENERGÉTICO Y MONETARIO      | Reducción del 95% en consumo y 56.09 USD de ahorro mensual        |
+| AHORRO ENERGÉTICO Y MONETARIO      | Reducción del 95% en consumo y 57.46 USD de ahorro (59.01 vs base)|
 +------------------------------------+------------------------------------------------------------------+
 ```
 
 #### 7.3. Termodinámica Comparativa de la Sierra: Calefacción Resistiva y Duchas Eléctricas vs. Eficiencia Térmica
-En los Andes ecuatorianos (Pichincha, Azuay, Tungurahua, Chimborazo, Imbabura, Loja), la creencia popular de que "en la Sierra no se consume energía térmica suntuaria" es físicamente falsa. El uso del "efecto Joule" (resistencia eléctrica pura para calentar aire o agua) representa el vector más ineficiente de la termodinámica:
+En los Andes ecuatorianos (Pichincha, Azuay, Tungurahua, Chimborazo, Imbabura, Loja), la creencia popular de que "en la Sierra no existe consumo intensivo de confort térmico" es físicamente falsa. El uso del "efecto Joule" (resistencia eléctrica pura para calentar aire o agua) representa el vector más ineficiente de la termodinámica:
 
 1. **Duchas Eléctricas Tipo Lorenzetti / Corona (4,500 a 5,500 W):**
    - Una ducha eléctrica demanda **la misma potencia instantánea que cuatro aires acondicionados split operando simultáneamente** (5.0 kW vs. 4 x 1.2 kW).
@@ -696,9 +696,9 @@ En los Andes ecuatorianos (Pichincha, Azuay, Tungurahua, Chimborazo, Imbabura, L
 | Consumo mensual acumulado          | 324 kWh (calefactor) +      | 0 kWh eléctricos                   |
 |                                    | 120 kWh (duchas) = 444 kWh  |                                    |
 | Costo a Tarifa Real + Recargo      |                             |                                    |
-| Sequía (20.5 ¢USD/kWh sobre exceso)| 91.02 USD / mes             | 3.20 USD / mes (1 cilindro GLP)    |
+| Sequía (21.0 ¢USD/kWh sobre exceso)| 93.24 USD / mes             | 3.20 USD / mes (1 cilindro GLP)    |
 +------------------------------------+-----------------------------+------------------------------------+
-| AHORRO ENERGÉTICO Y MONETARIO      | Reducción de 444 kWh de red eléctrica y ahorro de 87.82 USD/mes   |
+| AHORRO ENERGÉTICO Y MONETARIO      | Reducción de 444 kWh de red eléctrica y ahorro de 90.04 USD/mes   |
 +------------------------------------+------------------------------------------------------------------+
 ```
 
@@ -712,16 +712,16 @@ Para convertir el calentamiento de agua en una palanca real de ahorro familiar e
    - **Límites físicos reales:** No es una solución universal para el `100%` de los más pobres. Quien vive en arriendo o departamento sin losa (`230–250 kg` lleno), quien carece de tubería de agua caliente (`+100–200 USD` en CPVC/termofusión) o quien usa GLP subsidiado (`1.65 USD`/cilindro) no tiene retorno inmediato ni liquidez de contado. Se **descarta regalar equipos con fondos estatales** (riesgo de sobreprecio, reventa y abandono sin mantenimiento ante sarro/agua dura).
    - **Cómo SÍ se convierte en máquina de ahorro popular sin subsidios:** Para familias populares con vivienda propia en la Sierra que hoy pagan ducha eléctrica excedente, el `0% IVA` + `0% arancel` permite financiar el equipo con **microcrédito de mercado** (cooperativas de ahorro y crédito / BanEcuador / banca privada a `12%–15%`, `36 meses` = **`~19–22 USD/mes`**), cuota que se cubre casi íntegra con el ahorro mensual de planilla (`14–27 USD/mes`), dejando agua caliente prácticamente gratuita los siguientes `12+` años. Para inquilinos sin losa, la respuesta inmediata de bajo CAPEX (`10–15 USD`) son cabezales ahorradores (`<= 6 L/min`) y regulación eficiente de ducha.
 
-#### 7.4. Justificación del Techo Nacional Unificado en 250 kWh/mes (Sin Excepciones Geográficas)
-La fijación estricta de **250 kWh/mes como umbral único nacional** (eliminando cualquier excepción de 300 kWh en la Costa) se fundamenta en tres verdades de física y equidad:
-1. **Tratamiento Equitativo del Confort:** Tanto el enfriamiento por aire acondicionado en Guayaquil como el calentamiento por calefactores o duchas de alta resistencia en Quito constituyen consumos suntuarios de confort térmico que deben pagar su costo real si exceden el límite de subsistencia.
-2. **Suficiencia Vital Demostrada:** 250 kWh/mes cubren holgadamente refrigeración eficiente, iluminación LED, televisión, conectividad y hasta tres ventiladores de 60 W encendidos 12 horas al día en la Costa (64.8 kWh/mes), o duchas moderadas y electrodomésticos en la Sierra.
-3. **Señal Económica Universal en Estiaje:** Al unificar el techo en 250 kWh, se envía una señal idéntica a todo el país: durante la sequía, quien use la red para climatizar o calentar por encima de lo básico asume el costo real pleno BT (`0.190 USD/kWh` normal / `0.244` estiaje) más el recargo estacional de 2 centavos ($FCC = 0.020\text{ USD/kWh}$).
+#### 7.4. Justificación del Techo Nacional Unificado (200 kWh Base / 250 kWh con Inducción, Sin Excepciones Geográficas)
+La fijación estricta de **200 kWh/mes base (250 kWh/mes con cocina de inducción acreditada) como umbral único nacional** (eliminando cualquier excepción geográfica de 300 kWh en la Costa) se fundamenta en tres verdades de física y equidad:
+1. **Tratamiento Equitativo del Confort:** Tanto el enfriamiento por aire acondicionado en Guayaquil como el calentamiento por calefactores o duchas de alta resistencia en Quito constituyen consumos excedentes de confort térmico que deben pagar su costo real si superan el límite de subsistencia.
+2. **Suficiencia Vital Demostrada:** 200 kWh/mes base (y +50 kWh para cocción por inducción) cubren holgadamente refrigeración eficiente, iluminación LED, televisión, conectividad y hasta tres ventiladores de 60 W encendidos 12 horas al día en la Costa (64.8 kWh/mes), o electrodomésticos básicos en la Sierra.
+3. **Señal Económica Universal en Estiaje:** Al unificar el techo en 200/250 kWh, se envía una señal idéntica a todo el país: durante la sequía, quien use la red para climatizar o calentar por encima de lo básico asume el costo real pleno BT (`0.190 USD/kWh` normal / `0.244` estiaje) más el recargo estacional de 2 centavos ($FCC = 0.020\text{ USD/kWh}$).
 
 #### 7.5. El Recargo Estacional de Sequía (+0.02 USD/kWh) y la Bonificación por Ahorro del 10%
-- Durante los meses de estiaje declarados por CENACE, todo kWh excedente (>250 kWh) paga **0.205 USD/kWh** en horas llanas y hasta **0.280 USD/kWh** en horas pico (18:00 a 22:00).
-- **Gatillo de Exoneración Total (Premio al Ahorro):** Si el hogar reduce su consumo mensual en al menos un **10%** frente al mismo periodo del año previo, queda **100% exonerado del recargo de 2 centavos**, pagando únicamente la tarifa base sobre el volumen reducido.
-- **Resultado en Planilla:** Un hogar que sustituye split por ventilador en la Costa, o apaga el calefactor y optimiza duchas en la Sierra, reduce su consumo de 440 kWh a 240 kWh/mes, quedando por debajo de los 250 kWh y viendo caer su factura mensual de **55 - 75 USD a solo 22.80 USD/mes (-58% a -69% de reducción en planilla)**.
+- Durante los meses de estiaje declarados por CENACE, todo kWh excedente (`>200/250 kWh`) paga **0.210 USD/kWh** en llano de transición (`0.190 + 0.020` FCC; `0.264` en estiaje pleno) y hasta **0.280 USD/kWh** en horas pico (18:00 a 22:00).
+- **Gatillo de Bonificación por Ahorro en Estiaje (Anti-Inflado — Art. 5):** Si el hogar reduce su consumo mensual en al menos un **10%** frente al **promedio móvil de los últimos 3 años del mismo mes atado al código CUEN** (excluyendo nueva instalación solar), accede a una **rebaja máxima del 50% del FCC**.
+- **Resultado en Planilla:** Un hogar con inducción que sustituye split por ventilador en la Costa, o apaga el calefactor y optimiza duchas en la Sierra, reduce su consumo de 440 kWh a 240 kWh/mes, quedando por debajo de los 250 kWh y viendo caer su factura mensual de **58 - 80 USD a solo 24.48 USD/mes (-58% a -69% de reducción en planilla)**.
 
 ---
 
@@ -757,7 +757,7 @@ La demanda eléctrica en el Ecuador experimenta tres fases horarias claramente d
 - **Desplazamiento de Carga (*Load Shifting*):** Panaderías artesanales amasan de madrugada (`02:00–06:00`), industrias flexibles programan turnos según la curva *Day-Ahead* `15:00` y los hogares AMI programan recarga de VE o climatización fuera del pico nocturno.
 
 #### 9.2. Infraestructura de Medición Avanzada (AMI - Medidores Inteligentes)
-Para que el usuario pueda facturar con tarifas horarias y aprovechar el net metering solar 1:1, es indispensable la transición tecnológica de los antiguos medidores electromecánicos a **medidores inteligentes bidireccionales con telemetría**:
+Para que el usuario pueda facturar con tarifas horarias y aprovechar el Net Billing 70/30 industrial (y 1:1 en microgeneración residencial `<= 10 kWp`), es indispensable la transición tecnológica de los antiguos medidores electromecánicos a **medidores inteligentes bidireccionales con telemetría**:
 - Registro por intervalos de 15 minutos de energía activa y reactiva.
 - Corte y reconexión remota inmediata (reduciendo cuadrillas y costos operativos de campo).
 - **Arquitectura de comunicación real en Ecuador (sin depender de `LTE-M` ni SIM por casa):** red vecinal FAN **`RF-Mesh / Wi-SUN` (915 MHz libre)** o **`G3-PLC`** hacia **1 concentrador `DCU` por transformador (200–500 viviendas)** —estándar ya desplegado por CNEL y Centrosur (BID-RSND)—; solo el `DCU` usa **1 enlace WAN `4G LTE` ordinario (Claro/Movistar/CNT) o fibra** (`~0.02–0.05 USD/medidor-mes`), y **`4G LTE Cat-1 bis`** aplica únicamente a medidores rurales aislados.
@@ -783,12 +783,12 @@ Al establecer el carácter voluntario para hogares `<= 200 kWh/mes`, la amortiza
 - **Descarte del Descuento del `2%` por Pronto Pago (Cero Fugas ni Efecto "Black Friday"):** Un descuento del `2%` sobre la facturación nacional (`~2,450–2,849 M USD/año`) genera una fuga de **`30 a 57 M USD/año`** (concentrada en grandes usuarios ya automatizados) o fuerza a inflar la tarifa base para compensarlo. Por rigor financiero (Mandamientos 2 y 7) queda prohibido todo descuento sobre el kWh.
 - **Incentivo Real sin Subsidio (Débito Directo BCE `SCI/SPI` a `0.00 USD`):** Al habilitar domiciliación directa sin comisión externa trasladada al usuario, cada hogar ahorra **`~0.40 USD/mes` (`~4.80 USD/año`)** frente a corresponsales/ventanillas bancarias hoy mismo (superior al antiguo `2%` en planillas básicas) y **`~0.91 USD/mes`** sumado a la rebaja AMI en comercialización (`-0.51 USD/mes` en régimen), con `0 USD` de merma tarifaria.
 
-#### 9.6. Pago Automático Mensual Preventivo BCE para GADs y Régimen Coercitivo con Debido Proceso (v4.1)
-Para erradicar la cartera incobrable municipal sin violar la autonomía de los GADs (Arts. 238/270 CRE), el debido proceso (Art. 76 CRE) ni confiscar fondos bomberiles, la reforma v4.1 implementa cinco mecanismos coordinados:
-1. **Pago Automático Mensual Preventivo desde el BCE (Reforma COPLAFIP Art. 165 y COOTAD):** Todo GAD activa un **Convenio de Débito Automático Mensual de Servicios Básicos Estratégicos** sobre su cuenta en el BCE (precedente BDE) para cubrir su consumo propio (edificios, plantas de agua potable e instalaciones municipales), con **ventana de verificación/objeción de 15 días calendario** (Art. 76 CRE).
-2. **Cláusula de Simetría Fiscal, Intangibilidad de Bomberos y Tope 30% en Tasa de Basura:** Si el MEF tiene atrasos en asignaciones MET con el GAD, **queda prohibido debitar liquidez propia del municipio o retener sus tasas**; el BCE ejecuta un **cruce contable neto automático** contra la deuda del MEF. **La contribución bomberil es 100% intangible** (0% retención). Solo por mora nueva corriente >60 días y con saldo en firme podrá retenerse hasta un **tope máximo del 30% de la tasa de basura** (con 90 días para convenios a 36–60 meses sobre mora histórica).
-3. **Corte Remoto Quirúrgico con Garantía de Debido Proceso:** Prohibido cortar hospitales, agua potable, bomberos y seguridad ciudadana. El corte remoto a dependencias administrativas no esenciales requiere **aviso previo de 5 días hábiles** y se bloquea ante reclamo administrativo pendiente (previo pago del monto no controvertido). Las disputas tarifarias se sustancian en la **vía contencioso-administrativa (Art. 42 num. 4 LOGJCC)**, sin restringir medidas cautelares constitucionales.
-4. **Conciliación BCE (30 días) y Responsabilidad Administrativa/Civil (LOCGE / COOTAD):** Para saldos controvertidos, agotada la conciliación de 30 días con resolución firme de ARCONEL (título ejecutivo), el BCE compensa saldos no comprometidos a gasto social. La mora culposa >60 días obliga a examen especial de la Contraloría (LOCGE) y remisión al órgano competente del COOTAD para autoridades de elección popular.
+#### 9.6. Telemetría AMI, Débito Granular BCE, Escudo MET y Subrogación Líquida (Art. 60 LOSPEE)
+Para erradicar la cartera incobrable municipal sin violar la autonomía de los GADs (Arts. 238/264 CRE), el debido proceso (Art. 76 CRE) ni confiscar fondos bomberiles, el Art. 60 implementa cuatro mecanismos coordinados:
+1. **Telemetría AMI Hora a Hora, Débito Granular BCE, Escudo MET eSIGEF y *Payment Split* (`COPLAFIP Art. 166.1 / COOTAD Art. 200`):** Cada distribuidora habilita un portal AMI abierto al GAD. El débito BCE opera **suministro por suministro y cuenta por cuenta** (un reclamo en un medidor no congela a los demás). Ningún débito excede la deuda neta descontado el atraso MET (`> 30d`) certificado por eSIGEF. Por mora `> 60d` sin escudo MET ni convenio, opera *payment split* eSIGEF→BCE con techo de inembargabilidad **`25%`** (**`35%`** si caducó convenio por retiro unilateral).
+2. **Prohibición de CETES Forzosos, Subrogación Líquida (`> 60d`) e Intangibilidad de Bomberos (`Art. 51 CT`):** Prohíbense CETES o bonos sin flujo. Atrasos MET `> 60d` se subrogan al PGE con dólares reales vía: (i) cruce 1:1 contra combustible térmico de CELEC EP con Petroecuador; (ii) Notas de Crédito SRI endosables (`97%–99%`); y (iii) prelación Nivel 2 en la CUT. **Bomberos es 100% intangible**; retención máx. **`30%`** en tasa de basura solo por mora nueva `> 60d` bajo convenio vigente (90d históricos).
+3. **Cero *Solve et Repete*, Piso Histórico (`80%`), Separación `180d` y Corte Exclusivo en Lo Desconectable:** Impugnar cuesta `0 USD` (`Arts. 75/173 CRE`); suspender cautelarmente exige afianzar `min[Factura, 80% prom. 6m]` (`Art. 229 COA`). Prohibido cortar servicios esenciales (`Art. 326.15 CRE`); se independizan medidores en **180 días** y solo se corta lo desconectable con aviso de 5 días hábiles.
+4. **Responsabilidad Administrativa (`LOCGE / COOTAD`):** Mora culposa `> 60d` activa examen especial CGE y remisión al órgano competente del COOTAD (sin destitución automática Art. 212 CRE); controversias en vía contencioso-administrativa (`Art. 42.4 LOGJCC`).
 
 ---
 
@@ -803,7 +803,7 @@ Cuando la cota de los embalses hidroeléctricos desciende por debajo de los nive
    - Centrales térmicas a gas natural local (Termogas Machala);
    - Centrales a búnker y fuel oil;
    - Como último recurso: turbinas térmicas a diésel e importaciones internacionales.
-3. Para los bloques preferentes (250 kWh residencial y 500/800 kWh alimentario), se asigna contablemente la energía más barata que quede en el despacho en ese momento. Al agotarse la hidroelectricidad, la tarifa de dichos bloques absorberá únicamente el incremento real de la fuente sustituta más económica disponible.
+3. Para los bloques preferentes (200 kWh residencial base / 250 kWh con inducción y 500/800 kWh alimentario), se asigna contablemente la energía más barata que quede en el despacho en ese momento. Al agotarse la hidroelectricidad, la tarifa de dichos bloques absorberá únicamente el incremento real de la fuente sustituta más económica disponible.
 
 #### 10.2. El Factor de Contingencia Climática por Estiaje ($FCC$)
 El incremento del costo de despacho se refleja en un rubro temporal denominado **Factor de Contingencia Climática ($FCC$)**:
@@ -880,7 +880,7 @@ Para transformar el sector eléctrico de un sistema crónicamente quebrado a uno
 | **Escenario A: Tarifa General Universal**   | 28,000 GWh / año            | **280.00 M USD / año**   |
 | (Aplica a toda la energía facturada)        | (28,000,000,000 kWh)        |                           |
 | **Escenario B: Modulado y Progresivo**      | 19,250 GWh / año            | **192.50 M USD / año**   |
-| (Exonera los 250 kWh base y aplica a resto) | (19,250,000,000 kWh)        |                           |
+| (Exonera 200/250 kWh base; aplica a resto) | (19,250,000,000 kWh)        |                           |
 +---------------------------------------------+-----------------------------+---------------------------+
 ```
 
@@ -996,7 +996,7 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 2. **Responsabilidad Fiscal y Finanzas Sanas:** Al cobrar tarifa a costo real pleno a la gran industria, agroexportación, minería y consumos residenciales excedentes, erradicar los subsidios al combustible térmico en Petroecuador y activar los mecanismos anti-fraude, el Estado recupera entre **2,605 y 3,575 millones de USD anuales** (2.7% a 3.4% del PIB), saneando de raíz el déficit fiscal nacional sin recurrir a endeudamiento externo.
 3. **Erradicación de Subsidios Cruzados y Justicia Productiva:** Se prohíben las sobretasas artificiales a la industria; cada segmento responde a su costo real de servicio (*Cost-of-Service*), demostrándose que los bloques protegidos se autofinancian con la hidroelectricidad amortizada del Estado sin gravar al sector productivo.
 4. **Descarbonización Insular Acelerada en Galápagos (`v5.4 Salida 1`):** En la `LOSPEE` (`Art. 5.3`, Transitoria Octava y Reformatoria Séptima `LOREG`) permanece el núcleo eléctrico (`WTI + flete`, ref. `0.380 USD/kWh`, bloques `200/250` y `500 kWh`, `BESS Grid-Forming` + Solar Comunitario en `ELECGALÁPAGOS` y FV `IEEE 1547` con `CFN/FOGAPE` `8.5%–9.5%`, Payback Crudo `~5.5a` / Acelerado `~3.0–3.5a`), mientras `CUTE-EPR`, bioseguridad `ABG/PNG`, Visa `Art. 42 LOREG`, criterios `PARMA` y `CTTEI` pasan a normativa secundaria coordinada ([`Transitoria_Especial_Galapagos.md`](./Transitoria_Especial_Galapagos.md)).
-5. **Modernización Tecnológica Universal y No Gratuita:** El esquema de medidores inteligentes voluntarios (`<= 200 kWh`), amortizados en recambios y con depósito 100% costo reembolsable en nuevos suministros (~1.80 USD/mes) asegura la universalización de la medición formal, erradica tomas clandestinas y permite tarifas horarias sin desfinanciar a las empresas distribuidoras.
+5. **Modernización Tecnológica Universal y No Gratuita:** El esquema de medidores inteligentes voluntarios (`<= 200 kWh`), amortizados en recambios y con depósito 100% costo reembolsable en nuevos suministros (1.53–1.81 USD/mes, ref. 1.67 USD/mes) asegura la universalización de la medición formal, erradica tomas clandestinas y permite tarifas horarias sin desfinanciar a las empresas distribuidoras.
 6. **Retorno `1C-Híbrida` y Solución Estructural Continua:** El retorno regulado (`5.0%` hidro/renovables, `4.0%` térmicos públicos, `3.0%` base redes `SNT/VAD`, `0.0%` comb., `50/50` hasta `8.0%`, `70%` CAPEX / `30%` Colchón Intocable M1 `600–750 M USD`) y el rubro de resiliencia de hasta `0.01 USD/kWh` al FERRE generan liquidez continua (`190–280 M USD/año` FERRE) para mantenimiento y baterías BESS.
 
 ---
@@ -1012,7 +1012,7 @@ El plan es técnica y financieramente suficiente para erradicar los subsidios al
 2. **Autosuficiencia Financiera sin Subsidios Cruzados ni Márgenes Fantasma:** Con un piso `1C-Híbrida` de **`0.1019 ≈ 0.102 USD/kWh`** (`0.1059 ≈ 0.106` con respaldo pico BESS; Comercialización fija `1.414 → 1.00–1.15 → ~0.90 USD/mes` y SAPG aparte), el bloque protegido residencial cubre el `100%` de su costo eficiente (SNT `0.0119`, VAD `0.0600` sobre RAB neto `80%`, incobrables `<= 1.5%`, **`5.0%`** hidro/renovables y **`3.0%`** base redes; **`0.0%`** combustible *pass-through*) y elimina la Tarifa Dignidad `0.04`.
 3. **Corte Total a la Transferencia Gratuita de Combustibles:** Petroecuador deja de entregar diésel, fuel oil y gas a precios deprimidos. Las generadoras térmicas pagan paridad internacional WTI, trasladando su costo al Factor de Contingencia (FCC) pagado por los consumidores no protegidos.
 4. **Captura Asimétrica de Energía y Peajes (Regla del 70/30):** Al reconocer el 70% de la energía solar inyectada por industrias y retener el 30% para pérdidas técnicas, peaje del SNT y margen para el FERRE, el Estado convierte la autogeneración privada en un activo neto de liquidez y energía limpia para la red pública.
-5. **Régimen Coercitivo Contra la Deuda Pública:** Se erradica la acumulación de deudas incobrables de municipios y ministerios mediante el esquema de 4 vías (retención de tasas de aseo en planilla, corte remoto a oficinas burocráticas y débito automático en MEF/BCE con destitución).
+5. **Régimen Coercitivo Contra la Deuda Pública (`Art. 60`):** Se erradica la acumulación de deudas incobrables mediante telemetría AMI hora a hora, débito granular cuenta por cuenta BCE, Escudo MET eSIGEF, *Payment Split* `25%/35%`, prohibición de CETES (subrogación `> 60d` Petroecuador + NC SRI endosables + CUT N2), Piso Histórico `80%`, separación `180d` de medidores, corte remoto solo en dependencias desconectables y examen especial CGE/COOTAD.
 
 #### 14.2. Los Cuatro (4) Cuellos de Botella y Riesgos Críticos de Ejecución
 
@@ -1022,14 +1022,14 @@ Para que el plan no fracase en la práctica, deben neutralizarse con disciplina 
    - *El Problema:* Si 2,000 industrias y comercios instalan simultáneamente 1,500 MW solares e inyectan al mediodía en alimentadores de media tensión no repotenciados, se producirán flujos inversos de potencia, variaciones de frecuencia y disparos de protecciones por sobretensión.
    - *La Salvaguarda Obligatoria:* Exigir por norma técnica del CENACE que todo inversor industrial sea de tipo *Smart Inverter Grid-Forming* (con capacidad de control de potencia reactiva Volt-VAr y Volt-Watt) y telemetría AMI obligatoria con desconexión remota preventiva ante contingencias.
 2. **Riesgo 2: Resistencia Política y Presión de Lobbies Industriales:**
-   - *El Problema:* Durante los 12 meses de transición escalonada, las cámaras de la producción y conglomerados oligopólicos (cementeras, siderurgia) intentarán presionar a la Asamblea Nacional y al Ejecutivo para postergar la eliminación del subsidio o exigir tarifas preferenciales de excepción.
+   - *El Problema:* Durante los 9 meses de transición escalonada (hasta 18 meses con garantía bancaria 10% CAPEX), las cámaras de la producción y conglomerados oligopólicos (cementeras, siderurgia) intentarán presionar a la Asamblea Nacional y al Ejecutivo para postergar la eliminación del subsidio o exigir tarifas preferenciales de excepción.
    - *La Salvaguarda Obligatoria:* Mantener la regla general universal sin excepciones corporativas. Dado que las empresas tienen acceso a créditos verdes CFN/FOGAPE a tasa verde de mercado (8.5%–9.5%, con búsqueda activa de fondos internacionales verdes <= 5% financiados por terceros) y que la autogeneración solar tiene una TIR superior al 25%, el Estado no cederá pliegos de privilegio.
 3. **Riesgo 3: El Déficit de Potencia en Hora Pico Nocturna (18:00 a 22:00) si las Industrias Solo Montan Paneles sin Baterías:**
    - *El Problema:* Los paneles solares no generan de noche. Si las industrias generan energía diurna pero no instalan baterías BESS, a las 19:00 horas demandarán 5,000 MW de la red, obligando al sistema a encender termoeléctricas fósiles caras en época de sequía.
    - *La Salvaguarda Obligatoria:* Aplicar con rigor la tarifa horaria Time-of-Use en Horas Pico (0.26 USD/kWh) y premiar la descarga de baterías BESS en horas pico al **100% de la tarifa marginal nocturna (Peak Injection)**. Esto convierte el almacenamiento en una inversión de altísimo retorno económico para la industria privada.
 4. **Riesgo 4: Judicialización Constitucional por parte de Gobiernos Locales (GADs):**
    - *El Problema:* Alcaldes que acumulan deudas de agua potable podrían presentar acciones de protección ante jueces cantonales contra los débitos automáticos del Banco Central del Ecuador.
-   - *La Salvaguarda Obligatoria:* La retención forzosa de la **Tasa de Recolección de Basura / Aseo de Calles** en la propia planilla de luz es una compensación directa de caja que la distribuidora ejecuta de oficio antes de transferir saldos al municipio. Esto es jurídicamente inatacable y garantiza el cobro inmediato sin esperar sentencias judiciales.
+   - *La Salvaguarda Obligatoria:* El **débito granular cuenta por cuenta BCE**, el **Escudo MET certificado por eSIGEF**, el *Payment Split* `25%/35%` (`COPLAFIP Art. 166.1 / COOTAD Art. 200`), el **Piso Histórico `80%`** (cero *Solve et Repete*) y el tope **`30%`** en tasa de basura solo sobre mora nueva `> 60d` (con Bomberos 100% intangible y vía contencioso-administrativa `Art. 42.4 LOGJCC`) blinda el cobro respetando autonomía local y debido proceso.
 
 #### 14.3. Veredicto Final de Viabilidad
 
@@ -1039,7 +1039,7 @@ El plan es **completamente suficiente, robusto y definitivo** para erradicar el 
 
 ### 15. BITÁCORA DE DECISIONES Y REMISIÓN A OPTIMIZACIÓN ESTRUCTURAL
 
-*(Historial completo de 34 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md). El desarrollo técnico de reducción de costos, `WACC`, `M1`, `M2`, 8 optimizaciones y `M3 (REIEE v2)` reside en [`Memoria_Tecnica_Competitividad_y_Optimizacion.md`](./Memoria_Tecnica_Competitividad_y_Optimizacion.md)).*
+*(Historial completo de 40 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md). El desarrollo técnico de reducción de costos, `WACC`, `M1`, `M2`, 8 optimizaciones y `M3 (REIEE v2)` reside en [`Memoria_Tecnica_Competitividad_y_Optimizacion.md`](./Memoria_Tecnica_Competitividad_y_Optimizacion.md)).*
 
 | Fecha | Alternativa Evaluada | Decisión | Pros | Contras | Justificación Técnica |
 | :--- | :--- | :--- | :--- | :--- | :--- |

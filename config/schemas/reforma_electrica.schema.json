@@ -126,7 +126,7 @@
           "properties": {
             "bonificacion_ahorro": {
               "type": "object",
-              "required": ["umbral_reduccion_consumo_pct", "exoneracion_fcc_pct"]
+              "required": ["umbral_reduccion_consumo_pct", "exoneracion_fcc_max_pct"]
             }
           }
         }
@@ -164,7 +164,7 @@
     },
     "autogeneracion_solar": {
       "type": "object",
-      "required": ["fast_track_conexion_dias_habiles", "esquema_net_metering"],
+      "required": ["fast_track_conexion_dias_habiles", "esquema_compensacion"],
       "properties": {
         "fast_track_conexion_dias_habiles": { "type": "integer", "minimum": 1 }
       }

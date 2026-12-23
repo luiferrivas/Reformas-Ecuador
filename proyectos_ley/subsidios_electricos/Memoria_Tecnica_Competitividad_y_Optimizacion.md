@@ -34,7 +34,7 @@ Para que la paridad de red se traduzca de inmediato en cientos de megavatios lim
 
 1. **Plazo de 15 Días y Silencio Positivo Acotado (`<= 10 kWp` — v5.0):** *(Proyectos `> 10 kWp` solo conectan temporalmente en modo Zero Export sin estudio de flujo aprobado)*
    - Se amplía el límite de autogeneración distribuida para autoabastecimiento (SGDA) exenta de concesión o trámite ministerial de 1 MW hasta **2.0 MWp (ampliable a 5.0 MWp)** en plantas industriales, centros comerciales y minería.
-   - Si la empresa distribuidora no emite respuesta técnica motivada en 15 días laborables, opera el silencio administrativo positivo, quedando obligada a conectar el medidor bidireccional en 5 días bajo sanción de destitución.
+   - Si la empresa distribuidora no emite respuesta técnica motivada en 15 días laborables, el **silencio administrativo positivo para inyección a red opera exclusivamente para sistemas `<= 10 kWp`**; para proyectos **`> 10 kWp`**, el incumplimiento acarrea multa administrativa a la gerencia y habilita únicamente conexión temporal en **modo *Zero Export* con relé certificado** (prohibida la inyección a red sin estudio de flujo de carga aprobado).
 
 2. **La Regla del 70/30: Por qué el Net Metering 1:1 es un Subsidio Encubierto y Cómo Opera la Retención:**
    - En el modelo tradicional (*Net Metering 1:1*), una fábrica inyecta 1 kWh al mediodía y exige que la red pública le devuelva 1 kWh en la noche gratis. Esto constituye un **subsidio implícito injustificado**: la red eléctrica pública de transmisión y distribución no es una batería infinita de costo cero; transportar energía ocasiona pérdidas técnicas de calor en conductores y transformadores, y requiere peajes de mantenimiento y operación.
@@ -45,14 +45,14 @@ $$V_{\text{reconocido}} = 0.70 \times E_{\text{inyectada}} \times T_{\text{horar
    - **Desglose del 30% retenido a favor del Sistema Nacional Interconectado (SNI):**
      * **10.0% para Cobertura de Pérdidas Técnicas:** Absorbe la disipación térmica por efecto Joule en líneas de transmisión y transformadores del sistema público.
      * **10.0% en Peaje de Red y Peaje de Acceso (SNT y VAD):** Remunera el uso de la infraestructura troncal del Sistema Nacional de Transmisión (CELEC Transelectric) y el Valor Agregado de Distribución de la empresa distribuidora local.
-     * **10.0% de Margen de Resiliencia para el Fondo FERRE:** Ingreso líquido que se transfiere mensualmente al fideicomiso FERRE para financiar la compra de baterías BESS públicas y mantenimiento mayor de plantas.
+     * **10.0% por Respaldo de Potencia Firme y Regulación de Rampa Solar:** Cubre el costo técnico auditable por ARCONEL derivado de la variabilidad solar intermitente (blindaje anti-CIADI, conforme al Art. 5 LOSPEE).
    - Para microgeneración unifamiliar residencial humilde (hasta 10 kWp), se mantiene la compensación volumétrica 1:1 para facilitar el acceso social.
 
 3. **Incentivo Económico Masivo para la Inyección Industrial:**
    - Lejos de desincentivar a las industrias, la Regla del 70/30 asegura un negocio sumamente rentable para el sector productivo:
      * El costo nivelado de generación solar en techo industrial (*LCOE*) oscila entre **0.045 y 0.055 USD/kWh**.
      * Por cada kWh que la industria genera y consume en sitio, **se ahorra entre 0.132 y 0.190 USD/kWh** (`AV1–BT` normal; hasta `0.244` estiaje; ahorro neto directo de hasta ~13.5 ¢USD/kWh en normal).
-     * Por los excedentes que inyecta a la red pública al mediodía, el 70% reconocido representa entre **0.105 y 0.130 USD/kWh**, lo que equivale a **más del doble de su costo de generación solar (margen bruto >100% sobre LCOE)**.
+     * Por los excedentes que inyecta a la red pública al mediodía, el 70% reconocido representa entre **0.110 y 0.133 USD/kWh** (`70%` de `0.157–0.190` normal), lo que equivale a **más del doble de su costo de generación solar (margen bruto >100% sobre LCOE)**.
    - Las empresas tienen incentivo para cubrir al 100% sus techos de galpones y terrenos ociosos, inyectando miles de megavatios de sol al mediodía.
 
 4. **Bonificación del 100% por Inyección en Horas Punta Nocturnas (Peak Injection):**
@@ -119,7 +119,7 @@ Existe una paradoja económica y de competitividad fundamental: **retirar el sub
    - Con tarifas subsidiadas a 9.5 ¢USD/kWh, los directorios corporativos consideraban que invertir en paneles solares era innecesario ("la luz ya es barata").
    - Sin embargo, esa tarifa subsidiada era una ilusión: el sistema colapsaba cada año por sequía, obligando a las industrias a pagar **más de 32 ¢USD/kWh operando generadores térmicos a diésel** o afrontando pérdidas catastróficas por interrupción de líneas de producción.
 2. **La Ecuación Nivelada a 25 Años:**
-   - Al sincerar la tarifa a 16 - 18.5 ¢USD/kWh, el Estado obliga a las fábricas a salir de la inercia e invertir en solar fotovoltaica con crédito verde CFN/FOGAPE a tasa verde de mercado (8.5%–9.5% anual, con gestión activa de fondos internacionales verdes <= 5% anual financiados por terceros).
+   - Al sincerar la tarifa a `0.157 a 0.190 USD/kWh` (`MT–BT` normal; hasta `0.208–0.244` estiaje), el Estado obliga a las fábricas a salir de la inercia e invertir en solar fotovoltaica con crédito verde CFN/FOGAPE a tasa verde de mercado (8.5%–9.5% anual, con gestión activa de fondos internacionales verdes <= 5% anual financiados por terceros).
    - En un plazo de **3.5 a 4.5 años**, el ahorro en planillas paga el 100% del capital e intereses del crédito bancario.
    - A partir del año 5, los paneles solares (cuya vida útil técnica estimada supera los 25 a 30 años) generan electricidad con un costo operativo de solo **0.015 a 0.020 USD/kWh** (limpieza e inspección de inversores).
    - En el ciclo de vida completo del activo, el costo promedio nivelado (*LCOE*) de la energía de la empresa es de **~0.050 USD/kWh**, es decir, **¡la mitad de lo que pagaban bajo la tarifa subsidiada histórica de 9.5 centavos!**
@@ -300,7 +300,7 @@ A fin de erradicar de forma definitiva los problemas de racionamiento, déficit 
 
 - **Diagnóstico Productivo:** El sector camaronero ecuatoriano (más de 220,000 hectáreas de piscinas) consumía históricamente millones de galones de diésel subsidiado en motores de combustión interna estacionarios para aireación y bombeo de recambio de agua.
 - **La Optimización:** Tendido de redes trifásicas dedicadas de media tensión (13.8 / 34.5 kV) para alimentar motores eléctricos y aireadores tipo *paddlewheel* con variadores de frecuencia.
-- **Rentabilidad Mutua sin Subsidios:** A una tarifa industrial a costo real eficiente de **10.0 a 11.5 ¢USD/kWh**, el costo de operación del productor camaronero se reduce en un **38% a 45%** frente al costo de operar con diésel no subsidiado, amortizando la infraestructura eléctrica en menos de 3 años, reduciendo la huella de carbono de la exportación acuícola y erradicando el contrabando de combustible marino.
+- **Rentabilidad Mutua sin Subsidios:** A la tarifa plena **MT `1C-Híbrida` + `FERRE` de `0.157 USD/kWh` normal (`0.208 USD/kWh` en estiaje; Hallazgo #2)**, el costo de operación del productor camaronero se reduce en un **47.7% (~50,050 USD/mes en finca de 120 ha)** frente a operar con diésel a paridad internacional `WTI` (`3.00 USD/gal = ~0.30 USD/kWh`), amortizando la infraestructura eléctrica en menos de 3 años, reduciendo la huella de carbono de la exportación acuícola y erradicando el contrabando de combustible marino.
 
 #### 4.6. Despacho Hidrotérmico Predictivo con Modelado Satelital y Redes Neuronales en CENACE
 
@@ -409,7 +409,7 @@ Con base en la evidencia de las Cuentas Nacionales 2024 del BCE (**`1,916 M USD`
 
 ### 6. BITÁCORA OBLIGATORIA DE DECISIONES Y DESCARTES (`YYYY-MM-DD`)
 
-*(Historial completo de 34 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md)).*
+*(Historial completo de 40 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md)).*
 
 | Fecha | Alternativa Evaluada | Decisión | Pros | Contras | Justificación Técnica |
 | :--- | :--- | :--- | :--- | :--- | :--- |

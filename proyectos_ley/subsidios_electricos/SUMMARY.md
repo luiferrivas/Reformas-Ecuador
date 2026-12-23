@@ -13,7 +13,7 @@
 
 ## 2. Contrato de Interfaces
 
-- **Entradas:** Hidro amortizada E1 (`0.030–0.038 USD/kWh`: Paute-Molino, Daule-Peripa, Agoyán, San Francisco, Pucará, Mazar) vs. No Amortizada (`0.055–0.085`: CCS, Sopladora, Minas SF, Delsitanisagua) → `CELEC EP`; eólica/solar Galápagos+BESS (`0.080–0.140`) → `Baltra/San Cristóbal/Santa Cruz`; AMI 15 min → `CNEL, EEQ, Centrosur`.
+- **Entradas:** Hidro amortizada E1 (`0.0245–0.038 USD/kWh`: Paute-Molino, Daule-Peripa, Agoyán, San Francisco, Pucará, Mazar) vs. No Amortizada (`0.055–0.085`: CCS, Sopladora, Minas SF, Delsitanisagua) → `CELEC EP`; eólica/solar Galápagos+BESS (`0.080–0.140`) → `Baltra/San Cristóbal/Santa Cruz`; AMI 15 min → `CNEL, EEQ, Centrosur`.
 - **Salidas:** `P1` **`841.5 GWh/mes`** (`10,098 GWh/año`) a `5.4M` hogares, `120k` comercios, agroind. (`~85`), riego (`~16`), CNMB (`~11`), `~840` hosp. RPIS y `~12,400` esc. fiscales; **`P2`** `193–241 GWh/m` (Transp. `35`, Agua `38`, otros); alivio `450 MW` pico → `SNI`; resiliencia → `FERRE`.
 
 ---
@@ -65,7 +65,7 @@
 - **Ingresos / Ahorros (Sin Subsidios):** Déficit `+1,500–1,750 M` (`~0.190 BT` / `0.122–0.190` norm), Petroecuador `+700–1,150 M` (`100%` WTI), Emergencia `+150–350 M`, Antifraude `+210–280 M`, LOPAM/LOD `+45–75 M` → **Total `2,605.00–3,575.00 M USD/año`** (`2.7%–3.4%` PIB) + `192.50–280.00 M USD/año` FERRE.
 - **Cobertura Déficit PGE:** 2023 `36.4%` (`1,982 M` de `5,450 M USD`), 2024 `78.5%` (`3,535 M` de `4,500 M USD`), 2025 `74.1%` (`2,925 M` de `3,950 M USD`).
 
-### Doble Métrica de Payback (Solar + BESS Industrial vs. Red `0.180 USD/kWh`)
+### Doble Métrica de Payback (Solar + BESS Industrial vs. Red MT/BT `0.157–0.190 USD/kWh`)
 
 $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Después de Impuestos}}$$
 

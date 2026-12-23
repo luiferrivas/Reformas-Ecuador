@@ -178,7 +178,7 @@ umbrales_consumo:
   industrias_expresamente_descartadas_tarifa_preferente:
     cemento:
       empresas_referencia: ["Holcim Ecuador", "UNACEM", "Cementos Chimborazo"]
-      justificacion_descarte: "Estructura oligopólica altamente rentable con hornos de clinker; costo de energía trasladable al mercado; se concede exclusivamente la transición escalonada de 12 meses."
+      justificacion_descarte: "Estructura oligopólica altamente rentable con hornos de clinker; costo de energía trasladable al mercado; se concede exclusivamente la transición escalonada de 9 meses (3 trimestres: 33% -> 66% -> 100%, ampliable hasta 18 meses con garantía bancaria 10% CAPEX e hitos solares/PPA + Clawback 15%)."
     siderurgia_y_metalmecanica:
       empresas_referencia: ["Adelca", "Novacero", "Andec"]
       justificacion_descarte: "Hornos de arco eléctrico intensivos en potencia; deben migrar a contratos bilaterales privados, eficiencia de chatarra y techos solares."
@@ -233,9 +233,9 @@ orden_de_merito:
     fuente_preferente_prioritaria: "hidroelectrica_amortizada"
     estratos_costo_usd_kwh:
       hidroelectrica_amortizada:
-        min: 0.030
+        min: 0.0245
         max: 0.038
-        nota: "Incluye O&M y depreciación de reposición de turbinas/equipos; centrales con >20 años de amortización"
+        nota: "0.0245 USD/kWh en barra bajo 1C-Híbrida (5.0% real sobre VNR 1,000 USD/kW, 30a, FC 55%, AOM 0.0110); hasta 0.038 con reposición mayor/overhaul; centrales con >20 años de amortización"
         centrales: ["Paute-Molino (1,100 MW)", "Daule-Peripa / Marcel Laniado (213 MW)", "Agoyán (156 MW)", "San Francisco (212 MW)", "Pucará (73 MW)", "Mazar (170 MW)"]
       renovables_no_convencionales:
         min: 0.045
@@ -330,7 +330,7 @@ balance_energetico_nacional:
     variacion_estacional_bloque_protegido_estiaje_extremo:
       principio: "Nadie tiene tarifa plana congelada; la energía se asigna estrictamente de más barata a más cara"
       tarifa_residencial_mes_normal_usd_kwh: 0.102 # Cubierto por Estrato 1 hidro amortizada (1C-Híbrida)
-      tarifa_residencial_estiaje_extremo_usd_kwh: "0.118 a 0.122 (+1.0 a +1.5 centavos temporales al completar ~290-360 GWh/mes con Estrato 2 y Estrato 3 CCS/Sopladora)"
+      tarifa_residencial_estiaje_extremo_usd_kwh: "0.114 a 0.122 (+1.2 a +2.0 centavos temporales sobre piso 0.102 al completar ~290-360 GWh/mes con Estrato 2 y Estrato 3 CCS/Sopladora)"
 
   demanda_nacional_total_gwh_mes: 2600.0 # Demanda nacional total del Ecuador (31,200 GWh/año)
 
@@ -397,7 +397,7 @@ modelo_tarifario:
       baja_tension: 0.102
 
   tarifa_costo_real_pleno:
-    promedio_referencial_usd_kwh: 0.180
+    promedio_referencial_usd_kwh: 0.180 # Mix referencial ponderado MT-BT no protegido (exacto por tensión: AV2 0.122 < AV1 0.132 < MT 0.157 < BT 0.190 normal)
     rango_mercado_usd_kwh:
       min: 0.122
       max: 0.244
@@ -446,13 +446,16 @@ modelo_tarifario:
         nombre: "Peaje de transmisión del Sistema Nacional de Transmisión"
       - id: "C_dist"
         nombre: "Valor Agregado de Distribución (VAD) eficiente"
-      - id: "C_com"
-        nombre: "Costos comerciales de medición, lectura y recaudación"
+      - id: "C_aux"
+        nombre: "Servicios auxiliares CENACE/ARCONEL y reserva rodante"
       - id: "C_perdidas"
         nombre: "Reconocimiento exclusivo de pérdidas técnicas eficientes"
         tope_maximo_perdidas_tecnicas_pct: 8.5
-      - id: "C_SAPG"
-        nombre: "Servicio de Alumbrado Público General proporcional"
+      - id: "FERRE"
+        nombre: "Componente de expansión y confiabilidad FERRE (<= 0.01 USD/kWh)"
+    cargos_fijos_desacoplados_en_planilla:
+      - "C_com: Cargo Fijo Mensual de Comercialización (1.414 -> 1.00-1.15 -> ~0.90 USD/mes)"
+      - "C_SAPG: Cuota Fija Territorial GIS de Alumbrado Público (0.00 rural sin postes)"
 
   factor_contingencia_climatica_fcc:
     descripcion: "Cargo temporal durante estiajes severos por generación térmica de emergencia"
@@ -496,7 +499,7 @@ tarifas_horarias_tou:
       ventanas_superavit_permitidas_tarifa_valle:
         - "23:00 - 06:00 (Superávit hidroeléctrico de pasada / eólico nocturno)"
         - "10:00 - 14:00 (Superávit de generación solar fotovoltaica)"
-      tarifa_valle_recarga_usd_kwh: 0.065 # Basada en Costo Marginal de Red Ociosa en superávit (0.050-0.058 USD/kWh * 1.10; sin cargar CAPEX de pico)
+      tarifa_valle_recarga_usd_kwh: 0.065 # Basada en Costo Marginal de Red Ociosa en superávit bajo 1C-Híbrida (5% hidro/renov., 3% base redes; ~0.049-0.055 MT / ~0.065 BT; sin cargar CAPEX de pico)
       recarga_fuera_de_valle:
         tratamiento: "Tarifa plana ordinaria o costo real pleno TOU con Factor de Contingencia Climática (FCC)"
         tarifa_pico_nocturno_usd_kwh: 0.260
@@ -506,7 +509,10 @@ tarifas_horarias_tou:
 # 6. TRANSICIÓN PRODUCTIVA INDUSTRIAL (ANTI-INFLACIONARIA)
 # ------------------------------------------------------------------------------
 transicion_industrial:
-  duracion_meses: 12
+  duracion_meses: 9
+  duracion_ampliada_con_garantia_solar_ppa_meses: 18
+  garantia_capex_pct: 10.0
+  clawback_recargo_pct: 15.0
   esquema_escalonado:
     trimestre_1:
       meses: "1 a 3"
@@ -515,8 +521,13 @@ transicion_industrial:
       meses: "4 a 6"
       absorcion_diferencial_real_pct: 66.0
     trimestre_3:
-      meses: "7 a 12"
+      meses: "7 a 9"
       absorcion_diferencial_real_pct: 100.0
+  transicion_residencial_intermedia_201_350_kwh:
+    duracion_meses: 12
+    semestre_1_meses_1_a_6_pct: 33.0
+    semestre_2_meses_7_a_12_pct: 66.0
+    mes_13_en_adelante_pct: 100.0
   mecanismo_financiamiento_verde:
     entidades: ["CFN (segundo piso + FOGAPE)", "BanEcuador", "Banca privada/cooperativas"]
     tasa_mercado_base_anual_pct:
@@ -716,7 +727,7 @@ fideicomiso_mercantil_irrevocable_recaudacion:
   prohibicion_expresa: "Prohibido a distribuidoras retener, pignorar o desviar fondos recaudados para gasto corriente o nómina antes de honrar las prelaciones 1, 2 y 3"
   asignacion_retorno_regulado_y_eficiencia:
     subcuentas_expansion_ferre_pct: 70.0 # Reserva Obligatoria de Reinversión en patrimonio de cada concesionaria (0% IR / 0% utilidades laborales en >50% estatal)
-    reserva_liquidez_y_repuestos_operadoras_pct: 30.0 # Capital de trabajo y repuestos críticos inmediatos en CELEC EP y distribuidoras
+    colchon_intocable_contingencia_m1_pct: 30.0 # Colchón Intocable M1 (meta 600-750 M USD AAA/BCE en ~3.6-3.8a; prohibido MEF/nómina/bonos; solo 3 gatillos técnicos objetivos)
 
 # ------------------------------------------------------------------------------
 # 13. CAPPING REGULATORIO DE PÉRDIDAS DE DISTRIBUCIÓN EN EL VAD Y 5 CANDADOS CNEL
@@ -734,7 +745,7 @@ capping_perdidas_distribucion_vad:
     - "5. Subcuentas y contabilidad estanca por Unidad de Negocio (M1); desvío >= 2% pérdidas o exceso OPEX por 2 semestres activa intervención ARCONEL, remoción EMCO y CGE"
 
 # ------------------------------------------------------------------------------
-# 14. RÉGIMEN DE TRANSICIÓN DIFERENCIADA PARA GALÁPAGOS (v4.0 BLINDADA)
+# 14. RÉGIMEN DE TRANSICIÓN DIFERENCIADA PARA GALÁPAGOS (v5.4 SALIDA 1)
 # ------------------------------------------------------------------------------
 transitoria_galapagos_resiliencia:
   version: "5.4_salida1_nucleo_electrico"

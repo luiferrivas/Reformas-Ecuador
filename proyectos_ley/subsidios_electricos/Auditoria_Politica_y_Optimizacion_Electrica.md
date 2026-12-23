@@ -33,7 +33,7 @@
 | 9. Tarifa Real Galápagos (38¢)    | Muy Alta           | Plena (Art. 258 CRE)| Paridad solar hotelera  |
 |                                   |                    |                    |                         |
 | **III. COBRANZAS Y DEUDAS:**      |                    |                    |                         |
-| 10. Cruce de Deuda Municipios     | Muy Alta           | Crítica / Nula     | Retención tasa basura   |
+| 10. Cruce de Deuda Municipios     | Muy Alta           | Crítica / Nula     | Débito granular BCE     |
 | 11. Electricidad Prepago Digital  | Muy Alta           | Muy Alta           | Recarga barrial + SOS   |
 | 12. Débito Directo BCE SCI/SPI    | Muy Alta           | Muy Alta           | 0.00 USD comisión banco |
 |                                   |                    |                    |                         |
@@ -56,7 +56,7 @@ En los campos petroleros de la Amazonía (Bloques de Orellana y Sucumbíos) se q
 
 #### B. Auditoría de Choque Político e Institucional
 * **Incapacidad Burocrática de Petroecuador:** Petroecuador ha lanzado al menos tres licitaciones en la última década para captación de mecheros que se han caído por impugnaciones, denuncias de corrupción y falta de presupuesto de inversión pública.
-* **Litigios y Sentencias Judiciales:** Existe una sentencia de la Corte Provincial de Sucumbíos (caso de las niñas de la Amazonía) que ordena el apagado progresivo de los mecheros. Sin embargo, Petroecuador alega no tener los \$800 millones necesarios para gasoductos centrales.
+* **Litigios y Sentencias Judiciales:** Existe una sentencia de la Corte Provincial de Sucumbíos (caso de las niñas de la Amazonía) que ordena el apagado progresivo de los mecheros. Sin embargo, Petroecuador alega no tener los 800 millones de USD necesarios para gasoductos centrales.
 
 #### C. Veredicto de Viabilidad
 * **Bajo modelo de obra pública estatal:** **INVIABLE / MUY BAJA.**
@@ -92,7 +92,7 @@ Instalar paneles solares sobre pontones flotantes en embalses como Daule-Peripa 
 Aprovechar dos embalses con desnivel para bombear agua de noche o en horas de sol excedente hacia el embalse superior, dejándola caer en las horas pico (18:00 a 22:00).
 
 #### B. Auditoría de Choque Político y Financiero
-* **Costo de Capital Excesivo:** Modificar una hidroeléctrica como Paute o Coca Codo para turbinación reversible requiere cavernas subterráneas, túneles de carga y turbinas Francis reversibles con inversiones de más de **\$1.200 a \$1.800 millones de dólares**.
+* **Costo de Capital Excesivo:** Modificar una hidroeléctrica como Paute o Coca Codo para turbinación reversible requiere cavernas subterráneas, túneles de carga y turbinas Francis reversibles con inversiones de más de **1,200 a 1,800 millones de USD**.
 * **Horizonte Temporal:** Un proyecto de pumped-storage tarda entre **6 y 9 años** entre diseño, licitación y construcción civil.
 * **Crisis Fiscal:** El Fisco ecuatoriano no tiene espacio fiscal ni acceso al mercado de capitales para endeudarse a esa escala.
 
@@ -113,7 +113,7 @@ El potencial geotérmico de Ecuador supera los 1.000 MW en campos volcánicos (C
 
 #### B. Auditoría de Choque Político
 * **Viabilidad Política:** **ALTA.** Cuenta con apoyo de organismos multilaterales (JICA de Japón y BID han financiado pozos exploratorios en Chachimbiro).
-* **Barrera Histórica:** La burocracia de los ministerios y la falta de garantías sovereign para la inversión de riesgo en perforación profunda de pozos geotérmicos (cada pozo exploratorio cuesta \$6-\$9 millones).
+* **Barrera Histórica:** La burocracia de los ministerios y la falta de garantías sovereign para la inversión de riesgo en perforación profunda de pozos geotérmicos (cada pozo exploratorio cuesta 6–9 millones de USD).
 
 #### C. Veredicto de Viabilidad
 * **ALTA**, siempre que se mitigue el riesgo geológico de exploración.
@@ -128,7 +128,7 @@ El potencial geotérmico de Ecuador supera los 1.000 MW en campos volcánicos (C
 ### 5. Cruce Automático de Deudas de Municipios y Empresas de Agua Potable
 
 #### A. Diagnóstico Técnico y Económico
-Los GADs municipales, empresas de agua potable y hospitales públicos adeudan más de **\$450 millones de dólares** a las empresas eléctricas distribuidoras. Las distribuidoras no pueden cortar la luz a una planta de agua potable o a un hospital por razones de derechos humanos, generando un incentivo perverso para no pagar.
+Los GADs municipales, empresas de agua potable y hospitales públicos adeudan más de **450 millones de USD** a las empresas eléctricas distribuidoras. Las distribuidoras no pueden cortar la luz a una planta de agua potable o a un hospital por razones de derechos humanos, generando un incentivo perverso para no pagar.
 
 #### B. Auditoría de Choque Político, Constitucional y Social
 * **Violación Constitucional Flagrante:** El artículo 238 de la Constitución y el artículo 192 del COOTAD consagran la **autonomía política, administrativa y financiera de los Gobiernos Autónomos Descentralizados (GADs)**. La ley no puede ordenar al Ministerio de Finanzas o al Banco Central que confisque o debite de forma unilateral las transferencias de los municipios.
@@ -138,18 +138,17 @@ Los GADs municipales, empresas de agua potable y hospitales públicos adeudan m�
 #### C. Veredicto de Viabilidad
 * **Débito Centralizado Unilateral:** **TOTALMENTE INVIABLE E INCONSTITUCIONAL.**
 
-#### D. La Adaptación Realista ("El Cómo Sí: Pago Automático Mensual BCE + Simetría Fiscal v4.1")
-Para cobrar de manera 100% efectiva sin violar la autonomía financiera de los GADs (Arts. 238/270 CRE), el debido proceso (Art. 76 CRE) ni confiscar fondos de Bomberos, la reforma v4.1 articula un **Protocolo Preventivo y Coercitivo Blindado**:
+#### D. La Adaptación Realista ("El Cómo Sí: Telemetría AMI, Débito Granular BCE, Escudo MET y Subrogación Líquida — Art. 60")
+Para cobrar de manera 100% efectiva sin violar la autonomía financiera de los GADs (Arts. 238/264 CRE), el debido proceso (Art. 76 CRE) ni confiscar fondos de Bomberos, el Art. 60 articula cuatro mecanismos blindados:
 
-1. **Pago Automático Mensual Preventivo desde el BCE (Reforma COPLAFIP Art. 165 y COOTAD):**
-   * Siguiendo el precedente operativo del BDE, todo GAD activa un **Convenio de Débito Automático Mensual de Servicios Básicos Estratégicos** sobre su cuenta en el BCE para cubrir su consumo propio (edificios, plantas de agua potable e instalaciones municipales), con **ventana de verificación/objeción de 15 días calendario** (Art. 76 CRE) antes del débito automático.
-2. **Cláusula de Simetría Fiscal, Intangibilidad de Bomberos y Tope 30% en Tasa de Basura:**
-   * Si el MEF mantiene atrasos en asignaciones MET con el municipio, **queda prohibido debitar liquidez propia del GAD o retener sus tasas**; el BCE ejecuta un **cruce contable neto automático** contra la deuda del MEF.
-   * **La contribución bomberil es 100% intangible** (0% retención). Solo ante mora nueva corriente >60 días y con saldo en firme podrá retenerse hasta un **tope máximo del 30% de la tasa de recolección de basura** (otorgándose 90 días para convenios a 36–60 meses sobre mora histórica).
-3. **Corte Remoto Quirúrgico con Garantía de Debido Proceso (30 días + aviso 5 días):**
-   * Con medidores AMI se prohíbe cortar hospitales, agua potable, bomberos y seguridad ciudadana. El corte remoto a sedes administrativas no esenciales exige **aviso fehaciente con 5 días hábiles de antelación** y no procede si hay reclamo administrativo pendiente sobre el monto impugnado (previo pago del saldo no controvertido). Las controversias tarifarias se tramitan en la **vía contencioso-administrativa (Art. 42 num. 4 LOGJCC)**, sin restringir facultades de jueces constitucionales.
-4. **Conciliación BCE (30 días) y Responsabilidad Administrativa/Civil (LOCGE / COOTAD):**
-   * Agotada la conciliación de 30 días con resolución firme de ARCONEL (título ejecutivo), el BCE compensa saldos no comprometidos a gasto social. La mora culposa >60 días activa examen especial de la Contraloría (LOCGE) y remisión al órgano competente del COOTAD para autoridades electas.
+1. **Telemetría AMI Hora a Hora, Débito Granular BCE, Escudo MET eSIGEF y *Payment Split* (`COPLAFIP Art. 166.1 / COOTAD Art. 200`):**
+   * Portal AMI abierto en tiempo real al GAD. El débito BCE opera **suministro por suministro y cuenta por cuenta** (un reclamo no congela los demás medidores). Ningún débito excede la deuda neta descontado el atraso MET (`> 30d`) certificado por eSIGEF. Por mora `> 60d` sin escudo MET ni convenio, opera *payment split* eSIGEF→BCE con techo de inembargabilidad **`25%`** (**`35%`** si caducó convenio por retiro unilateral).
+2. **Prohibición de CETES Forzosos, Subrogación Líquida (`> 60d`) e Intangibilidad de Bomberos (`Art. 51 CT`):**
+   * Prohíbense CETES o bonos sin flujo. Atrasos MET `> 60d` se subrogan al PGE con dólares reales vía cruce 1:1 Petroecuador, Notas de Crédito SRI endosables (`97%–99%`) y prelación Nivel 2 CUT. **Bomberos es 100% intangible**; retención máx. **`30%`** en tasa de basura solo por mora nueva `> 60d` bajo convenio vigente (90d históricos).
+3. **Cero *Solve et Repete*, Piso Histórico (`80%`), Separación `180d` y Corte Exclusivo en Lo Desconectable:**
+   * Impugnar cuesta `0 USD` (`Arts. 75/173 CRE`); suspender cautelarmente exige afianzar `min[Factura, 80% prom. 6m]` (`Art. 229 COA`). Prohibido cortar servicios esenciales (`Art. 326.15 CRE`); se independizan medidores en **180 días** y el corte remoto (aviso 5d hábiles) aplica solo a dependencias desconectables.
+4. **Responsabilidad Administrativa (`LOCGE / COOTAD`):**
+   * La mora culposa `> 60d` activa examen especial de la Contraloría (LOCGE) y remisión al órgano competente del COOTAD para autoridades electas; controversias en vía contencioso-administrativa (`Art. 42.4 LOGJCC`).
 5. **Bloqueo de Cupo de Endeudamiento en el BDE:**
    * El Banco de Desarrollo del Ecuador (BDE) no podrá desembolsar créditos a municipios en mora eléctrica no saneada mediante convenio de pago vigente.
 
@@ -181,10 +180,10 @@ Permitir a los usuarios que tengan medidor inteligente (AMI) comprar electricida
   * En su lugar, la ley ordena domiciliación directa vía BCE `SCI/SPI` con **`0.00 USD` de comisión externa trasladada al usuario**, ahorrándole **`~0.40 USD/mes`** inmediato frente a corresponsales bancarios (o **`~0.91 USD/mes`** junto a comercialización AMI), sin mermar la tarifa.
 
 #### 6.3. El Rubro de Resiliencia de 1 Centavo (0.01 USD/kWh): Auditoría Política y Blindaje Comunicacional
-* **Diagnóstico Político:** Cualquier incremento tarifario en Ecuador es susceptible de demagogia y protesta. Sin embargo, la crisis de apagones de 14 horas al día cambió radicalmente la percepción ciudadana: hoy el costo de "no tener luz" (comida podrida, generadores a gasolina a \$150 USD/mes, delincuencia en la oscuridad) es infinitamente superior a un centavo por kilovatio-hora.
+* **Diagnóstico Político:** Cualquier incremento tarifario en Ecuador es susceptible de demagogia y protesta. Sin embargo, la crisis de apagones de 14 horas al día cambió radicalmente la percepción ciudadana: hoy el costo de "no tener luz" (comida podrida, generadores a gasolina a 150 USD/mes, delincuencia en la oscuridad) es infinitamente superior a un centavo por kilovatio-hora.
 * **El "Cómo Sí" Político:**
   1. **Narrativa de "Fondo Blindado Cero Apagones":** No se presenta como un impuesto ni como gasto fiscal para el gobierno, sino como una contribución tangible destinada exclusivamente a comprar baterías BESS y repuestos para que no se vuelva a cortar la luz.
-  2. **Modulación Social Progresiva:** Para los 5.4 millones de hogares que consumen dentro del bloque de subsistencia (<250 kWh), el impacto es cero o de apenas \$1.50 a \$2.00 USD/mes. El grueso de la recaudación de los \$280 millones anuales proviene de industrias, centros comerciales y grandes consumidores que consumen el 65% de la energía nacional.
+  2. **Modulación Social Progresiva:** Para los 5.4 millones de hogares que consumen dentro del bloque de subsistencia (<200/250 kWh), el impacto es cero o de apenas 1.50 a 2.00 USD/mes. El grueso de la recaudación de los 280 millones de USD anuales proviene de industrias, centros comerciales y grandes consumidores que consumen el 65% de la energía nacional.
   3. **Veeduría Ciudadana e Intangibilidad:** Al estar depositado en el fideicomiso FERRE fuera del alcance del Ministerio de Finanzas, se elimina la desconfianza ciudadana de que el dinero "se lo robe la burocracia".
 
 ---
@@ -228,7 +227,7 @@ Instalación de macro-medidores inteligentes en los transformadores de distribuc
 
 #### D. La Adaptación Realista ("El Cómo Sí")
 * El macro-medidor se ubica a 8 metros de altura en el poste y transmite por telemetría celular/radio. La detección del fraude se realiza en el centro de control sin exponer físicamente al personal.
-* La regularización del barrio no se realiza mediante operativos punitivos aislados, sino a través de un **Plan de Inclusión Eléctrica Barrial**: se cambia la red vieja por cable concéntrico blindado, se entrega a cada hogar su medidor inteligente financiado a 36 meses (1.80 USD/mes) y se habilita la luz prepago de 1 USD. Se legaliza a todo el barrio de una sola vez, erradicando el negocio de los "chulqueros de la luz" o intermediarios ilegales.
+* La regularización del barrio no se realiza mediante operativos punitivos aislados, sino a través de un **Plan de Inclusión Eléctrica Barrial**: se cambia la red vieja por cable concéntrico blindado, se entrega a cada hogar su medidor inteligente financiado a 36 meses (1.53–1.81 USD/mes) y se habilita la luz prepago de 1 USD. Se legaliza a todo el barrio de una sola vez, erradicando el negocio de los "chulqueros de la luz" o intermediarios ilegales.
 
 ---
 
@@ -271,18 +270,18 @@ Históricamente, para maquillar las pérdidas por hurto de CNEL y las tarifas po
 
 ---
 
-### 12. Régimen Insular Galápagos (v5.0 Blindada Anti-Abuso): Condición Suspensiva Desacoplada (180/270d) y Paridad de Red
+### 12. Régimen Insular Galápagos (v5.4 Salida 1): Núcleo Eléctrico LOSPEE, Condición Suspensiva (180/270d) y Paridad de Red
 
 #### A. ¿Es legal y constitucional la figura en Galápagos?
 * **Viabilidad Constitucional:** **100% BLINDADA** mediante 4 instrumentos coordinados (Arts. 135, 136, 258, 298, 305 y 396 CRE).
-* **El Detonante de Inversión Privada (v4.0 Blindada):** Al centralizar los **BESS Grid-Forming + SCADA/EMS + Solar Comunitario** en **ELECGALÁPAGOS** (financiados vía BDE + BID/CAF/GEF/Galápagos Life Fund), los privados instalan únicamente fotovoltaica inteligente **IEEE 1547** (~1,250 USD/kW CAPEX) con flujo neto positivo desde el Mes 1 a tasa verde de mercado (8.5%–9.5% anual a 7 años vía CFN segundo piso + FOGAPE: ~20.50 USD/kW-mes vs. 34.50–43.70 USD/kW-mes de ahorro).
+* **El Detonante de Inversión Privada (`v5.4 Salida 1`):** Al centralizar los **BESS Grid-Forming + SCADA/EMS + Solar Comunitario** en **ELECGALÁPAGOS** (financiados vía BDE + BID/CAF/GEF/Galápagos Life Fund), los privados instalan únicamente fotovoltaica inteligente **IEEE 1547** (~1,250 USD/kW CAPEX) con flujo neto positivo desde el Mes 1 a tasa verde de mercado (8.5%–9.5% anual a 7 años vía CFN segundo piso + FOGAPE: ~20.50 USD/kW-mes vs. 34.50–43.70 USD/kW-mes de ahorro).
 
-#### B. La Adaptación Realista ("El Cómo Sí" — v4.0 Blindada)
+#### B. La Adaptación Realista ("El Cómo Sí" — `v5.4 Salida 1`)
 Ver detalle completo en `Transitoria_Especial_Galapagos.md`:
 1. **Condición Suspensiva Desacoplada (180/270 días — v5.0):** Hoteles `> 5 hab.`, cruceros y comercio inician con certificación SuperBancos/ARCONEL de CFN/FOGAPE + plazo fatal de 270d (`> 5,000 kWh/mes`); Solar Comunitario solo condiciona inquilinos y hostales `<= 5 hab.` (1 cupo por catastro y grupo familiar).
 2. **Blindaje de Residentes, Hostales `<= 5 hab.` y Pesca Artesanal:** `200/250 kWh/mes` en **1 solo medidor por vivienda**; cupo prioritario en **Solar Comunitario** (`~0.16–0.18 USD/kWh`) para inquilinos y **hostales residentes `<= 5 habitaciones`**; y `500 kWh/mes` para pesca artesanal con permiso PARMA y desembarques de **12 meses** (cubre vedas).
 3. **Transición Diferenciada (24m Santa Cruz/San Cristóbal, 30m Isabela, microrred Floreana) y 3 Hitos (`0.120 USD/kWh`).**
-4. **Gobernanza y Separación Orgánica v4.0:** CTTEI coordinador con los 3 alcaldes insulares (potestad tarifaria exclusiva en ARCONEL); EPR privado bajo **Art. 231 COA Ambiental** (fianza/seguro o fideicomiso privado); **0% arancel vía COMEX (Art. 305 CRE)**; y **Visa Técnica Verde vía Resolución del Pleno del CGREG (Art. 42 LOREG)** con regla 1:1 y excepción tras 5 días sin oferta local certificada.
+4. **Gobernanza y Separación Orgánica `v5.4 Salida 1`:** CTTEI coordinador con los 3 alcaldes insulares (potestad tarifaria exclusiva en ARCONEL); EPR privado bajo **Art. 231 COA Ambiental** (fianza/seguro o fideicomiso privado); **0% arancel vía COMEX (Art. 305 CRE)**; y **Visa Técnica Verde vía Resolución del Pleno del CGREG (Art. 42 LOREG)** con regla 1:1 y excepción tras 5 días sin oferta local certificada.
 
 ---
 
@@ -295,16 +294,16 @@ A menudo las reformas tarifarias fracasan por dos extremos: o por la percepción
 - **Superioridad de la Propuesta Original del Usuario:** En el diseño del usuario, **el 100% de los sectores no vitales (gran industria, minería, banca y comercio) paga la tarifa a costo real pleno ($T_{\text{real}}$ + TOU + Factor de Contingencia Climática)**. Tratar a la minería como un consumidor industrial general elimina la necesidad de crear pliegos tarifarios especializados, previene el cabildeo político de excepción y desactiva el riesgo de demandas en tribunales internacionales (CIADI) por supuesto trato discriminatorio bajo Tratados Bilaterales de Inversión (TBI). La regla general universal es invulnerable: *quien no es un hogar o servicio esencial vital, paga el costo real de mercado*.
 
 #### B. Descarte Justificado de la "Vía 3" (Submedidor Obligatorio para Vehículos Eléctricos)
-- **Error de la Modificación del Agente:** Obligaba a instalar un submedidor inteligente independiente (\$66 a \$150 USD) con trámite burocrático ante la distribuidora para cargadores residenciales tipo Wallbox.
-- **Superioridad de la Propuesta Original del Usuario (La Física del Consumo):** La batería de un vehículo eléctrico oscila entre 50 y 80 kWh. Cargar el vehículo tan solo dos veces al mes consume entre 100 y 160 kWh; cargarlo semanalmente (4 veces) consume entre 200 y 320 kWh. Sumado al consumo base de una vivienda (150 a 200 kWh/mes), cualquier hogar con vehículo eléctrico registrará entre 350 y 520 kWh/mes. Dado que el tope residencial preferente del usuario es un **muro infranqueable en 250 kWh/mes**, la energía consumida para recargar el vehículo cae **automática y matemáticamente en el tramo excedente facturado al 100% de la tarifa a costo real pleno ($T_{\text{real}}$)**. No se requiere ningún submedidor ni inspección: la masa energética del vehículo eléctrico se autosanciona en el medidor principal.
+- **Error de la Modificación del Agente:** Obligaba a instalar un submedidor inteligente independiente (55 a 150 USD) con trámite burocrático ante la distribuidora para cargadores residenciales tipo Wallbox.
+- **Superioridad de la Propuesta Original del Usuario (La Física del Consumo):** La batería de un vehículo eléctrico oscila entre 50 y 80 kWh. Cargar el vehículo tan solo dos veces al mes consume entre 100 y 160 kWh; cargarlo semanalmente (4 veces) consume entre 200 y 320 kWh. Sumado al consumo base de una vivienda (150 a 200 kWh/mes), cualquier hogar con vehículo eléctrico registrará entre 350 y 520 kWh/mes. Dado que el tope residencial preferente del usuario es un **muro infranqueable en 200 kWh/mes base (250 kWh/mes con inducción)**, la energía consumida para recargar el vehículo cae **automática y matemáticamente en el tramo excedente facturado al 100% de la tarifa a costo real pleno ($T_{\text{real}}$)**. No se requiere ningún submedidor ni inspección: la masa energética del vehículo eléctrico se autosanciona en el medidor principal.
 
 #### C. Los Tres Mecanismos Quirúrgicos de Fiscalización Activa Retenidos
-Aquellos nichos que sí intentan vulnerar o burlar el umbral de 250 kWh requieren intervención específica y son plenamente respaldados por la ciudadanía:
+Aquellos nichos que sí intentan vulnerar o burlar el umbral de 200/250 kWh requieren intervención específica y son plenamente respaldados por la ciudadanía:
 
 1. **Exclusión de Segundas Residencias y Casas de Playa (+35 M USD/año):**
    * *Aceptación Ciudadana:* **Muy Alta (85%).** El ciudadano común rechaza que un departamento de lujo en Salinas o Tonsupa que pasa cerrado 10 meses al año reciba subsidio de pobreza por consumir <50 kWh/mes. Quien tiene segunda propiedad paga tarifa real desde el kWh 0 mediante cruce SRI/DINARP.
 2. **Macro-Fraude Agroindustrial y Granjas Cripto Clandestinas (+150 a +220 M USD/año):**
-   * *Aceptación Ciudadana:* **Plena (95%).** Desmonta el mito de que las pérdidas son de los barrios pobres. Ataca el robo masivo en piladoras de arroz, haciendas bananeras y galpones de minería de criptoactivos conectados directamente a media tensión (13.8 kV). Cobro retroactivo coactivo de 5 años al 100% de recargo.
+   * *Aceptación Ciudadana:* **Plena (95%).** Desmonta el mito de que las pérdidas son de los barrios pobres. Ataca el robo masivo en piladoras de arroz, haciendas bananeras y galpones de minería de criptoactivos conectados directamente a media tensión (13.8 kV). Reliquidación verificable de 12 a 24 meses más sanción proporcional previo PAS (Arts. 248–260 COA).
 3. **Costeo de Infraestructura por Promotores de Urbanizaciones de Lujo (+25 M USD/año):**
    * *Aceptación Ciudadana:* **Total (90%).** Las empresas públicas no financian transformadores ni redes subterráneas en urbanizaciones privadas de alta plusvalía. El promotor asume el 100% del CAPEX.
 
@@ -328,9 +327,9 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
 3. **Industria Farmacéutica Nacional de Genéricos y Sueros Básicos (~11.0 GWh/mes):**
    * *Diagnóstico Sanitario:* Garantiza que las plantas nacionales de fabricación y envasado de sueros parenterales, soluciones fisiológicas, antibióticos y analgésicos genéricos que abastecen al Cuadro Nacional de Medicamentos Básicos (CNMB) no sufran un shock de costos que encarezca las compras públicas del MSP e IESS o las farmacias de barrio.
 4. **Descarte Técnico y Político Explícito de Otras Industrias (Cemento, Acero, Textil, Plásticos):**
-   * *Industria Cementera (Holcim, UNACEM):* Descartada de la tarifa preferente. El sector cementero en Ecuador opera bajo una estructura oligopólica de altísima rentabilidad (márgenes EBITDA del 25% al 35%) con hornos de clinker térmicos y molinos masivos. Concederles energía barata equivaldría a subsidiar con fondos del Estado ecuatoriano a corporaciones multinacionales privadas suizas o peruanas. Se les concede de forma equitativa el cronograma de transición escalonada de 12 meses (33% -> 66% -> 100%) para que inviertan en plantas solares en sus extensas canteras.
+   * *Industria Cementera (Holcim, UNACEM):* Descartada de la tarifa preferente. El sector cementero en Ecuador opera bajo una estructura oligopólica de altísima rentabilidad (márgenes EBITDA del 25% al 35%) con hornos de clinker térmicos y molinos masivos. Concederles energía barata equivaldría a subsidiar con fondos del Estado ecuatoriano a corporaciones multinacionales privadas suizas o peruanas. Se les concede de forma equitativa el cronograma de transición escalonada de 9 meses (3 trimestres: 33% -> 66% -> 100%, ampliable hasta 18 meses con garantía bancaria 10% CAPEX e hitos solares/PPA + Clawback 15%) para que inviertan en plantas solares en sus extensas canteras.
    * *Siderurgia y Metalmecánica Pesada (Adelca, Novacero, Andec):* Descartada. Los hornos de arco eléctrico de fundición de chatarra son consumidores intensivos en potencia puntual (hasta 40 MW de golpe). Deben operar bajo contratos bilaterales directos en horas valle o instalar almacenamiento BESS, sin recargar a la red pública.
-   * *Industria Textil y de Plásticos:* Descartada de trato preferente permanente. Son actividades de manufactura general no alimentaria que deben migrar a eficiencia de motores y autogeneración solar mediante las líneas de Crédito Verde CFN/BanEcuador al 5% anual.
+   * *Industria Textil y de Plásticos:* Descartada de trato preferente permanente. Son actividades de manufactura general no alimentaria que deben migrar a eficiencia de motores y autogeneración solar mediante Crédito Verde CFN segundo piso + FOGAPE / BanEcuador a tasa verde de mercado (8.5%–9.5% anual a 7 años, sin subsidio fiscal ecuatoriano; gestionando fondos internacionales concesionales <= 5% asumidos por terceros).
 
 #### F. Net Billing Asimétrico (Regla del 70/30) y Mandato de Inyección Solar Industrial: Auditoría de Choque Regulatorio
 
@@ -341,11 +340,11 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
    * La ley impone la **Regla del 70/30**: se reconoce a la industria el **70% de la energía inyectada ($F_{\text{rec}} = 0.70$)** y el Estado retiene el **30%**:
      - 10% para cobertura de pérdidas técnicas de transmisión y distribución;
      - 10% para el peaje de acceso a la red de CELEC Transelectric y distribuidoras (SNT y VAD);
-     - 10% para alimentar la caja fiduciaria del Fondo FERRE para resiliencia y baterías BESS públicas.
+     - 10% por respaldo de potencia firme y regulación de rampa solar (sustento técnico auditable ARCONEL anti-CIADI, Art. 5 LOSPEE).
    * **Por qué la industria sigue ganando masivamente:**
      - El costo de generación solar industrial en techo (*LCOE*) es de apenas **0.045 a 0.055 USD/kWh**.
      - Por cada kWh consumido en fábrica, la empresa evita pagar la tarifa de red **`0.132 a 0.190 USD/kWh`** (`AV1–BT` normal; hasta `0.244` estiaje).
-     - Por los excedentes inyectados a la red, el 70% reconocido representa entre **0.105 y 0.130 USD/kWh**, lo que genera una **ganancia neta superior al 100% sobre su costo de generación solar**. La industria amortiza sus techos solares en 3.5 a 4.5 años.
+     - Por los excedentes inyectados a la red, el 70% reconocido representa entre **0.110 y 0.133 USD/kWh** (`70%` de `0.157–0.190` normal), lo que genera una **ganancia neta superior al 100% sobre su costo de generación solar**. La industria amortiza sus techos solares en 3.5 a 4.5 años.
 3. **El Mandato Sistémico: Por qué es Vital que Todo el Sistema Industrial Inyecte:**
    * En el Ecuador, la matriz energética es hidrotérmica con grandes embalses de regulación estacional (Mazar, Amaluza).
    * **La Sinergia Hidro-Solar Diurna:** Cada megavatio-hora solar que las industrias inyectan a la red entre las 09:00 y las 16:00 horas permite **cerrar las compuertas de los embalses hidroeléctricos durante el día**. Esa agua no turbinada en la mañana queda almacenada para ser turbinada a máxima potencia durante el pico nocturno crítico (18:00 a 22:00), desplazando el encendido de barcazas y termoeléctricas contaminantes.
@@ -356,7 +355,7 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
 
 ## V. PROPUESTAS DE INGENIERÍA ESTRUCTURAL Y OPTIMIZACIÓN DEL SISTEMA ELÉCTRICO
 
-### 14. Seis Palancas de Optimización Inmediata y Resiliencia
+### 14. Siete Palancas de Optimización Inmediata y Resiliencia *(8.ª palanca Cardenillo/PSH en `Memoria_Tecnica_Competitividad_y_Optimizacion.md`)*
 
 1. **Cierre de Ciclo Combinado en Termogas Machala (+150 MW sin Más Gas):**
    * *Diagnóstico:* Opera a ciclo abierto simple (33% eficiencia).
@@ -376,30 +375,30 @@ A fin de blindar los servicios de supervivencia y la paz social popular sin reab
    * *Impacto:* Eleva factor de potencia a 0.98 y libera de 120 a 180 MW de capacidad de transmisión útil sin tender cables.
 5. **Electrificación Tecnificada del Sector Camaronero (Sustitución de Diésel por Electricidad Trifásica):**
    * *Diagnóstico:* 220,000 hectáreas de piscinas camaroneras quemando diésel en motores estacionarios.
-   * *Solución:* Líneas trifásicas a tarifa real eficiente de 10-11.5 ¢USD/kWh.
-   * *Impacto:* Ahorro del 40% en costos operativos para el camaronero; elimina 140 millones de galones de diésel y contrabando.
+   * *Solución:* Líneas trifásicas a tarifa plena MT `1C-Híbrida` + `FERRE` de **`0.157 USD/kWh` normal (`0.208` estiaje; Hallazgo #2)**.
+   * *Impacto:* Ahorro del **47.7% (~50,050 USD/mes en finca de 120 ha)** frente a diésel `WTI` (`3.00 USD/gal`); elimina 140 millones de galones de diésel y contrabando.
 6. **Despacho Hidrotérmico Predictivo con Modelado Satelital e Inteligencia Artificial en CENACE:**
    * *Diagnóstico:* Modelos hidrológicos deterministas con poca anticipación de crecidas.
    * *Solución:* Algoritmos de Machine Learning alimentados con telemetría satelital (GPM/Copernicus).
    * *Impacto:* Anticipación de caudales con 72-96 horas; preserva cotas de embalse para el pico de las 19:00 horas.
 7. **Estandarización de Conductores Eficientes (`#4 AWG` Aluminio Bifásico / `#6 AWG` Cobre + Conectores Bimetálicos) y Régimen Pro-Industria Nacional (v5.2):**
    * *Diagnóstico:* Pérdidas técnicas y caídas de tensión por cable `#8 AWG`; además el cobre `3x8` cuesta `8.08–9.50 USD/m` y es blanco de robo.
-   * *Solución:* Estándar mínimo obligatorio en **Aluminio `#4 AWG`** (`>= 21.15 mm²`, `~1.83 USD/m`, `1.34 Ω/km`) para acometidas bifásicas 220V con conectores bimetálicos y **Cobre `>= #6 AWG`** (`>= 13.30 mm²`). **`0% IVA` permanente universal** para `>= #4 Al` INEN, cobre aislado `>= #6 AWG` INEN y `PV Wire UL 4703` (manteniendo todos los cables terminados importados su arancel vigente y `5% ISD`, y `#8–#14 AWG` domésticos al 15% IVA); **`0% IVA, 0% arancel y 0% ISD permanente (mientras rija el ISD)`** para materias primas y maquinaria de fabricantes nacionales `CIIU C2732`, más **Paridad de Pago CELEC/CNEL (10d aceptación tácita -> 30d BCE)** y techo `<= 99%` en subastas LME.
+   * *Solución:* Estándar mínimo obligatorio en **Aluminio `#4 AWG`** (`>= 21.15 mm²`, `~1.83 USD/m`, `1.34 Ω/km`) para acometidas bifásicas 220V con conectores bimetálicos y **Cobre `>= #6 AWG`** (`>= 13.30 mm²`). **`0% IVA` permanente universal** para `>= #4 Al` INEN, cobre aislado `>= #6 AWG` INEN y `PV Wire UL 4703` (manteniendo todos los cables terminados importados su arancel vigente y `5% ISD`, y `#8–#14 AWG` domésticos al 15% IVA); **`0% IVA, 0% arancel y 0% ISD permanente (mientras rija el ISD)`** para materias primas y maquinaria de fabricantes nacionales `CIIU C2732`, más **Paridad de Pago CELEC/CNEL (hitos 70/30 a 30d e informe ISO 17025 con tope 25d hábiles)** y techo `<= 99%` en subastas LME.
    * *Impacto:* Reduce el costo de acometida >75% frente al cobre `#8`, reduce 35% la resistencia eléctrica y vuelve competitiva a la industria nacional frente a China, Perú y Colombia sin subsidios.
 
 ---
 
 ## VI. SÍNTESIS DE CONCLUSIONES PARA LA REFORMA LEGISLATIVA
 
-1. **Pago Automático Mensual Preventivo BCE para GADs y Simetría Fiscal (v4.1):** Convenio de Débito Automático Mensual desde cuenta BCE del municipio (15d de verificación + cruce neto automático contra deudas MEF), intangibilidad 100% de Bomberos, tope 30% a tasa de basura solo por mora nueva, corte remoto con aviso previo de 5 días (vía contencioso-administrativa Art. 42.4 LOGJCC) y examen especial CGE/COOTAD.
+1. **Telemetría AMI, Débito Granular BCE, Escudo MET y Subrogación Líquida (`Art. 60`):** Portal AMI hora a hora, débito cuenta por cuenta BCE, Escudo MET eSIGEF, *Payment Split* `25%/35%` (`COPLAFIP Art. 166.1 / COOTAD Art. 200`), prohibición de CETES (cruce Petroecuador + NC SRI endosables + CUT N2), Bomberos 100% intangible, tope 30% basura solo mora nueva, Piso Histórico `80%`, separación `180d` de medidores, corte remoto solo en lo desconectable y examen especial CGE/COOTAD.
 2. **Prioridad Vital Ampliada (Hogares, Red Alimentaria, Agroindustria de Consumo Interno, Salud, Educación y 3era Edad):** Asignar la energía más barata de la matriz disponible a residencias (200 kWh base / 250 kWh inducción), tiendas y panaderías (500-800 kWh), molinos de trigo/harina, piladoras de arroz, balanceado avícola/porcino y pasteurizadoras de consumo nacional (~85 GWh/mes con cruce SRI/SENAE), adultos mayores y discapacidades (50% de descuento marginal hasta 100 kWh con filtro <= 2.5 SBU en 1 solo medidor y compensación automática BCE/MIES día 5), hospitales de la RPIS y escuelas fiscales, con estricto pago puntual y autofinanciamiento hidroeléctrico sin subsidios. Dejar a la agroexportación (camarón, banano, cacao) y gran minería a la tarifa a costo real pleno ($T_{\text{real}}$ + TOU + Factor de Contingencia).
 3. **Cero Subsidios Cruzados y Cost-of-Service:** Cada sector paga su costo real eficiente, protegiendo la competitividad industrial ecuatoriana.
-4. **Sinceramiento Constitucional en Galápagos (v4.0 Blindada) con Transición Diferenciada y Microrred Centralizada:** Cobro del Costo Marginal Térmico Paramétrico Real (indexado trimestralmente por ARCONEL a WTI + flete marítimo por isla; referencia base 0.380 USD/kWh) a turismo y consumos excedentes bajo Arts. 135, 258, 298 y 396 CRE, modulado mediante transición diferenciada por isla (24 meses en 4 semestres del 25% en Santa Cruz/San Cristóbal; 30 meses en 5 semestres del 20% en Isabela; microrred comunitaria 85–90% renovable en Floreana) e incentivo de **0.120 USD/kWh** por 9 meses (12 en Isabela) bajo 3 Hitos verificables. Respaldado con **BESS Grid-Forming centralizados + SCADA/EMS + Solar Comunitario** en ELECGALÁPAGOS (BDE + BID/CAF/GEF/Galápagos Life Fund) y FV privada IEEE 1547 (~1,250 USD/kW) financiada bajo sinceramiento de préstamos a tasa verde de mercado (8.5%–9.5% CFN segundo piso + FOGAPE, flujo neto positivo desde el Mes 1; Payback Crudo ~5.5 años / Acelerado ~3.0–3.5 años; con gestión complementaria de fondeo concesional externo de banca ecologista/multilateral hacia ~5% asumido por terceros, sin subsidio fiscal ecuatoriano), reduciendo la probabilidad de paro insular a menos del 15%.
+4. **Sinceramiento Constitucional en Galápagos (`v5.4 Salida 1`) con Transición Diferenciada y Microrred Centralizada:** Cobro del Costo Marginal Térmico Paramétrico Real (indexado trimestralmente por ARCONEL a WTI + flete marítimo por isla; referencia base 0.380 USD/kWh) a turismo y consumos excedentes bajo Arts. 135, 258, 298 y 396 CRE, modulado mediante transición diferenciada por isla (24 meses en 4 semestres del 25% en Santa Cruz/San Cristóbal; 30 meses en 5 semestres del 20% en Isabela; microrred comunitaria 85–90% renovable en Floreana) e incentivo de **0.120 USD/kWh** por 9 meses (12 en Isabela) bajo 3 Hitos verificables. Respaldado con **BESS Grid-Forming centralizados + SCADA/EMS + Solar Comunitario** en ELECGALÁPAGOS (BDE + BID/CAF/GEF/Galápagos Life Fund) y FV privada IEEE 1547 (~1,250 USD/kW) financiada bajo sinceramiento de préstamos a tasa verde de mercado (8.5%–9.5% CFN segundo piso + FOGAPE, flujo neto positivo desde el Mes 1; Payback Crudo ~5.5 años / Acelerado ~3.0–3.5 años; con gestión complementaria de fondeo concesional externo de banca ecologista/multilateral hacia ~5% asumido por terceros, sin subsidio fiscal ecuatoriano), reduciendo la probabilidad de paro insular a menos del 15%.
 5. **Evitar la trampa discursiva de la privatización de CNEL:** No plantear concesiones de empresas eléctricas en la ley; adoptar **contratos de ingeniería y blindaje por éxito (ESCO/EPCm)**.
 6. **Agilidad en Mecheros:** No esperar a que Petroecuador ejecute obras públicas; facultar la **autogeneración modular privada en boca de pozo**.
 7. **Medidores Inteligentes AMI Voluntarios (`<= 200 kWh`) y Autofinanciados (v4.0):** Voluntario para hogares básicos; recambios por conveniencia amortizados con ahorro de lectura manual (`0.51 USD/mes`) sin cuota extra; y Depósito de Garantía 100% costo reembolsable (`55–65 USD` a 36m = `1.53–1.81 USD/mes`) en nuevos suministros o solicitudes voluntarias, respetando la Ley de Defensa del Consumidor.
 8. **Sostenibilidad Financiera:** Prohibición de operar a pérdida, retorno `1C-Híbrida` (`5.0%` hidro/renovables, `4.0%` térmicos, `3.0%` redes `SNT/VAD`, `0.0%` comb., `50/50` hasta `8.0%`, incobrables `<= 1.5%`), Colchón Intocable M1 (`600–750 M USD`) y **débito directo BCE `SCI/SPI` (`0.00 USD` comisión externa)**, descartando el `2%` sobre el kWh.
-9. **Rubro de Resiliencia de hasta 1 Centavo/kWh (0.01 USD/kWh):** Genera entre \$190 y \$280 millones anuales en liquidez directa para el FERRE, financiando baterías BESS para aplanar el pico nocturno de 18:00 a 22:00 y terminar con los apagones.
+9. **Rubro de Resiliencia de hasta 1 Centavo/kWh (0.01 USD/kWh):** Genera entre 190 y 280 millones de USD anuales en liquidez directa para el FERRE, financiando baterías BESS para aplanar el pico nocturno de 18:00 a 22:00 y terminar con los apagones.
 10. **Net Billing Asimétrico (Regla del 70/30):** Retención del 30% en inyección solar industrial para pérdidas y peajes del SNI, obligando a inyectar excedentes diurnos para embalsar agua hidroeléctrica, con 100% de reconocimiento tarifario en punta nocturna para baterías BESS.
 11. **Estandarización de Conductores Eficientes (`#4 AWG` Al / `#6 AWG` Cu / `PV Wire UL 4703`, v5.2):** `0% IVA` universal en conductores calificados (`5% ISD` y arancel vigente en cables terminados importados; `#8–#14 AWG` al 15% IVA) + `0% IVA/arancel/ISD` en materias primas y maquinaria `CIIU C2732`, conectores bimetálicos y Paridad de Pago CELEC/CNEL (30d BCE).
 
