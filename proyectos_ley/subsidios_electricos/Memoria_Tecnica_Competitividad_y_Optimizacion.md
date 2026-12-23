@@ -4,7 +4,7 @@
 
 > **Alcance y Contrato de Frontera (`SSOT` de Competitividad y Reducción de Costos):**
 > Este documento consolida las palancas técnicas, regulatorias, fiduciarias, aduaneras y de ingeniería destinadas a **reducir el costo real del kilovatio-hora (`USD/kWh`), bajar el `WACC` y expandir la oferta firme del Sistema Nacional Interconectado (`SNI`) sin subsidios estatales**.
-> - **Eliminación de subsidios, estructura tarifaria (`P1–P4`), balance fiscal, estiaje (`FCC`), `TOU`/`AMI`/`BCE` y recaudación `FERRE`:** [`Memoria_Tecnica_Economica.md`](./Memoria_Tecnica_Economica.md).
+> - **Eliminación de subsidios, 4 escalones (`P1`, `P2-1..P2-4`, `P3`, Régimen General), balance fiscal, estiaje (`FCC`), `TOU`/`AMI`/`BCE` y `FERRE`:** [`Memoria_Tecnica_Economica.md`](./Memoria_Tecnica_Economica.md).
 > - **Censo de medidores, comercialización dual y alumbrado `SAPG LED`:** [`Plan_Trabajo_Modernizacion_Electrica.md`](./Plan_Trabajo_Modernizacion_Electrica.md) *(referenciado, no duplicado)*.
 > - **Auditoría de viabilidad política y límites institucionales:** [`Auditoria_Politica_y_Optimizacion_Electrica.md`](./Auditoria_Politica_y_Optimizacion_Electrica.md) *(referenciado, no duplicado)*.
 > - **Modelo fiscal y comparativa regional `OCDE` de `REIEE v2` (`M3`):** [`m3_tributacion_y_financiamiento/SUMMARY.md`](./m3_tributacion_y_financiamiento/SUMMARY.md) *(puente ejecutivo, no duplicado)*.
@@ -51,7 +51,7 @@ $$V_{\text{reconocido}} = 0.70 \times E_{\text{inyectada}} \times T_{\text{horar
 3. **Incentivo Económico Masivo para la Inyección Industrial:**
    - Lejos de desincentivar a las industrias, la Regla del 70/30 asegura un negocio sumamente rentable para el sector productivo:
      * El costo nivelado de generación solar en techo industrial (*LCOE*) oscila entre **0.045 y 0.055 USD/kWh**.
-     * Por cada kWh que la industria genera y consume en sitio, **se ahorra entre 0.145 y 0.185 USD/kWh** de tarifa de red plena (ahorro neto directo de hasta 13 ¢USD/kWh).
+     * Por cada kWh que la industria genera y consume en sitio, **se ahorra entre 0.132 y 0.190 USD/kWh** (`AV1–BT` normal; hasta `0.244` estiaje; ahorro neto directo de hasta ~13.5 ¢USD/kWh en normal).
      * Por los excedentes que inyecta a la red pública al mediodía, el 70% reconocido representa entre **0.105 y 0.130 USD/kWh**, lo que equivale a **más del doble de su costo de generación solar (margen bruto >100% sobre LCOE)**.
    - Las empresas tienen incentivo para cubrir al 100% sus techos de galpones y terrenos ociosos, inyectando miles de megavatios de sol al mediodía.
 
@@ -182,7 +182,7 @@ Para sustentar la medida frente a objeciones de caja recaudatoria del Servicio d
   1. Sobrecarga crítica de transformadores de distribución residenciales en zonas urbanas.
   2. Despacho forzado de termoeléctricas fósiles a diésel a costos marginales de 25 a 35 ¢USD/kWh, obligando al Estado a quemar combustible caro para mover autos particulares.
 - **La Solución Económica por Bloques Horarios (Horas Valle vs. Horas Ordinarias y Pico):**
-  1. *Horas Valle Nocturnas de Superávit (`23:00` a `06:00` — Prioridad Valle B dentro de `Valle A / B / C` Anti-Saturación):* La matriz eléctrica cuenta con energía hidroeléctrica base y eólica que de otro modo se vertería o tiene costo marginal casi cero. En este horario exclusivo, la recarga de vehículos eléctricos particulares accede a la tarifa económica de Valle (`~0.065 USD/kWh`) en **Prioridad Valle B** (detrás de agua potable, alimentación micro, transporte público `P4` y agroindustria de canasta básica), incentivando a programar el cargador inteligente de madrugada.
+  1. *Horas Valle Nocturnas de Superávit (`23:00` a `06:00` — Prioridad Valle B dentro de `Valle A / B / C` Anti-Saturación):* La matriz eléctrica cuenta con energía hidroeléctrica base y eólica que de otro modo se vertería o tiene costo marginal casi cero. En este horario exclusivo, la recarga de vehículos eléctricos particulares accede a la tarifa económica de Valle (`~0.065 USD/kWh`) en **Prioridad Valle B** (detrás de agua potable `P2-2`, alimentación micro, transporte público `P2-1` y agroindustria de canasta básica), incentivando a programar el cargador inteligente de madrugada.
   2. *Horas de Superávit Solar Diurno (10:00 a 14:00):* En centros de trabajo o parqueaderos con autogeneración solar o superávit del SNI, se habilitan recargas a tarifa valle solar.
   3. *Horas Llanas y Pico (06:00 a 22:00, especialmente 18:00 a 22:00):* Quien decida recargar su auto eléctrico en estos horarios de estrés de la red debe pagar la **tarifa ordinaria de red o la tarifa a costo real pleno (Time-of-Use en horas pico ~0.260 USD/kWh + Factor de Contingencia Climática)**.
 - **Conclusión Técnica:** La movilidad eléctrica solo se abarata cuando ayuda a estabilizar la red nacional consumiendo los excedentes nocturnos o solares; si se recarga en horarios de pico, paga el costo marginal real que le cuesta al país.

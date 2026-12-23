@@ -2,7 +2,7 @@
 
 ## PROYECTO DE LEY REFORMATORIA A LA LOSPEE: ASIGNACIÓN PRIORITARIA DE ENERGÍA DE MENOR COSTO Y RÉGIMEN ANTE CONTINGENCIAS CLIMÁTICAS
 
-> **Alcance (`SSOT` de No Subsidios y Reforma Tarifaria):** Este documento cubre la eliminación de subsidios, bloques vitales (`P1–P4`), balance fiscal/Petroecuador, estiaje (`FCC`), `TOU`/`AMI`/`BCE`, recaudación `FERRE`, simulaciones de 12 casos y auditoría de suficiencia.
+> **Alcance (`SSOT` de No Subsidios y Reforma Tarifaria):** Este documento cubre la eliminación de subsidios, 4 escalones cerrados (`P1`, `P2-1..P2-4`, `P3` y Régimen General `AV2 < AV1 < MT < BT`), balance fiscal/Petroecuador, estiaje (`FCC`), `TOU`/`AMI`/`BCE`, recaudación `FERRE`, simulaciones de 12 casos y auditoría de suficiencia.
 > - **Reducción de costos, competitividad regional, `DERMS`/`BESS`, `v5.2`, `M1`, `M2`, 8 optimizaciones y `M3 (REIEE v2)`:** [`Memoria_Tecnica_Competitividad_y_Optimizacion.md`](./Memoria_Tecnica_Competitividad_y_Optimizacion.md).
 > - **Galápagos `v5.4 Salida 1` (núcleo eléctrico + normativa secundaria coordinada):** [`Transitoria_Especial_Galapagos.md`](./Transitoria_Especial_Galapagos.md).
 
@@ -165,8 +165,8 @@ Menor Costo                                                                     
 | **TOTAL HIDRO + RENOVABLE** | **~5,124 MW** | — | **~1,950–2,150 GWh/mes** | **~1,150–1,290 GWh/mes** |
 
 - **Realismo de Orden de Mérito (Nadie Tiene Tarifa Plana Congelada en Sequía Extrema):**
-  - En **meses hidrológicos normales**, la hidroelectricidad amortizada (`800–900 GWh/mes`) cubre el 100% del bloque residencial (`600 GWh/mes`) y prácticamente toda la demanda protegida (`879.5 GWh/mes`) al piso auditado de **`0.102 USD/kWh`**.
-  - En el **peor mes de estiaje histórico**, la hidroeléctrica amortizada pura cae a **`480–550 GWh/mes`**, por lo que no alcanza por sí sola para los `879.5 GWh/mes` protegidos. Los `~350–400 GWh/mes` faltantes del bloque protegido se completan siguiendo el orden de mérito real con **Estrato 2 (renovables)** y **Estrato 3 (Sopladora / Coca Codo Sinclair a `~0.060–0.075 USD/kWh`)**, elevando temporalmente el costo ponderado del bloque residencial en **~1.0 a 1.5 ¢/kWh** (hacia **`~0.118–0.122 USD/kWh`**) hasta que retornan las lluvias, mientras el resto del país (`~1,720 GWh/mes` no protegidos) absorbe gas, búnker, diésel e importaciones.
+  - En **meses hidrológicos normales**, la hidroelectricidad amortizada (`800–900 GWh/mes`) cubre el 100% del bloque residencial (`600 GWh/mes`) y prácticamente toda la demanda `P1` (`841.5 GWh/mes`, ya sin Agua Potable en `P2-2`) al piso auditado de **`0.102 USD/kWh`**.
+  - En el **peor mes de estiaje histórico**, la hidroeléctrica amortizada pura cae a **`480–550 GWh/mes`**, por lo que los `~290–360 GWh/mes` faltantes de `P1` se completan siguiendo el orden de mérito real con **Estrato 2 (renovables)** y **Estrato 3 (Sopladora / Coca Codo Sinclair a `~0.060–0.075 USD/kWh`)**, elevando temporalmente el costo ponderado del bloque residencial en **~1.0 a 1.5 ¢/kWh** (hacia **`~0.118–0.122 USD/kWh`**) hasta que retornan las lluvias, mientras el resto del país (`~1,758 GWh/mes`) absorbe `P2/P3`, gas, búnker, diésel e importaciones.
 
 #### 3.2. Régimen Especial de la Provincia de Galápagos: Constitucionalidad, Principio Contaminador-Pagador y Descarbonización por Fuerzas de Mercado
 
@@ -233,35 +233,34 @@ Para verificarlo con total rigor, se confronta la **Demanda Protegida Total** co
 | 4. Educación Pública Fiscal                 |                            |                            |
 |    - Escuelas básicas, colegios fiscales y  |                            |                            |
 |      Unidades del Milenio (~12,400 centros) | **240 GWh/año**            | **20.0 GWh/mes**           |
-| 5. Agua Potable Pública y Saneamiento GADs  |                            |                            |
-|    - Estaciones de bombeo y plantas de      |                            |                            |
-|      potabilización cantonal (~221 cantones)| **456 GWh/año**            | **38.0 GWh/mes**           |
-| 6. Juntas de Riego Comunitario Campesino    |                            |                            |
-|    - Bombeo comunal para agricultura local  | **192 GWh/año**            | **16.0 GWh/mes**           |
-| 7. Industria Farmacéutica Nacional Genéricos|                            |                            |
-|    - Producción de medicamentos y sueros    | **132 GWh/año**            | **11.0 GWh/mes**           |
+| 5. Juntas de Riego Comunitario (`P1`)*        |                            |                            |
+|    - Bombeo comunal agrícola (sin pico 18–22h)| **192 GWh/año**            | **16.0 GWh/mes**           |
+| 6. Industria Farmacéutica Nacional Genéricos  |                            |                            |
+|    - Producción de medicamentos y sueros      | **132 GWh/año**            | **11.0 GWh/mes**           |
 +---------------------------------------------+----------------------------+----------------------------+
-| **DEMANDA PROTEGIDA TOTAL (A)**             | **10,554 GWh/año**         | **879.5 GWh/mes**          |
+| **DEMANDA PRIORIDAD 1 TOTAL (A)**           | **10,098 GWh/año**         | **841.5 GWh/mes**          |
++---------------------------------------------+----------------------------+----------------------------+
+| *(Nota: Agua Potable GAD `38.0 GWh/mes` / `456 GWh/año` pasa a `P2-2` con BCE + #1 Valle A `0.052`)*  |
 +---------------------------------------------+----------------------------+----------------------------+
 | **OFERTA HIDROELÉCTRICA NACIONAL (B):**                                                               |
 | • Año Hidrológico Normal (promedio histórico) | **22,000 a 25,500 GWh/año**| **~1,900 a 2,100 GWh/mes** |
-|   - Cobertura de la Demanda Protegida       | **208% a 242%**            | **SOBRA > 1,020 GWh/mes**  |
+|   - Cobertura de la Demanda P1 (base 1,950) | **218% a 252% (231.7%)**   | **SOBRA > 1,058 GWh/mes**  |
 | • Año de Sequía Severa / Estiaje Crítico    | **16,000 a 17,500 GWh/año**| **~1,350 a 1,450 GWh/mes** |
 | • **Peor Mes de Estiaje Histórico** (Nov/Dic) | -                          | **1,150 a 1,300 GWh/mes**  |
-|   - Cobertura en el peor mes de crisis      | -                          | **130.8% a 147.8%**        |
+|   - Cobertura P1 en el peor mes de crisis   | -                          | **136.7% a 154.5%**        |
 +---------------------------------------------+----------------------------+----------------------------+
-| **MARGEN EXCEDENTE EN EL PEOR MES (B - A)** | -                          | **+270.5 a +420.5 GWh/mes**|
+| **MARGEN EXCEDENTE EN EL PEOR MES (B - A)** | -                          | **+308.5 a +458.5 GWh/mes**|
 +---------------------------------------------+----------------------------+----------------------------+
 ```
 
 - **Conclusión Contundente: ¡SÍ ALCANZA Y CON AMPLIA HOLGURA EN ENERGÍA!**
-  1. Incluso en el mes más seco de la peor sequía registrada en la historia nacional (con Mazar en cota crítica y Coca Codo en estiaje amazónico generando solo 1,150 GWh/mes), **la oferta hidroeléctrica base cubre al 130.8% toda la demanda protegida combinada de familias, panaderías, tiendas, la agroindustria molinera de alimentos internos, agua potable cantonal, riego campesino, laboratorios de genéricos, hospitales y escuelas públicas**.
-  2. Queda un excedente mensual mínimo comprobado de **+270.5 GWh/mes** de energía hidroeléctrica barata correspondiente al límite inferior histórico registrado, disponible para inyectar al resto de la economía productiva.
+  1. Incluso en el peor mes de estiaje histórico (`1,150 GWh/mes`), **la oferta hidroeléctrica cubre al `136.7%` todo `P1` (`841.5 GWh/mes`, ya sin Agua Potable en `P2-2`)**, dejando **`+308.5 GWh/mes`** de holgura.
+  2. Sumando todo **`P2` (`193.0 a 241.0 GWh/mes`: `P2-1` Transporte `35` + `P2-2` Agua `38` + `P2-3/P2-4` otros `120–168`)**, el total **`P1 + P2 máx = 1,082.5 GWh/mes <= 1,150–1,240 GWh/mes`**, cubierto sin quemar diésel.
 
 #### 3.4. La Distinción Física y Operativa Crucial: Energía (MWh Acumulados) vs. Potencia Pico (MW Instantáneos a las 19:00 horas)
 
 Uno de los errores más comunes en la política energética ecuatoriana es confundir el volumen de agua/energía mensual con la potencia instantánea de la red:
-* **El problema no es de Energía mensual:** Como demuestra la tabla anterior, el agua que entra a los embalses en el mes entero alcanza para generar 1,150 GWh, superando con creces los 879.5 GWh requeridos por todos los sectores protegidos (familias, red alimentaria y agroindustria básica, agua potable, riego campesino, fármacos, hospitales y escuelas).
+* **El problema no es de Energía mensual:** Como demuestra la tabla anterior, el agua que entra a los embalses en el mes entero alcanza para generar `1,150 GWh`, superando los `841.5 GWh` de `P1` (y los `1,082.5 GWh` de `P1 + P2 máx`).
 * **El problema real es de Potencia Pico (MW):** Entre las 18:00 y las 22:00 horas, la demanda nacional trepa a **4,800 - 5,000 MW**.
   - Durante el estiaje, al bajar la cota de agua, las hidroeléctricas no pueden operar todas sus turbinas al mismo tiempo sin vaciar el embalse en pocas horas. La potencia hidroeléctrica disponible en punta se reduce a **~2,200 MW**.
   - El sistema requiere **~2,700 MW de potencia térmica e importaciones** para no colapsar.
@@ -450,6 +449,28 @@ Al eliminar el 100% de los subsidios eléctricos directos e indirectos, la econo
   - **Rentabilidad `1C-Híbrida` y Colchón Intocable M1:** **`0.0%`** sobre combustible *pass-through*; **`5.0%`** hidro/renovables, **`4.0%`** activos térmicos públicos (`CRF 25a = 6.40%`), **`3.0%`** base redes `SNT/VAD` → escalable a **`8.0%` real** vía *Price Cap* **`50/50`** (techo `EEQ/Centrosur/EEASA`). Genera **`532.8 M USD/año`** (`~555 M/a` con excedente piso MT): **`70%`** CAPEX obra certificada y **`30%` (`~160–167 M/a`) Colchón Intocable M1** (meta **`600–750 M USD`** AAA/BCE en `~3.6–3.8a`; 3 gatillos técnicos objetivos, prohibido nómina/MEF).
   - **Derogatoria Tarifa Dignidad (`0.04 USD/kWh`):** Eliminada del pliego eléctrico (bajo costo de cables `6.00 ¢`, subsidia predios sin filtro y crea *cliff* `+134%`). Distribuidora cobra `100%` de `0.102`; pobreza extrema (Quintil 1) pasa a **MIES** con débito BCE día 5.
   - **Impacto en Hogar Promedio (`150 kWh/mes`):** `15.30 USD` vs `13.95 USD` real 2026 (`ARCONEL-029/25`) = **`+1.35 USD/mes`**; neto con AMI (`-0.51` en régimen) + BCE `SCI/SPI` (`-0.40`): **`+0.44 USD/mes`**.
+
+#### 4.4.0. Matriz Canónica *Cost-of-Service* por Tensión (`AV2 < AV1 < MT < BT`), 4 Escalones y Registro de los "Por Qué"
+
+*Componentes `1C-Híbrida` (`USD/kWh`): `SNT` (`AV2 0.0109 | AV1 0.0111 | MT 0.0113 | BT 0.0119`), `Aux 0.0025`, `VAD` (`AV2 0.0023` conexión/medición sin red dist. `| AV1 0.0103 | MT 0.0331 | BT 0.0600`), pérdidas (`1.0256 | 1.0413 | 1.0628 | 1.1209`), más `FERRE 0.0100` en Régimen General (`NO PROT`).*
+
+| Escalón / Régimen (`Gen` barra) | `AV2 (230 kV)` | `AV1 (138/69 kV)` | `MT (13.8/22 kV)` | `BT (< 0.6 kV)` |
+| :--- | :--- | :--- | :--- | :--- |
+| **`P1` (`E1 0.0245`)** — *costo real / piso legal* | `0.0408` | `0.0494` | `0.0729` (piso `0.0820`) | `0.1019` (piso `0.1020`) |
+| **`P2` (`E2+E3: 0.0460 / 0.0565`)** — *norm / semi* | `0.0629 / 0.0736` | `0.0718 (piso 0.082) / 0.0827` | **`0.096 / 0.107`** | **`0.126 / 0.138`** |
+| **`P3` (`E3+E4: 0.0700 / 0.0850`)** — *norm / semi* | `0.0875 / 0.1029` | `0.0968 / 0.1124` | **`0.121 / 0.137`** | **`0.153 / 0.170`** |
+| **`NO PROT` Normal (`0.0940 + FERRE 0.01`)** | **`0.122`** (`0.1221`) | **`0.132`** (`0.1318`) | **`0.157`** (`0.1568`) | **`0.190`** (`0.1898`) |
+| **`NO PROT` Estiaje (`0.1420 + FERRE 0.01`)** | **`0.171`** (`0.1713`) | **`0.182`** (`0.1818`) | **`0.208`** (`0.2078`) | **`0.244`** (`0.2436`) |
+| **`NO PROT` Prom. Anual (`9m norm / 3m est.`)** | `0.134` | `0.144` | `0.170` | `0.203` |
+| **`Valle A` (red ociosa `23–06h / 10–14h`)** | — | `~0.045–0.055` | `~0.049–0.055` (ref. `0.052`) | `~0.061–0.067` (ref. `0.065`) |
+
+**Registro Explícito de Cambios y Sus "Por Qué" (Decisión 2026-12-23):**
+1. **Agua Potable GAD (`38 GWh/mes`): `P1 → P2-2`.** *Por qué:* en `P1` (`0.082`) ya no tenía subsidio (`+0.0091` sobre `0.0729` real). Salir a `P2-2` libera `38 GWh/mes` de hidro amortizada `E1` y recauda `+6.2–11.4 M USD/año` si bombean en llano para repagar CCS/Sopladora. Por riesgo de alcaldes morosos (`30%–50%` agua no contabilizada), rigen **2 candados inviolables**: (i) débito granular BCE + Escudo MET + Piso `80%`, y (ii) **`#1` en `Valle A` (`~0.052 MT`)**, bajando la factura **`-15.1%`** si bombean `60%` de noche a reservorios.
+2. **Riego Comunitario (`16 GWh/mes`): permanece en `P1` sin pico `18–22h`.** *Por qué:* las motobombas a gasolina/diésel de campo (`~0.45–0.55 USD/kWh` mecánico, 4×–5× más caro) se usan por falta de red/portabilidad; estos `16 GWh/mes` (`1.8%` de `P1`) son Juntas fijas electrificadas que a `0.082` ya dejan `+0.0091`. Moverlas solo sumaría `~2.6–4.8 M USD/año` detonando paro rural y contrabando diésel. Candados: exclusión agroexportadora y Hora Pico `18–22h` plena (`0.200–0.260`).
+3. **Transporte Público Masivo (`35 GWh/mes`): `P4 → P2-1` (fuera de punta).** *Por qué:* cabe físicamente en estiaje (`P1 841.5 + P2 máx 241.0 = 1,082.5 <= 1,150–1,240`). Metro/Tranvía/Trole tienen su pico en `18–21h` (diésel `0.276` / Colombia `0.28+`), así que dar tarifa plana en punta ocultaría `~0.15–0.18 USD/kWh` de subsidio y mataría el BESS. Por eso rige `P2-1` solo en 20h fuera de punta y **Pico `18–22h` pleno** (24m + *Clawback* `100%` solo con BESS). VE particulares excluidos.
+4. **Cierre a 4 Escalones (sin `P5/P6`).** *Por qué:* crear `P5/P6` abre lobby parlamentario, arbitraje político y amparos sectoriales. Solo existen 4 escalones físicos (`P1`, `P2-1..P2-4`, `P3`, Régimen General).
+5. **Hallazgo #2 — Camaronera: `0.112 → 0.157 USD/kWh` MT normal (`0.208` estiaje).** *Por qué:* `0.112` inventaba un subsidio oculto frente a `0.1568` real MT (y frente a `0.145` del Molino exportador). A `0.157`, ahorra **`50,050 USD/mes`** vs diésel WTI (`3.00/gal = 105,000`) y `8,050` vs diésel viejo (`1.80/gal = 63,000`).
+6. **Hallazgo #3 — Monotonicidad Física `AV2 < AV1 < MT < BT`.** *Por qué:* por física de redes (`P = I^2 R`) y *Cost-of-Service*, a mayor tensión menores pérdidas y menor red utilizada (`AV2 230 kV` no usa `69 kV/MT/BT`). Cobrar `0.150` en `230 kV` (Mirador) sobre `0.145` en `MT` violaba el Art. 55 y exponía al Estado a arbitraje CIADI.
 
 #### 4.4.1. Priorización de la Cadena Agroalimentaria de Consumo Interno vs. Tarifa Plena a Agroexportación y Minería
 
@@ -695,7 +716,7 @@ Para convertir el calentamiento de agua en una palanca real de ahorro familiar e
 La fijación estricta de **250 kWh/mes como umbral único nacional** (eliminando cualquier excepción de 300 kWh en la Costa) se fundamenta en tres verdades de física y equidad:
 1. **Tratamiento Equitativo del Confort:** Tanto el enfriamiento por aire acondicionado en Guayaquil como el calentamiento por calefactores o duchas de alta resistencia en Quito constituyen consumos suntuarios de confort térmico que deben pagar su costo real si exceden el límite de subsistencia.
 2. **Suficiencia Vital Demostrada:** 250 kWh/mes cubren holgadamente refrigeración eficiente, iluminación LED, televisión, conectividad y hasta tres ventiladores de 60 W encendidos 12 horas al día en la Costa (64.8 kWh/mes), o duchas moderadas y electrodomésticos en la Sierra.
-3. **Señal Económica Universal en Estiaje:** Al unificar el techo en 250 kWh, se envía una señal idéntica a todo el país: durante la sequía, quien use la red para climatizar o calentar por encima de lo básico, asume el costo real pleno (0.185 USD/kWh) más el recargo estacional de 2 centavos ($FCC = 0.020 USD/kWh).
+3. **Señal Económica Universal en Estiaje:** Al unificar el techo en 250 kWh, se envía una señal idéntica a todo el país: durante la sequía, quien use la red para climatizar o calentar por encima de lo básico asume el costo real pleno BT (`0.190 USD/kWh` normal / `0.244` estiaje) más el recargo estacional de 2 centavos ($FCC = 0.020\text{ USD/kWh}$).
 
 #### 7.5. El Recargo Estacional de Sequía (+0.02 USD/kWh) y la Bonificación por Ahorro del 10%
 - Durante los meses de estiaje declarados por CENACE, todo kWh excedente (>250 kWh) paga **0.205 USD/kWh** en horas llanas y hasta **0.280 USD/kWh** en horas pico (18:00 a 22:00).
@@ -728,11 +749,11 @@ La demanda eléctrica en el Ecuador experimenta tres fases horarias claramente d
 
 | Nivel | Orden Interno de Prioridad | Tarifa en Superávit | Fundamento Técnico y Social |
 | :--- | :--- | :--- | :--- |
-| **Valle A** *(Máxima)* | 1.º Bombeo de agua potable municipal a reservorios; 2.º **Alimentación micro** (panaderías, tiendas, carnicerías, centros lecheros — N1/N2); 3.º Transporte Público Masivo Eléctrico (`P4`: Metro, Tranvía, buses urbanos) | `~0.065 USD/kWh` (`~0.085–0.095` P4) | Servicios vitales + alimento popular de madrugada (`~95–120 MW` nacionales) + transporte masivo que solo carga en cochera nocturna. |
+| **Valle A** *(Máxima)* | 1.º Bombeo agua potable municipal a reservorios (`P2-2`); 2.º **Alimentación micro** (panaderías, tiendas, carnicerías, centros lecheros — N1/N2); 3.º Transporte Público Masivo Eléctrico (`P2-1`: Metro, Tranvía, buses urbanos) | `~0.049–0.055 MT` (ref. `0.052`) / `~0.045–0.055` AV1 / `~0.065` BT | Servicios vitales + alimento popular de madrugada (`~95–120 MW`) + transporte masivo que carga en cochera nocturna. |
 | **Valle B** *(Intermedia)* | 1.º **Agroindustria grande de alimentos de consumo interno** (N3: molinos, piladoras, lácteos, balanceados); 2.º Salud/educación con BESS; 3.º **Hogares AMI** (recarga de VE particulares y climatización nocturna) | `~0.065 USD/kWh` | Protege canasta básica industrial y desplaza carga residencial/VE sin anteponer autos particulares al pan popular. |
 | **Valle C** *(Day-Ahead `15:00`)* | **Industria general**, agroexportación, minería y BESS comerciales | **Precio Marginal Horario Real CENACE** (sin tarifa fija `0.065`) | Aprovechan excedentes nocturnos de centrales a filo de agua (Coca Codo) vía curva *Day-Ahead* publicada a las `15:00`, sin drenar embalses (Mazar/Paute). |
 
-- **Física del Bombeo Nocturno de Agua Potable:** Bombear agua de `23:00 a 06:00` a tanques elevados no reduce los `kWh` físicos necesarios para vencer la gravedad (`E = m · g · h / η`), pero utiliza los reservorios existentes como almacenamiento gravitatorio gratuito: se llenan con energía ociosa (`~0.065 USD/kWh`) y se descargan por gravedad en hora pico (`18:00–22:00`), evitando la tarifa punta (`0.20–0.26 USD/kWh`) y liberando `~80–120 MW` de potencia firme. *(En cantones planos sin reservorio elevado rige la tarifa preferente MT de agua `~0.082 USD/kWh`, incentivando construir tanques de reserva).*
+- **Física del Bombeo Nocturno de Agua Potable (`P2-2`):** Bombear agua de `23:00 a 06:00` a tanques elevados no reduce los `kWh` físicos (`E = m · g · h / η`), pero usa reservorios como almacenamiento gravitatorio gratuito: se llenan con energía ociosa (`~0.049–0.055 USD/kWh` MT, ref. `0.052`) y se descargan por gravedad en punta (`18:00–22:00`), evitando la tarifa punta (`0.20–0.26 USD/kWh`) y liberando `~80–120 MW` firmes. *(En cantones planos sin reservorio elevado rige `P2-2` llano `0.096–0.107 USD/kWh` MT, incentivando construir tanques de reserva para bajar a `0.052`).*
 - **Desplazamiento de Carga (*Load Shifting*):** Panaderías artesanales amasan de madrugada (`02:00–06:00`), industrias flexibles programan turnos según la curva *Day-Ahead* `15:00` y los hogares AMI programan recarga de VE o climatización fuera del pico nocturno.
 
 #### 9.2. Infraestructura de Medición Avanzada (AMI - Medidores Inteligentes)
@@ -889,27 +910,27 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 +----------------------------------------+----------------+--------------+---------------+------------+-------------+
 | 1. Hogar Vulnerable / Clase Media      | 180 kWh/mes    | 17.10 USD    | 18.36 USD     | +7.4%      | AUDITADO    |
 |    (Con AMI + Débito BCE SCI/SPI)      | 180 kWh/mes    | 17.10 USD    | 17.45 USD*    | +2.0%      | AHORRO -0.91|
-| 2. Hogar Confort / Auto Eléctrico (VE) | 420 kWh/mes    | 44.10 USD    | 56.95 USD     | +29.1%     | REAL        |
+| 2. Hogar Confort / Auto Eléctrico (VE) | 420 kWh/mes    | 44.10 USD    | 57.80 USD     | +31.1%     | REAL        |
 |    (Modulando recarga a Horas Valle)   | 420 kWh/mes    | 44.10 USD    | 36.55 USD     | -17.1%     | EFICIENTE   |
 | 3. Panadería Artesanal de Barrio       | 750 kWh/mes    | 75.00 USD    | 76.50 USD     | +2.0%      | PROTEGIDO   |
-| 4. Molino Harina/Trigo (Consumo Local) | 1,500,000 kWh  | 117,000 USD  | 151,350 USD   | +29.4%     | SECTORIAL   |
+| 4. Molino Harina/Trigo (Consumo Local) | 1,500,000 kWh  | 117,000 USD  | 156,750 USD   | +34.0%     | SECTORIAL   |
 |    (70% harina local / 30% exportación)| (1.5 GWh/mes)  | (Plana subv.)| (Desagregada) | (Solo exp.)| EXTERNO     |
-| 5. Agroexportadora Camaronera (100%)   | 350,000 kWh    | 28,700 USD   | 39,200 USD    | +36.6%     | COSTO REAL  |
-|    (120 hectáreas electrificadas MT)   | (350 MWh/mes)  | (Subvencion.)| (Costo real MT| (Ahorra vs.| EN DIVISAS  |
-|                                        |                |              | diésel 23.8k)| diésel)    |             |
-| 6. Gran Minería Metálica (Mirador)     | 45,000,000 kWh | 3,150,000 USD| 6,750,000 USD | +114.3%    | RENTA       |
-|    (62 MW continuos en 230 kV)         | (45 GWh/mes)   | (7.0 ¢/kWh)  | (15.0 ¢ en AT)| (+43.2M/a)| EXTRACTIVA  |
+| 5. Agroexportadora Camaronera (100%)   | 350,000 kWh    | 28,700 USD   | 54,950 USD    | +91.5%     | COSTO REAL  |
+|    (120 ha electrificadas MT 0.157)    | (350 MWh/mes)  | (Subvencion.)| (Ahorra 50.1k | (vs diésel | EN DIVISAS  |
+|                                        |                |              | vs diésel WTI)| 3.00/gal)  |             |
+| 6. Gran Minería Metálica (Mirador)     | 45,000,000 kWh | 3,150,000 USD| 5,490,000 USD | +74.3%     | RENTA       |
+|    (62 MW continuos en AV2 230 kV)     | (45 GWh/mes)   | (7.0 ¢/kWh)  | (12.2 ¢ AV2)  | (+28.1M/a) | EXTRACTIVA  |
 | 7. Adulto Mayor Vulnerable (1 medidor) | 48 kWh/mes     | 2.28 USD     | 2.45 USD      | +7.4%      | VITAL       |
-| 8. Mansión con Fraude 3ra Edad         | 450 kWh/mes    | 21.38 USD    | 61.55 USD     | +188.0%    | FIN AL      |
-|    (Sauna, piscina, aire acondicionado)| (450 kWh/mes)  | (Fraude LOPAM| (Fin de trampa| (+40.17)   | FRAUDE      |
-| 9. Agua Potable y Saneamiento (GAD)    | 450,000 kWh    | 36,900 USD   | 36,900 USD    | +0.0%      | PRIORITARIO |
-|    (Bombeo cantonal y cloración MT)    | (450 MWh/mes)  | (8.2 ¢/kWh)  | (8.2 ¢ hidro) | (Valle A)  | CERO MORA   |
-| 10. Junta Riego Campesino Comunitario  | 25,000 kWh     | 1,950 USD    | 2,050 USD     | +5.1%      | SOBERANÍA   |
-|    (Bombeo comunal hortalizas/papas)   | (25 MWh/mes)   | (7.8 ¢/kWh)  | (8.2 ¢ hidro) | (Campesino)| POPULAR     |
+| 8. Mansión con Fraude 3ra Edad         | 450 kWh/mes    | 21.38 USD    | 62.80 USD     | +193.8%    | FIN AL      |
+|    (Sauna, piscina, aire acondicionado)| (450 kWh/mes)  | (Fraude LOPAM| (Fin de trampa| (+41.42)   | FRAUDE      |
+| 9. Agua Potable y Saneamiento (P2-2)   | 450,000 kWh    | 36,900 USD   | 43,200 USD    | +17.1%     | P2-2 LLANO  |
+|    (60% Valle A 0.052 + 40% P2-2 0.096)| (450 MWh/mes)  | (8.2 ¢/kWh)  | (31,320 USD)  | (-15.1%)   | VALLE A     |
+| 10. Junta Riego Campesino (P1)         | 25,000 kWh     | 1,950 USD    | 2,050 USD     | +5.1%      | SOBERANÍA   |
+|    (Sin tarifa plana Pico 18–22h)      | (25 MWh/mes)   | (7.8 ¢/kWh)  | (8.2 ¢ hidro) | (Campesino)| POPULAR     |
 | 11. Farmacéutica Nacional de Genéricos | 120,000 kWh    | 9,600 USD     | 9,840 USD     | +2.5%      | SALUD       |
 |    (Sueros parenterales y CNMB)        | (120 MWh/mes)  | (8.0 ¢/kWh)  | (8.2 ¢ hidro) | (Básico)   | PROTEGIDA   |
-| 12. Cemento / Siderurgia No Protegida  | 8,000,000 kWh  | 600,000 USD   | 1,160,000 USD  | +93.3%     | TRANSICIÓN  |
-|    (Planta cementera horno clinker MT) | (8 GWh/mes)    | (7.5 ¢/kWh)  | (14.5 ¢ en AT) | (12 meses) | COBERTURA   |
+| 12. Cemento / Siderurgia (AV1 138 kV)  | 8,000,000 kWh  | 600,000 USD   | 1,056,000 USD | +76.0%     | TRANSICIÓN  |
+|    (Planta cementera horno clinker AV1)| (8 GWh/mes)    | (7.5 ¢/kWh)  | (13.2 ¢ AV1)  | (9-18 m)   | COBERTURA   |
 +----------------------------------------+----------------+--------------+---------------+------------+-------------+
 ```
 
@@ -922,58 +943,56 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 
 2. **Caso 2: Hogar con Movilidad Eléctrica o Confort Intensivo (420 kWh/mes):**
    - *Física del Consumo:* 180 kWh base del hogar + 240 kWh por 4 recargas completas de un vehículo eléctrico con batería de 60 kWh.
-   - *Liquidación sin Modulación:* Los primeros 250 kWh (con inducción) pagan `0.102 USD/kWh` (`25.50 USD`) y los 170 kWh excedentes pagan tarifa real plena a `0.185 USD/kWh` (`31.45 USD`), totalizando **`56.95 USD/mes`**. El usuario asume el costo real de su movilidad.
-   - *Efecto Eficiente con TOU (con medidor AMI):* Si programa el cargador para operar de madrugada en Horas Valle (23:00 a 06:00 a `0.065 USD/kWh`, costo marginal de red ociosa), el excedente vehicular cuesta solo `11.05 USD`, logrando una planilla final de **`36.55 USD/mes`**, ahorrando `7.55 USD` frente a la tarifa histórica mientras ayuda a estabilizar la red nacional.
+   - *Liquidación sin Modulación:* Los primeros 250 kWh (con inducción) pagan `0.102 USD/kWh` (`25.50 USD`) y los 170 kWh excedentes pagan tarifa real plena BT normal `0.190 USD/kWh` (`32.30 USD`; `0.244` en estiaje), totalizando **`57.80 USD/mes` (`+31.1%`)**. El usuario asume el costo real de su movilidad.
+   - *Efecto Eficiente con TOU (con medidor AMI):* Si programa el cargador para operar de madrugada en Horas Valle (23:00 a 06:00 a `0.065 USD/kWh`, costo marginal de red ociosa), el excedente vehicular cuesta solo `11.05 USD`, logrando una planilla final de **`36.55 USD/mes` (`-17.1%`)**, ahorrando `7.55 USD` frente a la tarifa histórica mientras ayuda a estabilizar la red nacional.
 
 3. **Caso 3: Panadería Artesanal Popular (750 kWh/mes):**
    - *Comportamiento:* Amparada bajo el Bloque de Soberanía Alimentaria Nivel 2 (hasta 800 kWh/mes) para cubrir amasadoras industriales de 4 HP y cuartos de fermentación al piso auditado (`76.50 USD/mes`, con ahorro adicional de `0.91 USD/mes` al activar AMI + débito directo BCE `SCI/SPI`, sin subsidiar el kWh), blindando el pan popular.
 
 4. **Caso 4: Gran Molino de Trigo y Harina Nacional (1.5 GWh/mes con Cruce SRI-SENAE):**
    - *Mecanismo:* La empresa destina el 70% a abastecer panaderías locales y exporta el 30% a mercados andinos.
-   - *Desagregación:* 1,050,000 kWh se liquidan a tarifa base hidroeléctrica eficiente en media tensión (`0.082 USD/kWh` = `86,100 USD`). La cuota exportada de 450,000 kWh (verificada con DAE del SENAE) se liquida a tarifa plena a costo real con TOU (`0.145 USD/kWh` = `65,250 USD`).
-   - *Resultado:* Factura total de **`151,350 USD/mes` (`+29.4%`)**. El grueso del incremento recae en la fracción exportada en dólares; el quintal de harina para el mercado interno conserva una tarifa eficiente con reposición y `5.0%` real.
+   - *Desagregación:* 1,050,000 kWh se liquidan a tarifa base hidroeléctrica eficiente en media tensión (`0.082 USD/kWh` = `86,100 USD`). La cuota exportada de 450,000 kWh (verificada con DAE del SENAE) se liquida a tarifa plena MT `1C-Híbrida` + `FERRE` (`0.157 USD/kWh` = `70,650 USD`; `0.208` en estiaje).
+   - *Resultado:* Factura total de **`156,750 USD/mes` (`+34.0%`)**. El grueso del incremento recae en la fracción exportada en dólares; el quintal de harina para el mercado interno conserva una tarifa eficiente `P1` sin subsidio.
 
-5. **Caso 5: Gran Agroexportadora Camaronera (350 MWh/mes - 100% Exportación):**
-   - *Comportamiento:* Finca de 120 ha con aireadores y bombeo trifásico continuo. Factura al 100% en costo real pleno de media tensión (0.112 USD/kWh = 39,200 USD/mes).
-   - *Ventaja Competitiva:* Aunque la tarifa eléctrica sube frente a los 8.2 ¢USD/kWh subsidiados anteriores, el productor sigue ahorrando **23,800 USD/mes** frente a operar con motores diésel a precio internacional, mientras el Estado erradica el contrabando de combustible.
+5. **Caso 5: Gran Agroexportadora Camaronera (350 MWh/mes — 100% Exportación, Hallazgo #2):**
+   - *Comportamiento:* Finca de 120 ha con aireadores y bombeo trifásico continuo. Corrige el subsidio oculto previo (`0.112` inventado) y factura al 100% en costo real pleno MT (`0.157 USD/kWh` = **`54,950 USD/mes`, `+91.5%`**; `0.208` = `72,800 USD/mes` en estiaje).
+   - *Por Qué es Competitivo y Sin Subsidio:* Aun pagando `0.157` pleno, ahorra **`50,050 USD/mes`** (`32,200` en estiaje) frente a operar con diésel a paridad internacional WTI (`~3.00 USD/gal = 105,000 USD/mes`, más O&M) e incluso `8,050 USD/mes` frente al antiguo diésel subvencionado (`1.80 USD/gal = 63,000 USD/mes`).
 
-6. **Caso 6: Megaminería Metálica a Cielo Abierto (Mirador - 45 GWh/mes):**
-   - *Comportamiento:* Demanda 62 MW continuos en 230 kV. Al facturarse al costo real pleno de alta tensión con recargo de estiaje (promedio 0.150 USD/kWh), su factura mensual pasa de 3.15 a 6.75 M USD/mes.
-   - *Impacto Fiscal:* El Fisco recupera más de **43.2 M USD anuales** de una sola operación minera transnacional, incentivándola a construir sus propios parques solares y sistemas de baterías BESS en sitio.
+6. **Caso 6: Megaminería Metálica a Cielo Abierto (Mirador — 45 GWh/mes, `AV2 230 kV`, Hallazgo #3):**
+   - *Comportamiento:* Demanda 62 MW continuos en `230 kV` (`AV2`). Corrige la inversión de tensiones previa (`0.150 > 0.145 MT`) aplicando **`0.122 USD/kWh` normal (`5,490,000 USD/mes`, `+74.3%`)**, `0.171` en estiaje y **`0.134` promedio anual 9m/3m**.
+   - *Por Qué Protege al Estado:* Evita reclamos CIADI por discriminación minera y subsidio cruzado ilegal contra Art. 55, recuperando **`+28.08 M USD/año` en mes normal** (**`+34.6 M USD/año`** promedio anual con estiaje) de una sola mina.
 
 7. **Caso 7: Adulto Mayor Vulnerable (48 kWh/mes):**
    - *Comportamiento:* Mantiene su 50% de descuento vital íntegro en su único medidor residencial registrado ante el Registro Civil, pagando `2.45 USD/mes` (`48 × 0.051 USD/kWh`; `+7.4%` frente a `2.28 USD`).
 
 8. **Caso 8: Residencia de Alto Consumo con Uso Indebido de 3era Edad (450 kWh/mes):**
    - *Comportamiento:* Residencia de alto estrato con sauna, piscina y climatización.
-   - *Liquidación:* 0–100 kWh a descuento vital LOPAM (`5.10 USD`); 101–200 kWh a tarifa ordinaria (`10.20 USD`); 201–450 kWh (250 kWh) a costo real pleno (`46.25 USD`). Factura final: `61.55 USD/mes` (`+188.0%` frente a `21.38 USD`), eliminando el abuso histórico de la Ley del Anciano.
+   - *Liquidación:* 0–100 kWh a descuento vital LOPAM (`5.10 USD`); 101–200 kWh a tarifa ordinaria (`10.20 USD`); 201–450 kWh (250 kWh) a costo real pleno BT (`0.190 USD/kWh` = `47.50 USD`). Factura final: **`62.80 USD/mes` (`+193.8%` frente a `21.38 USD`, `+41.42 USD/mes`)**.
 
-9. **Caso 9: Planta Cantonal de Agua Potable y Saneamiento Municipal (450 MWh/mes):**
-   - *Comportamiento:* Sistema de captación y bombeo electromecánico de agua potable cantonal.
-   - *Liquidación:* Despacho con hidroelectricidad base eficiente en media tensión a `0.082 USD/kWh` (`36,900 USD/mes`, `+0.0%` frente a los `36,900 USD` previos; ahorra **`-20.7%`** bombeando en Valle A `0.065 USD/kWh`).
-   - *Condición Sine Qua Non de Sostenibilidad:* Se prohíbe la acumulación de mora. Al vencerse 60 días sin pago, el Ministerio de Finanzas y el Banco Central del Ecuador ejecutan el **débito automático sobre las alícuotas constitucionales del GAD**, garantizando que la empresa eléctrica cobre el 100% sin deudas incobrables.
-   - *Modulación de Carga:* El GAD llena sus reservorios en horas valle nocturnas (23:00 a 06:00), descongestionando el sistema en horas pico.
+9. **Caso 9: Planta Cantonal de Agua Potable y Saneamiento Municipal (450 MWh/mes — `P2-2`):**
+   - *Comportamiento y Por Qué Sale de `P1`:* En `P1` (`0.082`) ya no tenía subsidio (`+0.0091`). Pasar a **`P2-2`** libera `38 GWh/mes` de hidro amortizada `E1` y factura **`0.096 USD/kWh` normal (`43,200 USD/mes`, `+17.1%`; `0.107` semi-seco)** si bombea en llano.
+   - *Candado de Premio al Buen Alcalde (`#1 Valle A`):* Si bombea **`60%` en `Valle A` (`0.052 MT`) y `40%` en `P2-2` (`0.096 MT`)**, la factura baja a **`31,320 USD/mes` (`-15.1%` frente a los `36,900 USD` actuales)**, desarmando el discurso victimista.
+   - *Candado Contra Mora Municipal:* Rige **débito automático granular cuenta por cuenta BCE + Escudo MET + Piso `80%`** (Art. 60), impidiendo que alcaldes con `30%–50%` de cartera morosa descarguen el impago sobre CNEL/CELEC.
 
-10. **Caso 10: Junta de Riego Comunitario Campesino (25 MWh/mes):**
-    - *Comportamiento:* Estación de bombeo comunitario de 35 HP operada por una asociación de pequeños agricultores registrada en MAATE para irrigación de papas, hortalizas y legumbres.
-    - *Liquidación:* Tarifa base hidroeléctrica eficiente a `0.082 USD/kWh` (`2,050 USD/mes`, `+5.1%` frente a `1,950 USD` previos; ahorra modulando riego a Valle nocturno).
-    - *Impacto Social:* Cero shock inflacionario en la producción agrícola campesina de la canasta básica familiar, neutralizando focos de descontento rural e indígena.
+10. **Caso 10: Junta de Riego Comunitario Campesino (25 MWh/mes — Permanece en `P1`):**
+    - *Comportamiento y Por Qué Permanece en `P1`:* Estación fija ya electrificada de 35 HP para cultivos locales. Permanece a `0.082 USD/kWh` MT (`2,050 USD/mes`, `+5.1%`, ya sin subsidio). Sacarla solo sumaría `~2.6–4.8 M USD/año` detonando conflicto rural y contrabando diésel (`0.45–0.55 USD/kWh` en motobomba).
+    - *Candados:* Exclusión absoluta de haciendas agroexportadoras y **cero tarifa plana en Hora Pico `18:00–22:00` (`0.200–0.260 USD/kWh` + FCC + FERRE)**.
 
 11. **Caso 11: Industria Farmacéutica Nacional de Genéricos y Sueros Básicos (120 MWh/mes):**
     - *Comportamiento:* Laboratorio nacional con autoclave, reactores y sistemas de purificación de agua para medicamentos genéricos del Cuadro Nacional de Medicamentos Básicos (CNMB).
     - *Liquidación:* Tarifa base eficiente en media tensión a `0.082 USD/kWh` (`9,840 USD/mes`, `+2.5%` frente a `9,600 USD` previos).
     - *Impacto Social:* Protege el costo de fabricación de sueros parenterales y analgésicos genéricos para los hospitales públicos y farmacias comunitarias.
 
-12. **Caso 12: Gran Industria Pesada No Protegida / Cemento y Siderurgia (8 GWh/mes):**
-    - *Comportamiento:* Planta cementera con hornos de clinker y trituradoras de alto consumo en 138 kV.
-    - *Liquidación:* Pasa de una tarifa artificialmente deprimida de 0.075 USD/kWh a la tarifa a costo real pleno en alta tensión de 0.145 USD/kWh (de 600,000 USD a 1,160,000 USD/mes).
-    - *Mecanismo de Absorción Anti-Inflacionario:* Se le aplica el cronograma de transición de 12 meses (33% en trimestre 1, 66% en trimestre 2 y 100% a partir del mes 7), respaldado con créditos verdes CFN/FOGAPE a tasa verde de mercado (8.5%–9.5%, con gestión activa de fondos internacionales verdes <= 5% financiados por terceros) para montar parques solares en terrenos propios y almacenamiento BESS. Dado el carácter oligopólico de alto margen de las cementeras multinacionales, absorben el costo sin interrumpir operaciones.
+12. **Caso 12: Gran Industria Pesada No Protegida / Cemento y Siderurgia (8 GWh/mes — `AV1 138 kV`):**
+    - *Comportamiento:* Planta cementera con hornos de clinker y trituradoras en **`138 kV` (`AV1`)** (corrige typo previo `MT` en tabla).
+    - *Liquidación:* Pasa de `0.075 USD/kWh` (`600,000 USD/mes`) a **`0.132 USD/kWh` normal (`1,056,000 USD/mes`, `+76.0%`)**, **`0.182` en estiaje (`1,456,000 USD/mes`)** y **`0.144` promedio anual 9m/3m (`1,152,000 USD/mes`)**.
+    - *Mecanismo de Absorción:* Transición de 9 meses (ampliable a 18 meses con garantía bancaria `10%` CAPEX y hitos solares/PPA + *Clawback* `15%`), respaldada con créditos verdes CFN/FOGAPE a tasa verde de mercado (`8.5%–9.5%`).
 
 ---
 
 ### 13. CONCLUSIONES TÉCNICAS Y BENEFICIOS PARA EL ECUADOR
 
-1. **Equidad Social Genuina y Ampliada:** Se garantiza a las familias ecuatorianas la energía más barata del país hasta 200 kWh/mes base (250 kWh/mes con inducción acreditada), a los alimentos populares (hasta 500 kWh en tiendas y 800 kWh en panaderías artesanales), a la agroindustria de alimentos internos (~85 GWh/mes a `0.082 USD/kWh`), a los adultos mayores y personas con discapacidad (50% marginal hasta 100 kWh/mes con filtro `<= 2.5 SBU` en 1 solo medidor nacional), a los hospitales públicos de la RPIS y a las escuelas y colegios fiscales, con un piso tarifario legal que protege las finanzas de las distribuidoras bajo el **Principio de Cero Gratuidades**. Además, se ordenan los **Bloques Prioritarios 2, 3 y 4** (educación/universidades privadas con solar `>= 30%` en Prioridad 2 vs sin solar en Prioridad 3, salud complementaria, centros MIES, talleres `<= 1,000 kWh`, Bomberos/Policía y Transporte Público con BESS obligatorio en Prioridad 4).
+1. **Equidad Social Genuina y Ampliada:** Se garantiza la energía más barata a hogares (`200/250 kWh/mes`), alimentos populares (`500/800 kWh`), agroindustria interna (`~85 GWh/mes` a `0.082`), adultos mayores/discapacidad (`50%` hasta `100 kWh`, `<= 2.5 SBU`), hospitales RPIS, escuelas fiscales, riego comunitario (sin pico `18–22h`) y CNMB (`P1 = 841.5 GWh/mes`), bajo **Cero Gratuidades**. Los **4 escalones cerrados** (sin `P5/P6`) ordenan `P2` (`P2-1` Transporte → `P2-2` Agua BCE/#1 `Valle A` → `P2-3` Salud/Seg/MIES → `P2-4` Educ. solar `>= 30%` y Talleres), `P3` (Educ. priv. sin solar) y Régimen General (`AV2 < AV1 < MT < BT`).
 2. **Responsabilidad Fiscal y Finanzas Sanas:** Al cobrar tarifa a costo real pleno a la gran industria, agroexportación, minería y consumos residenciales excedentes, erradicar los subsidios al combustible térmico en Petroecuador y activar los mecanismos anti-fraude, el Estado recupera entre **2,605 y 3,575 millones de USD anuales** (2.7% a 3.4% del PIB), saneando de raíz el déficit fiscal nacional sin recurrir a endeudamiento externo.
 3. **Erradicación de Subsidios Cruzados y Justicia Productiva:** Se prohíben las sobretasas artificiales a la industria; cada segmento responde a su costo real de servicio (*Cost-of-Service*), demostrándose que los bloques protegidos se autofinancian con la hidroelectricidad amortizada del Estado sin gravar al sector productivo.
 4. **Descarbonización Insular Acelerada en Galápagos (`v5.4 Salida 1`):** En la `LOSPEE` (`Art. 5.3`, Transitoria Octava y Reformatoria Séptima `LOREG`) permanece el núcleo eléctrico (`WTI + flete`, ref. `0.380 USD/kWh`, bloques `200/250` y `500 kWh`, `BESS Grid-Forming` + Solar Comunitario en `ELECGALÁPAGOS` y FV `IEEE 1547` con `CFN/FOGAPE` `8.5%–9.5%`, Payback Crudo `~5.5a` / Acelerado `~3.0–3.5a`), mientras `CUTE-EPR`, bioseguridad `ABG/PNG`, Visa `Art. 42 LOREG`, criterios `PARMA` y `CTTEI` pasan a normativa secundaria coordinada ([`Transitoria_Especial_Galapagos.md`](./Transitoria_Especial_Galapagos.md)).
@@ -989,7 +1008,7 @@ En observancia estricta del **Mandamiento 1 (No Complacencia)** y **Mandamiento 
 #### 14.1. Factores de Solidez que Garantizan la Extinción Total de los Subsidios
 
 El plan es técnica y financieramente suficiente para erradicar los subsidios al 100% debido a cinco pilares de física y contabilidad inalterables:
-1. **Suficiencia Física Demostrada:** La demanda de los sectores protegidos (879.5 GWh/mes) está 100% respaldada por la oferta hidroeléctrica de bajo costo incluso en el peor mes histórico de estiaje (1,150 GWh/mes = 130.8% de cobertura). El Estado no requiere quemar un solo galón de combustible para suministrar energía a hogares vulnerables, red alimentaria, agua potable, riego campesino, escuelas y hospitales.
+1. **Suficiencia Física Demostrada:** La demanda de `P1` (`841.5 GWh/mes`, ya sin Agua Potable en `P2-2`) está 100% respaldada por la oferta hidroeléctrica incluso en el peor mes histórico de estiaje (`1,150 GWh/mes = 136.7%`, margen `+308.5 GWh/mes`). Incluso sumando todo `P2` máx (`241.0 GWh/mes`), `P1 + P2 = 1,082.5 <= 1,150–1,240 GWh/mes` sin quemar diésel.
 2. **Autosuficiencia Financiera sin Subsidios Cruzados ni Márgenes Fantasma:** Con un piso `1C-Híbrida` de **`0.1019 ≈ 0.102 USD/kWh`** (`0.1059 ≈ 0.106` con respaldo pico BESS; Comercialización fija `1.414 → 1.00–1.15 → ~0.90 USD/mes` y SAPG aparte), el bloque protegido residencial cubre el `100%` de su costo eficiente (SNT `0.0119`, VAD `0.0600` sobre RAB neto `80%`, incobrables `<= 1.5%`, **`5.0%`** hidro/renovables y **`3.0%`** base redes; **`0.0%`** combustible *pass-through*) y elimina la Tarifa Dignidad `0.04`.
 3. **Corte Total a la Transferencia Gratuita de Combustibles:** Petroecuador deja de entregar diésel, fuel oil y gas a precios deprimidos. Las generadoras térmicas pagan paridad internacional WTI, trasladando su costo al Factor de Contingencia (FCC) pagado por los consumidores no protegidos.
 4. **Captura Asimétrica de Energía y Peajes (Regla del 70/30):** Al reconocer el 70% de la energía solar inyectada por industrias y retener el 30% para pérdidas técnicas, peaje del SNT y margen para el FERRE, el Estado convierte la autogeneración privada en un activo neto de liquidez y energía limpia para la red pública.

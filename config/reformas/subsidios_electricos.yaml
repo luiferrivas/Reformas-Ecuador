@@ -60,7 +60,7 @@ umbrales_consumo:
       descripcion: "Molinos de trigo/harina, piladoras de arroz, balanceado avícola/porcino, lácteos de canasta básica"
       demanda_estimada_gwh_mes: 85.0
       demanda_estimada_gwh_ano: 1020.0
-      tarifa_base_eficiente_usd_kwh: 0.075
+      tarifa_base_eficiente_usd_kwh: 0.082
       destino_exclusivo: "Canasta Básica Familiar en mercado nacional"
       filtro_forense_exportacion: "Cruce mensual SRI-SENAE; cuota DAE tributa a costo real pleno"
       exclusion_expresa: ["Bebidas alcoholicas", "Cerveceras", "Bebidas azucaradas", "Snacks", "Tabaco"]
@@ -68,39 +68,48 @@ umbrales_consumo:
 
   agua_potable_y_saneamiento_municipal:
     descripcion: "Estaciones de captación, potabilización y bombeo de agua potable y plantas de tratamiento de aguas residuales operadas por GADs municipales"
+    prioridad_orden_merito: "P2-2"
+    incluido_en_demanda_protegida_841_5_gwh: false
     demanda_estimada_gwh_mes: 38.0
     demanda_estimada_gwh_ano: 456.0
-    tarifa_base_eficiente_usd_kwh: 0.078
+    tarifa_llano_p2_mt_usd_kwh: "0.096 normal a 0.107 semi-seco"
+    tarifa_valle_a_mt_usd_kwh: 0.052 # Rango 0.049-0.055 USD/kWh MT (#1 en Prioridad Valle A)
+    justificacion_movimiento_p2: "En P1 (0.082 MT) ya no tenía subsidio (+0.0091 sobre 0.0729 real). Pasar a P2-2 libera 38 GWh/mes de hidro amortizada E1 y recauda +6.2 a +11.4 M USD/año si bombean en llano para repagar CCS/Sopladora. Por riesgo de alcaldes morosos (30%-50% agua no contabilizada), rigen 2 candados: débito automático granular BCE + #1 en Valle A (~0.052 MT) para que bombear de noche a reservorios salga más barato que hoy."
     condicion_inviolable_pago: "Telemetría AMI hora a hora abierta al GAD + débito automático granular suministro por suministro / cuenta por cuenta en BCE (un reclamo en un medidor no congela a los demás) + Escudo MET proporcional certificado por eSIGEF + Payment Split eSIGEF->BCE (techo 25% / 35% si caduca convenio, COPLAFIP Art. 166.1 / COOTAD Art. 200) + prohibición CETES forzosos (subrogación >60d liquidada con cruce combustible Petroecuador + Notas Crédito SRI endosables Art. 51 CT + prelación Nivel 2 CUT) + Cero Solve et Repete con Piso Histórico 80% (Art. 229 COA) e independización en 180d de medidores desconectables respecto a servicios esenciales Art. 326.15 CRE"
-    modulacion_operativa: "Bombeo nocturno preferente a tanques y reservorios en horas valle (23:00 a 06:00)"
+    modulacion_operativa: "Bombeo nocturno preferente (#1 Valle A ~0.049-0.055 MT) a tanques y reservorios en horas valle (23:00 a 06:00 y 10:00 a 14:00)"
 
   juntas_riego_campesino_comunitario:
     descripcion: "Sistemas comunales de bombeo de agua para riego agrícola operados por juntas comunitarias registradas en MAATE"
+    prioridad_orden_merito: "P1"
     demanda_estimada_gwh_mes: 16.0
     demanda_estimada_gwh_ano: 192.0
-    tarifa_base_eficiente_usd_kwh: 0.075
+    tarifa_base_eficiente_usd_kwh: 0.082
+    prohibicion_tarifa_plana_hora_pico: "18:00-22:00 paga marginal pleno 0.200-0.260 USD/kWh + FCC + FERRE"
+    justificacion_permanencia_p1: "Las motobombas a gasolina/diésel de campo (~0.45-0.55 USD/kWh mecánico, 4x-5x más caro) responden a portabilidad/falta de red. Los 16 GWh/mes (1.8% de P1) son Juntas fijas electrificadas que a 0.082 MT ya dejan +0.0091; moverlas a P2 apenas sumaría ~2.6-4.8 M USD/año comprando conflicto rural/indígena y contrabando diésel."
     destino_productivo: "Cultivos de hortalizas, tubérculos, legumbres y cereales de agricultura familiar para consumo interno"
     exclusion_expresa: ["Haciendas agroexportadoras de banano", "Camaroneras", "Florícolas", "Plantaciones de cacao"]
 
   industria_farmaceutica_nacional_genericos:
     descripcion: "Plantas de fabricación y envasado de medicamentos genéricos y sueros parenterales del Cuadro Nacional de Medicamentos Básicos (CNMB)"
+    prioridad_orden_merito: "P1"
     demanda_estimada_gwh_mes: 11.0
     demanda_estimada_gwh_ano: 132.0
-    tarifa_base_eficiente_usd_kwh: 0.078
+    tarifa_base_eficiente_usd_kwh: 0.082
     exclusion_expresa: ["Cosméticos", "Suplementos dietéticos suntuarios", "Fármacos no esenciales"]
 
   transporte_publico_masivo_electrico:
     descripcion: "Metro de Quito, Tranvía de Cuenca, Aerovía de Guayaquil, Trolebús/Ecovía y flotas de buses urbanos 100% eléctricos"
-    incluido_en_demanda_protegida_879_5_gwh: false
+    incluido_en_demanda_protegida_841_5_gwh: false
     demanda_estimada_gwh_mes: 35.0
     demanda_estimada_gwh_ano: 420.0
-    prioridad_orden_merito: 4
+    prioridad_orden_merito: "P2-1"
     medicion_horaria_ami_obligatoria_dias: 60
-    regimen_tarifario: "Prioridad 4 (AMI/TOU real desde Día 1): Prioridad Valle A (~0.085-0.095 USD/kWh) en 23:00-06:00 y 10:00-14:00 + Llano (~0.115-0.130) + Tarifa Pico Plena (0.200-0.260 + FCC + FERRE) en 18:00-22:00 (hace el BESS económicamente necesario sin auditoría burocrática ni BESS simbólico)"
+    regimen_tarifario: "P2-1 (se elimina cajón P4 separado; autos eléctricos particulares quedan fuera en residencial + Valle B AMI). Rige 20h fuera de punta: Valle A (~0.045-0.055 USD/kWh AV1/MT) en 23:00-06:00 y 10:00-14:00 + Llano P2 (piso 0.082 AV1 / 0.096-0.107 MT) + Tarifa Pico Plena obligatoria (0.200-0.260 + FCC + FERRE) en 18:00-22:00"
+    justificacion_ascenso_p2_1: "Cabe físicamente en estiaje (P1 841.5 + P2 máx 241.0 = 1,082.5 <= 1,150-1,240 GWh/mes). Metro/Tranvía/Trole tienen pico de tracción en 18:00-21:00 (diésel 0.276 / Colombia 0.28+); darles tarifa plana en punta ocultaría ~0.15-0.18 USD/kWh de subsidio y mataría el BESS."
     transicion_opcional_pico_24m_clawback: "Solo si operadores de tracción continua solicitan tarifa preferencial transitoria también en Hora Pico durante 24m: exigen contrato BESS + garantía privada Mes 3 equivalente al diferencial proyectado en Pico + Cláusula Clawback LOSPEE (100% diferencial gozado en Pico + interés legal moratorio BCE al Mes 24)"
     candado_anti_arbitraje: "BESS/flota carga en Prioridad Valle A exclusivamente para autoconsumo de tracción/flota; medidor bidireccional bloquea inyección/reventa a la red pública"
-    tarifa_referencial_valle_con_margen_usd_kwh: 0.090 # Rango: 0.085 a 0.095 USD/kWh en Valle (23:00-06:00) y Solar (10:00-14:00)
-    tarifa_referencial_llano_usd_kwh: 0.122 # Rango: 0.115 a 0.130 USD/kWh en media/alta tensión
+    tarifa_referencial_valle_con_margen_usd_kwh: 0.052 # Rango: 0.045-0.055 USD/kWh AV1/MT en Valle (23:00-06:00 y 10:00-14:00)
+    tarifa_referencial_llano_usd_kwh: 0.096 # MT normal P2 (0.096-0.107 MT; piso legal 0.082 AV1)
     tarifa_referencial_pico_usd_kwh: 0.230 # Rango: 0.200 a 0.260 USD/kWh en pico (18:00-22:00)
     optimizacion_tecnica_y_mercado:
       - "Frenado regenerativo con bancos BESS / supercondensadores en subestaciones de tracción (ej. Metro de Quito) para recuperar 15%-30% de energía y recortar pico nocturno"
@@ -183,27 +192,33 @@ umbrales_consumo:
       justificacion_descarte: "Ventas 100% en divisas; la energía de la red ya les representa ahorro masivo frente al diésel internacional; pagan tarifa real plena."
 
   bloque_prioritario_2_orden_merito:
-    descripcion: "Segundo escalón en el Orden de Mérito (Estratos 2 y 3: Renovables + Hidroeléctricas No Amortizadas CCS/Sopladora/Minas SF), 100% sin subsidio ni gratuidad"
+    descripcion: "Segundo escalón en el Orden de Mérito (Estratos 2 y 3: Renovables + Hidroeléctricas No Amortizadas CCS/Sopladora/Minas SF), 100% sin subsidio ni gratuidad; cerrado a 4 escalones físicos"
     subsidio_estatal_pct: 0.0
     principio_cero_gratuidades: true
-    demanda_estimada_gwh_mes_min: 120.0
-    demanda_estimada_gwh_mes_max: 168.0
-    tarifa_referencial_mt_usd_kwh: "0.105 a 0.120 (cubre deuda hidro no amortizada + SNT + VAD MT + retorno real 5% activos, 0% combustible)"
-    tarifa_referencial_bt_usd_kwh: "0.130 a 0.145 (cubre deuda hidro no amortizada + SNT + VAD BT + retorno real 5% activos, 0% combustible)"
+    demanda_estimada_gwh_mes_min: 193.0
+    demanda_estimada_gwh_mes_max: 241.0
+    tarifa_referencial_av1_usd_kwh: "0.082 piso legal (0.072 real normal a 0.083 semi-seco)"
+    tarifa_referencial_mt_usd_kwh: "0.096 normal a 0.107 semi-seco (1C-Híbrida: 5% hidro/renov., 3% base redes)"
+    tarifa_referencial_bt_usd_kwh: "0.126 normal a 0.138 semi-seco (1C-Híbrida: 5% hidro/renov., 3% base redes)"
+    sub_orden_interno_racionamiento_sequia:
+      - "P2-1: Transporte Público Masivo Eléctrico (35.0 GWh/mes; fuera de pico 18:00-22:00)"
+      - "P2-2: Agua Potable Pública y Saneamiento GADs (38.0 GWh/mes; BCE granular + #1 Valle A)"
+      - "P2-3: Salud Complementaria, Seguridad/Emergencias y Centros MIES (35-53 GWh/mes)"
+      - "P2-4: Educación Privada Solar >= 30% y Talleres/MIPYMES <= 1,000 kWh/mes (85-115 GWh/mes)"
     grupos_incluidos:
-      - "Escuelas, colegios y universidades privadas/fiscomisionales con autogeneración/PPA solar >= 30% de su consumo diurno (25-35 GWh/mes; escuelas estatales permanecen permanentes en Prioridad 1)"
-      - "Red Complementaria de Salud: clínicas privadas generales, centros de diálisis, laboratorios clínicos y rehabilitación (20-30 GWh/mes; excluye estética)"
-      - "Centros de cuidado infantil, asilos, albergues y fundaciones acreditadas MIES (5-8 GWh/mes)"
-      - "Talleres artesanales y MIPYMES locales no exportadoras hasta 1,000 kWh/mes (60-80 GWh/mes; excluye grandes grupos económicos SRI)"
-      - "Seguridad ciudadana y emergencias: Bomberos, Policía Nacional, ECU-911 y telecomunicaciones rurales críticas (10-15 GWh/mes)"
-    cobertura_fisica_peor_sequia: "Bloque 1 (879.5) + Bloque 2 máx (168.0) = 1,047.5 GWh/mes < 1,220-1,240 GWh/mes de oferta hidro + renovable en peor estiaje histórico"
+      - "P2-1 Transporte Público Masivo Eléctrico: Metro, Tranvía, Trolebús, Aerovía y buses 100% eléctricos (35.0 GWh/mes; excluye VE particulares; pico 18:00-22:00 pleno)"
+      - "P2-2 Agua Potable Pública y Saneamiento GADs (38.0 GWh/mes; débito automático BCE + #1 Valle A ~0.049-0.055 MT)"
+      - "P2-3 Red Complementaria de Salud (20-30; excl. estética), Seguridad/Emergencias (10-15) y Centros MIES (5-8)"
+      - "P2-4 Escuelas/colegios/universidades privadas con solar >= 30% (25-35; fiscales siguen en P1) y Talleres/MIPYMES <= 1,000 kWh/mes (60-80)"
+    cobertura_fisica_peor_sequia: "Bloque 1 (841.5) + Bloque 2 máx (241.0) = 1,082.5 GWh/mes <= 1,150-1,240 GWh/mes de oferta hidro + renovable en peor estiaje histórico"
+    descarte_prioridades_p5_p6: "Cerrado a 4 escalones físicos reales (P1, P2, P3, Régimen General) para bloquear lobby parlamentario y corrupción sectorial"
 
   bloque_prioritario_3_educacion_sin_solar:
     descripcion: "Escuelas, colegios y universidades privadas que NO acrediten >= 30% de cobertura solar (Estratos 3 y 4: Hidro No Amortizada + Gas Local, 0% subsidio; escuelas fiscales estatales permanecen permanentes en Prioridad 1)"
     subsidio_estatal_pct: 0.0
-    tarifa_referencial_mt_usd_kwh: "0.120 a 0.135"
-    tarifa_referencial_bt_usd_kwh: "0.145 a 0.160"
-    incentivo_migracion: "Ahorro de ~1.5 a 2.5 centavos/kWh al instalar solar o suscribir PPA solar >= 30% y subir a Prioridad 2"
+    tarifa_referencial_mt_usd_kwh: "0.121 normal a 0.137 semi-seco"
+    tarifa_referencial_bt_usd_kwh: "0.153 normal a 0.170 semi-seco"
+    incentivo_migracion: "Ahorro de ~2.5 a 3.0 centavos/kWh al acreditar solar >= 30% y subir a P2-4"
 
   sectores_no_protegidos:
     descripcion: "Comercio de gran escala, agroexportación intensiva (camarón, banano, flores, cacao), gran minería metálica e hidrocarburos, manufacturas generales, banca y sector público"
@@ -274,24 +289,31 @@ balance_energetico_nacional:
     salud_publica_rpis_gwh_ano: 450.0
     educacion_publica_fiscal_gwh_mes: 20.0
     educacion_publica_fiscal_gwh_ano: 240.0
-    agua_potable_y_saneamiento_gads_gwh_mes: 38.0
-    agua_potable_y_saneamiento_gads_gwh_ano: 456.0
     juntas_riego_campesino_comunitario_gwh_mes: 16.0
     juntas_riego_campesino_comunitario_gwh_ano: 192.0
     industria_farmaceutica_genericos_gwh_mes: 11.0
     industria_farmaceutica_genericos_gwh_ano: 132.0
-    demanda_protegida_total_gwh_mes: 879.5
-    demanda_protegida_total_gwh_ano: 10554.0
+    demanda_protegida_total_gwh_mes: 841.5
+    demanda_protegida_total_gwh_ano: 10098.0
+
+  demanda_prioritaria_p2:
+    transporte_publico_masivo_gwh_mes: 35.0
+    agua_potable_y_saneamiento_gads_gwh_mes: 38.0
+    otros_p2_min_gwh_mes: 120.0
+    otros_p2_max_gwh_mes: 168.0
+    total_p2_min_gwh_mes: 193.0
+    total_p2_max_gwh_mes: 241.0
+    total_p1_mas_p2_max_gwh_mes: 1082.5
 
   oferta_hidroelectrica_nacional:
     ano_hidrologico_normal_gwh_ano: 23500
     promedio_mensual_normal_gwh_mes: 1950
-    cobertura_normal_pct: 221.7 # Oferta normal cubre 221.7% de la demanda prioritaria
+    cobertura_normal_pct: 231.7 # Oferta normal cubre 231.7% de la demanda P1 (841.5 GWh/mes)
     ano_sequia_critica_gwh_ano: 16500
     promedio_mensual_sequia_gwh_mes: 1400
     peor_mes_estiaje_historico_gwh_mes: 1150
-    cobertura_peor_mes_pct: 130.8 # En sequía extrema cubre 130.8% de la demanda prioritaria
-    margen_excedente_peor_mes_gwh_mes: 270.5
+    cobertura_peor_mes_pct: 136.7 # En sequía extrema cubre 136.7% de P1 (P1+P2 máx = 1,082.5 <= 1,150)
+    margen_excedente_peor_mes_gwh_mes: 308.5
     desglose_por_estrato_gwh_mes:
       estrato_1_hidro_amortizada:
         potencia_mw: 1924
@@ -308,7 +330,7 @@ balance_energetico_nacional:
     variacion_estacional_bloque_protegido_estiaje_extremo:
       principio: "Nadie tiene tarifa plana congelada; la energía se asigna estrictamente de más barata a más cara"
       tarifa_residencial_mes_normal_usd_kwh: 0.102 # Cubierto por Estrato 1 hidro amortizada (1C-Híbrida)
-      tarifa_residencial_estiaje_extremo_usd_kwh: "0.118 a 0.122 (+1.0 a +1.5 centavos temporales al completar ~350-400 GWh/mes con Estrato 2 y Estrato 3 CCS/Sopladora)"
+      tarifa_residencial_estiaje_extremo_usd_kwh: "0.118 a 0.122 (+1.0 a +1.5 centavos temporales al completar ~290-360 GWh/mes con Estrato 2 y Estrato 3 CCS/Sopladora)"
 
   demanda_nacional_total_gwh_mes: 2600.0 # Demanda nacional total del Ecuador (31,200 GWh/año)
 
@@ -377,8 +399,46 @@ modelo_tarifario:
   tarifa_costo_real_pleno:
     promedio_referencial_usd_kwh: 0.180
     rango_mercado_usd_kwh:
-      min: 0.160
-      max: 0.220
+      min: 0.122
+      max: 0.244
+    matriz_cost_of_service_tension_usd_kwh:
+      principio_monotonicidad: "AV2 < AV1 < MT < BT"
+      ferre_usd_kwh: 0.0100
+      normal_gen_barra: 0.0940
+      estiaje_gen_barra: 0.1420
+      justificacion_hallazgos_2_y_3: "Corrige subsidio oculto camaronero (0.112 -> 0.157 MT normal, ahorro 50,050 USD/m vs diésel WTI 3.00/gal) y la inversión de tensiones previa (Mirador 0.150 > Molino 0.145). Por física P=I^2*R y Art. 55 LOSPEE, AV2 230 kV no usa redes 69 kV/MT/BT, evitando arbitraje CIADI."
+      av2_230kv:
+        factor_perdidas: 1.0256
+        snt: 0.0109
+        aux: 0.0025
+        vad: 0.0023
+        tarifa_normal: 0.1221
+        tarifa_estiaje: 0.1713
+        promedio_anual_9m_3m: 0.1344
+      av1_138_69kv:
+        factor_perdidas: 1.0413
+        snt: 0.0111
+        aux: 0.0025
+        vad: 0.0103
+        tarifa_normal: 0.1318
+        tarifa_estiaje: 0.1818
+        promedio_anual_9m_3m: 0.1443
+      mt_13_8_22kv:
+        factor_perdidas: 1.0628
+        snt: 0.0113
+        aux: 0.0025
+        vad: 0.0331
+        tarifa_normal: 0.1568
+        tarifa_estiaje: 0.2078
+        promedio_anual_9m_3m: 0.1696
+      bt_menor_0_6kv:
+        factor_perdidas: 1.1209
+        snt: 0.0119
+        aux: 0.0025
+        vad: 0.0600
+        tarifa_normal: 0.1898
+        tarifa_estiaje: 0.2436
+        promedio_anual_9m_3m: 0.2032
     componentes_reconocidos:
       - id: "C_gen_real"
         nombre: "Costo ponderado de generación eficiente real"
@@ -414,7 +474,7 @@ tarifas_horarias_tou:
       costo_marginal_estimado_usd_kwh: 0.035
       objetivo: "Aprovechar excedentes de agua nocturna y solar diurna con asignación por prioridades A/B/C anti-saturación"
       prioridades_acceso_valle:
-        valle_a: "1. Bombeo agua potable municipal a reservorios elevados; 2. Sector alimentación micro (panaderías artesanales, tiendas, carnicerías, centros lecheros — N1/N2); 3. Transporte Público Masivo Eléctrico con BESS (Prioridad 4)"
+        valle_a: "1. Bombeo agua potable municipal a reservorios elevados (P2-2: ~0.049-0.055 MT); 2. Sector alimentación micro (panaderías artesanales, tiendas, carnicerías, centros lecheros — N1/N2); 3. Transporte Público Masivo Eléctrico con BESS (P2-1: ~0.045-0.055 AV1/MT)"
         valle_b: "1. Agroindustria grande de alimentos de consumo interno (N3: molinos, piladoras, lácteos, balanceados); 2. Salud/educación con BESS; 3. Hogares AMI (recarga de VE particulares y climatización nocturna)"
         valle_c: "Industria general, agroexportación, minería y BESS comerciales (Precio Marginal Horario Real CENACE publicado abiertamente Day-Ahead cada día a las 15:00; sin tarifa fija 0.065)"
       publicacion_day_ahead_cenace: "Curva horaria vinculante del día siguiente publicada diariamente hasta las 15:00 en portal/API abierta CENACE (+ peajes SNT/VAD) para que industrias flexibles absorban vertimientos nocturnos de centrales a filo de agua y excedentes solares sin drenar embalses de regulación (Mazar/Paute)"

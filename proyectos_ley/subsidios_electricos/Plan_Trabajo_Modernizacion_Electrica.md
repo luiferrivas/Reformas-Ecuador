@@ -29,7 +29,7 @@ Para que los usuarios soliciten voluntariamente el cambio a AMI sin imposiciones
 
 1. **Reducción Directa en Cargo de Comercialización (`1.414` -> `~0.90 USD/mes`):** Al migrar a AMI + factura electrónica + débito automático, el usuario ahorra **~0.51 USD/mes** (`~6.15 USD/año`), amortiguando casi un tercio de la cuota del Depósito de Garantía (`1.83 USD/mes`).
 2. **Débito Automático Directo sin Comisión Externa (BCE `SCI/SPI`):** Eliminación de la comisión bancaria/corresponsal externa (`~0.40 USD/mes`, `~4.80 USD/año`) pagada hoy fuera de planilla, con `0.00 USD` de recargo al usuario y sin descontar el precio del kWh.
-3. **Acceso Exclusivo a Tarifa Horaria Valle de Superávit (`~0.065 USD/kWh` — Prioridad Valle A/B/C Anti-Saturación):** Indispensable para propietarios de vehículos eléctricos y electrodomésticos programables (sin AMI no es posible medir franjas horarias y todo excedente >200/250 kWh se liquida a tarifa plena `0.185+ USD/kWh`).
+3. **Acceso Exclusivo a Tarifa Horaria Valle de Superávit (`~0.065 USD/kWh` BT — Prioridad Valle A/B/C Anti-Saturación):** Indispensable para propietarios de vehículos eléctricos y electrodomésticos programables (sin AMI no es posible medir franjas horarias y todo excedente >200/250 kWh se liquida a tarifa plena `0.190+ USD/kWh` BT normal; `0.244` estiaje).
 4. **Acreditación Automática de Cocina de Inducción (250 kWh/mes):** Verificación de firma de carga 220V mediante telemetría AMI sin inspecciones burocráticas presenciales.
 5. **Alertas Preventivas de Fugas y Consumo Anómalo:** Notificación en app/WhatsApp cuando el hogar supera el 80% de su bloque vital o presenta fugas eléctricas a tierra, evitando planillas sorpresa.
 

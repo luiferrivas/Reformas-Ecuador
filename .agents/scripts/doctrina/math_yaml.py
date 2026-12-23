@@ -44,7 +44,6 @@ def _check_electricos_yaml(errors: list[str], warnings: list[str]) -> None:
                 "agroindustria_consumo_nacional_gwh_mes",
                 "salud_publica_rpis_gwh_mes",
                 "educacion_publica_fiscal_gwh_mes",
-                "agua_potable_y_saneamiento_gads_gwh_mes",
                 "juntas_riego_campesino_comunitario_gwh_mes",
                 "industria_farmaceutica_genericos_gwh_mes",
             )
@@ -52,7 +51,17 @@ def _check_electricos_yaml(errors: list[str], warnings: list[str]) -> None:
         _chk_close(errors, tag, rel, "demanda_protegida GWh/mes", dp_sum, dp["demanda_protegida_total_gwh_mes"], 0.05)
         _chk_close(errors, tag, rel, "demanda_protegida GWh/año", dp_sum * 12.0, dp["demanda_protegida_total_gwh_ano"], 0.5)
 
+    p2 = ben.get("demanda_prioritaria_p2", {})
     oh = ben.get("oferta_hidroelectrica_nacional", {})
+    if p2 and dp:
+        p2_min = p2["transporte_publico_masivo_gwh_mes"] + p2["agua_potable_y_saneamiento_gads_gwh_mes"] + p2["otros_p2_min_gwh_mes"]
+        p2_max = p2["transporte_publico_masivo_gwh_mes"] + p2["agua_potable_y_saneamiento_gads_gwh_mes"] + p2["otros_p2_max_gwh_mes"]
+        _chk_close(errors, tag, rel, "demanda_prioritaria_p2 min", p2_min, p2["total_p2_min_gwh_mes"], 0.05)
+        _chk_close(errors, tag, rel, "demanda_prioritaria_p2 max", p2_max, p2["total_p2_max_gwh_mes"], 0.05)
+        _chk_close(errors, tag, rel, "P1 + P2 max GWh/mes", dp["demanda_protegida_total_gwh_mes"] + p2_max, p2["total_p1_mas_p2_max_gwh_mes"], 0.05)
+        if oh and p2["total_p1_mas_p2_max_gwh_mes"] > oh["peor_mes_estiaje_historico_gwh_mes"]:
+            errors.append(f"{tag} {rel}: P1+P2 max ({p2['total_p1_mas_p2_max_gwh_mes']}) excede peor estiaje ({oh['peor_mes_estiaje_historico_gwh_mes']})")
+
     if oh and dp:
         tot = dp["demanda_protegida_total_gwh_mes"]
         _chk_close(errors, tag, rel, "cobertura_normal_pct", oh["promedio_mensual_normal_gwh_mes"] / tot * 100.0, oh["cobertura_normal_pct"], 0.15)
@@ -79,6 +88,27 @@ def _check_electricos_yaml(errors: list[str], warnings: list[str]) -> None:
         _chk_close(errors, tag, rel, "retorno_real_activos_hidro_renovables_pct", pt["retorno_real_activos_hidro_renovables_pct"], 5.0, 0.001)
         _chk_close(errors, tag, rel, "retorno_real_activos_redes_snt_vad_pct", pt["retorno_real_activos_redes_snt_vad_pct"], 3.0, 0.001)
         _chk_close(errors, tag, rel, "retorno_real_activos_termicos_publicos_pct", pt["retorno_real_activos_termicos_publicos_pct"], 4.0, 0.001)
+
+    mtz = y.get("modelo_tarifario", {}).get("tarifa_costo_real_pleno", {}).get("matriz_cost_of_service_tension_usd_kwh", {})
+    if mtz:
+        ferre = mtz["ferre_usd_kwh"]
+        gn = mtz["normal_gen_barra"]
+        ge = mtz["estiaje_gen_barra"]
+        order_keys = ("av2_230kv", "av1_138_69kv", "mt_13_8_22kv", "bt_menor_0_6kv")
+        norm_vals, est_vals = [], []
+        for ok in order_keys:
+            row = mtz[ok]
+            calc_n = gn * row["factor_perdidas"] + row["snt"] + row["aux"] + row["vad"] + ferre
+            calc_e = ge * row["factor_perdidas"] + row["snt"] + row["aux"] + row["vad"] + ferre
+            _chk_close(errors, tag, rel, f"matriz.{ok}.tarifa_normal", calc_n, row["tarifa_normal"], 0.0006)
+            _chk_close(errors, tag, rel, f"matriz.{ok}.tarifa_estiaje", calc_e, row["tarifa_estiaje"], 0.0006)
+            _chk_close(errors, tag, rel, f"matriz.{ok}.promedio_anual_9m_3m", 0.75 * calc_n + 0.25 * calc_e, row["promedio_anual_9m_3m"], 0.0006)
+            norm_vals.append(row["tarifa_normal"])
+            est_vals.append(row["tarifa_estiaje"])
+        if not (norm_vals[0] < norm_vals[1] < norm_vals[2] < norm_vals[3]):
+            errors.append(f"{tag} {rel}: inversión de tensiones normal AV2<AV1<MT<BT violada: {norm_vals}")
+        if not (est_vals[0] < est_vals[1] < est_vals[2] < est_vals[3]):
+            errors.append(f"{tag} {rel}: inversión de tensiones estiaje AV2<AV1<MT<BT violada: {est_vals}")
 
     ami = y.get("medicion_inteligente_ami", {})
     if ami:

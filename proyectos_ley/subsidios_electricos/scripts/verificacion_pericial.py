@@ -8,38 +8,45 @@ Sistema de Mesa de Mejoras a Largo Plazo (Olimpo) - Cumplimiento Mandatorio AGEN
 import math
 
 def test_balance_energetico_estiaje():
-    print("=== TEST 1: BALANCE ENERGÉTICO EN PEOR ESTIAJE HISTÓRICO ===")
-    # Demanda prioritaria mensual (GWh/mes)
+    print("=== TEST 1: BALANCE ENERGÉTICO EN PEOR ESTIAJE HISTÓRICO (4 ESCALONES) ===")
+    # Demanda Prioridad 1 mensual (GWh/mes) — Agua Potable (38.0) pasa a P2-2
     residencial = 600.0
     tiendas_panaderias = 72.0
     agroindustria_nacional = 85.0
     salud_rpis = 37.5
     educacion_fiscal = 20.0
-    agua_potable = 38.0
     riego_campesino = 16.0
     farma_genericos = 11.0
     
     total_protegida = (residencial + tiendas_panaderias + agroindustria_nacional + 
-                       salud_rpis + educacion_fiscal + agua_potable + 
-                       riego_campesino + farma_genericos)
+                       salud_rpis + educacion_fiscal + riego_campesino + farma_genericos)
     
     total_anual = total_protegida * 12
+
+    # Demanda Prioridad 2 (P2-1 Transporte + P2-2 Agua + P2-3/P2-4 Otros)
+    transporte_p2_1 = 35.0
+    agua_potable_p2_2 = 38.0
+    otros_p2_min, otros_p2_max = 120.0, 168.0
+    p2_min = transporte_p2_1 + agua_potable_p2_2 + otros_p2_min
+    p2_max = transporte_p2_1 + agua_potable_p2_2 + otros_p2_max
+    total_p1_p2_max = total_protegida + p2_max
     
     # Oferta hidroeléctrica en el peor mes histórico de sequía (Nov/Dic)
     oferta_peor_mes = 1150.0 # GWh/mes
     cobertura_peor_mes = (oferta_peor_mes / total_protegida) * 100
     margen_superavit = oferta_peor_mes - total_protegida
     
-    print(f"Demanda Protegida Mensual Calculada: {total_protegida:.2f} GWh/mes")
-    print(f"Demanda Protegida Anual Calculada:   {total_anual:.2f} GWh/año")
-    print(f"Oferta Hidro Peor Mes:               {oferta_peor_mes:.2f} GWh/mes")
-    print(f"Cobertura en Peor Mes:               {cobertura_peor_mes:.2f}%")
-    print(f"Margen Excedente Mínimo:             +{margen_superavit:.2f} GWh/mes")
+    print(f"Demanda P1 Mensual (sin Agua):       {total_protegida:.2f} GWh/mes ({total_anual:.2f} GWh/año)")
+    print(f"Demanda P2 (P2-1..P2-4):             {p2_min:.2f} a {p2_max:.2f} GWh/mes")
+    print(f"Total P1 + P2 máx vs Peor Estiaje:   {total_p1_p2_max:.2f} <= {oferta_peor_mes:.2f} GWh/mes")
+    print(f"Cobertura P1 en Peor Mes:            {cobertura_peor_mes:.2f}% (+{margen_superavit:.2f} GWh/mes)")
     
-    assert abs(total_protegida - 879.5) < 0.01, f"Error en demanda protegida: {total_protegida}"
-    assert abs(total_anual - 10554.0) < 0.01, f"Error en demanda anual: {total_anual}"
-    assert abs(cobertura_peor_mes - 130.756) < 0.1, f"Error en cobertura: {cobertura_peor_mes}"
-    assert abs(margen_superavit - 270.5) < 0.01, f"Error en superávit: {margen_superavit}"
+    assert abs(total_protegida - 841.5) < 0.01, f"Error en demanda P1: {total_protegida}"
+    assert abs(total_anual - 10098.0) < 0.01, f"Error en demanda anual P1: {total_anual}"
+    assert abs(p2_min - 193.0) < 0.01 and abs(p2_max - 241.0) < 0.01
+    assert abs(total_p1_p2_max - 1082.5) < 0.01 and total_p1_p2_max <= oferta_peor_mes
+    assert abs(cobertura_peor_mes - 136.66) < 0.1, f"Error en cobertura: {cobertura_peor_mes}"
+    assert abs(margen_superavit - 308.5) < 0.01, f"Error en superávit: {margen_superavit}"
     print(">>> TEST 1: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
 def test_series_historicas_ahorro():
@@ -274,6 +281,48 @@ def test_piso_tarifario_auditado_y_aluminio4():
     assert reduccion_al4_vs_cu8 >= 34.5
     print(">>> TEST 7: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
+def test_matriz_tensiones_hallazgos_2_y_3():
+    print("\n=== TEST 8: MATRIZ 1C-HIBRIDA (AV2 < AV1 < MT < BT), CAMARONERA 0.157 MT Y AGUA P2-2 ===")
+    f = {
+        "AV2": 1.0 / (1.0 - 0.025),
+        "AV1": 1.0 / ((1.0 - 0.025) * (1.0 - 0.015)),
+        "MT":  1.0 / ((1.0 - 0.025) * (1.0 - 0.035)),
+        "BT":  1.0 / ((1.0 - 0.025) * (1.0 - 0.085)),
+    }
+    snt = {"AV2": 0.0109, "AV1": 0.0111, "MT": 0.0113, "BT": 0.0119}
+    vad = {"AV2": 0.0023, "AV1": 0.0103, "MT": 0.0331, "BT": 0.0600}
+    aux, ferre = 0.0025, 0.0100
+
+    norm = {k: 0.0940 * f[k] + snt[k] + aux + vad[k] + ferre for k in f}
+    est  = {k: 0.1420 * f[k] + snt[k] + aux + vad[k] + ferre for k in f}
+    p2_mt_n = 0.0460 * f["MT"] + snt["MT"] + aux + vad["MT"]
+    p2_mt_s = 0.0565 * f["MT"] + snt["MT"] + aux + vad["MT"]
+    p3_mt_n = 0.0700 * f["MT"] + snt["MT"] + aux + vad["MT"]
+    p3_mt_s = 0.0850 * f["MT"] + snt["MT"] + aux + vad["MT"]
+
+    assert norm["AV2"] < norm["AV1"] < norm["MT"] < norm["BT"], f"Inversión normal: {norm}"
+    assert est["AV2"] < est["AV1"] < est["MT"] < est["BT"], f"Inversión estiaje: {est}"
+    assert abs(norm["AV2"] - 0.1221) < 0.0005 and abs(norm["AV1"] - 0.1318) < 0.0005
+    assert abs(norm["MT"] - 0.1568) < 0.0005 and abs(norm["BT"] - 0.1898) < 0.0005
+    assert abs(est["AV2"] - 0.1713) < 0.0005 and abs(est["AV1"] - 0.1818) < 0.0005
+    assert abs(est["MT"] - 0.2078) < 0.0005 and abs(est["BT"] - 0.2436) < 0.0005
+    assert abs(p2_mt_n - 0.0958) < 0.0005 and abs(p2_mt_s - 0.1070) < 0.0005
+    assert abs(p3_mt_n - 0.1213) < 0.0005 and abs(p3_mt_s - 0.1372) < 0.0005
+
+    camar_elec = 350000 * 0.157
+    diesel_wti = 35000 * 3.00
+    agua_llano = 450000 * 0.096
+    agua_mix = 450000 * (0.60 * 0.052 + 0.40 * 0.096)
+    assert abs(camar_elec - 54950.0) < 0.01 and (diesel_wti - camar_elec) == 50050.0
+    assert abs(agua_llano - 43200.0) < 0.01 and abs(agua_mix - 31320.0) < 0.01
+
+    print(f"NO PROT Normal:  AV2={norm['AV2']:.4f} < AV1={norm['AV1']:.4f} < MT={norm['MT']:.4f} < BT={norm['BT']:.4f}")
+    print(f"NO PROT Estiaje: AV2={est['AV2']:.4f} < AV1={est['AV1']:.4f} < MT={est['MT']:.4f} < BT={est['BT']:.4f}")
+    print(f"P2 MT: {p2_mt_n:.4f}-{p2_mt_s:.4f} | P3 MT: {p3_mt_n:.4f}-{p3_mt_s:.4f}")
+    print(f"Camaronera 0.157 MT: {camar_elec:,.2f} USD vs Diésel WTI 3.00/gal: {diesel_wti:,.2f} (ahorro {diesel_wti-camar_elec:,.2f} USD/m)")
+    print(f"Agua P2-2: {agua_llano:,.2f} USD llano | {agua_mix:,.2f} USD (60% Valle A 0.052 + 40% P2-2)")
+    print(">>> TEST 8: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
+
 if __name__ == "__main__":
     test_balance_energetico_estiaje()
     test_series_historicas_ahorro()
@@ -282,6 +331,7 @@ if __name__ == "__main__":
     test_conductores_awg_perdidas()
     test_transitoria_galapagos()
     test_piso_tarifario_auditado_y_aluminio4()
+    test_matriz_tensiones_hallazgos_2_y_3()
     print("\n=======================================================")
     print("TODOS LOS CÁLCULOS PERICIALES VERIFICADOS AL 100%")
     print("=======================================================")

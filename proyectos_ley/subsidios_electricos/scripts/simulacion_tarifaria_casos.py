@@ -34,9 +34,9 @@ def simular_casos():
             "kwh_mes": 420,
             "desc": "180 kWh base hogar + 240 kWh (4 recargas VE o split continuo)",
             "factura_antes": 420 * 0.105,
-            "factura_despues": (250 * 0.102) + (170 * 0.185), # Sin TOU (con inducción 250 kWh)
+            "factura_despues": (250 * 0.102) + (170 * 0.190), # Sin TOU (BT normal 1C-Híbrida + FERRE)
             "factura_despues_tou": (250 * 0.102) + (170 * 0.065), # Carga en horas valle 23:00-06:00 con AMI
-            "notas": "+29.1% sin modulación (56.95 USD). Si recarga en horas valle (madrugada con AMI), cae a 36.55 USD (-17.1%)."
+            "notas": "+31.1% sin modulación (57.80 USD; BT 0.190 normal / 0.244 estiaje). En Valle B AMI cae a 36.55 USD (-17.1%)."
         },
         {
             "id": "3. Panadería Artesanal con Amasadora",
@@ -52,25 +52,25 @@ def simular_casos():
             "kwh_mes": 1500000,
             "desc": "3.5 MW en MT. 70% mercado local canasta básica, 30% exportación DAE",
             "factura_antes": 1500000 * 0.078,
-            "factura_despues": (1050000 * 0.082) + (450000 * 0.145),
-            "notas": "+29.4% de incremento total; grueso absorbido por exportación en divisas. Harina local a 0.082 USD/kWh (reposición + 5% real)."
+            "factura_despues": (1050000 * 0.082) + (450000 * 0.157),
+            "notas": "+34.0% total (156,750 USD/m); cuota exportada a MT pleno 0.157 (estiaje 0.208). Harina local a 0.082 P1."
         },
         {
             "id": "5. Agroexportadora Camaronera (100% Exp)",
             "kwh_mes": 350000,
             "desc": "120 hectáreas con bombeo trifásico. 100% ventas externas en USD",
             "factura_antes": 350000 * 0.082,
-            "factura_despues": 350000 * 0.112,
-            "costo_diesel_equivalente": 35000 * 1.80, # Si operara con diésel subvencionado
-            "notas": "+36.6% en factura eléctrica, pero ahorra $23,800/mes frente a operar con motores diésel."
+            "factura_despues": 350000 * 0.157,
+            "costo_diesel_equivalente": 35000 * 3.00, # Paridad internacional WTI (~3.00 USD/gal)
+            "notas": "+91.5% (Hallazgo #2: elimina subsidio oculto 0.112->0.157 MT normal; 0.208 estiaje). Ahorra 50,050 USD/mes vs diésel WTI 3.00/gal (105,000 USD) y 8,050 vs diésel viejo 1.80 (63,000)."
         },
         {
             "id": "6. Gran Minería Metálica (Mirador)",
             "kwh_mes": 45000000,
-            "desc": "62 MW continuos en 230 kV. Molinos SAG de cobre/oro",
+            "desc": "62 MW continuos en 230 kV (AV2). Molinos SAG de cobre/oro",
             "factura_antes": 45000000 * 0.070,
-            "factura_despues": 45000000 * 0.150,
-            "notas": "+114.3% de incremento. Recauda +$43.2 M USD/año adicionales de una sola mina transnacional."
+            "factura_despues": 45000000 * 0.122,
+            "notas": "+74.3% normal (Hallazgo #3: AV2 0.122 < AV1 0.132 < MT 0.157 < BT 0.190; +28.08 M USD/a normal, +34.6 M USD/a prom. anual 9m/3m a 0.134 con estiaje 0.171)."
         },
         {
             "id": "7. Adulto Mayor Vulnerable (1 medidor)",
@@ -85,24 +85,24 @@ def simular_casos():
             "kwh_mes": 450,
             "desc": "Residencia de lujo con piscina y sauna registrada a nombre de anciano",
             "factura_antes": 450 * 0.0475, # 50% de descuento fraudulento irrestricto previo
-            "factura_despues": (100 * 0.051) + (100 * 0.102) + (250 * 0.185),
-            "notas": "+188.0% de incremento (de 21.38 a 61.55 USD; 100 kWh LOPAM + 100 kWh base + 250 kWh excedente). Erradica la evasión."
+            "factura_despues": (100 * 0.051) + (100 * 0.102) + (250 * 0.190),
+            "notas": "+193.8% (de 21.38 a 62.80 USD; +41.42 USD/m; 100 kWh LOPAM + 100 kWh base + 250 kWh BT 0.190). Erradica la evasión."
         },
         {
-            "id": "9. Agua Potable y Saneamiento (GAD)",
+            "id": "9. Agua Potable y Saneamiento (GAD P2-2)",
             "kwh_mes": 450000,
-            "desc": "Estaciones de captación y bombeo municipal a reservorios en MT",
+            "desc": "Estaciones de captación y bombeo municipal a reservorios en MT (P2-2)",
             "factura_antes": 450000 * 0.082,
-            "factura_despues": 450000 * 0.082,
-            "notas": "+0.0% en factura base MT eficiente (0.082 USD/kWh; ahorra -20.7% bombeando en Valle A 0.065). Débito BCE."
+            "factura_despues": 450000 * 0.096,
+            "notas": "Pasa a P2-2 (+17.1% llano 0.096; semi-seco 0.107). Con 60% Valle A (0.052) + 40% P2-2 baja a 31,320 USD (-15.1%). Débito granular BCE."
         },
         {
             "id": "10. Junta Riego Campesino Comunitario",
             "kwh_mes": 25000,
-            "desc": "Bombeo comunal para agricultura familiar (papas, legumbres, hortalizas)",
+            "desc": "Bombeo comunal para agricultura familiar en P1 (sin pico 18-22h)",
             "factura_antes": 25000 * 0.078,
             "factura_despues": 25000 * 0.082,
-            "notas": "+5.1% MT eficiente (0.082 USD/kWh; ahorra modulando riego a Valle nocturno)."
+            "notas": "+5.1% P1 MT (0.082 USD/kWh; deja +0.0091). Cero tarifa plana en Pico 18-22h (0.200-0.260) y exclusión agroexportadora."
         },
         {
             "id": "11. Farmacéutica Nacional de Genéricos",
@@ -113,12 +113,12 @@ def simular_casos():
             "notas": "+2.5% protegido en MT eficiente (0.082 USD/kWh). Estabiliza costos CNMB."
         },
         {
-            "id": "12. Cemento / Industria Pesada No Protegida",
+            "id": "12. Cemento / Industria Pesada (AV1 138kV)",
             "kwh_mes": 8000000,
-            "desc": "Planta cementera con hornos de clinker y molienda pesada en 138 kV",
+            "desc": "Planta cementera con hornos de clinker y molienda pesada en 138 kV (AV1)",
             "factura_antes": 8000000 * 0.075,
-            "factura_despues": 8000000 * 0.145,
-            "notas": "+93.3% tras 12 meses de transición escalonada (33% -> 66% -> 100%). Fomenta autogeneración solar/BESS."
+            "factura_despues": 8000000 * 0.132,
+            "notas": "+76.0% normal en AV1 138 kV (0.132; estiaje 0.182 = 1,456,000; prom. anual 0.144 = 1,152,000). Transición 9-18m."
         }
     ]
 
