@@ -64,7 +64,7 @@ umbrales_consumo:
       destino_exclusivo: "Canasta Básica Familiar en mercado nacional"
       filtro_forense_exportacion: "Cruce mensual SRI-SENAE; cuota DAE tributa a costo real pleno"
       exclusion_expresa: ["Bebidas alcoholicas", "Cerveceras", "Bebidas azucaradas", "Snacks", "Tabaco"]
-      modulacion_horaria: "Operacion de molienda pesada en horas valle y llanas (23:00 a 17:00); pico 18:00-22:00 a tarifa termica marginal"
+      modulacion_horaria: "Molienda pesada fuera de punta; pico 18:00-22:00 a Tarifa Pico Dinámica Day-Ahead 15:00 (~0.16-0.21 lluvias / ~0.28-0.42 estiaje + SNT/VAD + FERRE). Acceso a Valle A 3.º (0.062-0.068 USD/kWh MT, 0% subsidio) solo si AMI verifica recorte >= 20% en Pico 18-22h; si opera plana sigue en 0.082 MT (descartado control estatal de precios)"
 
   agua_potable_y_saneamiento_municipal:
     descripcion: "Estaciones de captación, potabilización y bombeo de agua potable y plantas de tratamiento de aguas residuales operadas por GADs municipales"
@@ -73,10 +73,12 @@ umbrales_consumo:
     demanda_estimada_gwh_mes: 38.0
     demanda_estimada_gwh_ano: 456.0
     tarifa_llano_p2_mt_usd_kwh: "0.096 normal a 0.107 semi-seco"
-    tarifa_valle_a_mt_usd_kwh: 0.052 # Rango 0.049-0.055 USD/kWh MT (#1 en Prioridad Valle A)
-    justificacion_movimiento_p2: "En P1 (0.082 MT) ya no tenía subsidio (+0.0091 sobre 0.0729 real). Pasar a P2-2 libera 38 GWh/mes de hidro amortizada E1 y recauda +6.2 a +11.4 M USD/año si bombean en llano para repagar CCS/Sopladora. Por riesgo de alcaldes morosos (30%-50% agua no contabilizada), rigen 2 candados: débito automático granular BCE + #1 en Valle A (~0.052 MT) para que bombear de noche a reservorios salga más barato que hoy."
+    tarifa_valle_a_mt_usd_kwh: 0.060 # Rango 0.059-0.062 USD/kWh MT (#2 en Prioridad Valle A, 0% subsidio: cubre 100% cables MT 0.0469 + AOM 0.0117)
+    justificacion_movimiento_p2: "En P1 (0.082 MT) ya no tenía subsidio (+0.0091 sobre 0.0729 real). Pasar a P2-2 libera 38 GWh/mes de hidro amortizada E1 y recauda +6.2 a +11.4 M USD/año si bombean en llano para repagar CCS/Sopladora. Por riesgo de alcaldes morosos (30%-50% agua no contabilizada), rigen débito granular BCE + #2 en Valle A (0.060 MT, 0% subsidio, -9.3% lluvia y 187,470 USD/año menos que bombear 24/7 con Pico Dinámico 56,438 USD/m)."
+    condicion_acceso_valle_a_ami: "Recorte de potencia <= 30% de la nominal en Hora Pico 18:00-22:00 verificado por AMI (neutralidad tecnológica: cerros/lomas en Guayas/Manabí/El Oro/Los Ríos oriente o tanques elevados/cisterna+VFD/BESS en llanura aluvial como Los Ríos centro/oeste)"
+    transicion_construccion_18_24m_clawback: "0.082 MT en Llano (NO 0.060 Valle; Pico Dinámico sigue pleno) por 18-24m. Prohibida por mero proceso SERCOP. Exige Hito 1 (Mes 3): contrato adjudicado y firmado + fondos/crédito BDE bloqueados + anticipo desembolsado; Hito 2 (Mes 12): avance físico >= 50%; Hito 3 (Mes 18-24): verificación AMI (<= 30% Pico). Incumplimiento o desierto activa Clawback BCE (100% diferencial + interés moratorio)."
     condicion_inviolable_pago: "Telemetría AMI hora a hora abierta al GAD + débito automático granular suministro por suministro / cuenta por cuenta en BCE (un reclamo en un medidor no congela a los demás) + Escudo MET proporcional certificado por eSIGEF + Payment Split eSIGEF->BCE (techo 25% / 35% si caduca convenio, COPLAFIP Art. 166.1 / COOTAD Art. 200) + prohibición CETES forzosos (subrogación >60d liquidada con cruce combustible Petroecuador + Notas Crédito SRI endosables Art. 51 CT + prelación Nivel 2 CUT) + Cero Solve et Repete con Piso Histórico 80% (Art. 229 COA) e independización en 180d de medidores desconectables respecto a servicios esenciales Art. 326.15 CRE"
-    modulacion_operativa: "Bombeo nocturno preferente (#1 Valle A ~0.049-0.055 MT) a tanques y reservorios en horas valle (23:00 a 06:00 y 10:00 a 14:00)"
+    modulacion_operativa: "Bombeo nocturno preferente (#2 Valle A 0.059-0.062 MT, ref. 0.060, 0% subsidio) en horas valle (23:00-06:00 lluvias y 10:00-14:00 solar)"
 
   juntas_riego_campesino_comunitario:
     descripcion: "Sistemas comunales de bombeo de agua para riego agrícola operados por juntas comunitarias registradas en MAATE"
@@ -84,7 +86,7 @@ umbrales_consumo:
     demanda_estimada_gwh_mes: 16.0
     demanda_estimada_gwh_ano: 192.0
     tarifa_base_eficiente_usd_kwh: 0.082
-    prohibicion_tarifa_plana_hora_pico: "18:00-22:00 paga marginal pleno 0.200-0.260 USD/kWh + FCC + FERRE"
+    prohibicion_tarifa_plana_hora_pico: "18:00-22:00 paga Tarifa Pico Dinámica Day-Ahead 15:00 (~0.16-0.21 lluvias / ~0.28-0.42 estiaje + SNT/VAD + FERRE)"
     justificacion_permanencia_p1: "Las motobombas a gasolina/diésel de campo (~0.45-0.55 USD/kWh mecánico, 4x-5x más caro) responden a portabilidad/falta de red. Los 16 GWh/mes (1.8% de P1) son Juntas fijas electrificadas que a 0.082 MT ya dejan +0.0091; moverlas a P2 apenas sumaría ~2.6-4.8 M USD/año comprando conflicto rural/indígena y contrabando diésel."
     destino_productivo: "Cultivos de hortalizas, tubérculos, legumbres y cereales de agricultura familiar para consumo interno"
     exclusion_expresa: ["Haciendas agroexportadoras de banano", "Camaroneras", "Florícolas", "Plantaciones de cacao"]
@@ -95,6 +97,7 @@ umbrales_consumo:
     demanda_estimada_gwh_mes: 11.0
     demanda_estimada_gwh_ano: 132.0
     tarifa_base_eficiente_usd_kwh: 0.082
+    modulacion_pico_dinamico: "Procesos por lotes/autoclaves sujetos a Pico Dinámico Day-Ahead 15:00 en 18:00-22:00 (cargas críticas continuas respaldadas con inercia/BESS conservan 0.082 MT)"
     exclusion_expresa: ["Cosméticos", "Suplementos dietéticos suntuarios", "Fármacos no esenciales"]
 
   transporte_publico_masivo_electrico:
@@ -104,13 +107,13 @@ umbrales_consumo:
     demanda_estimada_gwh_ano: 420.0
     prioridad_orden_merito: "P2-1"
     medicion_horaria_ami_obligatoria_dias: 60
-    regimen_tarifario: "P2-1 (se elimina cajón P4 separado; autos eléctricos particulares quedan fuera en residencial + Valle B AMI). Rige 20h fuera de punta: Valle A (~0.045-0.055 USD/kWh AV1/MT) en 23:00-06:00 y 10:00-14:00 + Llano P2 (piso 0.082 AV1 / 0.096-0.107 MT) + Tarifa Pico Plena obligatoria (0.200-0.260 + FCC + FERRE) en 18:00-22:00"
+    regimen_tarifario: "P2-1 (se elimina cajón P4 separado; autos eléctricos particulares quedan fuera en residencial + Valle C AMI 0.085-0.102 BT). Rige 20h fuera de punta: Valle B (0.048-0.055 AV1 / 0.059-0.062 MT, ref. 0.060, 0% subsidio) en 23:00-06:00 lluvias y 10:00-14:00 solar + Llano P2 (piso 0.082 AV1 / 0.096-0.107 MT) + Tarifa Pico Dinámica Day-Ahead 15:00 (0.16-0.21 lluvias / 0.28-0.42 estiaje + SNT/VAD + FERRE) en 18:00-22:00"
     justificacion_ascenso_p2_1: "Cabe físicamente en estiaje (P1 841.5 + P2 máx 241.0 = 1,082.5 <= 1,150-1,240 GWh/mes). Metro/Tranvía/Trole tienen pico de tracción en 18:00-21:00 (diésel 0.276 / Colombia 0.28+); darles tarifa plana en punta ocultaría ~0.15-0.18 USD/kWh de subsidio y mataría el BESS."
     transicion_opcional_pico_24m_clawback: "Solo si operadores de tracción continua solicitan tarifa preferencial transitoria también en Hora Pico durante 24m: exigen contrato BESS + garantía privada Mes 3 equivalente al diferencial proyectado en Pico + Cláusula Clawback LOSPEE (100% diferencial gozado en Pico + interés legal moratorio BCE al Mes 24)"
-    candado_anti_arbitraje: "BESS/flota carga en Prioridad Valle A exclusivamente para autoconsumo de tracción/flota; medidor bidireccional bloquea inyección/reventa a la red pública"
-    tarifa_referencial_valle_con_margen_usd_kwh: 0.052 # Rango: 0.045-0.055 USD/kWh AV1/MT en Valle (23:00-06:00 y 10:00-14:00)
+    candado_anti_arbitraje: "BESS/flota carga en Prioridad Valle B exclusivamente para autoconsumo de tracción/flota; medidor bidireccional bloquea inyección/reventa a la red pública"
+    tarifa_referencial_valle_con_margen_usd_kwh: 0.060 # Rango: 0.048-0.055 AV1 / 0.059-0.062 MT en Valle B (23:00-06:00 lluvias / 10:00-14:00 solar)
     tarifa_referencial_llano_usd_kwh: 0.096 # MT normal P2 (0.096-0.107 MT; piso legal 0.082 AV1)
-    tarifa_referencial_pico_usd_kwh: 0.230 # Rango: 0.200 a 0.260 USD/kWh en pico (18:00-22:00)
+    tarifa_referencial_pico_usd_kwh: 0.280 # Dinámica Day-Ahead 15:00: 0.16-0.21 lluvias / 0.28-0.42 estiaje (18:00-22:00)
     optimizacion_tecnica_y_mercado:
       - "Frenado regenerativo con bancos BESS / supercondensadores en subestaciones de tracción (ej. Metro de Quito) para recuperar 15%-30% de energía y recortar pico nocturno"
       - "Recarga de flotas de buses eléctricos estrictamente en Horas Valle (23:00-06:00) y ventana solar (10:00-14:00)"
@@ -173,7 +176,7 @@ umbrales_consumo:
       ahorro_distribuidoras_anual_usd: 25000000
     nota_simplificacion_arquitectura:
       gran_mineria: "Gravada al 100% en sectores_no_protegidos sin pliego especial"
-      recarga_vehiculos_electricos: "Sin medidor AMI o fuera de ventanas de superávit se absorbe en el tramo >200 kWh (>250 kWh con inducción) a costo real pleno sin submedidor; con medidor AMI en ventanas de superávit (Valle 23:00-06:00 o Solar 10:00-14:00) accede a tarifa Valle (~0.065 USD/kWh), nunca en pico ni estiaje crítico"
+      recarga_vehiculos_electricos: "Sin medidor AMI o fuera de ventanas de superávit se absorbe en el tramo >200 kWh (>250 kWh con inducción) a costo real pleno sin submedidor; con medidor AMI en ventanas de superávit (Valle 23:00-06:00 o Solar 10:00-14:00) accede a tarifa Valle C (~0.085-0.102 USD/kWh BT, ref. 0.090; cero subsidio cables BT 0.0744), nunca en pico ni estiaje crítico"
 
   industrias_expresamente_descartadas_tarifa_preferente:
     cemento:
@@ -202,12 +205,12 @@ umbrales_consumo:
     tarifa_referencial_bt_usd_kwh: "0.126 normal a 0.138 semi-seco (1C-Híbrida: 5% hidro/renov., 3% base redes)"
     sub_orden_interno_racionamiento_sequia:
       - "P2-1: Transporte Público Masivo Eléctrico (35.0 GWh/mes; fuera de pico 18:00-22:00)"
-      - "P2-2: Agua Potable Pública y Saneamiento GADs (38.0 GWh/mes; BCE granular + #1 Valle A)"
+      - "P2-2: Agua Potable Pública y Saneamiento GADs (38.0 GWh/mes; BCE granular + #2 Valle A 0.060 MT + transición 18-24m Clawback)"
       - "P2-3: Salud Complementaria, Seguridad/Emergencias y Centros MIES (35-53 GWh/mes)"
       - "P2-4: Educación Privada Solar >= 30% y Talleres/MIPYMES <= 1,000 kWh/mes (85-115 GWh/mes)"
     grupos_incluidos:
       - "P2-1 Transporte Público Masivo Eléctrico: Metro, Tranvía, Trolebús, Aerovía y buses 100% eléctricos (35.0 GWh/mes; excluye VE particulares; pico 18:00-22:00 pleno)"
-      - "P2-2 Agua Potable Pública y Saneamiento GADs (38.0 GWh/mes; débito automático BCE + #1 Valle A ~0.049-0.055 MT)"
+      - "P2-2 Agua Potable Pública y Saneamiento GADs (38.0 GWh/mes; débito automático BCE + #2 Valle A 0.060 MT AMI + transición 18-24m Clawback)"
       - "P2-3 Red Complementaria de Salud (20-30; excl. estética), Seguridad/Emergencias (10-15) y Centros MIES (5-8)"
       - "P2-4 Escuelas/colegios/universidades privadas con solar >= 30% (25-35; fiscales siguen en P1) y Talleres/MIPYMES <= 1,000 kWh/mes (60-80)"
     cobertura_fisica_peor_sequia: "Bloque 1 (841.5) + Bloque 2 máx (241.0) = 1,082.5 GWh/mes <= 1,150-1,240 GWh/mes de oferta hidro + renovable en peor estiaje histórico"
@@ -477,11 +480,12 @@ tarifas_horarias_tou:
       costo_marginal_estimado_usd_kwh: 0.035
       objetivo: "Aprovechar excedentes de agua nocturna y solar diurna con asignación por prioridades A/B/C anti-saturación"
       prioridades_acceso_valle:
-        valle_a: "1. Bombeo agua potable municipal a reservorios elevados (P2-2: ~0.049-0.055 MT); 2. Sector alimentación micro (panaderías artesanales, tiendas, carnicerías, centros lecheros — N1/N2); 3. Transporte Público Masivo Eléctrico con BESS (P2-1: ~0.045-0.055 AV1/MT)"
-        valle_b: "1. Agroindustria grande de alimentos de consumo interno (N3: molinos, piladoras, lácteos, balanceados); 2. Salud/educación con BESS; 3. Hogares AMI (recarga de VE particulares y climatización nocturna)"
-        valle_c: "Industria general, agroexportación, minería y BESS comerciales (Precio Marginal Horario Real CENACE publicado abiertamente Day-Ahead cada día a las 15:00; sin tarifa fija 0.065)"
-      publicacion_day_ahead_cenace: "Curva horaria vinculante del día siguiente publicada diariamente hasta las 15:00 en portal/API abierta CENACE (+ peajes SNT/VAD) para que industrias flexibles absorban vertimientos nocturnos de centrales a filo de agua y excedentes solares sin drenar embalses de regulación (Mazar/Paute)"
-      regla_corte_anti_deficit: "Al superar 80% del superávit limpio no embalsable disponible o en estiaje, CENACE/ARCONEL eleva precio al valor del agua embalsada y desconecta en orden inverso (C -> B -> A)"
+        valle_a: "1. Micro alimentos N1/N2 (0.075-0.080 BT solo excedente >500/800 kWh o recorte pico; bloque vital intacto 0.102 BT anti-canibalización); 2. Agua potable municipal P2-2 (0.059-0.062 MT, ref. 0.060, 0% subsidio, AMI <=30% en Pico); 3. Alimentos mediano/grande consumo interno N3 (0.062-0.068 MT solo si AMI verifica recorte >=20% en Pico 18-22h; sin control de precios)"
+        valle_b: "4. Transporte Público Masivo Eléctrico P2-1 (0.048-0.055 AV1 / 0.059-0.062 MT, ref. 0.060, solo autoconsumo) + Salud/educación con BESS"
+        valle_c: "5. Autos eléctricos particulares (VE) y climatización residencial AMI (0.085-0.102 USD/kWh BT, ref. 0.090; cubre 100% cables BT 0.0744 + margen, cero subsidio a lujo)"
+        valle_d: "6. Industria general, agroexportación, minería y BESS comerciales (Precio Marginal Horario Real CENACE + 100% peajes SNT/VAD + margen; jamás tarifa fija barata)"
+      publicacion_day_ahead_cenace: "Curva horaria vinculante 24h del día siguiente publicada diariamente hasta las 15:00 en portal/API abierta CENACE (+ peajes SNT/VAD) para absorber vertimientos nocturnos y excedentes solares (0 MW en estiaje)"
+      regla_corte_anti_deficit: "Al superar 80% del superávit limpio no embalsable disponible o en estiaje, CENACE/ARCONEL eleva precio al valor del agua embalsada y desconecta en orden inverso (D -> C -> B -> A / 6 -> 1)"
     llano:
       franjas:
         - "06:00 - 10:00"
@@ -492,17 +496,20 @@ tarifas_horarias_tou:
     pico:
       franjas:
         - "18:00 - 22:00"
-      costo_marginal_estimado_usd_kwh: 0.260
-      objetivo: "Desplazar demanda fuera del horario crítico; incentivo a descarga de baterías BESS"
+      esquema_dinamico_day_ahead_1500: "Curva vinculante publicada por CENACE a las 15:00 del día previo: ~0.16-0.21 USD/kWh en lluvias hasta ~0.28-0.42 USD/kWh en estiaje (+ SNT/VAD y FERRE; sin sorpresas intradiarias)"
+      alcance_obligatorio: "Todos los no residenciales MT/AT y BT > 800 kWh/mes (industria, comercio mediano/grande, minería, camaroneras, N3, agua P2-2, transporte P2-1, riego P1, farmacéutica CNMB por lotes y excedentes >500/800 kWh de N1/N2)"
+      excepciones_fisicas_expresas: ["Hospitales RPIS y clínicas críticas (UCI, quirófanos, diálisis; voluntario solo con BESS)", "Bloque vital N1/N2 <= 500/800 kWh", "Escuelas fiscales diurnas", "Residenciales <= 350 kWh/mes (0-200/250 siempre exento; punta solo >350 kWh con AMI)"]
+      costo_marginal_estimado_usd_kwh: 0.280
+      objetivo: "Desplazar demanda fuera del horario crítico; incentivo real a reservorios, turnos y baterías BESS"
     movilidad_electrica_vehiculos_electricos:
-      principio_rector: "Recarga de bajo costo condicionada exclusivamente a la disponibilidad de superávit en red"
+      principio_rector: "Recarga condicionada exclusivamente a superávit real en Valle C (detrás de alimentos, agua y transporte masivo)"
       ventanas_superavit_permitidas_tarifa_valle:
-        - "23:00 - 06:00 (Superávit hidroeléctrico de pasada / eólico nocturno)"
+        - "23:00 - 06:00 (Superávit hidroeléctrico de pasada / eólico en lluvias; 0 MW en estiaje)"
         - "10:00 - 14:00 (Superávit de generación solar fotovoltaica)"
-      tarifa_valle_recarga_usd_kwh: 0.065 # Basada en Costo Marginal de Red Ociosa en superávit bajo 1C-Híbrida (5% hidro/renov., 3% base redes; ~0.049-0.055 MT / ~0.065 BT; sin cargar CAPEX de pico)
+      tarifa_valle_recarga_usd_kwh: 0.090 # Rango 0.085-0.102 USD/kWh BT en Valle C; cubre 100% cables BT 0.0744 + energía + margen; cero subsidio a lujo
       recarga_fuera_de_valle:
-        tratamiento: "Tarifa plana ordinaria o costo real pleno TOU con Factor de Contingencia Climática (FCC)"
-        tarifa_pico_nocturno_usd_kwh: 0.260
+        tratamiento: "Tarifa plana ordinaria o costo real pleno TOU con Pico Dinámico Day-Ahead 15:00 y FCC"
+        tarifa_pico_nocturno_usd_kwh: 0.280 # Dinámica Day-Ahead 15:00: 0.16-0.21 lluvias / 0.28-0.42 estiaje
         objetivo: "Prohibición absoluta de subsidiar recarga de VE en horarios de estrés o despacho térmico"
 
 # ------------------------------------------------------------------------------
@@ -925,7 +932,7 @@ modernizacion_sapg_comercializacion_y_parque_medidores:
     incentivos_migracion_voluntaria_sin_subsidio:
       - "Ahorro directo individual automático en comercialización (~0.51 USD/mes al pasar de 1.414 a ~0.90 USD/mes)"
       - "Débito automático directo vía BCE SCI/SPI sin comisión bancaria externa (ahorro ~0.40 USD/mes frente a corresponsales bancarios, sin descuento sobre el kWh)"
-      - "Acceso exclusivo a Tarifa Horaria Valle de superávit (~0.065 USD/kWh para VE y cargas programables)"
+      - "Acceso exclusivo a Tarifa Horaria Valle A-D (0.085-0.102 USD/kWh BT en Valle C para VE y cargas programables; 0.075-0.080 BT en excedentes micro alimentos N1/N2 en Valle A)"
       - "Acreditación telemática automática de cocina de inducción (250 kWh/mes con verificación de perfil de carga) y alertas de fugas en app/WhatsApp"
 
 # ------------------------------------------------------------------------------

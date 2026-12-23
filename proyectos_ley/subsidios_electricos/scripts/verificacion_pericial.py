@@ -312,15 +312,24 @@ def test_matriz_tensiones_hallazgos_2_y_3():
     camar_elec = 350000 * 0.157
     diesel_wti = 35000 * 3.00
     agua_llano = 450000 * 0.096
-    agua_mix = 450000 * (0.60 * 0.052 + 0.40 * 0.096)
+    agua_mix = 450000 * (0.60 * 0.060 + 0.40 * 0.096)
+    agua_bad_annual = 450000 * (0.5 * (4/24 * 0.230 + 20/24 * 0.096) + 0.5 * (4/24 * 0.260 + 20/24 * 0.107))
+    agua_good_annual = 0.5 * agua_mix + 0.5 * (450000 * 0.107)
+    agua_saving_yr = (agua_bad_annual - agua_good_annual) * 12.0
+    ve_valle_c = 250 * 0.102 + 170 * 0.090
+    assert 0.060 >= 0.0469 + 0.0117, 'Valle A MT debe cubrir cables + AOM'
+    assert 0.090 >= 0.0744, 'Valle C BT debe cubrir cables BT'
     assert abs(camar_elec - 54950.0) < 0.01 and (diesel_wti - camar_elec) == 50050.0
-    assert abs(agua_llano - 43200.0) < 0.01 and abs(agua_mix - 31320.0) < 0.01
+    assert abs(agua_llano - 43200.0) < 0.01 and abs(agua_mix - 33480.0) < 0.01
+    assert abs(agua_bad_annual - 56437.50) < 0.01 and abs(agua_good_annual - 40815.00) < 0.01
+    assert abs(agua_saving_yr - 187470.00) < 0.01 and abs(ve_valle_c - 40.80) < 0.01
 
     print(f"NO PROT Normal:  AV2={norm['AV2']:.4f} < AV1={norm['AV1']:.4f} < MT={norm['MT']:.4f} < BT={norm['BT']:.4f}")
     print(f"NO PROT Estiaje: AV2={est['AV2']:.4f} < AV1={est['AV1']:.4f} < MT={est['MT']:.4f} < BT={est['BT']:.4f}")
     print(f"P2 MT: {p2_mt_n:.4f}-{p2_mt_s:.4f} | P3 MT: {p3_mt_n:.4f}-{p3_mt_s:.4f}")
     print(f"Camaronera 0.157 MT: {camar_elec:,.2f} USD vs Diésel WTI 3.00/gal: {diesel_wti:,.2f} (ahorro {diesel_wti-camar_elec:,.2f} USD/m)")
-    print(f"Agua P2-2: {agua_llano:,.2f} USD llano | {agua_mix:,.2f} USD (60% Valle A 0.052 + 40% P2-2)")
+    print(f"Agua P2-2: {agua_llano:,.2f} llano | {agua_mix:,.2f} lluvia (-9.3%) | {agua_good_annual:,.2f} prom/a vs {agua_bad_annual:,.2f} mal alcalde (ahorro {agua_saving_yr:,.2f} USD/a)")
+    print(f"Caso 2 VE Valle C (0.090 BT >= 0.0744 cables): {ve_valle_c:,.2f} USD/m")
     print(">>> TEST 8: PASADO EXITOSAMENTE [VERIFICADO CON EVIDENCIA]")
 
 if __name__ == "__main__":

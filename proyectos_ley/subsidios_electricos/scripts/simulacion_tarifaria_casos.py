@@ -35,8 +35,8 @@ def simular_casos():
             "desc": "180 kWh base hogar + 240 kWh (4 recargas VE o split continuo)",
             "factura_antes": 420 * 0.105,
             "factura_despues": (250 * 0.102) + (170 * 0.190), # Sin TOU (BT normal 1C-Híbrida + FERRE)
-            "factura_despues_tou": (250 * 0.102) + (170 * 0.065), # Carga en horas valle 23:00-06:00 con AMI
-            "notas": "+31.1% sin modulación (57.80 USD; BT 0.190 normal / 0.244 estiaje). En Valle B AMI cae a 36.55 USD (-17.1%)."
+            "factura_despues_tou": (250 * 0.102) + (170 * 0.090), # Carga en Valle C 23:00-06:00 con AMI (0% subsidio cables BT)
+            "notas": "+31.1% sin modulación (57.80 USD; BT 0.190 normal / 0.244 estiaje). En Valle C AMI (0.090 BT >= 0.0744 cables) cae a 40.80 USD (-7.5% vs hoy; -29.4% vs 57.80)."
         },
         {
             "id": "3. Panadería Artesanal con Amasadora",
@@ -94,7 +94,7 @@ def simular_casos():
             "desc": "Estaciones de captación y bombeo municipal a reservorios en MT (P2-2)",
             "factura_antes": 450000 * 0.082,
             "factura_despues": 450000 * 0.096,
-            "notas": "Pasa a P2-2 (+17.1% llano 0.096; semi-seco 0.107). Con 60% Valle A (0.052) + 40% P2-2 baja a 31,320 USD (-15.1%). Débito granular BCE."
+            "notas": "P2-2 (+17.1% llano 0.096; semi-seco 0.107). Con 60% Valle A (0.060 MT, 0% subsidio) + 40% P2-2 = 33,480 USD (-9.3% lluvia; 40,815 prom/a, ahorrando 187,470 USD/año vs mal alcalde 24/7 c/Pico 56,438). Obra 18-24m a 0.082 con contrato + hitos + Clawback BCE."
         },
         {
             "id": "10. Junta Riego Campesino Comunitario",
@@ -102,7 +102,7 @@ def simular_casos():
             "desc": "Bombeo comunal para agricultura familiar en P1 (sin pico 18-22h)",
             "factura_antes": 25000 * 0.078,
             "factura_despues": 25000 * 0.082,
-            "notas": "+5.1% P1 MT (0.082 USD/kWh; deja +0.0091). Cero tarifa plana en Pico 18-22h (0.200-0.260) y exclusión agroexportadora."
+            "notas": "+5.1% P1 MT (0.082 USD/kWh; deja +0.0091). Pico Dinámico Day-Ahead 15:00 en 18-22h (0.16-0.21 lluvias / 0.28-0.42 estiaje) y exclusión agroexportadora."
         },
         {
             "id": "11. Farmacéutica Nacional de Genéricos",
@@ -110,7 +110,7 @@ def simular_casos():
             "desc": "Planta de sueros parenterales y genéricos esenciales del CNMB",
             "factura_antes": 120000 * 0.080,
             "factura_despues": 120000 * 0.082,
-            "notas": "+2.5% protegido en MT eficiente (0.082 USD/kWh). Estabiliza costos CNMB."
+            "notas": "+2.5% protegido en MT eficiente (0.082 USD/kWh); autoclaves/lotes sujetos a Pico Dinámico Day-Ahead 15:00 en 18-22h."
         },
         {
             "id": "12. Cemento / Industria Pesada (AV1 138kV)",

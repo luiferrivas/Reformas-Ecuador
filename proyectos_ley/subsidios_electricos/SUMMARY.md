@@ -1,6 +1,6 @@
 # SUMMARY — Reforma al Régimen Tarifario y Subsidios Eléctricos
 
-> *L1 Cache Contractual, Técnico y Financiero (`<= 12 KB`, Cero Deriva). Bitácora (40 filas): [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md).*
+> *L1 Cache Contractual, Técnico y Financiero (`<= 12 KB`, Cero Deriva). Bitácora (42 filas): [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md).*
 
 ---
 
@@ -46,8 +46,8 @@
 | **18. Bonos Verdes FERRE** | Titularización hasta `50%` FERRE a 15a (`6.0%–6.5%` BID/CAF/IFC): `1,200–1,500 M USD` CAPEX Año 1. | `Comp` |
 | **19. Obras por Impuestos** | Subestaciones `138/69 kV` precios techo ARCONEL/CELEC, subasta `>= 3` EPC no vinculados, cupo MEF y NC SRI 5a. | `Comp` |
 | **20. Hoja de Ruta Hidro** | Sin filo de agua; prioridad **Cardenillo (`596 MW`, `3,350 GWh/año`, LCOE `< 0.038`)** + Bombeo Reversible (`300–500 MW`, `76%–80%`). | `Comp` |
-| **21. Valle A/B/C Day-Ahead** | `23–06`, `10–14`: A (`~0.052 MT/0.065 BT`: agua `P2-2`→micro→`P2-1`), B (`~0.065`: agro N3→BESS→VE/clima), **C** (ind. Marginal `15:00`); corta `C→B→A`. | `Ley` |
-| **22. `P2-1` Transporte Eléct.** | `~35 GWh/m` AMI `<= 60d`: **Valle A (`~0.045–0.055`)**, Llano `P2` y **Pico pleno (`0.200–0.260+FCC+FERRE`)** `18–22h`; `24m` gar. M3+*Clawback* `100%`. | `Ley` |
+| **21. Valle A–D / Pico `15:00`** | A (`0%` subs.): `N1/N2` `0.075–0.080`→Agua `0.060` (AMI/`18–24m` *Claw.*)→`N3` `0.062–0.068` (`-20%`). B: `P2-1`/BESS. C: VE `0.085–0.102`. D: *Day-Ahead*. Pico `15:00` `0.16–0.42` (excl. `RPIS`/vital/`<=350`). | `Ley` |
+| **22. `P2-1` Transporte Eléct.** | `~35 GWh/m` AMI `<= 60d`: **Valle B (`0.048–0.055 AV1/0.060 MT`)**, Llano `P2`, **Pico Dinám. `15:00` (`0.16–0.42`)**; `24m` gar. M3+*Clawback* `100%`. | `Ley` |
 | **23a. Conductores v5.2 Fiscal** | Sin `#8 AWG`. `0% IVA/arancel/ISD` perm. **C2732** (`Art. 66` *ring-fencing*, `15%` `#8–#14`); `0% IVA` univ. `>= #4 Al`/`>= #6 Cu`/`UL 4703`; **`5%` ISD imp.**; `70/30` 30d/`17025` 25d; LME `<= 99%`, carretes `0.00`. | `Comp` |
 | **23b. Conductores OMC/CAN** | Riesgo LME (Dec. 571), Cert. Molino + gar. `100%` NMF Dec. 416 / `100%` IVA 1ra puesta, `ISO 17065/17025`, `IEC 60228` `20 °C`, **`ILAC-G8` (`U <= 0.5%`)**, sin `CCA` `#14–#8`. | `Comp` |
 | **24. SAPG LED y AMI Telecom** | SAPG GIS (`0.00`), LED Heavy-Duty (100k h, SPD 10–20 kV, >275 V, 1:3); com. `1.414→1.00–1.15→~0.90 USD/m`; FAN `RF-Mesh/PLC+DCU 4G` (sin `LTE-M`). | `Plan` |
@@ -76,22 +76,22 @@ $$T_{\text{payback}} = \frac{\text{CAPEX}}{\text{Flujo de Caja Neto Anual Despu�
 
 ## 5. Bitácora de Decisiones y Descartes Clave (6 Recientes)
 
-*(Historial completo de 40 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md))*
+*(Historial completo de 42 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md))*
 
 | Fecha | Alternativa Evaluada | Decisión | Pros | Contras | Justificación Técnica |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-20 | **Reordenar `Valle A / B / C` (`Art. 7`)** | **Aprobada (sust. 2026-12-08)** | Alim. micro (`N1/N2`) antes que `P2-1`/VE | VE partic. baja a `Valle B` | A: agua→micro→`P2-1`; B: agro N3→BESS→VE; C: ind. |
-| 2026-12-20 | **Termotanques solares `8419.12` `0% IVA` (Ref. 2.ª)** | **Aprobada** | Desplaza duchas `3.5–5.5 kW`; Payback `2–3.5a` | Excluye inquilinos sin losa | `Art. 301 CRE` exige ley; microcrédito sin regalos. |
 | 2026-12-21 | **Descartar desc. `2%` pronto pago → BCE `SCI/SPI`** | **Aprobada (sust. `2%`)** | Cierra fuga `30–57 M/a`; ahorra `~0.40/m` banco | Sin rebaja en kWh | `Art. 60`: `0.00 USD` comisión externa; `~0.91/m` AMI. |
 | 2026-12-21 | **Retorno `5%/4%` (`0%` comb.) + `50/50` + 5 cand. `CNEL`** | **Supersedida parc. 2026-12-23** | Sin lucro diésel; escala `8%` bajando tarifas | MT `0.082`; AMI `1.00–1.15` tr. | `INF-DTRET-2025-087`; `1788-24-EP/25`; `RF-Mesh/PLC`. |
 | 2026-12-23 | **Hallazgo #1: `1C-Híbrida` + fin Dignidad + Colchón M1** | **Aprobada (sust. 2026-12-21)** | Sin doble conteo `VNR`; blinda caja (`555 M/a`) | `+1.35/m` `150 kWh`; Q1→MIES | `5/4/3%→8%`, `0.102 BT/0.082 MT`, Colchón `600–750 M`. |
-| 2026-12-23 | **4 Escalones + H#2 (Camar. `0.157`) + H#3 (`AV2<BT`)** | **Aprobada (sust. `P4` sep.)** | `P1=841.5`; sin subsidio camar./CIADI | Alcaldes `30–50%` mora | Agua `P2-2` BCE+`#1 Valle A`; Riego `P1` sin pico; `P2-1` sin `P5/P6`. |
+| 2026-12-23 | **4 Escalones + H#2 (Camar. `0.157`) + H#3 (`AV2<BT`)** | **Supersedida parc. 2026-12-23** | `P1=841.5`; sin subsidio camar./CIADI | Alcaldes `30–50%` mora | `P1–P3`/Gral; `Agua→P2-2`, `Riego P1`, `P2-1` sin `P5/P6`. |
+| 2026-12-23 | **`Valle A–D` (`0%` subs.) + Agua *Clawback* + `N3-B`** | **Aprobada (sust. 2026-12-20)** | Cables `100%`; `+187k/a` ahorro agua; sin ctrl. prec. | VE `40.80/m`; Los Ríos plano | A:`N1/N2`→Agua `0.060`→`N3-B`; B:`P2-1`; C:VE `0.090`; D:DA. |
+| 2026-12-23 | **`Pico Dinámico Day-Ahead 15:00` no residencial** | **Aprobada (amplía TOU 2026-12-08)** | Señal real `0.16–0.42`; detona tanques/BESS | Exige AMI/`retrofit` `MT/AT` | Excl. `RPIS`, vital `N1/N2`, escuelas diurnas, res. `<=350`. |
 
 ---
 
 ## 6. Índice Profundo
 
-- **Bitácora (40):** [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md) | **Histórico:** [`historico/`](./historico/)
+- **Bitácora (42):** [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md) | **Histórico:** [`historico/`](./historico/)
 - **Mem (Tarifas):** [`Memoria_Tecnica_Economica.md`](./Memoria_Tecnica_Economica.md) | **Comp (Optimización):** [`Memoria_Tecnica_Competitividad_y_Optimizacion.md`](./Memoria_Tecnica_Competitividad_y_Optimizacion.md)
 - **Ley:** [`Proyecto_Ley_Subsidios_Electricos_Ecuador.md`](./Proyecto_Ley_Subsidios_Electricos_Ecuador.md) | **Gal:** [`Transitoria_Especial_Galapagos.md`](./Transitoria_Especial_Galapagos.md)
 - **Dec4:** [`Decisiones_Correcciones_y_Retos_v4.md`](./Decisiones_Correcciones_y_Retos_v4.md) | **Plan:** [`Plan_Trabajo_Modernizacion_Electrica.md`](./Plan_Trabajo_Modernizacion_Electrica.md) | **Placa 220V:** [`Especificacion_Tecnica_Placa_Induccion_HeavyDuty_220V.md`](./Especificacion_Tecnica_Placa_Induccion_HeavyDuty_220V.md)

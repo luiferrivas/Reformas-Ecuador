@@ -118,7 +118,7 @@ Esta propuesta legislativa resuelve estructuralmente estos tres problemas median
 | :--- | :--- | :--- |
 | **Tramo 1: 0 a 100 kWh/mes** *(Vital, ingresos <= 2.5 SBU)* | 50% de Descuento Marginal sobre Piso Auditado | **5.10 USD/mes** (`0.051 USD/kWh` usuario; el 50% restante lo compensa MIES/BCE día 5). |
 | **Tramo 2: 101 a 200/250 kWh/mes** *(Bloque Familiar)* | Tarifa Preferencial Residencial Ordinaria | **0.102 USD/kWh** (piso 1C-Híbrida: `5%` hidro/renov., `3%` base redes; `0%` combustible; FCC = 0.00 en mes normal). |
-| **Tramo 3: Más de 200/250 kWh/mes** *(Excedente)* | Tarifa a Costo Real Pleno BT (con transición 12m en 201–350 kWh) | **0.190 USD/kWh** en normal / **0.244 USD/kWh** en estiaje (+ TOU y FCC; acceso a Valle nocturna AMI `~0.065`). |
+| **Tramo 3: Más de 200/250 kWh/mes** *(Excedente)* | Tarifa a Costo Real Pleno BT (con transición 12m en 201–350 kWh) | **0.190 USD/kWh** en normal / **0.244 USD/kWh** en estiaje (+ TOU y FCC; acceso a `Valle C` AMI `0.085–0.102 USD/kWh`). |
 
 - **Mecánica Matemática de Liquidación:**
   Para un adulto mayor con un consumo real, la facturación mensual responde a:
@@ -240,7 +240,7 @@ Para verificarlo con total rigor, se confronta la **Demanda Protegida Total** co
 +---------------------------------------------+----------------------------+----------------------------+
 | **DEMANDA PRIORIDAD 1 TOTAL (A)**           | **10,098 GWh/año**         | **841.5 GWh/mes**          |
 +---------------------------------------------+----------------------------+----------------------------+
-| *(Nota: Agua Potable GAD `38.0 GWh/mes` / `456 GWh/año` pasa a `P2-2` con BCE + #1 Valle A `0.052`)*  |
+| *(Nota: Agua Potable GAD `38.0 GWh/mes` / `456 GWh/año` pasa a `P2-2` con BCE + #2 Valle A `0.060`, 0% subs.)*|
 +---------------------------------------------+----------------------------+----------------------------+
 | **OFERTA HIDROELÉCTRICA NACIONAL (B):**                                                               |
 | • Año Hidrológico Normal (promedio histórico) | **22,000 a 25,500 GWh/año**| **~1,900 a 2,100 GWh/mes** |
@@ -462,12 +462,13 @@ Al eliminar el 100% de los subsidios eléctricos directos e indirectos, la econo
 | **`NO PROT` Normal (`0.0940 + FERRE 0.01`)** | **`0.122`** (`0.1221`) | **`0.132`** (`0.1318`) | **`0.157`** (`0.1568`) | **`0.190`** (`0.1898`) |
 | **`NO PROT` Estiaje (`0.1420 + FERRE 0.01`)** | **`0.171`** (`0.1713`) | **`0.182`** (`0.1818`) | **`0.208`** (`0.2078`) | **`0.244`** (`0.2436`) |
 | **`NO PROT` Prom. Anual (`9m norm / 3m est.`)** | `0.134` | `0.144` | `0.170` | `0.203` |
-| **`Valle A` (red ociosa `23–06h / 10–14h`)** | — | `~0.045–0.055` | `~0.049–0.055` (ref. `0.052`) | `~0.061–0.067` (ref. `0.065`) |
+| **`Valle A–C` (`23–06h` lluvia / `10–14h` solar, `0%` subs.)** | — | `0.048–0.055` (`Valle B P2-1`) | `0.059–0.062` (Agua `0.060`) / `0.062–0.068` (`N3`) | `0.075–0.080` (`N1/N2` exc.) / `0.085–0.102` (`VE Valle C`) |
+| **`Pico Dinámico Day-Ahead 15:00` (`18–22h`)** | `~0.16–0.42` + peajes | `~0.16–0.42` + peajes | `~0.16–0.42` + peajes | Solo `> 800 kWh` / `> 350` res. AMI |
 
 **Registro Explícito de Cambios y Sus "Por Qué" (Decisión 2026-12-23):**
-1. **Agua Potable GAD (`38 GWh/mes`): `P1 → P2-2`.** *Por qué:* en `P1` (`0.082`) ya no tenía subsidio (`+0.0091` sobre `0.0729` real). Salir a `P2-2` libera `38 GWh/mes` de hidro amortizada `E1` y recauda `+6.2–11.4 M USD/año` si bombean en llano para repagar CCS/Sopladora. Por riesgo de alcaldes morosos (`30%–50%` agua no contabilizada), rigen **2 candados inviolables**: (i) débito granular BCE + Escudo MET + Piso `80%`, y (ii) **`#1` en `Valle A` (`~0.052 MT`)**, bajando la factura **`-15.1%`** si bombean `60%` de noche a reservorios.
-2. **Riego Comunitario (`16 GWh/mes`): permanece en `P1` sin pico `18–22h`.** *Por qué:* las motobombas a gasolina/diésel de campo (`~0.45–0.55 USD/kWh` mecánico, 4×–5× más caro) se usan por falta de red/portabilidad; estos `16 GWh/mes` (`1.8%` de `P1`) son Juntas fijas electrificadas que a `0.082` ya dejan `+0.0091`. Moverlas solo sumaría `~2.6–4.8 M USD/año` detonando paro rural y contrabando diésel. Candados: exclusión agroexportadora y Hora Pico `18–22h` plena (`0.200–0.260`).
-3. **Transporte Público Masivo (`35 GWh/mes`): `P4 → P2-1` (fuera de punta).** *Por qué:* cabe físicamente en estiaje (`P1 841.5 + P2 máx 241.0 = 1,082.5 <= 1,150–1,240`). Metro/Tranvía/Trole tienen su pico en `18–21h` (diésel `0.276` / Colombia `0.28+`), así que dar tarifa plana en punta ocultaría `~0.15–0.18 USD/kWh` de subsidio y mataría el BESS. Por eso rige `P2-1` solo en 20h fuera de punta y **Pico `18–22h` pleno** (24m + *Clawback* `100%` solo con BESS). VE particulares excluidos.
+1. **Agua Potable GAD (`38 GWh/mes`): `P1 → P2-2`.** *Por qué:* en `P1` (`0.082`) ya no tenía subsidio (`+0.0091` sobre `0.0729` real). Salir a `P2-2` libera `38 GWh/mes` de hidro amortizada `E1` y recauda `+6.2–11.4 M USD/año` si bombean en llano para repagar CCS/Sopladora. Por riesgo de alcaldes morosos (`30%–50%` agua no contabilizada), rigen **2 candados inviolables**: (i) débito granular BCE + Escudo MET + Piso `80%`, y (ii) **`#2` en `Valle A` (`0.059–0.062 MT`, ref. `0.060`, `0%` subsidio: cubre cables MT `0.0469` + AOM `0.0117`)**, bajando **`-9.3%` en lluvias (`33,480 USD/m`) y ahorrando `187,470 USD/año`** vs. bombeo 24/7 con Pico Dinámico (`56,438 USD/m`); transición opcional `18–24m` a `0.082 MT` solo con contrato adjudicado + fondos BDE + hitos + *Clawback* BCE.
+2. **Riego Comunitario (`16 GWh/mes`): permanece en `P1` sin pico `18–22h`.** *Por qué:* las motobombas a gasolina/diésel de campo (`~0.45–0.55 USD/kWh` mecánico, 4×–5× más caro) se usan por falta de red/portabilidad; estos `16 GWh/mes` (`1.8%` de `P1`) son Juntas fijas electrificadas que a `0.082` ya dejan `+0.0091`. Moverlas solo sumaría `~2.6–4.8 M USD/año` detonando paro rural y contrabando diésel. Candados: exclusión agroexportadora y **Pico Dinámico *Day-Ahead* `15:00`** en `18–22h` (`~0.16–0.21` lluvias / `~0.28–0.42` estiaje).
+3. **Transporte Público Masivo (`35 GWh/mes`): `P4 → P2-1` (fuera de punta).** *Por qué:* cabe físicamente en estiaje (`P1 841.5 + P2 máx 241.0 = 1,082.5 <= 1,150–1,240`). Metro/Tranvía/Trole tienen su pico en `18–21h` (diésel `0.276` / Colombia `0.28+`), así que dar tarifa plana en punta ocultaría `~0.15–0.18 USD/kWh` de subsidio y mataría el BESS. Por eso rige `P2-1` en `Valle B` (`0.048–0.055 AV1 / 0.060 MT`) + Llano `P2` y **Pico Dinámico *Day-Ahead* `15:00`** (`0.16–0.21` lluvias / `0.28–0.42` estiaje; 24m + *Clawback* `100%` solo con BESS). VE particulares en `Valle C` (`0.085–0.102 BT`).
 4. **Cierre a 4 Escalones (sin `P5/P6`).** *Por qué:* crear `P5/P6` abre lobby parlamentario, arbitraje político y amparos sectoriales. Solo existen 4 escalones físicos (`P1`, `P2-1..P2-4`, `P3`, Régimen General).
 5. **Hallazgo #2 — Camaronera: `0.112 → 0.157 USD/kWh` MT normal (`0.208` estiaje).** *Por qué:* `0.112` inventaba un subsidio oculto frente a `0.1568` real MT (y frente a `0.145` del Molino exportador). A `0.157`, ahorra **`50,050 USD/mes`** vs diésel WTI (`3.00/gal = 105,000`) y `8,050` vs diésel viejo (`1.80/gal = 63,000`).
 6. **Hallazgo #3 — Monotonicidad Física `AV2 < AV1 < MT < BT`.** *Por qué:* por física de redes (`P = I^2 R`) y *Cost-of-Service*, a mayor tensión menores pérdidas y menor red utilizada (`AV2 230 kV` no usa `69 kV/MT/BT`). Cobrar `0.150` en `230 kV` (Mirador) sobre `0.145` en `MT` violaba el Art. 55 y exponía al Estado a arbitraje CIADI.
@@ -514,7 +515,7 @@ Para impedir que exportadores camaroneros, bananeros o pesqueros simulen ser "pr
 - **Exclusión de Alimentos y Bebidas Suntuarias:** Cerveceras, licores, bebidas azucaradas, gaseosas, confitería y tabaco quedan totalmente excluidos y pagan costo real pleno desde el kWh 0.
 
 ##### C. Condicionalidad de Modulación Horaria (Desplazamiento del Pico)
-Para proteger la potencia instantánea del Sistema Nacional Interconectado entre las 18:00 y las 22:00 horas, las plantas molineras deben operar sus motores de inducción pesados (500 a 2,000 HP) en **Horas Valle y Llanas (23:00 a 17:00)**. La energía consumida en horas pico nocturnas pagará la tarifa marginal térmica de punta ($T_{\text{pico}}$), incentivando el trabajo nocturno y la acumulación de granos en silos.
+Para proteger la potencia instantánea del Sistema Nacional Interconectado entre las 18:00 y las 22:00 horas, las plantas molineras deben operar sus motores de inducción pesados (500 a 2,000 HP) en **Horas Valle y Llanas (23:00 a 17:00)**. La energía consumida en `18:00–22:00` pagará la **Tarifa Pico Dinámica *Day-Ahead* `15:00`** (`~0.16–0.21` lluvias / `~0.28–0.42` estiaje + `SNT/VAD` + `FERRE`). En superávit limpio (`Valle A` 3.º, `0.062–0.068 MT`, `0%` subsidio), el acceso exige recorte AMI **`>= 20%` en Hora Pico** (sin control de precios: `~2.5 ¢/qq` de harina = `0.06%`, inauditable).
 
 #### 4.5. Mecanismos Específicos de Fiscalización y Control de Subsidios Regresivos (Protección al 100% de Vulnerables)
 
@@ -744,16 +745,18 @@ La demanda eléctrica en el Ecuador experimenta tres fases horarias claramente d
 2. **Horas Llanas (06:00 a 18:00 y 22:00 a 23:00):** Demanda moderada comercial e industrial continua (~2,200 a 2,400 MW).
 3. **Horas Pico o de Máxima Demanda (18:00 a 22:00):** Coincide el retorno de las familias a los hogares con el comercio activo. La demanda trepa bruscamente hasta **4,800 a 5,000 MW**. Al no haber sol y descender los embalses, el sistema debe encender termoeléctricas caras a diésel e importar desde Colombia a costos de 25 a 35 ¢USD/kWh.
 
-**Impacto del Esquema Horario (Time-of-Use - TOU) y Prioridades Nocturnas `Valle A / B / C` (`Art. 7`):**
-- La tarifa económica de red ociosa en ventanas de superávit (`23:00–06:00` y `10:00–14:00`) **no es plana ni ilimitada**. Se asigna estrictamente en tres niveles con sub-orden interno, desconectando en orden inverso (`C → B → A`) cuando la demanda supera el **`80%` del superávit limpio no embalsable** o en estiaje:
+**Impacto del Esquema Horario Integral: `Valle A / B / C / D` (`0%` Subsidio) y `Pico Dinámico Day-Ahead 15:00` (`Art. 7`):**
+- La tarifa de superávit (`23:00–06:00` en lluvias `~250–650 MW` y `10:00–14:00` solar; **`0 MW` en estiaje**) **nunca baja de los cables+O&M** (`MT >= 0.0586`, `BT >= 0.0744`). Se asigna en cuatro niveles (seis segmentos), con **corte inverso `D → C → B → A` (`6 → 1`)** al superar el `80%` del superávit limpio:
 
-| Nivel | Orden Interno de Prioridad | Tarifa en Superávit | Fundamento Técnico y Social |
+| Nivel | Orden de Prioridad | Piso (`0%` Subsidio) | Candado Anti-Canibalización y Técnico |
 | :--- | :--- | :--- | :--- |
-| **Valle A** *(Máxima)* | 1.º Bombeo agua potable municipal a reservorios (`P2-2`); 2.º **Alimentación micro** (panaderías, tiendas, carnicerías, centros lecheros — N1/N2); 3.º Transporte Público Masivo Eléctrico (`P2-1`: Metro, Tranvía, buses urbanos) | `~0.049–0.055 MT` (ref. `0.052`) / `~0.045–0.055` AV1 / `~0.065` BT | Servicios vitales + alimento popular de madrugada (`~95–120 MW`) + transporte masivo que carga en cochera nocturna. |
-| **Valle B** *(Intermedia)* | 1.º **Agroindustria grande de alimentos de consumo interno** (N3: molinos, piladoras, lácteos, balanceados); 2.º Salud/educación con BESS; 3.º **Hogares AMI** (recarga de VE particulares y climatización nocturna) | `~0.065 USD/kWh` | Protege canasta básica industrial y desplaza carga residencial/VE sin anteponer autos particulares al pan popular. |
-| **Valle C** *(Day-Ahead `15:00`)* | **Industria general**, agroexportación, minería y BESS comerciales | **Precio Marginal Horario Real CENACE** (sin tarifa fija `0.065`) | Aprovechan excedentes nocturnos de centrales a filo de agua (Coca Codo) vía curva *Day-Ahead* publicada a las `15:00`, sin drenar embalses (Mazar/Paute). |
+| **Valle A** *(Vital)* | 1.º **Micro alimentos (`N1/N2`)**<br>2.º **Agua potable (`P2-2`)**<br>3.º **Alimentos `N3` local** | BT `0.075–0.080`<br>MT `0.059–0.062` (ref. `0.060`)<br>MT `0.062–0.068` | `N1/N2`: bloque vital `0.102 BT` intacto; Valle solo excedente `> 500/800 kWh` o recorte pico.<br>`P2-2`: AMI `<= 30%` en Pico `18–22h`.<br>`N3-B`: AMI `>= 20%` recorte en Pico (sin control de precios). |
+| **Valle B** *(Colectivo)* | 4.º **Transporte Masivo (`P2-1`)** + Salud/Educ. `BESS` | AV1 `0.048–0.055` / MT `0.060` | Solo autoconsumo tracción/cochera; bloqueada reventa. |
+| **Valle C** *(Confort/Lujo)* | 5.º **Autos eléctricos (`VE`)** y clima AMI | BT `0.085–0.102` (ref. `0.090`) | Sube desde `0.065`: cubre `100%` cables BT (`0.0744`) + margen al Colchón M1. |
+| **Valle D** *(Day-Ahead `15:00`)* | 6.º **Industria general, minería, export., `BESS` com.** | Marginal CENACE + `100%` SNT/VAD + margen | Jamás tarifa fija barata; solo vertimiento real no embalsable. |
 
-- **Física del Bombeo Nocturno de Agua Potable (`P2-2`):** Bombear agua de `23:00 a 06:00` a tanques elevados no reduce los `kWh` físicos (`E = m · g · h / η`), pero usa reservorios como almacenamiento gravitatorio gratuito: se llenan con energía ociosa (`~0.049–0.055 USD/kWh` MT, ref. `0.052`) y se descargan por gravedad en punta (`18:00–22:00`), evitando la tarifa punta (`0.20–0.26 USD/kWh`) y liberando `~80–120 MW` firmes. *(En cantones planos sin reservorio elevado rige `P2-2` llano `0.096–0.107 USD/kWh` MT, incentivando construir tanques de reserva para bajar a `0.052`).*
+- **Pico Dinámico *Day-Ahead* `15:00` (`18:00–22:00`):** Curva vinculante publicada diariamente por CENACE a las **`15:00`** (`~0.16–0.21 USD/kWh` en lluvias hasta `~0.28–0.42 USD/kWh` en estiaje + `SNT/VAD` + `FERRE`; sin sorpresas intradiarias). **Obligatorio** en no residenciales `MT/AT` y `BT > 800 kWh/mes` (incluye `N3`, agua `P2-2`, transporte `P2-1`, riego `P1`, lotes/autoclaves `CNMB` y excedentes `> 500/800 kWh` de `N1/N2`). **Excepciones físicas expresas:** Hospitales `RPIS`/emergencias (`UCI`, quirófanos, diálisis; voluntario solo con `BESS`), bloque vital `N1/N2 <= 500/800 kWh`, escuelas fiscales diurnas y residenciales `<= 350 kWh/mes` (`0–200/250` siempre exentos; punta solo en `> 350 kWh` con AMI).
+- **Física, Transición *Clawback* y Realidad Geográfica del Bombeo de Agua (`P2-2`):** Bombear de madrugada no reduce `kWh` físicos (`E = m · g · h / η`), pero evita el Pico `18–22h` los **365 días** (`~80–120 MW` liberados) y usa **`Valle A` (`0.060 MT`, `0%` subsidio)** en lluvias. **Neutralidad tecnológica regional:** en **Guayas** (Chongón–Colonche: Tres Cerritos/Cerro Azul), **Manabí** (colinas costeras), **El Oro** (pie de monte Casacay/La Esperanza/El Vergel) y **Los Ríos oriente** (Montalvo, Ventanas, Buena Fe) convienen reservorios en lomas/estribaciones; en la **llanura aluvial de Los Ríos centro/oeste** (Babahoyo —solo Cerro Cacharí aislado—, Vinces, Baba, Palenque) o cantones planos, tanques elevados o cisterna+`VFD`/solar/`BESS`. **Transición opcional de obra (`18–24m` a `0.082 MT` Llano; Pico pleno):** prohibida por mero proceso SERCOP; exige **Mes 3** contrato adjudicado + fondos BDE bloqueados + anticipo, **Mes 12** `>= 50%` avance físico, **Mes 18–24** verificación AMI (`<= 30%` Pico) y ***Clawback* BCE `100%` + interés moratorio**.
 - **Desplazamiento de Carga (*Load Shifting*):** Panaderías artesanales amasan de madrugada (`02:00–06:00`), industrias flexibles programan turnos según la curva *Day-Ahead* `15:00` y los hogares AMI programan recarga de VE o climatización fuera del pico nocturno.
 
 #### 9.2. Infraestructura de Medición Avanzada (AMI - Medidores Inteligentes)
@@ -767,7 +770,7 @@ Para que el usuario pueda facturar con tarifas horarias y aprovechar el Net Bill
 Históricamente, en el Ecuador la provisión de medidores ha sufrido escasez crónica de inventarios y demoras superiores a un año. En la arquitectura **v4.0/v4.1**, se elimina cualquier cobro compulsivo a familias de bajo consumo:
 - **Voluntario para Hogares `<= 200 kWh/mes` con Medidor Funcional:** Ningún hogar con consumo básico está obligado a cambiar su medidor ni a pagar cuotas adicionales.
 - **Recambios por Conveniencia de la Distribuidora (Sin Cuota Extra):** Cuando la distribuidora sustituye un medidor funcional por conveniencia operativa, lo amortiza manteniendo temporalmente el cargo de comercialización en `1.414 USD/mes` (`1.00–1.15 USD/mes` en transición 3–5 años mientras convive nómina `LOEP`, convergiendo a **`~0.85–0.95 USD/mes`** en régimen) sin cobrar cuotas extra ni derogar la Ley Orgánica de Defensa del Consumidor.
-- **Nuevos Suministros o Solicitud Voluntaria (Tarifa Valle `~0.065 USD/kWh`):** Rige un **Depósito de Garantía Patrimonial Reembolsable** equivalente al **100% del costo de adquisición a escala** (`55.00 a 65.00 USD`, diferido a 36 meses sin intereses = `1.53 a 1.81 USD/mes`, **100% reembolsable** al cierre del contrato). Los costos operativos de telemetría/siniestralidad se reconocen en el VAD regulado, sin recargo sobre el depósito.
+- **Nuevos Suministros o Solicitud Voluntaria (Tarifa `Valle C` `0.085–0.102 USD/kWh` BT):** Rige un **Depósito de Garantía Patrimonial Reembolsable** equivalente al **100% del costo de adquisición a escala** (`55.00 a 65.00 USD`, diferido a 36 meses sin intereses = `1.53 a 1.81 USD/mes`, **100% reembolsable** al cierre del contrato). Los costos operativos de telemetría/siniestralidad se reconocen en el VAD regulado, sin recargo sobre el depósito.
 
 | Componente / Concepto | Valor Monetario Estimado | Propósito Técnico |
 | :--- | :--- | :--- |
@@ -911,7 +914,7 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 | 1. Hogar Vulnerable / Clase Media      | 180 kWh/mes    | 17.10 USD    | 18.36 USD     | +7.4%      | AUDITADO    |
 |    (Con AMI + Débito BCE SCI/SPI)      | 180 kWh/mes    | 17.10 USD    | 17.45 USD*    | +2.0%      | AHORRO -0.91|
 | 2. Hogar Confort / Auto Eléctrico (VE) | 420 kWh/mes    | 44.10 USD    | 57.80 USD     | +31.1%     | REAL        |
-|    (Modulando recarga a Horas Valle)   | 420 kWh/mes    | 44.10 USD    | 36.55 USD     | -17.1%     | EFICIENTE   |
+|    (Modulando recarga a Valle C 0.090) | 420 kWh/mes    | 44.10 USD    | 40.80 USD     | -7.5%      | CERO SUBS.  |
 | 3. Panadería Artesanal de Barrio       | 750 kWh/mes    | 75.00 USD    | 76.50 USD     | +2.0%      | PROTEGIDO   |
 | 4. Molino Harina/Trigo (Consumo Local) | 1,500,000 kWh  | 117,000 USD  | 156,750 USD   | +34.0%     | SECTORIAL   |
 |    (70% harina local / 30% exportación)| (1.5 GWh/mes)  | (Plana subv.)| (Desagregada) | (Solo exp.)| EXTERNO     |
@@ -924,7 +927,7 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 | 8. Mansión con Fraude 3ra Edad         | 450 kWh/mes    | 21.38 USD    | 62.80 USD     | +193.8%    | FIN AL      |
 |    (Sauna, piscina, aire acondicionado)| (450 kWh/mes)  | (Fraude LOPAM| (Fin de trampa| (+41.42)   | FRAUDE      |
 | 9. Agua Potable y Saneamiento (P2-2)   | 450,000 kWh    | 36,900 USD   | 43,200 USD    | +17.1%     | P2-2 LLANO  |
-|    (60% Valle A 0.052 + 40% P2-2 0.096)| (450 MWh/mes)  | (8.2 ¢/kWh)  | (31,320 USD)  | (-15.1%)   | VALLE A     |
+|    (60% Valle A 0.060 + 40% P2-2 0.096)| (450 MWh/mes)  | (8.2 ¢/kWh)  | (33,480 USD)  | (-9.3% ll.)| VALLE A 0%  |
 | 10. Junta Riego Campesino (P1)         | 25,000 kWh     | 1,950 USD    | 2,050 USD     | +5.1%      | SOBERANÍA   |
 |    (Sin tarifa plana Pico 18–22h)      | (25 MWh/mes)   | (7.8 ¢/kWh)  | (8.2 ¢ hidro) | (Campesino)| POPULAR     |
 | 11. Farmacéutica Nacional de Genéricos | 120,000 kWh    | 9,600 USD     | 9,840 USD     | +2.5%      | SALUD       |
@@ -944,7 +947,7 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 2. **Caso 2: Hogar con Movilidad Eléctrica o Confort Intensivo (420 kWh/mes):**
    - *Física del Consumo:* 180 kWh base del hogar + 240 kWh por 4 recargas completas de un vehículo eléctrico con batería de 60 kWh.
    - *Liquidación sin Modulación:* Los primeros 250 kWh (con inducción) pagan `0.102 USD/kWh` (`25.50 USD`) y los 170 kWh excedentes pagan tarifa real plena BT normal `0.190 USD/kWh` (`32.30 USD`; `0.244` en estiaje), totalizando **`57.80 USD/mes` (`+31.1%`)**. El usuario asume el costo real de su movilidad.
-   - *Efecto Eficiente con TOU (con medidor AMI):* Si programa el cargador para operar de madrugada en Horas Valle (23:00 a 06:00 a `0.065 USD/kWh`, costo marginal de red ociosa), el excedente vehicular cuesta solo `11.05 USD`, logrando una planilla final de **`36.55 USD/mes` (`-17.1%`)**, ahorrando `7.55 USD` frente a la tarifa histórica mientras ayuda a estabilizar la red nacional.
+   - *Efecto Eficiente con TOU (con medidor AMI):* Si programa el cargador en **`Valle C` (`23:00–06:00` lluvias / `10:00–14:00` solar a `0.090 USD/kWh` BT, rango `0.085–0.102`, cubriendo `100%` de cables BT `0.0744` sin subsidio a vehículos particulares)**, el excedente vehicular cuesta `15.30 USD`, logrando una planilla de **`40.80 USD/mes` (`-7.5%` vs `44.10 USD` actual y `-29.4%` vs `57.80 USD` sin modular)**.
 
 3. **Caso 3: Panadería Artesanal Popular (750 kWh/mes):**
    - *Comportamiento:* Amparada bajo el Bloque de Soberanía Alimentaria Nivel 2 (hasta 800 kWh/mes) para cubrir amasadoras industriales de 4 HP y cuartos de fermentación al piso auditado (`76.50 USD/mes`, con ahorro adicional de `0.91 USD/mes` al activar AMI + débito directo BCE `SCI/SPI`, sin subsidiar el kWh), blindando el pan popular.
@@ -971,16 +974,16 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 
 9. **Caso 9: Planta Cantonal de Agua Potable y Saneamiento Municipal (450 MWh/mes — `P2-2`):**
    - *Comportamiento y Por Qué Sale de `P1`:* En `P1` (`0.082`) ya no tenía subsidio (`+0.0091`). Pasar a **`P2-2`** libera `38 GWh/mes` de hidro amortizada `E1` y factura **`0.096 USD/kWh` normal (`43,200 USD/mes`, `+17.1%`; `0.107` semi-seco)** si bombea en llano.
-   - *Candado de Premio al Buen Alcalde (`#1 Valle A`):* Si bombea **`60%` en `Valle A` (`0.052 MT`) y `40%` en `P2-2` (`0.096 MT`)**, la factura baja a **`31,320 USD/mes` (`-15.1%` frente a los `36,900 USD` actuales)**, desarmando el discurso victimista.
+   - *Candado de Premio al Buen Alcalde (`#2 Valle A` `0%` subsidio + Transición `18–24m` *Clawback*):* Si la telemetría AMI verifica recorte de Pico `<= 30%` (`60%` en `Valle A` **`0.060 MT`** + `40%` `P2-2` `0.096`), baja a **`33,480 USD/mes` (`-9.3%` en lluvias)**; promediando 6m lluvia + 6m estiaje sin Pico (`48,150`), paga **`40,815 USD/mes`**, ahorrando **`15,622 USD/mes` (`187,470 USD/año`)** frente al mal alcalde que bombea 24/7 con Pico Dinámico (`56,438 USD/mes`). Transición opcional `18–24m` a `0.082 MT` Llano solo con contrato adjudicado + fondos BDE + hitos + *Clawback* BCE.
    - *Candado Contra Mora Municipal:* Rige **débito automático granular cuenta por cuenta BCE + Escudo MET + Piso `80%`** (Art. 60), impidiendo que alcaldes con `30%–50%` de cartera morosa descarguen el impago sobre CNEL/CELEC.
 
 10. **Caso 10: Junta de Riego Comunitario Campesino (25 MWh/mes — Permanece en `P1`):**
     - *Comportamiento y Por Qué Permanece en `P1`:* Estación fija ya electrificada de 35 HP para cultivos locales. Permanece a `0.082 USD/kWh` MT (`2,050 USD/mes`, `+5.1%`, ya sin subsidio). Sacarla solo sumaría `~2.6–4.8 M USD/año` detonando conflicto rural y contrabando diésel (`0.45–0.55 USD/kWh` en motobomba).
-    - *Candados:* Exclusión absoluta de haciendas agroexportadoras y **cero tarifa plana en Hora Pico `18:00–22:00` (`0.200–0.260 USD/kWh` + FCC + FERRE)**.
+    - *Candados:* Exclusión absoluta de haciendas agroexportadoras y **Pico Dinámico *Day-Ahead* `15:00` en `18:00–22:00` (`~0.16–0.21` lluvias / `~0.28–0.42` estiaje + `SNT/VAD` + `FERRE`)**.
 
 11. **Caso 11: Industria Farmacéutica Nacional de Genéricos y Sueros Básicos (120 MWh/mes):**
     - *Comportamiento:* Laboratorio nacional con autoclave, reactores y sistemas de purificación de agua para medicamentos genéricos del Cuadro Nacional de Medicamentos Básicos (CNMB).
-    - *Liquidación:* Tarifa base eficiente en media tensión a `0.082 USD/kWh` (`9,840 USD/mes`, `+2.5%` frente a `9,600 USD` previos).
+    - *Liquidación:* Tarifa base eficiente en media tensión a `0.082 USD/kWh` (`9,840 USD/mes`, `+2.5%` frente a `9,600 USD` previos); procesos por lotes y autoclaves sujetos a **Pico Dinámico *Day-Ahead* `15:00`** en `18:00–22:00`.
     - *Impacto Social:* Protege el costo de fabricación de sueros parenterales y analgésicos genéricos para los hospitales públicos y farmacias comunitarias.
 
 12. **Caso 12: Gran Industria Pesada No Protegida / Cemento y Siderurgia (8 GWh/mes — `AV1 138 kV`):**
@@ -992,7 +995,7 @@ A fin de comprobar el comportamiento microeconómico y el impacto financiero rea
 
 ### 13. CONCLUSIONES TÉCNICAS Y BENEFICIOS PARA EL ECUADOR
 
-1. **Equidad Social Genuina y Ampliada:** Se garantiza la energía más barata a hogares (`200/250 kWh/mes`), alimentos populares (`500/800 kWh`), agroindustria interna (`~85 GWh/mes` a `0.082`), adultos mayores/discapacidad (`50%` hasta `100 kWh`, `<= 2.5 SBU`), hospitales RPIS, escuelas fiscales, riego comunitario (sin pico `18–22h`) y CNMB (`P1 = 841.5 GWh/mes`), bajo **Cero Gratuidades**. Los **4 escalones cerrados** (sin `P5/P6`) ordenan `P2` (`P2-1` Transporte → `P2-2` Agua BCE/#1 `Valle A` → `P2-3` Salud/Seg/MIES → `P2-4` Educ. solar `>= 30%` y Talleres), `P3` (Educ. priv. sin solar) y Régimen General (`AV2 < AV1 < MT < BT`).
+1. **Equidad Social Genuina y Ampliada:** Se garantiza la energía más barata a hogares (`200/250 kWh/mes`), alimentos populares (`500/800 kWh`), agroindustria interna (`~85 GWh/mes` a `0.082`), adultos mayores/discapacidad (`50%` hasta `100 kWh`, `<= 2.5 SBU`), hospitales RPIS, escuelas fiscales, riego comunitario (sin pico `18–22h`) y CNMB (`P1 = 841.5 GWh/mes`), bajo **Cero Gratuidades**. Los **4 escalones cerrados** (sin `P5/P6`) ordenan `P2` (`P2-1` Transporte → `P2-2` Agua BCE/`#2 Valle A 0.060`+*Clawback* → `P2-3` Salud/Seg/MIES → `P2-4` Educ. solar `>= 30%` y Talleres), `P3` (Educ. priv. sin solar) y Régimen General (`AV2 < AV1 < MT < BT`), más `Valle A–D` (`0%` subs.) y **Pico Dinámico *Day-Ahead* `15:00`** no residencial.
 2. **Responsabilidad Fiscal y Finanzas Sanas:** Al cobrar tarifa a costo real pleno a la gran industria, agroexportación, minería y consumos residenciales excedentes, erradicar los subsidios al combustible térmico en Petroecuador y activar los mecanismos anti-fraude, el Estado recupera entre **2,605 y 3,575 millones de USD anuales** (2.7% a 3.4% del PIB), saneando de raíz el déficit fiscal nacional sin recurrir a endeudamiento externo.
 3. **Erradicación de Subsidios Cruzados y Justicia Productiva:** Se prohíben las sobretasas artificiales a la industria; cada segmento responde a su costo real de servicio (*Cost-of-Service*), demostrándose que los bloques protegidos se autofinancian con la hidroelectricidad amortizada del Estado sin gravar al sector productivo.
 4. **Descarbonización Insular Acelerada en Galápagos (`v5.4 Salida 1`):** En la `LOSPEE` (`Art. 5.3`, Transitoria Octava y Reformatoria Séptima `LOREG`) permanece el núcleo eléctrico (`WTI + flete`, ref. `0.380 USD/kWh`, bloques `200/250` y `500 kWh`, `BESS Grid-Forming` + Solar Comunitario en `ELECGALÁPAGOS` y FV `IEEE 1547` con `CFN/FOGAPE` `8.5%–9.5%`, Payback Crudo `~5.5a` / Acelerado `~3.0–3.5a`), mientras `CUTE-EPR`, bioseguridad `ABG/PNG`, Visa `Art. 42 LOREG`, criterios `PARMA` y `CTTEI` pasan a normativa secundaria coordinada ([`Transitoria_Especial_Galapagos.md`](./Transitoria_Especial_Galapagos.md)).
@@ -1039,7 +1042,7 @@ El plan es **completamente suficiente, robusto y definitivo** para erradicar el 
 
 ### 15. BITÁCORA DE DECISIONES Y REMISIÓN A OPTIMIZACIÓN ESTRUCTURAL
 
-*(Historial completo de 40 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md). El desarrollo técnico de reducción de costos, `WACC`, `M1`, `M2`, 8 optimizaciones y `M3 (REIEE v2)` reside en [`Memoria_Tecnica_Competitividad_y_Optimizacion.md`](./Memoria_Tecnica_Competitividad_y_Optimizacion.md)).*
+*(Historial completo de 42 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md). El desarrollo técnico de reducción de costos, `WACC`, `M1`, `M2`, 8 optimizaciones y `M3 (REIEE v2)` reside en [`Memoria_Tecnica_Competitividad_y_Optimizacion.md`](./Memoria_Tecnica_Competitividad_y_Optimizacion.md)).*
 
 | Fecha | Alternativa Evaluada | Decisión | Pros | Contras | Justificación Técnica |
 | :--- | :--- | :--- | :--- | :--- | :--- |

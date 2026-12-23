@@ -182,9 +182,9 @@ Para sustentar la medida frente a objeciones de caja recaudatoria del Servicio d
   1. Sobrecarga crítica de transformadores de distribución residenciales en zonas urbanas.
   2. Despacho forzado de termoeléctricas fósiles a diésel a costos marginales de 25 a 35 ¢USD/kWh, obligando al Estado a quemar combustible caro para mover autos particulares.
 - **La Solución Económica por Bloques Horarios (Horas Valle vs. Horas Ordinarias y Pico):**
-  1. *Horas Valle Nocturnas de Superávit (`23:00` a `06:00` — Prioridad Valle B dentro de `Valle A / B / C` Anti-Saturación):* La matriz eléctrica cuenta con energía hidroeléctrica base y eólica que de otro modo se vertería o tiene costo marginal casi cero. En este horario exclusivo, la recarga de vehículos eléctricos particulares accede a la tarifa económica de Valle (`~0.065 USD/kWh`) en **Prioridad Valle B** (detrás de agua potable `P2-2`, alimentación micro, transporte público `P2-1` y agroindustria de canasta básica), incentivando a programar el cargador inteligente de madrugada.
-  2. *Horas de Superávit Solar Diurno (10:00 a 14:00):* En centros de trabajo o parqueaderos con autogeneración solar o superávit del SNI, se habilitan recargas a tarifa valle solar.
-  3. *Horas Llanas y Pico (06:00 a 22:00, especialmente 18:00 a 22:00):* Quien decida recargar su auto eléctrico en estos horarios de estrés de la red debe pagar la **tarifa ordinaria de red o la tarifa a costo real pleno (Time-of-Use en horas pico ~0.260 USD/kWh + Factor de Contingencia Climática)**.
+  1. *Horas Valle Nocturnas de Superávit (`23:00–06:00` en lluvias; `0 MW` en estiaje — Prioridad **`Valle C`** dentro de `Valle A–D`):* La recarga de vehículos eléctricos particulares accede únicamente a **`Valle C` (`0.085–0.102 USD/kWh` BT, ref. `0.090`; cubre `100%` cables BT `0.0744` sin subsidio a artículos de lujo)**, detrás de micro alimentos, agua potable y `N3` (`Valle A`) y transporte masivo/BESS (`Valle B`).
+  2. *Horas de Superávit Solar Diurno (`10:00–14:00`):* En centros de trabajo o parqueaderos con autogeneración solar o superávit real del SNI, rige la misma prioridad `Valle C`.
+  3. *Horas Llanas y Pico Dinámico *Day-Ahead* `15:00` (`06:00–22:00`, especialmente `18:00–22:00`):* Quien recargue en horarios de estrés paga tarifa plena o **Pico Dinámico *Day-Ahead* `15:00` (`~0.16–0.21` lluvias / `~0.28–0.42` estiaje + `SNT/VAD` + `FERRE`)**.
 - **Conclusión Técnica:** La movilidad eléctrica solo se abarata cuando ayuda a estabilizar la red nacional consumiendo los excedentes nocturnos o solares; si se recarga en horarios de pico, paga el costo marginal real que le cuesta al país.
 
 ---
@@ -409,7 +409,7 @@ Con base en la evidencia de las Cuentas Nacionales 2024 del BCE (**`1,916 M USD`
 
 ### 6. BITÁCORA OBLIGATORIA DE DECISIONES Y DESCARTES (`YYYY-MM-DD`)
 
-*(Historial completo de 40 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md)).*
+*(Historial completo de 42 decisiones en [`BITACORA_DECISIONES.md`](./BITACORA_DECISIONES.md)).*
 
 | Fecha | Alternativa Evaluada | Decisión | Pros | Contras | Justificación Técnica |
 | :--- | :--- | :--- | :--- | :--- | :--- |
